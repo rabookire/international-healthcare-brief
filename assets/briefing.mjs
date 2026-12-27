@@ -87,25 +87,23 @@ export function metricRow(p, d) {
 function seriesTable(metrics, d) {
   return `<div class="metric-table"><div class="metric-head"><span>Measure &amp; scope</span><span>All destinations</span><span>U.S.</span><span>U.S. share</span><span></span></div>${metrics.map((p) => metricRow(p, d)).join("")}</div>`;
 }
-export function dubaiInsight(d) {
-  const metrics = [
-    "Patients treated abroad",
-    "Medical expenses",
-    "Total program expenses",
-  ].map((label) =>
-    d.research.metrics.find(
-      (x) =>
-        x.market === "United Arab Emirates" &&
-        x.period === "2022" &&
-        x.label === label,
-    ),
+export function marketInsight(d) {
+  const pick = d.research.spotlight;
+  if (!pick?.metrics?.length) return "";
+  const metrics = pick.metrics.map((id) =>
+    d.research.metrics.find((x) => x.id === id),
   );
   if (metrics.some((x) => !x)) return "";
+  const { market, period, scope } = metrics[0];
+  const route = { section: "demand", period };
   return `<article class="insight">
- <div class="eyeline">${kicker("Dubai · Overseas treatment")}<span>2022</span></div>
- <h3>The U.S. share of spending exceeded its share of patients</h3>
- <div class="summary-chart">${metrics.map((p) => marketLink(p.market, `<span>${e(p.label.replace(" treated abroad", ""))}</span>${shareBar(p.us, p.all)}`, "chart-row", { section: "demand", period: "2022" })).join("")}</div>
- <div class="insight-foot"><span>Dubai Health Authority program</span>${marketLink("United Arab Emirates", "View data " + icon("arrow", 15), "minor", { section: "demand", period: "2022" })}</div></article>`;
+ <div class="eyeline">${kicker(pick.title)}<span>${e(period)}</span></div>
+ <h3>${e(pick.headline)}</h3>
+ <div class="summary-chart">${metrics.map((p) => marketLink(market, `<span>${e(p.label)}</span>${shareBar(p.us, p.all)}`, "chart-row", route)).join("")}</div>
+ <div class="insight-foot"><span>${e(scope)}${cites(
+   d,
+   metrics.flatMap((p) => [p.source, p.method]),
+ )}</span>${marketLink(market, "View data " + icon("arrow", 15), "minor", route)}</div></article>`;
 }
 const metricGroups = {
   Volume: "Patients, referrals & decisions",

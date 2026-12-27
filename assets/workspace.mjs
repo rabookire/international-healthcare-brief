@@ -57,7 +57,7 @@ import {
   base,
 } from "./elements.mjs";
 import {
-  dubaiInsight,
+  marketInsight,
   marketPage,
   carePage,
   sourcePage,
@@ -758,7 +758,7 @@ function explorer(d, s, scope) {
  }
  ${!scope.active.length && profile ? empty("No matching activity", "Search the member’s international program and newsroom for other evidence.", link("sources", { institution: [institution] }, "Institution sources " + icon("arrow", 14), "minor")) : ""}
  ${!home && (!profile || s.tactic !== "T6") && scope.active.length ? summaryStrip(d, s, scope) : ""}
-  ${context.length || home ? `<div class="after-map ${home ? "has-insight" : ""}"><section>${sectionTitle("What changed", link("updates", filteredView(s), "All updates " + icon("arrow", 15), "minor"))}${timeline(context, d, { limit: home ? 4 : 6, brief: true, digest: home })}</section>${home ? dubaiInsight(d) : ""}</div>` : ""}
+  ${context.length || home ? `<div class="after-map ${home ? "has-insight" : ""}"><section>${sectionTitle("What changed", link("updates", filteredView(s), "All updates " + icon("arrow", 15), "minor"))}${timeline(context, d, { limit: home ? 4 : 6, brief: true, digest: home })}</section>${home ? marketInsight(d) : ""}</div>` : ""}
  `;
   return head + otherLinks + primary;
 }

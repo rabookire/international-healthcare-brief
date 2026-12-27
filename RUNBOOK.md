@@ -13,6 +13,12 @@ Keep incoming files and the review queue outside the checkout. Start with a publ
 | A changed market conclusion | Update the brief headline and facts with their supporting channel IDs. Keep interpretation in tactics. | Short finding with supporting links behind the citation icon |
 | A newly useful public page | Add one entry to channels and associate the source ID in `data/member-directory.json` where appropriate | Searchable Sources. A page listing alone creates no activity. |
 
+### Updating the homepage
+
+Latest sorts sourced milestones by event or report date. A supplemental event can carry a short `headline` for the home digest. Use `date_kind` and `status` on a tracker event when the event differs from the current relationship. A signing stays a signing after a service opens.
+
+To change the featured comparison, update `spotlight` in `data/market-research.json`. Supply a title, one factual headline and two to four metric IDs with U.S. and all-destination figures from the same market, reporting period and program. The chart calculates shares, links the original sources and opens that period in Demand. Verify the headline against the numbers before review. Remove the spotlight entry when there is no defensible comparison.
+
 ### Private comparison
 
 A candidate CSV can use the full tracker header or the following subset. The ID and status are optional for new leads.

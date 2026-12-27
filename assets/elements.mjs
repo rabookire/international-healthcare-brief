@@ -227,15 +227,6 @@ export function recordList(
 }
 export const heading = (title, description = "", actions = "", eyebrow = "") =>
   `<div class="heading"><div>${eyebrow}<h1>${e(title)}</h1>${description ? `<div class="subtitle">${description}</div>` : ""}</div>${actions}</div>`;
-const headlines = {
-  "conf-ae-cleveland-ohio-visit.0":
-    "UAE delegation attends the opening of a UAE-funded Cleveland Clinic research center in Ohio",
-  "sa-mgb-carelead.0": "Mass General Brigham trains 41 Saudi nursing leaders",
-  "conf-qa-boston-pmfg.0":
-    "Boston Children’s presents on shared clinical decisions at Qatar’s precision medicine summit",
-  "lat-mx-ragon-tec.1":
-    "Ragon and Tec de Monterrey hold their first joint research symposium",
-};
 export function timeline(
   events,
   d,
@@ -250,7 +241,7 @@ export function timeline(
       if (digest)
         return detailLink(
           r,
-          `<time class="when" datetime="${e(ev.date)}">${e(fmtDate(ev.date))}</time><span class="digest-market">${e(loc)}</span><strong>${e(headlines[ev.key] || ev.summary)}</strong>`,
+          `<time class="when" datetime="${e(ev.date)}">${e(fmtDate(ev.date))}</time><span class="digest-market">${e(loc)}</span><strong>${e(ev.headline || ev.summary)}</strong>`,
           "digest-item",
         );
       return detailLink(

@@ -169,3 +169,35 @@ test("The timeline preserves each milestone's date, precision and evidence statu
   );
   assert.ok(!all.some((e) => e.rel.id === "IHB-0179"));
 });
+
+test("A reviewed comparison can replace the homepage spotlight without editing the UI", () => {
+  const spotlight = {
+    title: "Program comparison",
+    headline: "Patient and spending shares",
+    metrics: ["ae-patient-2021", "ae-medical-2021"],
+  };
+  const changed = { ...data, research: { ...data.research, spotlight } };
+  const s = parseDesk("", "home");
+  const dom = html(canvas(changed, s, slice(changed, s)));
+  assert.equal(
+    dom.querySelector(".insight h3").textContent,
+    spotlight.headline,
+  );
+  assert.match(dom.querySelector(".insight").textContent, /2021/);
+  const rows = [...dom.querySelectorAll(".insight a.chart-row")];
+  assert.equal(rows.length, 2);
+  for (const a of rows) {
+    const params = new URL(a.href, location.href).searchParams;
+    assert.equal(params.get("period"), "2021");
+    assert.equal(params.get("section"), "demand");
+    assert.equal(params.get("country"), "United Arab Emirates");
+  }
+  const ids = JSON.parse(
+    dom.querySelector(".insight .ref-mark").dataset.patch,
+  ).source.split(",");
+  for (const mid of spotlight.metrics) {
+    assert.ok(
+      ids.includes(data.research.metrics.find((m) => m.id === mid).source),
+    );
+  }
+});

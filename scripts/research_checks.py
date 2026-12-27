@@ -92,9 +92,12 @@ def validate(root, tracker, g):
         require(isinstance(brief.get('records'), list) and
                 all(matches(i, brief['market']) for i in brief['records']),
                 'brief record does not serve this market')
-    for metric in index(data.get('metrics'), 'measure').values():
+    metrics = index(data.get('metrics'), 'measure')
+    for metric in metrics.values():
         required(metric, 'market scope period unit group label where detail source', 'measure')
         refs([metric['source']])
+        if metric.get('method'):
+            refs([metric['method']])
         require(sources[metric['source']]['market'] == metric['market'], 'measure market mismatch')
         for entry in [metric, *metric.get('parts', [])]:
             total, us = entry.get('all'), entry.get('us')
@@ -103,6 +106,19 @@ def validate(root, tracker, g):
                 require(n is None or (type(n) in (int, float) and isfinite(n) and n >= 0),
                         'invalid measured value')
             require(total is None or us is None or us <= total, 'U.S. value exceeds all destinations')
+    if 'spotlight' in data:
+        pick = data['spotlight']
+        required(pick, 'title headline', 'home spotlight')
+        keys = pick.get('metrics')
+        require(isinstance(keys, list) and 2 <= len(keys) <= 4 and
+                all(isinstance(k, str) and k in metrics for k in keys) and len(set(keys)) == len(keys),
+                'spotlight needs two to four distinct measures')
+        cohort = set()
+        for key in keys:
+            m = metrics[key]
+            cohort.add((m['market'], m['period'], m['scope']))
+            require(m.get('all') and m.get('us') is not None, 'spotlight needs calculable U.S. shares')
+        require(len(cohort) == 1, 'spotlight crosses periods, markets or programs')
     require(isinstance(data.get('routes'), list) and data['routes'], 'missing payer rules')
     for route in data['routes']:
         required(route, 'market payer eligibility approval us limits', 'payer rule')

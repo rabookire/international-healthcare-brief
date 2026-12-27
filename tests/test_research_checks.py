@@ -39,6 +39,7 @@ class Sources(unittest.TestCase):
                 ('channels', 'url', 'javascript:example'),
                 ('metrics', 'scope', ''),
                 ('metrics', 'period', ''),
+                ('metrics', 'method', 'unresolved-method'),
                 ('metrics', 'us', 999999999999),
                 ('routes', 'approval', ''),
                 ('pathways', 'sources', ['missing']),
@@ -51,6 +52,16 @@ class Sources(unittest.TestCase):
                     file.write_text(json.dumps(edited), encoding='utf-8')
                     with self.assertRaises(generate.DataError):
                         package_site.validate_package(packaged)
+
+            # A new edition cannot silently mix years or reuse a row twice.
+            for ids in (['ae-patient-2022', 'ae-medical-2021'],
+                        ['ae-patient-2022', 'ae-patient-2022'],
+                        ['ae-patient-2022', 'ky-usa-2025']):
+                edited = copy.deepcopy(original)
+                edited['spotlight']['metrics'] = ids
+                file.write_text(json.dumps(edited), encoding='utf-8')
+                with self.assertRaises(generate.DataError):
+                    package_site.validate_package(packaged)
 
     def test_directory_and_history_links(self):
         with tempfile.TemporaryDirectory() as directory:

@@ -13962,6 +13962,13 @@
           ]
         },
         {
+          "label": "Local capacity",
+          "text": "Cleveland Clinic Abu Dhabi reported 49.4% more robotic procedures in January–September 2026 than a year earlier. The hospital gives no patient-origin breakdown.",
+          "sources": [
+            "ihb-0003-ref-2"
+          ]
+        },
+        {
           "label": "Local delivery",
           "text": "In Abu Dhabi a visiting Children’s National cardiologist helped perform a post-transplant biopsy at Sheikh Khalifa Medical City (2026). The transplant took place overseas.",
           "sources": [
@@ -14065,13 +14072,6 @@
           "text": "MSK leads a virtual Gulf molecular tumor board with Burjeel and Saudi Arabia’s King Faisal.",
           "sources": [
             "ihb-0179-ref-0"
-          ]
-        },
-        {
-          "label": "Local capacity",
-          "text": "Cleveland Clinic Abu Dhabi reported 49.4% more robotic procedures in January–September 2026 than a year earlier. The hospital gives no patient-origin breakdown.",
-          "sources": [
-            "ihb-0003-ref-2"
           ]
         }
       ],
@@ -14228,6 +14228,13 @@
           ]
         },
         {
+          "label": "Complex oncology",
+          "text": "Health City can refer complex cases to Dana-Farber. Peer review and training are also available. Referral volume is undisclosed.",
+          "sources": [
+            "ihb-0082-ref-0"
+          ]
+        },
+        {
           "label": "Different scope",
           "text": "The balance of payments covers resident spending abroad across destinations. It cannot establish the cost of a CINICO referral.",
           "sources": [
@@ -14254,13 +14261,6 @@
           "text": "HSA reported its first awake craniotomy for brain tumor resection in October 2024.",
           "sources": [
             "src-f44b449727"
-          ]
-        },
-        {
-          "label": "Complex oncology",
-          "text": "Health City can refer complex cases to Dana-Farber. Peer review and training are also available. Referral volume is undisclosed.",
-          "sources": [
-            "ihb-0082-ref-0"
           ]
         }
       ],
@@ -14579,6 +14579,13 @@
           ]
         },
         {
+          "label": "Specialist access",
+          "text": "The View offers Cedars-Sinai second opinions in Qatar and coordinates treatment in Los Angeles when needed.",
+          "sources": [
+            "ihb-0089-ref-0"
+          ]
+        },
+        {
           "label": "Local delivery",
           "text": "Sidra Medicine in Doha reported its tenth Duchenne gene therapy treatment since expanding eligibility to older children (March 2026). It restricts Elevidys to ambulatory patients.",
           "sources": [
@@ -14628,13 +14635,6 @@
           "text": "Washington Dulles lists nonstop service to Doha. Confirm the operating schedule for the patient’s dates.",
           "sources": [
             "air2"
-          ]
-        },
-        {
-          "label": "Specialist access",
-          "text": "The View offers Cedars-Sinai second opinions in Qatar and coordinates treatment in Los Angeles when needed.",
-          "sources": [
-            "ihb-0089-ref-0"
           ]
         }
       ],
@@ -23724,5 +23724,14 @@
         "uk-quota"
       ]
     }
-  ]
+  ],
+  "spotlight": {
+    "title": "Dubai · Overseas treatment",
+    "headline": "The U.S. share of spending exceeded its share of patients",
+    "metrics": [
+      "ae-patient-2022",
+      "ae-medical-2022",
+      "ae-total-2022"
+    ]
+  }
 }
