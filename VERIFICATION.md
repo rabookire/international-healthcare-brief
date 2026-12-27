@@ -1,3 +1,22 @@
+# IHB 2026-12-27.4 verification
+
+This applies to the proposed reader in PR #5. The October release record below remains available for historical context.
+
+## Validation
+
+The reader contains 164 canonical records, including 157 operational relationships. Three announcements, three unknowns and one project in development stay outside the default map. The 57 market and 24 institution counts describe documented reach. The research directory contains 61 institutions, 987 distinct source URLs, 27 detailed briefs, 112 scoped measures, 140 payer routes and 91 clinical pathways.
+
+- Checked all 66 generated outputs. Ran 40 Python and 57 JavaScript tests, the project formatting check and the static package build.
+- Verified that the release package resolves source IDs, market and hospital references, measured U.S. and all-destination values, event dates and the featured comparison. The validator checks structure. Editorial review still determines whether a source supports a clinical or business claim.
+- The dated history keeps signing, report and delivery distinct. The Mayo representative selection yields 19 markets even as other Mayo activities expand. The MSK tumor board appears in both Gulf markets under a single record ID. The Qiddiya facility remains planned, with advisory work separately identified.
+- Tested Explore at the root and under a subdirectory. Exercised market browsing, Bermuda, Mayo, Compare, Clinical access, Latest and Sources. Checked links from the Dubai spotlight to the correct 2022 period and from the Cayman brief to the hospital’s oncology service. See [design review](design-qa.md).
+
+## Release
+
+The existing workflow validates pull requests and deploys only from main. Complete final editorial, physical-device and assistive-technology review before approval. Verify the merged SHA, successful Pages job and custom domain after publishing. The previous public reader is available for comparison with `?reader=classic`. Use a reviewed revert for a production rollback.
+
+---
+
 # Reader 2026-10-22.2 verification
 
 Prepared against main `564d5880151228c0a145d74d99bde95d4c90a362`. Source inventory date: October 22, 2026. This record concerns the current source candidate, not a deployed release. Earlier verification remains available in Git history and `docs/verification/pr2-release/`; it does not verify this redesign.
