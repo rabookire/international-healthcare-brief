@@ -1,6 +1,6 @@
 # UPMC
 
-Last verified: 2026-10-22. Inventory as of 2026-10-22.
+Last verified: 2026-10-22. Inventory as of 2026-12-27.
 
 [Interactive profile](./index.html?institution=UPMC) · [Map slice](../map/?institution=UPMC) · [All institutions](../institutions/)
 
@@ -179,10 +179,10 @@ Source scope: Pre-existing relationship listed by the linked primary source as c
 
 ## Coverage notes
 
-Opened full 2025 and 2026 Ireland/Italy news indexes; existing Kildare acquisition record; Limerick original hospital announcement and current developer update. October 22, 2026 bounded reconciliation: Opened current primary HZZO release for existing Croatia center, retaining one center ID; added insurer-access milestone and month-only opening history. Added UCC research agreement with original 2022 release and implemented May 2026 funding posts.
+7 source pages indexed for this institution at the December 2026 review. 12 registered relationships across all statuses. 1 dated evidence histories.
 
-One new project record for Limerick, originalMay 2025 announcement and datedOctober 12 2026 construction-stage update. Existing KildareSeptember 28 2026 acquisition retained; no duplicate.
+The historical review covers selected material developments. Verify individual record dates before comparing periods.
 
 Open sourcing gaps:
 
-- Malta channel requires current continuation evidence. Smaller clinics and Ri.MED commitments remain outside this bounded reconciliation. HZZO commemoration date is not asserted as the contract-signing date.
+- Coverage of private contracts, patient volumes and local staffing is incomplete.

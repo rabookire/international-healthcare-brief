@@ -1,6 +1,6 @@
 # Dana-Farber Cancer Institute
 
-Last verified: 2026-10-20. Inventory as of 2026-10-22.
+Last verified: 2026-12-27. Inventory as of 2026-12-27.
 
 [Interactive profile](./index.html?institution=Dana-Farber%20Cancer%20Institute) · [Map slice](../map/?institution=Dana-Farber%20Cancer%20Institute) · [All institutions](../institutions/)
 
@@ -15,7 +15,7 @@ Initial-inventory history is separate from lifecycle. Unknown means current stat
 | IHB-0080 | Dana-Farber Cancer Institute | Saudi Arabia | GCC | T4 Consulting/advisory | Announced | [Source](https://www.dana-farber.org/newsroom/news-releases/2026/dana-farber-collaboration-with-oncoclinic-a-joint-venture-between-al-faisaliah-group-and-oncoclinicasco-will-bring-world-class-oncology-to-saudi-arabia) |
 | IHB-0081 | Mass General Brigham; Dana-Farber Cancer Institute | United Arab Emirates | GCC | T4 Consulting/advisory | Unknown | [Source](https://www.dana-farber.org/newsroom/news-releases/2023/mass-general-brigham-and-dana-farber-cancer-institute-collaborating-with-beeah-group-to-advise-on-a-new-patient-centered-health-care-system) |
 | IHB-0082 | Dana-Farber Cancer Institute | Cayman Islands | Americas | T5 Strategic affiliation/partnership | Unknown | [Source](https://www.dana-farber.org/newsroom/news-releases/2023/dana-farber-cancer-institute-announces-collaboration-with-health-city-cayman-islands) |
-| IHB-0083 | Dana-Farber Cancer Institute | Bermuda | Americas | T5 Strategic affiliation/partnership | Unknown | [Source](https://www.cancer.bm/the-hub/centre-news/cancer-care-in-bermuda-a-guide-for-new-and-soon-to-be-residents-2026) |
+| IHB-0083 | Dana-Farber Cancer Institute; Mass General Brigham | Bermuda | Americas | T5 Strategic affiliation/partnership | Operational | [Source](https://www.cancer.bm/the-hub/centre-news/bermudas-cancer-care-story-presented-at-one-of-the-worlds-leading-oncology-conferences) |
 | IHB-0084 | Dana-Farber Cancer Institute | China | Asia Pacific | T5 Strategic affiliation/partnership | Unknown | [Source](https://www.sysu.edu.cn/sysuen/info/2961/47391.htm) |
 
 ## Chronological timeline
@@ -77,26 +77,26 @@ Change log: 2026-10-20: Added to the initial public-source inventory; source che
 
 Source scope: No exact February 2021 signing day inferred. Record is the operational clinical relationship, not the symposium.
 
-### Date not disclosed — Dana-Farber participates in Bermuda radiation-care alliance
+### Date not disclosed — Bermuda Cancer and Health Centre delivers radiotherapy with Dana-Farber Brigham Cancer Center through shared protocols and peer review.
 
-IHB-0083 · Bermuda · Unknown · T5 Strategic affiliation/partnership
+IHB-0083 · Bermuda · Operational · T5 Strategic affiliation/partnership
 
-Analysis: An in-country treatment partnership can meet needs that would otherwise require travel.
-Such relationships can support a US program’s influence while changing the mix of outbound referrals.
+Analysis: The alliance supports local treatment. It does not establish the volume or destination of patients seeking further care overseas.
 
-[Source](https://www.cancer.bm/the-hub/centre-news/cancer-care-in-bermuda-a-guide-for-new-and-soon-to-be-residents-2026) (Primary; source date: Not displayed; verified 2026-10-20).
+[Source](https://www.cancer.bm/the-hub/centre-news/bermudas-cancer-care-story-presented-at-one-of-the-worlds-leading-oncology-conferences) (Primary; source date: 2026-06-01; verified 2026-12-27).
 
 Change log: 2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+2026-12-27: BCHC describes its operational radiotherapy alliance, shared treatment systems and peer review in its ASCO report.
 
-Source scope: The source does not provide an exact publication or alliance-start date.
+Source scope: The alliance supports local treatment. It does not establish the volume or destination of patients seeking further care overseas.
 
 ## Coverage notes
 
-October 20, 2025–October 19, 2026 targeted searches for operational partnerships, overseas facilities, offices, payer agreements, exits, international-specific leadership and primary institutional/partner announcements; compared with existing tracker IDs.
+4 source pages indexed for this institution at the December 2026 review. 5 registered relationships across all statuses. 3 dated evidence histories.
 
-Existing IHB-0080 qualifies: OncoClinic academic-advisory announcement Feb 5, 2026.
+The historical review covers selected material developments. Verify individual record dates before comparing periods.
 
 Open sourcing gaps:
 
-- Bounded public-source sweep, not an exhaustive historical archive. No absence-of-activity or complete-footprint claim. Undated current footprint is not treated as a new historical event. Earlier baseline sourcing gaps: Inventory is source-backed but not exhaustive; older announcements do not establish absence of later change.
+- Coverage of private contracts, patient volumes and local staffing is incomplete.

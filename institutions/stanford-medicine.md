@@ -1,6 +1,6 @@
 # Stanford Medicine
 
-Last verified: Not yet verified. Inventory as of 2026-10-22.
+Last verified: Not yet verified. Inventory as of 2026-12-27.
 
 [Interactive profile](./index.html?institution=Stanford%20Medicine) · [Map slice](../map/?institution=Stanford%20Medicine) · [All institutions](../institutions/)
 
@@ -18,10 +18,10 @@ No sourced records published yet.
 
 ## Coverage notes
 
-October 20, 2025–October 19, 2026 targeted searches for operational partnerships, overseas facilities, offices, payer agreements, exits, international-specific leadership and primary institutional/partner announcements; compared with existing tracker IDs.
+3 source pages indexed for this institution at the December 2026 review. 0 registered relationships across all statuses. 1 dated evidence histories.
 
-No additional qualifying dated deal/opening/payer/office/exit event verified in the twelve-month bounded sweep.
+The historical review covers selected material developments. Verify individual record dates before comparing periods.
 
 Open sourcing gaps:
 
-- Bounded public-source sweep, not an exhaustive historical archive. No absence-of-activity or complete-footprint claim. Undated current footprint is not treated as a new historical event. Earlier baseline sourcing gaps: No specific foreign operational commitment verified; no zero-footprint claim.
+- Coverage of private contracts, patient volumes and local staffing is incomplete.

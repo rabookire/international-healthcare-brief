@@ -1,6 +1,6 @@
 # Memorial Sloan Kettering
 
-Last verified: 2026-10-22. Inventory as of 2026-10-22.
+Last verified: 2026-10-22. Inventory as of 2026-12-27.
 
 [Interactive profile](./index.html?institution=Memorial%20Sloan%20Kettering) · [Map slice](../map/?institution=Memorial%20Sloan%20Kettering) · [All institutions](../institutions/)
 
@@ -67,10 +67,10 @@ Source scope: One Australia relationship; consortium membership, fellowships and
 
 ## Coverage notes
 
-Official MSK releases, existing Qatar MOU, international collaboration searches and relevant partner/government releases. October 22, 2026 bounded reconciliation: Opened current institutional program pages and added Australia RNSH, Brazil HSL and Nigeria ARGO research relationships under the existing T10 policy.
+4 source pages indexed for this institution at the December 2026 review. 4 registered relationships across all statuses. 0 dated evidence histories.
 
-Existing September 23, 2026 Qatar MOU remains the verified recent item; no additional qualifying material twelve-month operational event admitted. Scope: October 20, 2025–October 19, 2026. This is a bounded public-source sweep, not a guarantee of complete historical capture.
+The historical review covers selected material developments. Verify individual record dates before comparing periods.
 
 Open sourcing gaps:
 
-- GCC tumor-board collaborations with Burjeel and KFSHRC remain held in this pass pending relationship grouping; no duplicate regional agreement count. Qatar MOU remains Announced. Broader research coverage is not systematic or complete.
+- Coverage of private contracts, patient volumes and local staffing is incomplete.

@@ -1,6 +1,6 @@
 # Boston Children's Hospital
 
-Last verified: Not yet verified. Inventory as of 2026-10-22.
+Last verified: Not yet verified. Inventory as of 2026-12-27.
 
 [Interactive profile](./index.html?institution=Boston%20Children%27s%20Hospital) · [Map slice](../map/?institution=Boston%20Children%27s%20Hospital) · [All institutions](../institutions/)
 
@@ -18,10 +18,10 @@ No sourced records published yet.
 
 ## Coverage notes
 
-Expanded searches across 2025 / 2026 international agreements; opened WAM government report of EHS February2026 MoUs; reviewed other international education/global-health/research tips.
+7 source pages indexed for this institution at the December 2026 review. 0 registered relationships across all statuses. 4 dated evidence histories.
 
-No additional qualifying operational event verified. EHS MoU exists but published government report describes generic expertise exchange rather than a specific care delivery commitment.
+The historical review covers selected material developments. Verify individual record dates before comparing periods.
 
 Open sourcing gaps:
 
-- Boston–EHS scope needs specific operational proof. No row created merely to fill institution coverage. ChileConectaAlegría is standalone physician training; excluded. Earlier baseline sourcing gaps: Public service capabilities do not identify specific current commercial counterparties/countries. No baseline deal asserted; profile must say source-backed inventory incomplete, not no footprint.
+- Coverage of private contracts, patient volumes and local staffing is incomplete.

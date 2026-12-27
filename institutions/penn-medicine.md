@@ -1,6 +1,6 @@
 # Penn Medicine
 
-Last verified: 2026-10-22. Inventory as of 2026-10-22.
+Last verified: 2026-10-22. Inventory as of 2026-12-27.
 
 [Interactive profile](./index.html?institution=Penn%20Medicine) · [Map slice](../map/?institution=Penn%20Medicine) · [All institutions](../institutions/)
 
@@ -45,10 +45,10 @@ Source scope: This is the care-delivery component of the alliance, not a standal
 
 ## Coverage notes
 
-October 20, 2025–October 19, 2026 targeted searches for operational partnerships, overseas facilities, offices, payer agreements, exits, international-specific leadership and primary institutional/partner announcements; compared with existing tracker IDs. October 22, 2026 bounded reconciliation: Opened July 7, 2026 institutional account and admitted Penn Medicine’s substantive ongoing Botswana clinical/research partnership.
+4 source pages indexed for this institution at the December 2026 review. 2 registered relationships across all statuses. 0 dated evidence histories.
 
-No additional qualifying dated deal/opening/payer/office/exit event verified in the twelve-month bounded sweep.
+The historical review covers selected material developments. Verify individual record dates before comparing periods.
 
 Open sourcing gaps:
 
-- No general University of Pennsylvania global footprint was imported. Systematic research coverage and other country-specific operational relationships remain incomplete.
+- Coverage of private contracts, patient volumes and local staffing is incomplete.

@@ -1,6 +1,6 @@
 # MD Anderson Cancer Center
 
-Last verified: 2026-10-20. Inventory as of 2026-10-22.
+Last verified: 2026-12-27. Inventory as of 2026-12-27.
 
 [Interactive profile](./index.html?institution=MD%20Anderson%20Cancer%20Center) · [Map slice](../map/?institution=MD%20Anderson%20Cancer%20Center) · [All institutions](../institutions/)
 
@@ -13,8 +13,21 @@ Initial-inventory history is separate from lifecycle. Unknown means current stat
 | Record | Institution | Country | Region | Activity | Lifecycle | Source |
 | --- | --- | --- | --- | --- | --- | --- |
 | IHB-0049 | MD Anderson Cancer Center | Spain | Europe | T5 Strategic affiliation/partnership | Unknown | [Source](https://www.mdanderson.org/about-md-anderson/our-locations/md-anderson-cancer-network/network-partners.dir.html/1000) |
+| IHB-0342 | MD Anderson Cancer Center | Canada | Americas | T9 Inbound patient channel | Operational | [Source](https://www.mdanderson.org/patients-family/becoming-our-patient/international-center.html) |
 
 ## Chronological timeline
+
+### Date not disclosed — The International Center offers a toll-free line for Canada and Mexico and appointment instructions for patients in China, Japan and the UAE.
+
+IHB-0342 · Canada · Operational · T9 Inbound patient channel
+
+Analysis: All five markets use the same U.S. center. No local office is identified.
+
+[Source](https://www.mdanderson.org/patients-family/becoming-our-patient/international-center.html) (Primary; source date: Not displayed; verified 2026-12-27).
+
+Change log: 2026-12-27: Registered the current service from the provider’s public directory. Review date only. Original start date unavailable.
+
+Source scope: All five markets use the same U.S. center. No local office is identified.
 
 ### Date not disclosed — MD Anderson lists its Madrid cancer center as an international affiliate.
 
@@ -31,10 +44,10 @@ Source scope: Pre-existing relationship listed by the linked primary source as c
 
 ## Coverage notes
 
-Official institutional newsroom and current international partner pages; targeted Madrid and international 2025–2026 collaboration searches.
+3 source pages indexed for this institution at the December 2026 review. 2 registered relationships across all statuses. 0 dated evidence histories.
 
-No additional qualifying material twelve-month operational event verified. Scope: October 20, 2025–October 19, 2026. This is a bounded public-source sweep, not a guarantee of complete historical capture.
+The historical review covers selected material developments. Verify individual record dates before comparing periods.
 
 Open sourcing gaps:
 
-- Current Madrid relationship remains baseline. Local-owner hospital projects were not attributed to MD Anderson without an explicit MD Anderson role; narrow service and research announcements were not admitted. Earlier baseline sourcing gaps: Istanbul historical radiation-treatment affiliation not established as current in the official present partner list, so held. Academic sister relationships without operations excluded.
+- Coverage of private contracts, patient volumes and local staffing is incomplete.

@@ -1,6 +1,6 @@
 # Cleveland Clinic
 
-Last verified: 2026-10-22. Inventory as of 2026-10-22.
+Last verified: 2026-12-27. Inventory as of 2026-12-27.
 
 [Interactive profile](./index.html?institution=Cleveland%20Clinic) · [Map slice](../map/?institution=Cleveland%20Clinic) · [All institutions](../institutions/)
 
@@ -15,24 +15,25 @@ Initial-inventory history is separate from lifecycle. Unknown means current stat
 | IHB-0001 | Cleveland Clinic | United Kingdom | Europe | T1 Owned/operated facility | Operational | [Source](https://newsroom.clevelandclinic.org/2026/04/01/cleveland-clinic-appoints-beri-ridgeway-md-as-president-of-cleveland-clinic-london) |
 | IHB-0002 | Cleveland Clinic | Canada | Americas | T1 Owned/operated facility | Operational | [Source](https://my.clevelandclinic.org/canada/about) |
 | IHB-0003 | Cleveland Clinic | United Arab Emirates | GCC | T1 Owned/operated facility | Operational | [Source](https://www.clevelandclinicabudhabi.ae/en/about-us/who-we-are) |
-| IHB-0004 | Cleveland Clinic | Bahamas | Americas | T6 In-Country Representative | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/bahamas) |
-| IHB-0005 | Cleveland Clinic | Canada | Americas | T6 In-Country Representative | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/canada) |
-| IHB-0006 | Cleveland Clinic | Dominican Republic | Americas | T6 In-Country Representative | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/dominican-republic) |
-| IHB-0007 | Cleveland Clinic | Ecuador | Americas | T6 In-Country Representative | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/ecuador) |
-| IHB-0008 | Cleveland Clinic | El Salvador | Americas | T6 In-Country Representative | Operational | [Source](https://newsroom.clevelandclinic.org/2026/06/15/cleveland-clinic-expands-access-to-care-with-an-el-salvador-based-representative) |
-| IHB-0009 | Cleveland Clinic | Guatemala | Americas | T6 In-Country Representative | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/guatemala) |
-| IHB-0010 | Cleveland Clinic | India | Asia Pacific | T6 In-Country Representative | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/india) |
-| IHB-0011 | Cleveland Clinic | Mexico | Americas | T6 In-Country Representative | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/mexico) |
-| IHB-0012 | Cleveland Clinic | Nigeria | Africa | T6 In-Country Representative | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/nigeria) |
-| IHB-0013 | Cleveland Clinic | Panama | Americas | T6 In-Country Representative | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/panama) |
-| IHB-0014 | Cleveland Clinic | Peru | Americas | T6 In-Country Representative | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/peru) |
-| IHB-0015 | Cleveland Clinic | Saudi Arabia | GCC | T6 In-Country Representative | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/saudi-arabia) |
-| IHB-0016 | Cleveland Clinic | United Arab Emirates | GCC | T6 In-Country Representative | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/united-arab-emirates) |
+| IHB-0004 | Cleveland Clinic | Bahamas | Americas | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/bahamas) |
+| IHB-0005 | Cleveland Clinic | Canada | Americas | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/canada) |
+| IHB-0006 | Cleveland Clinic | Dominican Republic | Americas | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/dominican-republic) |
+| IHB-0007 | Cleveland Clinic | Ecuador | Americas | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/ecuador) |
+| IHB-0008 | Cleveland Clinic | El Salvador | Americas | T6 Representative service | Operational | [Source](https://newsroom.clevelandclinic.org/2026/06/15/cleveland-clinic-expands-access-to-care-with-an-el-salvador-based-representative) |
+| IHB-0009 | Cleveland Clinic | Guatemala | Americas | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/guatemala) |
+| IHB-0010 | Cleveland Clinic | India | Asia Pacific | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/india) |
+| IHB-0011 | Cleveland Clinic | Mexico | Americas | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/mexico) |
+| IHB-0012 | Cleveland Clinic | Nigeria | Africa | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/nigeria) |
+| IHB-0013 | Cleveland Clinic | Panama | Americas | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/panama) |
+| IHB-0014 | Cleveland Clinic | Peru | Americas | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/peru) |
+| IHB-0015 | Cleveland Clinic | Saudi Arabia | GCC | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/saudi-arabia) |
+| IHB-0016 | Cleveland Clinic | United Arab Emirates | GCC | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/united-arab-emirates) |
 | IHB-0017 | Cleveland Clinic | Bermuda | Americas | T11 Insurer Partnership | Operational | [Source](https://newsroom.clevelandclinic.org/2026/09/16/cleveland-clinics-world-class-care-now-available-to-more-bermuda-residents) |
 | IHB-0093 | Cleveland Clinic | United Kingdom | Europe | T11 Insurer Partnership | Operational | [Source](https://newsroom.clevelandclinic.org/2026/07/23/cleveland-clinic-london-and-bupa-launch-valuebased-cardiac-care-pilot) |
 | IHB-0094 | Cleveland Clinic | Kuwait | GCC | T5 Strategic affiliation/partnership | Announced | [Source](https://www.clevelandclinicabudhabi.ae/en/media-center/news/ccad-to-partner-with-kuwait-based-dawi-for-advanced-regional-healthcare-delivery) |
 | IHB-0109 | Cleveland Clinic | Croatia | Europe | T4 Consulting/advisory | Operational | [Source](https://newsroom.clevelandclinic.org/2025/08/11/radiochirurgia-zagreb-becomes-a-cleveland-clinic-connected-member) |
 | IHB-0110 | Cleveland Clinic | Uzbekistan | Asia Pacific | T4 Consulting/advisory | Operational | [Source](https://newsroom.clevelandclinic.org/2025/08/27/cleveland-clinic-and-central-asian-university-sign-strategic-agreement-to-collaborate-on-central-asian-university-hospital-in-uzbekistan) |
+| IHB-0305 | Cleveland Clinic | Bermuda | Americas | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/bermuda) |
 
 ## Chronological timeline
 
@@ -56,21 +57,22 @@ Analysis: The payer-provider pilot links reimbursement to measurable improvement
 
 Change log: 2026-10-20: Added verified twelve-month history. 2026-07-23: Announced launch of a value-based cardiac-care pilot within the existing Bupa relationship. | 2026-10-22: Taxonomy update — reclassified from T5 to T11 Insurer Partnership; consulting retained as T4 secondary where applicable. Source facts and verification date unchanged.
 
-### 2026-06-15 — Cleveland Clinic adds an El Salvador-based patient-access representative.
+### 2026-06-15 — Cleveland Clinic lists a representative for El Salvador to help patients arrange care.
 
-IHB-0008 · El Salvador · Operational · T6 In-Country Representative
+IHB-0008 · El Salvador · Operational · T6 Representative service
 
-Analysis: The new local liaison supports appointments and patient navigation across Cleveland Clinic destinations, adding a channel for international patient access.
+Analysis: The hospital identifies a representative. It does not establish a physical office or a patient count.
 
-[Source](https://newsroom.clevelandclinic.org/2026/06/15/cleveland-clinic-expands-access-to-care-with-an-el-salvador-based-representative) (Primary; source date: 2026-06-15; verified 2026-10-20).
+[Source](https://newsroom.clevelandclinic.org/2026/06/15/cleveland-clinic-expands-access-to-care-with-an-el-salvador-based-representative) (Primary; source date: 2026-06-15; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-20: Expanded to the same-standard 12-month historical window. Existing relationship has a verified material event inside October 20, 2025–October 19, 2026; preserve this ID instead of adding a duplicate.
-2026-06-15: Announced new El Salvador-based representative Nuria Sabater. (https://newsroom.clevelandclinic.org/2026/06/15/cleveland-clinic-expands-access-to-care-with-an-el-salvador-based-representative).
+2026-06-15: Announced new El Salvador-based representative. (https://newsroom.clevelandclinic.org/2026/06/15/cleveland-clinic-expands-access-to-care-with-an-el-salvador-based-representative).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Original country-directory source retained. June 15 is the announcement of the new representation; an exact separate start date is not disclosed. Representation is a patient-access role, not a medical-care facility.
+Source scope: The hospital identifies a representative. It does not establish a physical office or a patient count.
 
-### 2026-04-01 — Cleveland Clinic appoints Beri Ridgeway as London president, effective June 1, 2026.
+### 2026-04-01 — Cleveland Clinic changed the presidency of its London operation in June 2026.
 
 IHB-0001 · United Kingdom · Operational · T1 Owned/operated facility
 
@@ -80,9 +82,9 @@ Analysis: The senior leadership transition affects accountability for Cleveland 
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-20: Expanded to the same-standard 12-month historical window. Existing relationship has a verified material event inside October 20, 2025–October 19, 2026; preserve this ID instead of adding a duplicate.
-2026-04-01: Announced Beri Ridgeway as London president effective June 1, 2026; exact hospital opening date also verified as March 29, 2022. (https://newsroom.clevelandclinic.org/2026/04/01/cleveland-clinic-appoints-beri-ridgeway-md-as-president-of-cleveland-clinic-london).
+2026-04-01: Announced a new executive as London president effective June 1, 2026; exact hospital opening date also verified as March 29, 2022. (https://newsroom.clevelandclinic.org/2026/04/01/cleveland-clinic-appoints-beri-ridgeway-md-as-president-of-cleveland-clinic-london).
 
-Source scope: Original current London footprint source retained. April 1 is the appointment announcement; June 1 is the stated effective date. March 29, 2022 is the hospital opening date, not the date of every outpatient site in the aggregated footprint. Original facility announcement date remains unknown. A subsequent September 29 official release identifies Ridgeway as London president, corroborating her serving in the role by then.
+Source scope: Original current London footprint source retained. April 1 is the appointment announcement; June 1 is the stated effective date. March 29, 2022 is the hospital opening date, not the date of every outpatient site in the aggregated footprint. Original facility announcement date remains unknown. A subsequent September 29 official release identifies the executive as London president, corroborating her serving in the role by then.
 
 ### 2026-01-15 — Cleveland Clinic Abu Dhabi signs a DAWI agreement for a Kuwait executive-health access channel.
 
@@ -118,177 +120,201 @@ Change log: 2026-10-22: Added verified current footprint from opened public prim
 
 Source scope: Qualifies through specified advisory and consultation services rather than membership alone. Cleveland Clinic does not manage or own the member hospital.
 
-### Date not disclosed — Cleveland Clinic lists in-country representation covering United Arab Emirates.
+### Date not disclosed — Cleveland Clinic explicitly serves Bermuda through a U.S.-based representative.
 
-IHB-0016 · United Arab Emirates · Operational · T6 In-Country Representative
+IHB-0305 · Bermuda · Operational · T6 Representative service
 
-Analysis: Local representation is a patient-access channel rather than a clinical facility. Assess referral relationships separately from hospital capacity.
+Analysis: The hospital’s footnote places the representative in the contiguous United States. The Allshores payer arrangement is a separate relationship.
 
-[Source](https://my.clevelandclinic.org/patients/international/locations/united-arab-emirates) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://my.clevelandclinic.org/patients/international/locations/bermuda) (Primary; source date: Not displayed; verified 2026-12-27).
+
+Change log: 2026-12-27: Registered the current service from the provider’s public directory. Review date only. Original start date unavailable.
+
+Source scope: The hospital’s footnote places the representative in the contiguous United States. The Allshores payer arrangement is a separate relationship.
+
+### Date not disclosed — Cleveland Clinic lists a representative for United Arab Emirates to help patients arrange care.
+
+IHB-0016 · United Arab Emirates · Operational · T6 Representative service
+
+Analysis: The hospital identifies a representative. It does not establish a physical office or a patient count.
+
+[Source](https://my.clevelandclinic.org/patients/international/locations/united-arab-emirates) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Reopened official country page and verified current representative assistance; no opening date inferred. (https://my.clevelandclinic.org/patients/international/locations/united-arab-emirates).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The hospital identifies a representative. It does not establish a physical office or a patient count.
 
-### Date not disclosed — Cleveland Clinic lists in-country representation covering Saudi Arabia.
+### Date not disclosed — Cleveland Clinic lists a representative for Saudi Arabia to help patients arrange care.
 
-IHB-0015 · Saudi Arabia · Operational · T6 In-Country Representative
+IHB-0015 · Saudi Arabia · Operational · T6 Representative service
 
-Analysis: Local representation is a patient-access channel rather than a clinical facility. Assess referral relationships separately from hospital capacity.
+Analysis: The hospital identifies a representative. It does not establish a physical office or a patient count.
 
-[Source](https://my.clevelandclinic.org/patients/international/locations/saudi-arabia) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://my.clevelandclinic.org/patients/international/locations/saudi-arabia) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Reopened official country page and verified current representative assistance; no opening date inferred. (https://my.clevelandclinic.org/patients/international/locations/saudi-arabia).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The hospital identifies a representative. It does not establish a physical office or a patient count.
 
-### Date not disclosed — Cleveland Clinic lists in-country representation covering Peru.
+### Date not disclosed — Cleveland Clinic lists a representative for Peru to help patients arrange care.
 
-IHB-0014 · Peru · Operational · T6 In-Country Representative
+IHB-0014 · Peru · Operational · T6 Representative service
 
-Analysis: Local representation is a patient-access channel rather than a clinical facility. Assess referral relationships separately from hospital capacity.
+Analysis: The hospital identifies a representative. It does not establish a physical office or a patient count.
 
-[Source](https://my.clevelandclinic.org/patients/international/locations/peru) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://my.clevelandclinic.org/patients/international/locations/peru) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Reopened official country page and verified current representative assistance; no opening date inferred. (https://my.clevelandclinic.org/patients/international/locations/peru).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The hospital identifies a representative. It does not establish a physical office or a patient count.
 
-### Date not disclosed — Cleveland Clinic lists in-country representation covering Panama, Honduras and Costa Rica.
+### Date not disclosed — One directory entry covers Panama, Honduras, Costa Rica for appointment support.
 
-IHB-0013 · Panama · Operational · T6 In-Country Representative
+IHB-0013 · Panama · Operational · T6 Representative service
 
-Analysis: Local representation is a patient-access channel rather than a clinical facility. Assess referral relationships separately from hospital capacity.
+Analysis: The directory does not establish a separate office or permanent staff in each country.
 
-[Source](https://my.clevelandclinic.org/patients/international/locations/panama) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://my.clevelandclinic.org/patients/international/locations/panama) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Reopened official country page and verified current representative assistance; no opening date inferred. (https://my.clevelandclinic.org/patients/international/locations/panama).
 2026-10-22: Preserved one relationship ID and added explicit served-country coverage; no extra staff locations or agreements asserted.
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The directory does not establish a separate office or permanent staff in each country.
 
-### Date not disclosed — Cleveland Clinic lists in-country representation covering Nigeria.
+### Date not disclosed — Cleveland Clinic lists a representative for Nigeria to help patients arrange care.
 
-IHB-0012 · Nigeria · Operational · T6 In-Country Representative
+IHB-0012 · Nigeria · Operational · T6 Representative service
 
-Analysis: Local representation is a patient-access channel rather than a clinical facility. Assess referral relationships separately from hospital capacity.
+Analysis: The hospital identifies a representative. It does not establish a physical office or a patient count.
 
-[Source](https://my.clevelandclinic.org/patients/international/locations/nigeria) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://my.clevelandclinic.org/patients/international/locations/nigeria) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-21: Replaced the Other regional grouping with Africa; location and source facts unchanged. | 2026-10-22: Taxonomy update — Other split into Africa and Middle East (non-GCC); assigned Africa. Source facts and verification date unchanged.
 2026-10-22: Reopened official country page and verified current representative assistance; no opening date inferred. (https://my.clevelandclinic.org/patients/international/locations/nigeria).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The hospital identifies a representative. It does not establish a physical office or a patient count.
 
-### Date not disclosed — Cleveland Clinic lists in-country representation covering Mexico.
+### Date not disclosed — Cleveland Clinic lists a representative for Mexico to help patients arrange care.
 
-IHB-0011 · Mexico · Operational · T6 In-Country Representative
+IHB-0011 · Mexico · Operational · T6 Representative service
 
-Analysis: Local representation is a patient-access channel rather than a clinical facility. Assess referral relationships separately from hospital capacity.
+Analysis: The hospital identifies a representative. It does not establish a physical office or a patient count.
 
-[Source](https://my.clevelandclinic.org/patients/international/locations/mexico) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://my.clevelandclinic.org/patients/international/locations/mexico) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Reopened official country page and verified current representative assistance; no opening date inferred. (https://my.clevelandclinic.org/patients/international/locations/mexico).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The hospital identifies a representative. It does not establish a physical office or a patient count.
 
-### Date not disclosed — Cleveland Clinic lists in-country representation covering India.
+### Date not disclosed — Cleveland Clinic lists a representative for India to help patients arrange care.
 
-IHB-0010 · India · Operational · T6 In-Country Representative
+IHB-0010 · India · Operational · T6 Representative service
 
-Analysis: Local representation is a patient-access channel rather than a clinical facility. Assess referral relationships separately from hospital capacity.
+Analysis: The hospital identifies a representative. It does not establish a physical office or a patient count.
 
-[Source](https://my.clevelandclinic.org/patients/international/locations/india) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://my.clevelandclinic.org/patients/international/locations/india) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Reopened official country page and verified current representative assistance; no opening date inferred. (https://my.clevelandclinic.org/patients/international/locations/india).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The hospital identifies a representative. It does not establish a physical office or a patient count.
 
-### Date not disclosed — Cleveland Clinic lists in-country representation covering Guatemala.
+### Date not disclosed — Cleveland Clinic lists a representative for Guatemala to help patients arrange care.
 
-IHB-0009 · Guatemala · Operational · T6 In-Country Representative
+IHB-0009 · Guatemala · Operational · T6 Representative service
 
-Analysis: Local representation is a patient-access channel rather than a clinical facility. Assess referral relationships separately from hospital capacity.
+Analysis: The hospital identifies a representative. It does not establish a physical office or a patient count.
 
-[Source](https://my.clevelandclinic.org/patients/international/locations/guatemala) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://my.clevelandclinic.org/patients/international/locations/guatemala) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Reopened official country page and verified current representative assistance; no opening date inferred. (https://my.clevelandclinic.org/patients/international/locations/guatemala).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The hospital identifies a representative. It does not establish a physical office or a patient count.
 
-### Date not disclosed — Cleveland Clinic lists in-country representation covering Ecuador and Colombia.
+### Date not disclosed — One directory entry covers Ecuador, Colombia for appointment support.
 
-IHB-0007 · Ecuador · Operational · T6 In-Country Representative
+IHB-0007 · Ecuador · Operational · T6 Representative service
 
-Analysis: Local representation is a patient-access channel rather than a clinical facility. Assess referral relationships separately from hospital capacity.
+Analysis: The directory does not establish a separate office or permanent staff in each country.
 
-[Source](https://my.clevelandclinic.org/patients/international/locations/ecuador) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://my.clevelandclinic.org/patients/international/locations/ecuador) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Reopened official country page and verified current representative assistance; no opening date inferred. (https://my.clevelandclinic.org/patients/international/locations/ecuador).
 2026-10-22: Preserved one relationship ID and added explicit served-country coverage; no extra staff locations or agreements asserted.
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The directory does not establish a separate office or permanent staff in each country.
 
-### Date not disclosed — Cleveland Clinic lists in-country representation covering Dominican Republic.
+### Date not disclosed — Cleveland Clinic lists a representative for Dominican Republic to help patients arrange care.
 
-IHB-0006 · Dominican Republic · Operational · T6 In-Country Representative
+IHB-0006 · Dominican Republic · Operational · T6 Representative service
 
-Analysis: Local representation is a patient-access channel rather than a clinical facility. Assess referral relationships separately from hospital capacity.
+Analysis: The hospital identifies a representative. It does not establish a physical office or a patient count.
 
-[Source](https://my.clevelandclinic.org/patients/international/locations/dominican-republic) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://my.clevelandclinic.org/patients/international/locations/dominican-republic) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Reopened official country page and verified current representative assistance; no opening date inferred. (https://my.clevelandclinic.org/patients/international/locations/dominican-republic).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The hospital identifies a representative. It does not establish a physical office or a patient count.
 
-### Date not disclosed — Cleveland Clinic lists in-country representation covering Canada.
+### Date not disclosed — Cleveland Clinic lists a representative for Canada to help patients arrange care.
 
-IHB-0005 · Canada · Operational · T6 In-Country Representative
+IHB-0005 · Canada · Operational · T6 Representative service
 
-Analysis: Local representation is a patient-access channel rather than a clinical facility. Assess referral relationships separately from hospital capacity.
+Analysis: The hospital identifies a representative. It does not establish a physical office or a patient count.
 
-[Source](https://my.clevelandclinic.org/patients/international/locations/canada) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://my.clevelandclinic.org/patients/international/locations/canada) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Reopened official country page and verified current representative assistance; no opening date inferred. (https://my.clevelandclinic.org/patients/international/locations/canada).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The hospital identifies a representative. It does not establish a physical office or a patient count.
 
-### Date not disclosed — Cleveland Clinic lists in-country representation covering Bahamas and Cayman Islands.
+### Date not disclosed — One directory entry covers Bahamas, Cayman Islands for appointment support.
 
-IHB-0004 · Bahamas · Operational · T6 In-Country Representative
+IHB-0004 · Bahamas · Operational · T6 Representative service
 
-Analysis: Local representation is a patient-access channel rather than a clinical facility. Assess referral relationships separately from hospital capacity.
+Analysis: The directory does not establish a separate office or permanent staff in each country.
 
-[Source](https://my.clevelandclinic.org/patients/international/locations/bahamas) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://my.clevelandclinic.org/patients/international/locations/bahamas) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Reopened official country page and verified current representative assistance; no opening date inferred. (https://my.clevelandclinic.org/patients/international/locations/bahamas).
 2026-10-22: Preserved one relationship ID and added explicit served-country coverage; no extra staff locations or agreements asserted.
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The directory does not establish a separate office or permanent staff in each country.
 
 ### Date not disclosed — Cleveland Clinic Abu Dhabi extends Cleveland Clinic’s care model in the UAE.
 
@@ -318,10 +344,10 @@ Source scope: Pre-existing relationship listed by the linked primary source as c
 
 ## Coverage notes
 
-Official global newsrooms, London facility and Bupa contract releases, Abu Dhabi partner releases and WAM, representative expansion news, and existing payer-channel item. October 22, 2026 bounded reconciliation: Reopened exact country pages for 12 existing Unknown representatives; current support established. Added sourced multi-country coverage on three existing IDs and two substantive Connected advisory relationships.
+28 source pages indexed for this institution at the December 2026 review. 22 registered relationships across all statuses. 11 dated evidence histories.
 
-Three new relationship events and two existing-ID updates recorded. Existing Allshores September 16 event remains valid. Scope: October 20, 2025–October 19, 2026. This is a bounded public-source sweep, not a guarantee of complete historical capture.
+The historical review covers selected material developments. Verify individual record dates before comparing periods.
 
 Open sourcing gaps:
 
-- Other Connected affiliations and Saudi sports-medicine plans remain unreviewed. Served markets do not prove separate staffed offices. Bermuda’s named representative is explicitly US-based and was not admitted as in-country representation.
+- Coverage of private contracts, patient volumes and local staffing is incomplete.

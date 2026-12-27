@@ -1,6 +1,6 @@
 # Mayo Clinic
 
-Last verified: 2026-10-22. Inventory as of 2026-10-22.
+Last verified: 2026-12-27. Inventory as of 2026-12-27.
 
 [Interactive profile](./index.html?institution=Mayo%20Clinic) · [Map slice](../map/?institution=Mayo%20Clinic) · [All institutions](../institutions/)
 
@@ -13,29 +13,29 @@ Initial-inventory history is separate from lifecycle. Unknown means current stat
 | Record | Institution | Country | Region | Activity | Lifecycle | Source |
 | --- | --- | --- | --- | --- | --- | --- |
 | IHB-0018 | Mayo Clinic | United Kingdom | Europe | T1 Owned/operated facility | Operational | [Source](https://www.mayoclinic.org/uk/about-mayo-healthcare-uk) |
-| IHB-0019 | Mayo Clinic | Canada | Americas | T6 In-Country Representative | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/canada) |
-| IHB-0020 | Mayo Clinic | Cayman Islands | Americas | T6 In-Country Representative | Operational | [Source](https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-opens-patient-information-office-in-cayman-islands/) |
-| IHB-0021 | Mayo Clinic | Colombia | Americas | T6 In-Country Representative | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices) |
-| IHB-0022 | Mayo Clinic | Dominican Republic | Americas | T6 In-Country Representative | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices) |
-| IHB-0023 | Mayo Clinic | Ecuador | Americas | T6 In-Country Representative | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices) |
-| IHB-0024 | Mayo Clinic | El Salvador | Americas | T6 In-Country Representative | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices) |
-| IHB-0025 | Mayo Clinic | Guatemala | Americas | T6 In-Country Representative | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices) |
-| IHB-0026 | Mayo Clinic | Honduras | Americas | T6 In-Country Representative | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices) |
-| IHB-0027 | Mayo Clinic | India | Asia Pacific | T6 In-Country Representative | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/mumbai-india) |
-| IHB-0028 | Mayo Clinic | Indonesia | Asia Pacific | T6 In-Country Representative | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/jakarta-indonesia) |
-| IHB-0029 | Mayo Clinic | Mexico | Americas | T6 In-Country Representative | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/monterrey-mexico) |
-| IHB-0030 | Mayo Clinic | Panama | Americas | T6 In-Country Representative | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices) |
-| IHB-0031 | Mayo Clinic | Paraguay | Americas | T6 In-Country Representative | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/asuncion-paraguay) |
-| IHB-0032 | Mayo Clinic | Peru | Americas | T6 In-Country Representative | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/miraflores-peru) |
-| IHB-0033 | Mayo Clinic | Saudi Arabia | GCC | T6 In-Country Representative | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/riyadh-saudi-arabia) |
-| IHB-0034 | Mayo Clinic | Trinidad and Tobago | Americas | T6 In-Country Representative | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices) |
-| IHB-0035 | Mayo Clinic | United Arab Emirates | GCC | T6 In-Country Representative | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices) |
-| IHB-0036 | Mayo Clinic | Uruguay | Americas | T6 In-Country Representative | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/montevideo-uruguay) |
+| IHB-0019 | Mayo Clinic | Canada | Americas | T6 Representative service | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/canada) |
+| IHB-0020 | Mayo Clinic | Cayman Islands | Americas | T6 Representative service | Operational | [Source](https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-opens-patient-information-office-in-cayman-islands/) |
+| IHB-0021 | Mayo Clinic | Colombia | Americas | T6 Representative service | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/bogota-colombia) |
+| IHB-0022 | Mayo Clinic | Dominican Republic | Americas | T6 Representative service | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/santo-domingo-dominican-republic) |
+| IHB-0023 | Mayo Clinic | Ecuador | Americas | T6 Representative service | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/guayaquil-ecuador) |
+| IHB-0024 | Mayo Clinic | El Salvador | Americas | T6 Representative service | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/san-salvador-el-salvador) |
+| IHB-0025 | Mayo Clinic | Guatemala | Americas | T6 Representative service | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/guatemala-city-guatemala) |
+| IHB-0026 | Mayo Clinic | Honduras | Americas | T6 Representative service | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/san-pedro-sula-honduras) |
+| IHB-0027 | Mayo Clinic | India | Asia Pacific | T6 Representative service | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/mumbai-india) |
+| IHB-0028 | Mayo Clinic | Indonesia | Asia Pacific | T6 Representative service | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/jakarta-indonesia) |
+| IHB-0029 | Mayo Clinic | Mexico | Americas | T6 Representative service | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/monterrey-mexico) |
+| IHB-0030 | Mayo Clinic | Panama | Americas | T6 Representative service | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/panama-city-panama) |
+| IHB-0031 | Mayo Clinic | Paraguay | Americas | T6 Representative service | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/asuncion-paraguay) |
+| IHB-0032 | Mayo Clinic | Peru | Americas | T6 Representative service | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/miraflores-peru) |
+| IHB-0033 | Mayo Clinic | Saudi Arabia | GCC | T6 Representative service | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/riyadh-saudi-arabia) |
+| IHB-0034 | Mayo Clinic | Trinidad and Tobago | Americas | T6 Representative service | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/port-of-spain-trinidad) |
+| IHB-0035 | Mayo Clinic | United Arab Emirates | GCC | T6 Representative service | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/dubai-united-arab-emirates-uae) |
+| IHB-0036 | Mayo Clinic | Uruguay | Americas | T6 Representative service | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/montevideo-uruguay) |
 | IHB-0095 | Mayo Clinic | Singapore | Asia Pacific | T5 Strategic affiliation/partnership | Announced | [Source](https://news.mayocliniclabs.com/2026/09/23/mayo-clinic-laboratories-invests-in-pathology-asia-holdings-and-lifestrands-genomics-to-advance-diagnostics-and-precision-medicine/) |
 | IHB-0096 | Mayo Clinic | China | Asia Pacific | T4 Consulting/advisory | Announced | [Source](https://newsnetwork.mayoclinic.org/discussion/heyou-hospital-and-heyou-pinnacle-medical-center-join-mayo-clinic-care-network/) |
-| IHB-0102 | Mayo Clinic | China | Asia Pacific | T6 In-Country Representative | Operational | [Source](https://www.mayoclinic.org/international/support/china-authorized-representative-offices) |
-| IHB-0103 | Mayo Clinic | Ecuador | Americas | T6 In-Country Representative | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/quito-ecuador) |
-| IHB-0104 | Mayo Clinic | Mexico | Americas | T6 In-Country Representative | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/mexico-city-mexico) |
+| IHB-0102 | Mayo Clinic | China | Asia Pacific | T6 Representative service | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/shanghai-china) |
+| IHB-0103 | Mayo Clinic | Ecuador | Americas | T6 Representative service | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/quito-ecuador) |
+| IHB-0104 | Mayo Clinic | Mexico | Americas | T6 Representative service | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/mexico-city-mexico) |
 
 ## Chronological timeline
 
@@ -59,293 +59,314 @@ Analysis: Named-facility access to Mayo case consultations and clinical advisory
 
 Change log: 2026-10-20: Added verified twelve-month history. 2026-03-20: Announced facility-specific clinical advisory and patient-case consultation access.
 
-### 2026-02-19 — Mayo Clinic opens its first Cayman Islands patient-information office.
+### 2026-02-19 — The Grand Cayman office assists people seeking appointments at Mayo in the U.S.
 
-IHB-0020 · Cayman Islands · Operational · T6 In-Country Representative
+IHB-0020 · Cayman Islands · Operational · T6 Representative service
 
-Analysis: The office adds a local coordination channel for care at Mayo’s U.S. and London locations without creating local clinical capacity.
+Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
 
-[Source](https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-opens-patient-information-office-in-cayman-islands/) (Primary; source date: 2026-02-19; verified 2026-10-20).
+[Source](https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-opens-patient-information-office-in-cayman-islands/) (Primary; source date: 2026-02-19; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-20: Expanded to the same-standard 12-month historical window. Existing relationship has a verified material event inside October 20, 2025–October 19, 2026; preserve this ID instead of adding a duplicate.
 2026-02-19: Announced opening of Mayo’s first Cayman Islands patient-information office. (https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-opens-patient-information-office-in-cayman-islands/).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Original office-directory source retained. The release says Mayo is opening an office and the current directory lists it, supporting Operational status. Exact separate opening day is not stated, so the operational-date field remains blank. Grand Cayman is an island; no inferred city is added.
+Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
 
-### Date not disclosed — Mayo Clinic offers US-care coordination through its Mexico City representative office.
+### Date not disclosed — The Mexico City office assists people seeking appointments at Mayo in the U.S.
 
-IHB-0104 · Mexico · Operational · T6 In-Country Representative
+IHB-0104 · Mexico · Operational · T6 Representative service
 
-Analysis: Mexico City and Monterrey are distinct documented patient-access locations.
+Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
 
-[Source](https://www.mayoclinic.org/international/support/representative-offices/mexico-city-mexico) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://www.mayoclinic.org/international/support/representative-offices/mexico-city-mexico) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-22: Added verified current footprint from opened public primary evidence; original date left blank unless explicitly established. (https://www.mayoclinic.org/international/support/representative-offices/mexico-city-mexico).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Existing Monterrey office retains IHB-0029; this is not a second record for that office. Not a care-delivery facility.
+Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
 
-### Date not disclosed — Mayo Clinic offers US-care coordination through its Quito representative office.
+### Date not disclosed — The Quito office assists people seeking appointments at Mayo in the U.S.
 
-IHB-0103 · Ecuador · Operational · T6 In-Country Representative
+IHB-0103 · Ecuador · Operational · T6 Representative service
 
-Analysis: The Quito office adds a separately documented local access point alongside Guayaquil.
+Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
 
-[Source](https://www.mayoclinic.org/international/support/representative-offices/quito-ecuador) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://www.mayoclinic.org/international/support/representative-offices/quito-ecuador) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-22: Added verified current footprint from opened public primary evidence; original date left blank unless explicitly established. (https://www.mayoclinic.org/international/support/representative-offices/quito-ecuador).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Distinct Quito office; existing Guayaquil office retains IHB-0023. No medical-care facility or opening date is inferred.
+Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
 
-### Date not disclosed — Mayo Clinic works with authorized representative offices in China for referrals to its campuses.
+### Date not disclosed — Mayo lists appointment support in Shanghai and a separate directory of authorized referral organizations in China.
 
-IHB-0102 · China · Operational · T6 In-Country Representative
+IHB-0102 · China · Operational · T6 Representative service
 
-Analysis: Authorized local referral support is distinct from delivering medical care in China.
+Analysis: Both resources serve one market. The referral directory does not establish Mayo ownership of the listed organizations.
 
-[Source](https://www.mayoclinic.org/international/support/china-authorized-representative-offices) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://www.mayoclinic.org/international/support/representative-offices/shanghai-china) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-22: Added verified current footprint from opened public primary evidence; original date left blank unless explicitly established. (https://www.mayoclinic.org/international/support/china-authorized-representative-offices).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: One conservatively grouped country referral network; not four asserted contracts, owned clinics or employees. Multiple listed office locations do not imply a single physical China address.
+Source scope: Both resources serve one market. The referral directory does not establish Mayo ownership of the listed organizations.
 
-### Date not disclosed — Mayo Clinic lists a representative office in Uruguay.
+### Date not disclosed — The Montevideo office assists people seeking appointments at Mayo in the U.S.
 
-IHB-0036 · Uruguay · Operational · T6 In-Country Representative
+IHB-0036 · Uruguay · Operational · T6 Representative service
 
-Analysis: An office supports patient access without establishing local medical-care capacity. Compare this channel with competing representatives and payer relationships.
+Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
 
-[Source](https://www.mayoclinic.org/international/support/representative-offices/montevideo-uruguay) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://www.mayoclinic.org/international/support/representative-offices/montevideo-uruguay) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices/montevideo-uruguay).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
 
-### Date not disclosed — Mayo Clinic lists a representative office in United Arab Emirates.
+### Date not disclosed — The Dubai office assists people seeking appointments at Mayo in the U.S.
 
-IHB-0035 · United Arab Emirates · Operational · T6 In-Country Representative
+IHB-0035 · United Arab Emirates · Operational · T6 Representative service
 
-Analysis: An office supports patient access without establishing local medical-care capacity. Compare this channel with competing representatives and payer relationships.
+Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
 
-[Source](https://www.mayoclinic.org/international/support/representative-offices) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://www.mayoclinic.org/international/support/representative-offices/dubai-united-arab-emirates-uae) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from current official office directory; detail-page source replaced after retrieval timeout. Original dates not established.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
 
-### Date not disclosed — Mayo Clinic lists a representative office in Trinidad and Tobago.
+### Date not disclosed — The Port of Spain office assists people seeking appointments at Mayo in the U.S.
 
-IHB-0034 · Trinidad and Tobago · Operational · T6 In-Country Representative
+IHB-0034 · Trinidad and Tobago · Operational · T6 Representative service
 
-Analysis: An office supports patient access without establishing local medical-care capacity. Compare this channel with competing representatives and payer relationships.
+Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
 
-[Source](https://www.mayoclinic.org/international/support/representative-offices) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://www.mayoclinic.org/international/support/representative-offices/port-of-spain-trinidad) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
 
-### Date not disclosed — Mayo Clinic lists a representative office in Saudi Arabia.
+### Date not disclosed — The Riyadh office assists people seeking appointments at Mayo in the U.S.
 
-IHB-0033 · Saudi Arabia · Operational · T6 In-Country Representative
+IHB-0033 · Saudi Arabia · Operational · T6 Representative service
 
-Analysis: An office supports patient access without establishing local medical-care capacity. Compare this channel with competing representatives and payer relationships.
+Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
 
-[Source](https://www.mayoclinic.org/international/support/representative-offices/riyadh-saudi-arabia) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://www.mayoclinic.org/international/support/representative-offices/riyadh-saudi-arabia) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from current official office directory; detail-page source replaced after retrieval timeout. Original dates not established.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices/riyadh-saudi-arabia).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
 
-### Date not disclosed — Mayo Clinic lists a representative office in Peru.
+### Date not disclosed — The Miraflores office assists people seeking appointments at Mayo in the U.S.
 
-IHB-0032 · Peru · Operational · T6 In-Country Representative
+IHB-0032 · Peru · Operational · T6 Representative service
 
-Analysis: An office supports patient access without establishing local medical-care capacity. Compare this channel with competing representatives and payer relationships.
+Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
 
-[Source](https://www.mayoclinic.org/international/support/representative-offices/miraflores-peru) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://www.mayoclinic.org/international/support/representative-offices/miraflores-peru) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices/miraflores-peru).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
 
-### Date not disclosed — Mayo Clinic lists a representative office in Asunción, Paraguay.
+### Date not disclosed — The Asunción office assists people seeking appointments at Mayo in the U.S.
 
-IHB-0031 · Paraguay · Operational · T6 In-Country Representative
+IHB-0031 · Paraguay · Operational · T6 Representative service
 
-Analysis: An office supports patient access without establishing local medical-care capacity. Compare this channel with competing representatives and payer relationships.
+Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
 
-[Source](https://www.mayoclinic.org/international/support/representative-offices/asuncion-paraguay) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://www.mayoclinic.org/international/support/representative-offices/asuncion-paraguay) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices/asuncion-paraguay).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
 
-### Date not disclosed — Mayo Clinic lists a representative office in Panama.
+### Date not disclosed — The Panama City office assists people seeking appointments at Mayo in the U.S.
 
-IHB-0030 · Panama · Operational · T6 In-Country Representative
+IHB-0030 · Panama · Operational · T6 Representative service
 
-Analysis: An office supports patient access without establishing local medical-care capacity. Compare this channel with competing representatives and payer relationships.
+Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
 
-[Source](https://www.mayoclinic.org/international/support/representative-offices) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://www.mayoclinic.org/international/support/representative-offices/panama-city-panama) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from current official office directory; detail-page source replaced after retrieval timeout. Original dates not established.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
 
-### Date not disclosed — Mayo Clinic lists a representative office in Monterrey, Mexico.
+### Date not disclosed — The Monterrey office assists people seeking appointments at Mayo in the U.S.
 
-IHB-0029 · Mexico · Operational · T6 In-Country Representative
+IHB-0029 · Mexico · Operational · T6 Representative service
 
-Analysis: An office supports patient access without establishing local medical-care capacity. Compare this channel with competing representatives and payer relationships.
+Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
 
-[Source](https://www.mayoclinic.org/international/support/representative-offices/monterrey-mexico) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://www.mayoclinic.org/international/support/representative-offices/monterrey-mexico) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices/monterrey-mexico).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
 
-### Date not disclosed — Mayo Clinic lists a representative office in Indonesia.
+### Date not disclosed — The Jakarta office assists people seeking appointments at Mayo in the U.S.
 
-IHB-0028 · Indonesia · Operational · T6 In-Country Representative
+IHB-0028 · Indonesia · Operational · T6 Representative service
 
-Analysis: An office supports patient access without establishing local medical-care capacity. Compare this channel with competing representatives and payer relationships.
+Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
 
-[Source](https://www.mayoclinic.org/international/support/representative-offices/jakarta-indonesia) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://www.mayoclinic.org/international/support/representative-offices/jakarta-indonesia) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices/jakarta-indonesia).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
 
-### Date not disclosed — Mayo Clinic lists a representative office in India.
+### Date not disclosed — The Mumbai office assists people seeking appointments at Mayo in the U.S.
 
-IHB-0027 · India · Operational · T6 In-Country Representative
+IHB-0027 · India · Operational · T6 Representative service
 
-Analysis: An office supports patient access without establishing local medical-care capacity. Compare this channel with competing representatives and payer relationships.
+Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
 
-[Source](https://www.mayoclinic.org/international/support/representative-offices/mumbai-india) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://www.mayoclinic.org/international/support/representative-offices/mumbai-india) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from current official office directory; detail-page source replaced after retrieval timeout. Original dates not established.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices/mumbai-india).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
 
-### Date not disclosed — Mayo Clinic lists a representative office in Honduras.
+### Date not disclosed — The San Pedro Sula office assists people seeking appointments at Mayo in the U.S.
 
-IHB-0026 · Honduras · Operational · T6 In-Country Representative
+IHB-0026 · Honduras · Operational · T6 Representative service
 
-Analysis: An office supports patient access without establishing local medical-care capacity. Compare this channel with competing representatives and payer relationships.
+Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
 
-[Source](https://www.mayoclinic.org/international/support/representative-offices) (Primary; source date: Not displayed; verified 2026-10-22).
-
-Change log: 2026-10-20: Seeded from current official office directory; detail-page source replaced after retrieval timeout. Original dates not established.
-2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
-2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices).
-
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
-
-### Date not disclosed — Mayo Clinic lists a representative office in Guatemala.
-
-IHB-0025 · Guatemala · Operational · T6 In-Country Representative
-
-Analysis: An office supports patient access without establishing local medical-care capacity. Compare this channel with competing representatives and payer relationships.
-
-[Source](https://www.mayoclinic.org/international/support/representative-offices) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://www.mayoclinic.org/international/support/representative-offices/san-pedro-sula-honduras) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from current official office directory; detail-page source replaced after retrieval timeout. Original dates not established.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
 
-### Date not disclosed — Mayo Clinic lists a representative office in El Salvador.
+### Date not disclosed — The Guatemala City office assists people seeking appointments at Mayo in the U.S.
 
-IHB-0024 · El Salvador · Operational · T6 In-Country Representative
+IHB-0025 · Guatemala · Operational · T6 Representative service
 
-Analysis: An office supports patient access without establishing local medical-care capacity. Compare this channel with competing representatives and payer relationships.
+Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
 
-[Source](https://www.mayoclinic.org/international/support/representative-offices) (Primary; source date: Not displayed; verified 2026-10-22).
-
-Change log: 2026-10-20: Seeded from current official office directory; detail-page source replaced after retrieval timeout. Original dates not established.
-2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
-2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices).
-
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
-
-### Date not disclosed — Mayo Clinic lists a representative office in Guayaquil, Ecuador.
-
-IHB-0023 · Ecuador · Operational · T6 In-Country Representative
-
-Analysis: An office supports patient access without establishing local medical-care capacity. Compare this channel with competing representatives and payer relationships.
-
-[Source](https://www.mayoclinic.org/international/support/representative-offices) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://www.mayoclinic.org/international/support/representative-offices/guatemala-city-guatemala) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from current official office directory; detail-page source replaced after retrieval timeout. Original dates not established.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
 
-### Date not disclosed — Mayo Clinic lists a representative office in Dominican Republic.
+### Date not disclosed — The San Salvador office assists people seeking appointments at Mayo in the U.S.
 
-IHB-0022 · Dominican Republic · Operational · T6 In-Country Representative
+IHB-0024 · El Salvador · Operational · T6 Representative service
 
-Analysis: An office supports patient access without establishing local medical-care capacity. Compare this channel with competing representatives and payer relationships.
+Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
 
-[Source](https://www.mayoclinic.org/international/support/representative-offices) (Primary; source date: Not displayed; verified 2026-10-22).
-
-Change log: 2026-10-20: Seeded from current official office directory; detail-page source replaced after retrieval timeout. Original dates not established.
-2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
-2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices).
-
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
-
-### Date not disclosed — Mayo Clinic lists a representative office in Colombia.
-
-IHB-0021 · Colombia · Operational · T6 In-Country Representative
-
-Analysis: An office supports patient access without establishing local medical-care capacity. Compare this channel with competing representatives and payer relationships.
-
-[Source](https://www.mayoclinic.org/international/support/representative-offices) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://www.mayoclinic.org/international/support/representative-offices/san-salvador-el-salvador) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from current official office directory; detail-page source replaced after retrieval timeout. Original dates not established.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
 
-### Date not disclosed — Mayo Clinic lists a representative office in Canada.
+### Date not disclosed — The Guayaquil office assists people seeking appointments at Mayo in the U.S.
 
-IHB-0019 · Canada · Operational · T6 In-Country Representative
+IHB-0023 · Ecuador · Operational · T6 Representative service
 
-Analysis: An office supports patient access without establishing local medical-care capacity. Compare this channel with competing representatives and payer relationships.
+Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
 
-[Source](https://www.mayoclinic.org/international/support/representative-offices/canada) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://www.mayoclinic.org/international/support/representative-offices/guayaquil-ecuador) (Primary; source date: Not displayed; verified 2026-12-27).
+
+Change log: 2026-10-20: Seeded from current official office directory; detail-page source replaced after retrieval timeout. Original dates not established.
+2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
+
+Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
+
+### Date not disclosed — The Santo Domingo office assists people seeking appointments at Mayo in the U.S.
+
+IHB-0022 · Dominican Republic · Operational · T6 Representative service
+
+Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
+
+[Source](https://www.mayoclinic.org/international/support/representative-offices/santo-domingo-dominican-republic) (Primary; source date: Not displayed; verified 2026-12-27).
+
+Change log: 2026-10-20: Seeded from current official office directory; detail-page source replaced after retrieval timeout. Original dates not established.
+2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
+
+Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
+
+### Date not disclosed — The Bogotá office assists people seeking appointments at Mayo in the U.S.
+
+IHB-0021 · Colombia · Operational · T6 Representative service
+
+Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
+
+[Source](https://www.mayoclinic.org/international/support/representative-offices/bogota-colombia) (Primary; source date: Not displayed; verified 2026-12-27).
+
+Change log: 2026-10-20: Seeded from current official office directory; detail-page source replaced after retrieval timeout. Original dates not established.
+2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
+
+Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
+
+### Date not disclosed — A Canada-based patient advocate helps arrange U.S. appointments.
+
+IHB-0019 · Canada · Operational · T6 Representative service
+
+Analysis: Mayo gives no office address or walk-in service.
+
+[Source](https://www.mayoclinic.org/international/support/representative-offices/canada) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices/canada).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: Mayo gives no office address or walk-in service.
 
 ### Date not disclosed — Mayo Clinic Healthcare runs an outpatient clinic at 15 Portland Place in London.
 
@@ -362,10 +383,10 @@ Source scope: Pre-existing relationship listed by the linked primary source as c
 
 ## Coverage notes
 
-Official Mayo news network, Laboratories commercial releases, representative-office openings and China partner announcements. October 22, 2026 bounded reconciliation: Rechecked current official representative directory and individually attempted its office pages. Seventeen existing Unknown office rows now describe currently offered patient assistance. Exact Quito and Mexico City pages recovered; China authorized referral network added conservatively.
+47 source pages indexed for this institution at the December 2026 review. 24 registered relationships across all statuses. 9 dated evidence histories.
 
-Two new service/investment relationships and one existing-ID opening update proposed. Scope: October 20, 2025–October 19, 2026. This is a bounded public-source sweep, not a guarantee of complete historical capture.
+The historical review covers selected material developments. Verify individual record dates before comparing periods.
 
 Open sourcing gaps:
 
-- Several country detail pages still time out intermittently; current support is supported narrowly by the official directory where that occurs. Original office opening dates remain unknown. China network admission does not assert four independent agreements or clinical facilities.
+- Coverage of private contracts, patient volumes and local staffing is incomplete.

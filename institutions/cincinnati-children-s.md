@@ -1,6 +1,6 @@
 # Cincinnati Children's
 
-Last verified: 2026-10-20. Inventory as of 2026-10-22.
+Last verified: 2026-10-20. Inventory as of 2026-12-27.
 
 [Interactive profile](./index.html?institution=Cincinnati%20Children%27s) · [Map slice](../map/?institution=Cincinnati%20Children%27s) · [All institutions](../institutions/)
 
@@ -32,10 +32,10 @@ Source scope: Pre-existing relationship listed by the linked primary source as c
 
 ## Coverage notes
 
-Opened originalMay 6 2025 SKMC announcement and 2026 release index; compared November2025 Heart Institute profile and current partner evidence.
+3 source pages indexed for this institution at the December 2026 review. 1 registered relationships across all statuses. 2 dated evidence histories.
 
-RecoveredMay 6 2025 announcement date for IHB-0071; outside historical window, so retains Baseline. No new in-window material operational commitment verified.
+The historical review covers selected material developments. Verify individual record dates before comparing periods.
 
 Open sourcing gaps:
 
-- Other overseas commitments not established; conference/meeting coverage not treated as deal announcements. Earlier baseline sourcing gaps: Exact original announcement day not established (activity began in 2025). Other country footprint not comprehensively verified.
+- Coverage of private contracts, patient volumes and local staffing is incomplete.

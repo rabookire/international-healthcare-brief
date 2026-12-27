@@ -171,6 +171,54 @@
     "Israel": [
       34.847915,
       30.911148
+    ],
+    "Antigua and Barbuda": [
+      -61.8,
+      17.05
+    ],
+    "Aruba": [
+      -69.99,
+      12.52
+    ],
+    "Barbados": [
+      -59.5,
+      13.17
+    ],
+    "Grenada": [
+      -61.68,
+      12.1
+    ],
+    "Haiti": [
+      -72.224051,
+      19.263784
+    ],
+    "Jamaica": [
+      -77.318767,
+      18.137124
+    ],
+    "Japan": [
+      138.44217,
+      36.142538
+    ],
+    "Poland": [
+      19.490468,
+      51.990316
+    ],
+    "Saint Kitts and Nevis": [
+      -62.76,
+      17.32
+    ],
+    "Saint Lucia": [
+      -60.97,
+      13.91
+    ],
+    "Saint Vincent and the Grenadines": [
+      -61.2,
+      13.25
+    ],
+    "Turks and Caicos Islands": [
+      -71.8,
+      21.73
     ]
   },
   "cities": {
