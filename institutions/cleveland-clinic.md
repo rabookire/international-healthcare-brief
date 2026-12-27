@@ -14,7 +14,7 @@ Initial-inventory history is separate from lifecycle. Unknown means current stat
 | --- | --- | --- | --- | --- | --- | --- |
 | IHB-0001 | Cleveland Clinic | United Kingdom | Europe | T1 Owned/operated facility | Operational | [Source](https://newsroom.clevelandclinic.org/2026/04/01/cleveland-clinic-appoints-beri-ridgeway-md-as-president-of-cleveland-clinic-london) |
 | IHB-0002 | Cleveland Clinic | Canada | Americas | T1 Owned/operated facility | Operational | [Source](https://my.clevelandclinic.org/canada/about) |
-| IHB-0003 | Cleveland Clinic | United Arab Emirates | GCC | T1 Owned/operated facility | Operational | [Source](https://www.clevelandclinicabudhabi.ae/en/about-us/who-we-are) |
+| IHB-0003 | Cleveland Clinic | United Arab Emirates | GCC | T1 Owned/operated facility | Operational | [Source](https://www.clevelandclinicabudhabi.ae/en/media-center/news/over-3000-robotic-surgeries-completed-at-ccad) |
 | IHB-0004 | Cleveland Clinic | Bahamas | Americas | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/bahamas) |
 | IHB-0005 | Cleveland Clinic | Canada | Americas | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/canada) |
 | IHB-0006 | Cleveland Clinic | Dominican Republic | Americas | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/dominican-republic) |
@@ -30,12 +30,39 @@ Initial-inventory history is separate from lifecycle. Unknown means current stat
 | IHB-0016 | Cleveland Clinic | United Arab Emirates | GCC | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/united-arab-emirates) |
 | IHB-0017 | Cleveland Clinic | Bermuda | Americas | T11 Insurer Partnership | Operational | [Source](https://newsroom.clevelandclinic.org/2026/09/16/cleveland-clinics-world-class-care-now-available-to-more-bermuda-residents) |
 | IHB-0093 | Cleveland Clinic | United Kingdom | Europe | T11 Insurer Partnership | Operational | [Source](https://newsroom.clevelandclinic.org/2026/07/23/cleveland-clinic-london-and-bupa-launch-valuebased-cardiac-care-pilot) |
-| IHB-0094 | Cleveland Clinic | Kuwait | GCC | T5 Strategic affiliation/partnership | Announced | [Source](https://www.clevelandclinicabudhabi.ae/en/media-center/news/ccad-to-partner-with-kuwait-based-dawi-for-advanced-regional-healthcare-delivery) |
+| IHB-0094 | Cleveland Clinic | Kuwait | GCC | T5 Strategic affiliation/partnership | Operational | [Source](https://www.dawi.com/en/) |
 | IHB-0109 | Cleveland Clinic | Croatia | Europe | T4 Consulting/advisory | Operational | [Source](https://newsroom.clevelandclinic.org/2025/08/11/radiochirurgia-zagreb-becomes-a-cleveland-clinic-connected-member) |
 | IHB-0110 | Cleveland Clinic | Uzbekistan | Asia Pacific | T4 Consulting/advisory | Operational | [Source](https://newsroom.clevelandclinic.org/2025/08/27/cleveland-clinic-and-central-asian-university-sign-strategic-agreement-to-collaborate-on-central-asian-university-hospital-in-uzbekistan) |
+| IHB-0256 | Cleveland Clinic | Saudi Arabia | GCC | T4 Consulting/advisory | Operational | [Source](https://qiddiya.com/media-centre/media-centre-listing/qic-launches-qsm/) |
 | IHB-0305 | Cleveland Clinic | Bermuda | Americas | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/bermuda) |
 
 ## Chronological timeline
+
+### 2026-12-23 — Cleveland Clinic Abu Dhabi reported 49.4% growth in robotic surgery volume in the first nine months of 2026.
+
+IHB-0003 · United Arab Emirates · Operational · T1 Owned/operated facility
+
+Analysis: Local robotic surgery capacity matters when assessing the case mix for cross-border referrals.
+
+[Source](https://www.clevelandclinicabudhabi.ae/en/media-center/news/over-3000-robotic-surgeries-completed-at-ccad) (Primary; source date: 2026-12-23; verified 2026-12-27).
+
+Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
+2026-10-21: Separated lifecycle from initial-inventory history. Active/operational is supported by the existing verification note; no new source review is claimed.
+2026-12-27: Cleveland Clinic Abu Dhabi reported 49.4% growth in robotic surgery volume in the first nine months of 2026.
+
+Source scope: The comparison is with January–September 2025 at this hospital. The measure covers procedures, with no breakdown by patient origin.
+
+### 2026-12-06 — Cleveland Clinic advises Qiddiya Sports Medicine on design and planning. King Faisal is the named clinical operator.
+
+IHB-0256 · Saudi Arabia · Operational · T4 Consulting/advisory
+
+Analysis: Advisory work can help expand local specialist capacity. The sources do not show that any payer has changed its travel policy.
+
+[Source](https://qiddiya.com/media-centre/media-centre-listing/qic-launches-qsm/) (Primary; source date: Not displayed; verified 2026-12-27).
+
+Change log: 2026-12-27: Cleveland Clinic advises Qiddiya Sports Medicine on design and planning. King Faisal is the named clinical operator.
+
+Source scope: The first site at Almather Hospital in Riyadh is planned for 2027. The brand launch does not establish a facility opening.
 
 ### 2026-09-16 — Allshores expands overseas-care access to Cleveland Clinic for eligible Bermuda members.
 
@@ -86,15 +113,18 @@ Change log: 2026-10-20: Seeded from linked public primary source; original dates
 
 Source scope: Original current London footprint source retained. April 1 is the appointment announcement; June 1 is the stated effective date. March 29, 2022 is the hospital opening date, not the date of every outpatient site in the aggregated footprint. Original facility announcement date remains unknown. A subsequent September 29 official release identifies the executive as London president, corroborating her serving in the role by then.
 
-### 2026-01-15 — Cleveland Clinic Abu Dhabi signs a DAWI agreement for a Kuwait executive-health access channel.
+### 2026-01-15 — DAWI lists Cleveland Clinic Abu Dhabi executive health packages for Kuwait customers.
 
-IHB-0094 · Kuwait · Announced · T5 Strategic affiliation/partnership
+IHB-0094 · Kuwait · Operational · T5 Strategic affiliation/partnership
 
-Analysis: A Kuwait digital access channel could direct regional patient flows to Abu Dhabi; implementation of the executive-health packages remains to be verified.
+Analysis: The offering identifies a regional alternative for executive screening.
 
-[Source](https://www.clevelandclinicabudhabi.ae/en/media-center/news/ccad-to-partner-with-kuwait-based-dawi-for-advanced-regional-healthcare-delivery) (Primary; source date: 2026-01-16; verified 2026-10-20).
+[Source](https://www.dawi.com/en/) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Added verified twelve-month history. 2026-01-15: Public announcement of agreement signed January 14 for a Kuwait digital access channel, with first-phase packages planned.
+2026-12-27: Announced → Operational. DAWI lists Cleveland Clinic Abu Dhabi executive health packages for Kuwait customers.
+
+Source scope: The listed destination is Abu Dhabi. Package availability establishes neither a U.S. referral channel nor completed travel.
 
 ### 2025-08-27 — Cleveland Clinic advises Central Asian University on its planned Tashkent hospital.
 
@@ -316,19 +346,6 @@ Change log: 2026-10-20: Seeded from linked public primary source; original dates
 
 Source scope: The directory does not establish a separate office or permanent staff in each country.
 
-### Date not disclosed — Cleveland Clinic Abu Dhabi extends Cleveland Clinic’s care model in the UAE.
-
-IHB-0003 · United Arab Emirates · Operational · T1 Owned/operated facility
-
-Analysis: A local complex-care destination can retain patients within the GCC. Evaluate it as both a partner possibility and a competing destination.
-
-[Source](https://www.clevelandclinicabudhabi.ae/en/about-us/who-we-are) (Primary; source date: Not displayed; verified 2026-10-20).
-
-Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
-2026-10-21: Separated lifecycle from initial-inventory history. Active/operational is supported by the existing verification note; no new source review is claimed.
-
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
-
 ### Date not disclosed — Cleveland Clinic Canada provides in-person care at Toronto clinics.
 
 IHB-0002 · Canada · Operational · T1 Owned/operated facility
@@ -344,7 +361,7 @@ Source scope: Pre-existing relationship listed by the linked primary source as c
 
 ## Coverage notes
 
-28 source pages indexed for this institution at the December 2026 review. 22 registered relationships across all statuses. 11 dated evidence histories.
+30 indexed sources for this institution. 23 registered relationships across all statuses. 11 supplemental histories.
 
 The historical review covers selected material developments. Verify individual record dates before comparing periods.
 

@@ -44,7 +44,10 @@ test("legacy baseline and Other URLs remain useful after migration", () => {
   assert.equal(old.status, "");
   assert.equal(old.footprint, "baseline");
   assert.ok(filterRecords(rows, old).every((r) => r.seed_kind === "baseline"));
-  assert.equal(filterRecords(rows, readState("region=Other")).length, 7);
+  assert.deepEqual(
+    filterRecords(rows, readState("region=Other")),
+    rows.filter((r) => ["Africa", "Middle East (non-GCC)"].includes(r.region)),
+  );
   assert.ok(!stateQuery(old).includes("status=Baseline"));
 });
 

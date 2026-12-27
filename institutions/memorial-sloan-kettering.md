@@ -1,6 +1,6 @@
 # Memorial Sloan Kettering
 
-Last verified: 2026-10-22. Inventory as of 2026-12-27.
+Last verified: 2026-12-27. Inventory as of 2026-12-27.
 
 [Interactive profile](./index.html?institution=Memorial%20Sloan%20Kettering) · [Map slice](../map/?institution=Memorial%20Sloan%20Kettering) · [All institutions](../institutions/)
 
@@ -16,6 +16,7 @@ Initial-inventory history is separate from lifecycle. Unknown means current stat
 | IHB-0099 | Memorial Sloan Kettering | Australia | Asia Pacific | T10 Research partnership | Operational | [Source](https://www.mskcc.org/research-areas/research-teams/translational-oncology-partnership/national-and-international-collaborations-for-precision-oncology) |
 | IHB-0100 | Memorial Sloan Kettering | Brazil | Americas | T10 Research partnership | Operational | [Source](https://www.mskcc.org/research-areas/research-teams/translational-oncology-partnership/national-and-international-collaborations-for-precision-oncology) |
 | IHB-0101 | Memorial Sloan Kettering | Nigeria | Africa | T10 Research partnership | Operational | [Source](https://www.mskcc.org/hcp-education-training/international/global-cancer-research-training-program/work) |
+| IHB-0179 | Memorial Sloan Kettering | United Arab Emirates | GCC | T5 Strategic affiliation/partnership | Operational | [Source](https://www.mskcc.org/research-areas/research-teams/translational-oncology-partnership/national-and-international-collaborations-for-precision-oncology) |
 
 ## Chronological timeline
 
@@ -28,6 +29,18 @@ Analysis: The proposal could create a regional destination for complex cancer ca
 [Source](https://www.mskcc.org/news-releases/msk-and-qatar-ministry-of-public-health-explore-potential-partnership-to-advance-cancer-care-in-middle-east) (Primary; source date: 2026-09-23; verified 2026-10-20).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
+
+### Date not disclosed — MSK leads a virtual molecular tumor board with King Faisal in Saudi Arabia and Burjeel in the UAE.
+
+IHB-0179 · United Arab Emirates · Operational · T5 Strategic affiliation/partnership
+
+Analysis: A shared tumor board can reach several health systems while patients receive care locally.
+
+[Source](https://www.mskcc.org/research-areas/research-teams/translational-oncology-partnership/national-and-international-collaborations-for-precision-oncology) (Primary; source date: Not displayed; verified 2026-12-27).
+
+Change log: 2026-12-27: MSK leads a virtual molecular tumor board with King Faisal in Saudi Arabia and Burjeel in the UAE.
+
+Source scope: One Gulf initiative spans two countries. It supports precision oncology decisions without establishing a referral pathway to New York.
 
 ### Date not disclosed — MSK sustains a funded institutional oncology research collaboration in Nigeria.
 
@@ -67,7 +80,7 @@ Source scope: One Australia relationship; consortium membership, fellowships and
 
 ## Coverage notes
 
-4 source pages indexed for this institution at the December 2026 review. 4 registered relationships across all statuses. 0 dated evidence histories.
+5 indexed sources for this institution. 5 registered relationships across all statuses. 0 supplemental histories.
 
 The historical review covers selected material developments. Verify individual record dates before comparing periods.
 

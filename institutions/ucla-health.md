@@ -17,8 +17,21 @@ Initial-inventory history is separate from lifecycle. Unknown means current stat
 | IHB-0074 | UCLA Health | China | Asia Pacific | T7 Telemedicine/remote second opinion | Operational | [Source](https://www.uclahealth.org/international-services/become-patient/referring-providers/referral-partners) |
 | IHB-0075 | UCLA Health | China | Asia Pacific | T7 Telemedicine/remote second opinion | Operational | [Source](https://www.uclahealth.org/international-services/become-patient/referring-providers/referral-partners) |
 | IHB-0076 | UCLA Health | China | Asia Pacific | T7 Telemedicine/remote second opinion | Operational | [Source](https://www.uclahealth.org/international-services/become-patient/referring-providers/referral-partners) |
+| IHB-0263 | UCLA Health | Hong Kong | Asia Pacific | T8 Education/training | Operational | [Source](https://www.uclahealth.org/news/article/nursings-partnership-with-hong-kong-sanatorium-hospital) |
 
 ## Chronological timeline
+
+### 2026-12-18 — UCLA Health reports 40 clinical and professional courses delivered with Hong Kong Sanatorium & Hospital.
+
+IHB-0263 · Hong Kong · Operational · T8 Education/training
+
+Analysis: Training histories distinguish an established teaching partner from a new program proposal.
+
+[Source](https://www.uclahealth.org/news/article/nursings-partnership-with-hong-kong-sanatorium-hospital) (Primary; source date: 2026-12-18; verified 2026-12-27).
+
+Change log: 2026-12-27: UCLA Health reports 40 clinical and professional courses delivered with Hong Kong Sanatorium & Hospital.
+
+Source scope: The 40 courses are cumulative. A leadership program is planned for January 2027. Travel for medical care is not measured.
 
 ### Date not disclosed — UCLA accepts referrals through Saint Lucia Consulting for remote second opinions in China.
 
@@ -94,7 +107,7 @@ Source scope: Baseline means a pre-existing advisory engagement, not an operatio
 
 ## Coverage notes
 
-6 source pages indexed for this institution at the December 2026 review. 5 registered relationships across all statuses. 0 dated evidence histories.
+8 indexed sources for this institution. 6 registered relationships across all statuses. 0 supplemental histories.
 
 The historical review covers selected material developments. Verify individual record dates before comparing periods.
 

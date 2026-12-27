@@ -1,6 +1,6 @@
 # UPMC
 
-Last verified: 2026-10-22. Inventory as of 2026-12-27.
+Last verified: 2026-12-27. Inventory as of 2026-12-27.
 
 [Interactive profile](./index.html?institution=UPMC) · [Map slice](../map/?institution=UPMC) · [All institutions](../institutions/)
 
@@ -22,20 +22,23 @@ Initial-inventory history is separate from lifecycle. Unknown means current stat
 | IHB-0068 | UPMC | Ireland | Europe | T1 Owned/operated facility | Operational | [Source](https://upmc.ie/locations/hospitals/sports-surgery-clinic) |
 | IHB-0069 | UPMC | Ireland | Europe | T1 Owned/operated facility | Operational | [Source](https://upmc.ie/locations/hillman-cancer-centres) |
 | IHB-0070 | UPMC | Croatia | Europe | T1 Owned/operated facility | Operational | [Source](https://www.upmc.com/media/news/010926-upmc-hillman-croatia) |
-| IHB-0098 | UPMC | Ireland | Europe | T1 Owned/operated facility | In development | [Source](https://aedifica.eu/4-irish-healthcare-projects-running-completed-totalling-e105-million/) |
+| IHB-0098 | UPMC | Ireland | Europe | T1 Owned/operated facility | Operational | [Source](https://upmc.ie/locations/hillman-cancer-centres/limerick) |
 | IHB-0106 | UPMC | Ireland | Europe | T10 Research partnership | Operational | [Source](https://www.ucc.ie/en/med-health/news/leading-immunotherapy-expert-anna-olsson-brown-appointed-to-oncology-professorship.html) |
 
 ## Chronological timeline
 
-### 2026-10-12 — UPMC–Bon Secours Limerick cancer centre reaches its final construction phase.
+### 2026-10-12 — UPMC lists outpatient medical and radiation oncology at its Limerick centre with Bon Secours.
 
-IHB-0098 · Ireland · In development · T1 Owned/operated facility
+IHB-0098 · Ireland · Operational · T1 Owned/operated facility
 
-Analysis: The developing centre could retain more oncology care locally.
+Analysis: Outpatient treatment is now available in the Mid-West of Ireland. Reassess the indications that still require travel.
 
-[Source](https://aedifica.eu/4-irish-healthcare-projects-running-completed-totalling-e105-million/) (Primary; source date: 2026-10-12; verified 2026-10-20).
+[Source](https://upmc.ie/locations/hillman-cancer-centres/limerick) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2025-05-21: UPMC announced Limerick cancer centre with Bon Secours (https://upmc.ie/news-events/2025/21052025-upmc-and-bon-secours-to-enhance-cancer-care-across-mid-west). 2026-10-12: Development counterparty reported the project in its final construction phase (https://aedifica.eu/4-irish-healthcare-projects-running-completed-totalling-e105-million/). 2026-10-20: Added as one existing project with a historical construction update; not described as open.
+2026-12-27: In development → Operational. UPMC lists outpatient medical and radiation oncology at its Limerick centre with Bon Secours.
+
+Source scope: The provider lists current services, including 19 infusion chairs. The service page supplies no opening day or utilization figure.
 
 ### 2026-09-28 — UPMC acquires the remaining Kildare Hospital shareholding.
 
@@ -179,7 +182,7 @@ Source scope: Pre-existing relationship listed by the linked primary source as c
 
 ## Coverage notes
 
-7 source pages indexed for this institution at the December 2026 review. 12 registered relationships across all statuses. 1 dated evidence histories.
+8 indexed sources for this institution. 12 registered relationships across all statuses. 1 supplemental histories.
 
 The historical review covers selected material developments. Verify individual record dates before comparing periods.
 

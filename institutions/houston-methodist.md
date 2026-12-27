@@ -21,22 +21,25 @@ Initial-inventory history is separate from lifecycle. Unknown means current stat
 | IHB-0058 | Houston Methodist | Mexico | Americas | T6 Representative service | Operational | [Source](https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/monterrey/) |
 | IHB-0059 | Houston Methodist | El Salvador | Americas | T6 Representative service | Operational | [Source](https://www.houstonmethodist.org/international-locations/) |
 | IHB-0060 | Houston Methodist | Honduras | Americas | T6 Representative service | Operational | [Source](https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/tegucigalpa/) |
-| IHB-0097 | Houston Methodist | Egypt | Africa | T5 Strategic affiliation/partnership | Announced | [Source](https://www.khaleejtimes.com/business/efg-hermes-concludes-advisory-on-190-million-investment-in-alameda-healthcare?amp=1) |
+| IHB-0097 | Houston Methodist | Egypt | Africa | T4 Consulting/advisory | Operational | [Source](https://alameda-hc.com/blog/2026/09/21/%D8%A3%D9%84%D8%A7%D9%85%D9%8A%D8%AF%D8%A7-%D9%84%D9%84%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D9%88-%D9%87%D9%8A%D9%88%D8%B3%D8%AA%D9%86-%D9%85%D9%8A%D8%AB%D9%88%D8%AF/) |
 | IHB-0306 | Houston Methodist | Qatar | GCC | T6 Representative service | Operational | [Source](https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/doha/) |
 | IHB-0307 | Houston Methodist | Ecuador | Americas | T6 Representative service | Operational | [Source](https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/guayaquil/) |
 
 ## Chronological timeline
 
-### 2026-01 (day not disclosed) — Houston Methodist and Alameda announce a multi-year Madinaty Hospital partnership.
+### 2026-01 (day not disclosed) — Alameda reports a Houston Methodist project kickoff for the planned Madinaty Hospital in New Cairo.
 
-IHB-0097 · Egypt · Announced · T5 Strategic affiliation/partnership
+IHB-0097 · Egypt · Operational · T4 Consulting/advisory
 
-Analysis: An institutional affiliation may strengthen care offered locally.
+Analysis: Pre-opening advice is a separate service from hospital operation.
 
-[Source](https://www.khaleejtimes.com/business/efg-hermes-concludes-advisory-on-190-million-investment-in-alameda-healthcare?amp=1) (Secondary; source date: 2026-02-18; verified 2026-10-20).
+[Source](https://alameda-hc.com/blog/2026/09/21/%D8%A3%D9%84%D8%A7%D9%85%D9%8A%D8%AF%D8%A7-%D9%84%D9%84%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D9%88-%D9%87%D9%8A%D9%88%D8%B3%D8%AA%D9%86-%D9%85%D9%8A%D8%AB%D9%88%D8%AF/) (Primary; source date: 2026-09-23; verified 2026-12-27).
 
 Change log: 2026-01 (day not established): Multi-year strategic partnership announced, according to the February 18 Khaleej Times report. 2026-10-20: Added from acceptable secondary coverage; exact event day left blank; no claim that the hospital has opened.
 2026-10-21: Replaced the Other regional grouping with Africa; location and source facts unchanged. | 2026-10-22: Taxonomy update — Other split into Africa and Middle East (non-GCC); assigned Africa. Source facts and verification date unchanged.
+2026-12-27: Announced → Operational. Alameda reports a Houston Methodist project kickoff for the planned Madinaty Hospital in New Cairo.
+
+Source scope: The partners began planning work. The agreement covers commissioning and training. The source does not establish a hospital opening.
 
 ### Date not disclosed — The Guayaquil representative helps patients arrange care in Houston.
 
@@ -190,7 +193,7 @@ Source scope: The Abu Dhabi page covers the wider UAE. It does not establish a s
 
 ## Coverage notes
 
-6 source pages indexed for this institution at the December 2026 review. 12 registered relationships across all statuses. 3 dated evidence histories.
+7 indexed sources for this institution. 12 registered relationships across all statuses. 3 supplemental histories.
 
 The historical review covers selected material developments. Verify individual record dates before comparing periods.
 

@@ -21,7 +21,7 @@ Initial-inventory history is separate from lifecycle. Unknown means current stat
 | IHB-0043 | Johns Hopkins Medicine International | Pakistan | Asia Pacific | T4 Consulting/advisory | Operational | [Source](https://www.hopkinsmedicine.org/international/health-care-consulting/asia-pacific/shalamar-institute-health-sciences) |
 | IHB-0044 | Johns Hopkins Medicine International | Turkey | Europe | T4 Consulting/advisory | Operational | [Source](https://www.hopkinsmedicine.org/international/health-care-consulting/emea/anadolu-medical-center) |
 | IHB-0045 | Johns Hopkins Medicine International | Lebanon | Middle East (non-GCC) | T4 Consulting/advisory | Operational | [Source](https://www.hopkinsmedicine.org/international/health-care-consulting/emea/clemenceau-medical-center) |
-| IHB-0046 | Johns Hopkins Medicine International | United Arab Emirates | GCC | T4 Consulting/advisory | Operational | [Source](https://www.hopkinsmedicine.org/international/health-care-consulting/emea/clemenceau-medicine-international) |
+| IHB-0046 | Johns Hopkins Medicine International | United Arab Emirates | GCC | T4 Consulting/advisory | Operational | [Source](https://www.hopkinsmedicine.org/international/health-care-consulting/emea/visiting-physician-program) |
 | IHB-0047 | Johns Hopkins Medicine International | Saudi Arabia | GCC | T4 Consulting/advisory | Operational | [Source](https://www.hopkinsmedicine.org/international/health-care-consulting/emea/clemenceau-medicine-international) |
 | IHB-0048 | Johns Hopkins Medicine International | Saudi Arabia | GCC | T2 Joint venture | Operational | [Source](https://www.hopkinsmedicine.org/international/health-care-consulting/emea/johns-hopkins-aramco-healthcare) |
 | IHB-0105 | Johns Hopkins Medicine International | United Arab Emirates | GCC | T5 Strategic affiliation/partnership | Operational | [Source](https://www.hopkinsmedicine.org/neurology-neurosurgery/specialty-areas/khalifa-stroke-institute) |
@@ -68,19 +68,20 @@ Change log: 2026-10-20: Seeded from linked public primary source; original dates
 
 Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
 
-### Date not disclosed — Johns Hopkins supports development and oversight for Clemenceau’s Dubai facility.
+### Date not disclosed — Johns Hopkins combines facility support in Dubai with a visiting physician program at Clemenceau Medical Center.
 
 IHB-0046 · United Arab Emirates · Operational · T4 Consulting/advisory
 
-Analysis: Operational expertise can extend market presence through local partners. Assess the scope of the engagement before treating it as ownership or direct hospital management.
+Analysis: The visiting program adds specialty delivery to the existing advisory relationship.
 
-[Source](https://www.hopkinsmedicine.org/international/health-care-consulting/emea/clemenceau-medicine-international) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://www.hopkinsmedicine.org/international/health-care-consulting/emea/visiting-physician-program) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Reverified under the official Active Projects section; completed projects remain excluded. (https://www.hopkinsmedicine.org/international/health-care-consulting/emea).
+2026-12-27: Johns Hopkins combines facility support in Dubai with a visiting physician program at Clemenceau Medical Center.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: Johns Hopkins names neurosurgery, orthopaedic surgery and vascular surgery. Physician visits provide care in Dubai.
 
 ### Date not disclosed — Johns Hopkins collaborates with Clemenceau Medical Center in Beirut.
 
@@ -212,7 +213,7 @@ Source scope: BHB records a telestroke term through March 31, 2026. Its July rep
 
 ## Coverage notes
 
-13 source pages indexed for this institution at the December 2026 review. 13 registered relationships across all statuses. 5 dated evidence histories.
+14 indexed sources for this institution. 13 registered relationships across all statuses. 5 supplemental histories.
 
 The historical review covers selected material developments. Verify individual record dates before comparing periods.
 

@@ -32,12 +32,29 @@ Initial-inventory history is separate from lifecycle. Unknown means current stat
 | IHB-0035 | Mayo Clinic | United Arab Emirates | GCC | T6 Representative service | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/dubai-united-arab-emirates-uae) |
 | IHB-0036 | Mayo Clinic | Uruguay | Americas | T6 Representative service | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/montevideo-uruguay) |
 | IHB-0095 | Mayo Clinic | Singapore | Asia Pacific | T5 Strategic affiliation/partnership | Announced | [Source](https://news.mayocliniclabs.com/2026/09/23/mayo-clinic-laboratories-invests-in-pathology-asia-holdings-and-lifestrands-genomics-to-advance-diagnostics-and-precision-medicine/) |
-| IHB-0096 | Mayo Clinic | China | Asia Pacific | T4 Consulting/advisory | Announced | [Source](https://newsnetwork.mayoclinic.org/discussion/heyou-hospital-and-heyou-pinnacle-medical-center-join-mayo-clinic-care-network/) |
+| IHB-0096 | Mayo Clinic | China | Asia Pacific | T4 Consulting/advisory | Operational | [Source](https://www.mayoclinic.org/about-mayo-clinic/care-network/network-members) |
 | IHB-0102 | Mayo Clinic | China | Asia Pacific | T6 Representative service | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/shanghai-china) |
 | IHB-0103 | Mayo Clinic | Ecuador | Americas | T6 Representative service | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/quito-ecuador) |
 | IHB-0104 | Mayo Clinic | Mexico | Americas | T6 Representative service | Operational | [Source](https://www.mayoclinic.org/international/support/representative-offices/mexico-city-mexico) |
+| IHB-0116 | Mayo Clinic | Egypt | Africa | T4 Consulting/advisory | Operational | [Source](https://www.mayoclinic.org/about-mayo-clinic/care-network/amplified-expertise/saudi-german-hospital-cairo) |
+| IHB-0119 | Mayo Clinic | United Arab Emirates | GCC | T4 Consulting/advisory | Operational | [Source](https://www.mayoclinic.org/about-mayo-clinic/care-network/increase-competitive-edge/ahd-gastroenterology-patient-journey) |
+| IHB-0121 | Mayo Clinic | Saudi Arabia | GCC | T4 Consulting/advisory | Operational | [Source](https://www.mayoclinic.org/about-mayo-clinic/care-network/increase-competitive-edge/saudi-german-health) |
+| IHB-0260 | Mayo Clinic | Bahrain | GCC | T5 Strategic affiliation/partnership | Operational | [Source](https://www.amh.org.bh/mayoclinic/) |
+| IHB-0292 | Mayo Clinic | Australia | Asia Pacific | T4 Consulting/advisory | Operational | [Source](https://www.tlchealthcare.com.au/location/hallam/day-surgery/) |
 
 ## Chronological timeline
+
+### 2026-12-21 — Mayo Clinic Global Consulting advises TLC Healthcare on the planned Hallam day surgery service.
+
+IHB-0292 · Australia · Operational · T4 Consulting/advisory
+
+Analysis: Construction progress gives a milestone for the operator’s readiness plans. The advisory mandate has its own scope.
+
+[Source](https://www.tlchealthcare.com.au/location/hallam/day-surgery/) (Primary; source date: Not displayed; verified 2026-12-27).
+
+Change log: 2026-12-27: Mayo Clinic Global Consulting advises TLC Healthcare on the planned Hallam day surgery service.
+
+Source scope: TLC contracted with Hansen Yuncken to build the precinct. Mayo advises on the day surgery service. The sources establish no Mayo ownership or facility opening.
 
 ### 2026-09-23 — Mayo Clinic Laboratories announces an investment and diagnostic collaboration with Pathology Asia and LifeStrands.
 
@@ -49,15 +66,18 @@ Analysis: The investment deepens a commercial diagnostics relationship and suppo
 
 Change log: 2026-10-20: Added verified twelve-month history. 2026-09-23: Announced strategic investment and collaboration; named-market service expansion and selected co-branding are prospective.
 
-### 2026-03-20 — Mayo Clinic announces clinical advisory and patient-case consultation access for two Heyou facilities in Foshan.
+### 2026-03-20 — Mayo lists Heyou International Health System in its Care Network, covering two Foshan facilities.
 
-IHB-0096 · China · Announced · T4 Consulting/advisory
+IHB-0096 · China · Operational · T4 Consulting/advisory
 
-Analysis: Named-facility access to Mayo case consultations and clinical advisory could retain patients locally while extending Mayo expertise into southern China.
+Analysis: Virtual case review can support treatment at local facilities.
 
-[Source](https://newsnetwork.mayoclinic.org/discussion/heyou-hospital-and-heyou-pinnacle-medical-center-join-mayo-clinic-care-network/) (Primary; source date: 2026-03-20; verified 2026-10-20).
+[Source](https://www.mayoclinic.org/about-mayo-clinic/care-network/network-members) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Added verified twelve-month history. 2026-03-20: Announced facility-specific clinical advisory and patient-case consultation access.
+2026-12-27: Announced → Operational. Mayo lists Heyou International Health System in its Care Network, covering two Foshan facilities.
+
+Source scope: Network access includes specialist eConsults and case conferences. Membership does not demonstrate completed consultations or transfers.
 
 ### 2026-02-19 — The Grand Cayman office assists people seeking appointments at Mayo in the U.S.
 
@@ -73,6 +93,54 @@ Change log: 2026-10-20: Seeded from linked public primary source; original dates
 2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
 Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
+
+### 2025-11 (day not disclosed) — Mayo lists Saudi German hospitals in Riyadh, Jeddah and Dammam and describes coaching on cardiovascular care.
+
+IHB-0121 · Saudi Arabia · Operational · T4 Consulting/advisory
+
+Analysis: Assess network reach and the scope of a particular service-line project separately.
+
+[Source](https://www.mayoclinic.org/about-mayo-clinic/care-network/increase-competitive-edge/saudi-german-health) (Primary; source date: Not displayed; verified 2026-12-27).
+
+Change log: 2026-12-27: Mayo lists Saudi German hospitals in Riyadh, Jeddah and Dammam and describes coaching on cardiovascular care.
+
+Source scope: One system relationship covers three listed Saudi hospitals. The group offers eConsults. The cardiovascular project is not attributed to all three sites.
+
+### 2025-04 (day not disclosed) — Mayo assessed gastroenterology at American Hospital Dubai. Its physicians can request specialist eConsults.
+
+IHB-0119 · United Arab Emirates · Operational · T4 Consulting/advisory
+
+Analysis: Consulting and patient-specific specialist input can support one local service line.
+
+[Source](https://www.mayoclinic.org/about-mayo-clinic/care-network/increase-competitive-edge/ahd-gastroenterology-patient-journey) (Primary; source date: Not displayed; verified 2026-12-27).
+
+Change log: 2026-12-27: Mayo assessed gastroenterology at American Hospital Dubai. Its physicians can request specialist eConsults.
+
+Source scope: The on-site assessment and physician access serve the same hospital. The sources do not quantify transfers.
+
+### 2024-12-10 — King Hamad American Mission Hospital gives its physicians access to Mayo Clinic eConsults.
+
+IHB-0260 · Bahrain · Operational · T5 Strategic affiliation/partnership
+
+Analysis: Remote input may support local treatment or inform further review.
+
+[Source](https://www.amh.org.bh/mayoclinic/) (Primary; source date: Not displayed; verified 2026-12-27).
+
+Change log: 2026-12-27: King Hamad American Mission Hospital gives its physicians access to Mayo Clinic eConsults.
+
+Source scope: The 2024 network agreement provides a channel for clinicians in Bahrain to request specialist input. No U.S. referral volumes are stated.
+
+### Date not disclosed — Mayo helped Saudi German Hospital Cairo develop a research program through 12 virtual sessions.
+
+IHB-0116 · Egypt · Operational · T4 Consulting/advisory
+
+Analysis: A hospital can build an internal research program with remote faculty support.
+
+[Source](https://www.mayoclinic.org/about-mayo-clinic/care-network/amplified-expertise/saudi-german-hospital-cairo) (Primary; source date: Not displayed; verified 2026-12-27).
+
+Change log: 2026-12-27: Mayo helped Saudi German Hospital Cairo develop a research program through 12 virtual sessions.
+
+Source scope: Mayo describes a 32-person team in Cairo and lists the hospital as a network member. The sessions concern research training.
 
 ### Date not disclosed — The Mexico City office assists people seeking appointments at Mayo in the U.S.
 
@@ -383,7 +451,7 @@ Source scope: Pre-existing relationship listed by the linked primary source as c
 
 ## Coverage notes
 
-47 source pages indexed for this institution at the December 2026 review. 24 registered relationships across all statuses. 9 dated evidence histories.
+54 indexed sources for this institution. 29 registered relationships across all statuses. 9 supplemental histories.
 
 The historical review covers selected material developments. Verify individual record dates before comparing periods.
 

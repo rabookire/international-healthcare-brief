@@ -18,7 +18,7 @@ No sourced records published yet.
 
 ## Coverage notes
 
-3 source pages indexed for this institution at the December 2026 review. 0 registered relationships across all statuses. 1 dated evidence histories.
+3 indexed sources for this institution. 0 registered relationships across all statuses. 1 supplemental histories.
 
 The historical review covers selected material developments. Verify individual record dates before comparing periods.
 

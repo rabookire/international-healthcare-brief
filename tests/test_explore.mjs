@@ -105,3 +105,67 @@ test("Source index and full evidence remain linked off the home screen", () => {
   assert.equal(tracker.querySelector(".evidence-table"), null);
   assert.ok(page("tracker", "evidence=1").querySelector(".evidence-table"));
 });
+
+test("Market review preserves one record for a shared program and separates the physical operator", () => {
+  const country = (name) =>
+    slice(data, parseDesk("country=" + encodeURIComponent(name), "home"));
+  const board = (p) => p.active.filter((r) => r.id === "IHB-0179");
+  assert.equal(board(country("Saudi Arabia")).length, 1);
+  assert.equal(board(country("United Arab Emirates")).length, 1);
+  assert.equal(board(slice(data, parseDesk("", "home"))).length, 1);
+  const advisory = country("Saudi Arabia").active.find(
+    (r) => r.id === "IHB-0256",
+  );
+  assert.equal(advisory.tactic_primary, "T4");
+  assert.equal(advisory.facility_status, "Planned");
+  assert.ok(!advisory.referral);
+  const uae = country("United Arab Emirates");
+  assert.ok(!uae.active.some((r) => r.id === "IHB-0081"));
+  assert.equal(
+    country("Cayman Islands").active.find((r) => r.id === "IHB-0082").referral,
+    true,
+  );
+  assert.ok(
+    !country("Kuwait").active.find((r) => r.id === "IHB-0094").referral,
+  );
+  const ireland = country("Ireland").active.find((r) => r.id === "IHB-0098");
+  assert.equal(ireland.facility_status, "Open");
+  assert.equal(ireland.operational_date, "");
+});
+
+test("The timeline preserves each milestone's date, precision and evidence status", () => {
+  const list = (q) => slice(data, parseDesk(q, "updates")).latest;
+  const dated = list("");
+  const all = list("evidence=1");
+  assert.ok(
+    dated.some(
+      (e) =>
+        e.rel.id === "IHB-0003" &&
+        e.date === "2026-12-23" &&
+        e.dateKind === "report",
+    ),
+  );
+  assert.ok(
+    dated.some(
+      (e) =>
+        e.rel.id === "IHB-0292" &&
+        e.date === "2026-12-21" &&
+        e.status === "Signed",
+    ),
+  );
+  assert.ok(
+    dated.some(
+      (e) =>
+        e.rel.id === "IHB-0097" &&
+        e.date === "2026-01" &&
+        e.status === "Signed",
+    ),
+  );
+  assert.ok(
+    !dated.some((e) => e.rel.id === "IHB-0096" && e.date === "2026-03-20"),
+  );
+  assert.ok(
+    all.some((e) => e.rel.id === "IHB-0096" && e.status === "Announced"),
+  );
+  assert.ok(!all.some((e) => e.rel.id === "IHB-0179"));
+});

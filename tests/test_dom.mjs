@@ -386,7 +386,8 @@ test("inactive deep links preserve evidence without entering current aggregates"
   assert.ok(!activityIDs(r).includes("IHB-0081"));
   assert.equal(r.$("dialog").open, true);
   assert.match(r.$("dialog").textContent, /outside the verified current view/);
-  assert.match(r.$("dialog").textContent, /Status not established/);
+  assert.match(r.$("dialog").textContent, /In development/);
+  assert.match(r.$("dialog").textContent, /Planned/);
   assert.equal(r.errors.length, 0);
 });
 test("tracker search, sort and CSV retain the selected current source context", async (t) => {

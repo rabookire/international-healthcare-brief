@@ -1,7 +1,7 @@
 [
   {
     "institution": "Cleveland Clinic",
-    "scope_checked": "28 source pages indexed for this institution at the December 2026 review. 22 registered relationships across all statuses. 11 dated evidence histories.",
+    "scope_checked": "30 indexed sources for this institution. 23 registered relationships across all statuses. 11 supplemental histories.",
     "unresolved": "Coverage of private contracts, patient volumes and local staffing is incomplete.",
     "backfill_status": "The historical review covers selected material developments. Verify individual record dates before comparing periods.",
     "research_coverage": "Not systematically reviewed under the research inclusion policy introduced on 2026-10-21.",
@@ -9,7 +9,7 @@
   },
   {
     "institution": "Mayo Clinic",
-    "scope_checked": "47 source pages indexed for this institution at the December 2026 review. 24 registered relationships across all statuses. 9 dated evidence histories.",
+    "scope_checked": "54 indexed sources for this institution. 29 registered relationships across all statuses. 9 supplemental histories.",
     "unresolved": "Coverage of private contracts, patient volumes and local staffing is incomplete.",
     "backfill_status": "The historical review covers selected material developments. Verify individual record dates before comparing periods.",
     "research_coverage": "Not systematically reviewed under the research inclusion policy introduced on 2026-10-21.",
@@ -17,7 +17,7 @@
   },
   {
     "institution": "Johns Hopkins Medicine International",
-    "scope_checked": "13 source pages indexed for this institution at the December 2026 review. 13 registered relationships across all statuses. 5 dated evidence histories.",
+    "scope_checked": "14 indexed sources for this institution. 13 registered relationships across all statuses. 5 supplemental histories.",
     "unresolved": "Coverage of private contracts, patient volumes and local staffing is incomplete.",
     "backfill_status": "The historical review covers selected material developments. Verify individual record dates before comparing periods.",
     "research_coverage": "Partially reviewed in the October 22, 2026 bounded reconciliation; systematic research coverage remains incomplete.",
@@ -25,14 +25,14 @@
   },
   {
     "institution": "MD Anderson Cancer Center",
-    "scope_checked": "3 source pages indexed for this institution at the December 2026 review. 2 registered relationships across all statuses. 0 dated evidence histories.",
+    "scope_checked": "4 indexed sources for this institution. 2 registered relationships across all statuses. 0 supplemental histories.",
     "unresolved": "Coverage of private contracts, patient volumes and local staffing is incomplete.",
     "backfill_status": "The historical review covers selected material developments. Verify individual record dates before comparing periods.",
     "research_coverage": "Not systematically reviewed under the research inclusion policy introduced on 2026-10-21."
   },
   {
     "institution": "Memorial Sloan Kettering",
-    "scope_checked": "4 source pages indexed for this institution at the December 2026 review. 4 registered relationships across all statuses. 0 dated evidence histories.",
+    "scope_checked": "5 indexed sources for this institution. 5 registered relationships across all statuses. 0 supplemental histories.",
     "unresolved": "Coverage of private contracts, patient volumes and local staffing is incomplete.",
     "backfill_status": "The historical review covers selected material developments. Verify individual record dates before comparing periods.",
     "research_coverage": "Partially reviewed in the October 22, 2026 bounded reconciliation; systematic research coverage remains incomplete.",
@@ -40,21 +40,21 @@
   },
   {
     "institution": "Mass General Brigham",
-    "scope_checked": "7 source pages indexed for this institution at the December 2026 review. 4 registered relationships across all statuses. 10 dated evidence histories.",
+    "scope_checked": "8 indexed sources for this institution. 4 registered relationships across all statuses. 10 supplemental histories.",
     "unresolved": "Coverage of private contracts, patient volumes and local staffing is incomplete.",
     "backfill_status": "The historical review covers selected material developments. Verify individual record dates before comparing periods.",
     "research_coverage": "Not systematically reviewed under the research inclusion policy introduced on 2026-10-21."
   },
   {
     "institution": "Houston Methodist",
-    "scope_checked": "6 source pages indexed for this institution at the December 2026 review. 12 registered relationships across all statuses. 3 dated evidence histories.",
+    "scope_checked": "7 indexed sources for this institution. 12 registered relationships across all statuses. 3 supplemental histories.",
     "unresolved": "Coverage of private contracts, patient volumes and local staffing is incomplete.",
     "backfill_status": "The historical review covers selected material developments. Verify individual record dates before comparing periods.",
     "research_coverage": "Not systematically reviewed under the research inclusion policy introduced on 2026-10-21."
   },
   {
     "institution": "UPMC",
-    "scope_checked": "7 source pages indexed for this institution at the December 2026 review. 12 registered relationships across all statuses. 1 dated evidence histories.",
+    "scope_checked": "8 indexed sources for this institution. 12 registered relationships across all statuses. 1 supplemental histories.",
     "unresolved": "Coverage of private contracts, patient volumes and local staffing is incomplete.",
     "backfill_status": "The historical review covers selected material developments. Verify individual record dates before comparing periods.",
     "research_coverage": "Partially reviewed in the October 22, 2026 bounded reconciliation; systematic research coverage remains incomplete.",
@@ -62,63 +62,63 @@
   },
   {
     "institution": "Boston Children's Hospital",
-    "scope_checked": "7 source pages indexed for this institution at the December 2026 review. 0 registered relationships across all statuses. 4 dated evidence histories.",
+    "scope_checked": "7 indexed sources for this institution. 0 registered relationships across all statuses. 4 supplemental histories.",
     "unresolved": "Coverage of private contracts, patient volumes and local staffing is incomplete.",
     "backfill_status": "The historical review covers selected material developments. Verify individual record dates before comparing periods.",
     "research_coverage": "Not systematically reviewed under the research inclusion policy introduced on 2026-10-21."
   },
   {
     "institution": "Cincinnati Children's",
-    "scope_checked": "3 source pages indexed for this institution at the December 2026 review. 1 registered relationships across all statuses. 2 dated evidence histories.",
+    "scope_checked": "3 indexed sources for this institution. 1 registered relationships across all statuses. 2 supplemental histories.",
     "unresolved": "Coverage of private contracts, patient volumes and local staffing is incomplete.",
     "backfill_status": "The historical review covers selected material developments. Verify individual record dates before comparing periods.",
     "research_coverage": "Not systematically reviewed under the research inclusion policy introduced on 2026-10-21."
   },
   {
     "institution": "Children's Hospital of Philadelphia",
-    "scope_checked": "2 source pages indexed for this institution at the December 2026 review. 0 registered relationships across all statuses. 3 dated evidence histories.",
+    "scope_checked": "2 indexed sources for this institution. 0 registered relationships across all statuses. 3 supplemental histories.",
     "unresolved": "Coverage of private contracts, patient volumes and local staffing is incomplete.",
     "backfill_status": "The historical review covers selected material developments. Verify individual record dates before comparing periods.",
     "research_coverage": "Not systematically reviewed under the research inclusion policy introduced on 2026-10-21."
   },
   {
     "institution": "Texas Children's Hospital",
-    "scope_checked": "7 source pages indexed for this institution at the December 2026 review. 0 registered relationships across all statuses. 3 dated evidence histories.",
+    "scope_checked": "7 indexed sources for this institution. 0 registered relationships across all statuses. 3 supplemental histories.",
     "unresolved": "Coverage of private contracts, patient volumes and local staffing is incomplete.",
     "backfill_status": "The historical review covers selected material developments. Verify individual record dates before comparing periods.",
     "research_coverage": "Not systematically reviewed under the research inclusion policy introduced on 2026-10-21."
   },
   {
     "institution": "Stanford Medicine",
-    "scope_checked": "3 source pages indexed for this institution at the December 2026 review. 0 registered relationships across all statuses. 1 dated evidence histories.",
+    "scope_checked": "3 indexed sources for this institution. 0 registered relationships across all statuses. 1 supplemental histories.",
     "unresolved": "Coverage of private contracts, patient volumes and local staffing is incomplete.",
     "backfill_status": "The historical review covers selected material developments. Verify individual record dates before comparing periods.",
     "research_coverage": "Not systematically reviewed under the research inclusion policy introduced on 2026-10-21."
   },
   {
     "institution": "UCLA Health",
-    "scope_checked": "6 source pages indexed for this institution at the December 2026 review. 5 registered relationships across all statuses. 0 dated evidence histories.",
+    "scope_checked": "8 indexed sources for this institution. 6 registered relationships across all statuses. 0 supplemental histories.",
     "unresolved": "Coverage of private contracts, patient volumes and local staffing is incomplete.",
     "backfill_status": "The historical review covers selected material developments. Verify individual record dates before comparing periods.",
     "research_coverage": "Not systematically reviewed under the research inclusion policy introduced on 2026-10-21."
   },
   {
     "institution": "NewYork-Presbyterian",
-    "scope_checked": "4 source pages indexed for this institution at the December 2026 review. 3 registered relationships across all statuses. 0 dated evidence histories.",
+    "scope_checked": "4 indexed sources for this institution. 3 registered relationships across all statuses. 0 supplemental histories.",
     "unresolved": "Coverage of private contracts, patient volumes and local staffing is incomplete.",
     "backfill_status": "The historical review covers selected material developments. Verify individual record dates before comparing periods.",
     "research_coverage": "Not systematically reviewed under the research inclusion policy introduced on 2026-10-21."
   },
   {
     "institution": "NYU Langone Health",
-    "scope_checked": "3 source pages indexed for this institution at the December 2026 review. 0 registered relationships across all statuses. 0 dated evidence histories.",
+    "scope_checked": "3 indexed sources for this institution. 0 registered relationships across all statuses. 0 supplemental histories.",
     "unresolved": "Coverage of private contracts, patient volumes and local staffing is incomplete.",
     "backfill_status": "The historical review covers selected material developments. Verify individual record dates before comparing periods.",
     "research_coverage": "Not systematically reviewed under the research inclusion policy introduced on 2026-10-21."
   },
   {
     "institution": "Cedars-Sinai",
-    "scope_checked": "2 source pages indexed for this institution at the December 2026 review. 9 registered relationships across all statuses. 0 dated evidence histories.",
+    "scope_checked": "3 indexed sources for this institution. 9 registered relationships across all statuses. 0 supplemental histories.",
     "unresolved": "Coverage of private contracts, patient volumes and local staffing is incomplete.",
     "backfill_status": "The historical review covers selected material developments. Verify individual record dates before comparing periods.",
     "research_coverage": "Partially reviewed in the October 22, 2026 bounded reconciliation; systematic research coverage remains incomplete.",
@@ -126,7 +126,7 @@
   },
   {
     "institution": "Penn Medicine",
-    "scope_checked": "4 source pages indexed for this institution at the December 2026 review. 2 registered relationships across all statuses. 0 dated evidence histories.",
+    "scope_checked": "4 indexed sources for this institution. 2 registered relationships across all statuses. 0 supplemental histories.",
     "unresolved": "Coverage of private contracts, patient volumes and local staffing is incomplete.",
     "backfill_status": "The historical review covers selected material developments. Verify individual record dates before comparing periods.",
     "research_coverage": "Partially reviewed in the October 22, 2026 bounded reconciliation; systematic research coverage remains incomplete.",
@@ -134,7 +134,7 @@
   },
   {
     "institution": "Dana-Farber Cancer Institute",
-    "scope_checked": "4 source pages indexed for this institution at the December 2026 review. 5 registered relationships across all statuses. 3 dated evidence histories.",
+    "scope_checked": "5 indexed sources for this institution. 5 registered relationships across all statuses. 3 supplemental histories.",
     "unresolved": "Coverage of private contracts, patient volumes and local staffing is incomplete.",
     "backfill_status": "The historical review covers selected material developments. Verify individual record dates before comparing periods.",
     "research_coverage": "Not systematically reviewed under the research inclusion policy introduced on 2026-10-21."

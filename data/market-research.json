@@ -13552,6 +13552,272 @@
       "use": "Check US residence restrictions, provider rules and advance notification.",
       "limit": "Foreign coverage only. US residence and transaction restrictions apply.",
       "checked": "2026-12-27"
+    },
+    {
+      "id": "ihb-0003-ref-2",
+      "market": "United Arab Emirates",
+      "area": "GCC",
+      "institution": "Cleveland Clinic",
+      "publisher": "Cleveland Clinic Abu Dhabi",
+      "kind": "Newsroom",
+      "title": "Robot-assisted surgery volumes in Abu Dhabi",
+      "url": "https://www.clevelandclinicabudhabi.ae/en/media-center/news/over-3000-robotic-surgeries-completed-at-ccad",
+      "language": "English",
+      "use": "Cleveland Clinic Abu Dhabi reported 49.4% growth in robotic surgery volume in the first nine months of 2026.",
+      "limit": "The comparison is with January–September 2025 at this hospital. The measure covers procedures, with no breakdown by patient origin.",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "ihb-0046-ref-2",
+      "market": "United Arab Emirates",
+      "area": "GCC",
+      "institution": "Johns Hopkins Medicine International",
+      "publisher": "Johns Hopkins Medicine",
+      "kind": "International program",
+      "title": "Visiting physician program in Dubai",
+      "url": "https://www.hopkinsmedicine.org/international/health-care-consulting/emea/visiting-physician-program",
+      "language": "English",
+      "use": "Johns Hopkins combines facility support in Dubai with a visiting physician program at Clemenceau Medical Center.",
+      "limit": "Johns Hopkins names neurosurgery, orthopaedic surgery and vascular surgery. Physician visits provide care in Dubai.",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "ihb-0049-ref-0",
+      "market": "Spain",
+      "area": "Europe",
+      "institution": "MD Anderson Cancer Center",
+      "publisher": "Hospiten",
+      "kind": "Hospital",
+      "title": "Madrid oncology collaboration with Houston",
+      "url": "https://jobs.hospiten.com/MDAnderson/content/Nosotros/?locale=es_ES",
+      "language": "Spanish",
+      "use": "MD Anderson Madrid and Houston collaborate on research and cancer diagnosis and treatment protocols.",
+      "limit": "Hospiten describes ongoing collaboration in Madrid. The affiliation does not establish U.S. ownership or referrals.",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "ihb-0081-ref-0",
+      "market": "United Arab Emirates",
+      "area": "GCC",
+      "institution": "Mass General Brigham",
+      "publisher": "BEEAH",
+      "kind": "Hospital",
+      "title": "Jawaher Boston Medical District project status",
+      "url": "https://beeahgroup.com/services/healthcare/jawaher-boston-medical-district/",
+      "language": "English",
+      "use": "BEEAH names Mass General Brigham and Dana-Farber as partners in the planned Jawaher Boston Medical District.",
+      "limit": "Planning support was documented. BEEAH describes the district as upcoming. No opening or continuing advisory contract is established.",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "ihb-0082-ref-0",
+      "market": "Cayman Islands",
+      "area": "Americas",
+      "institution": "Dana-Farber Cancer Institute",
+      "publisher": "Health City Cayman Islands",
+      "kind": "Hospital",
+      "title": "Complex oncology case reviews and Dana-Farber referrals",
+      "url": "https://healthcitycaymanislands.com/oncology/",
+      "language": "English",
+      "use": "Health City Cayman Islands offers complex oncology case review and a referral route to Dana-Farber.",
+      "limit": "Health City says complex cases may be referred to Dana-Farber. No automatic approval, number of transfers or exclusivity is reported.",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "ihb-0089-ref-0",
+      "market": "Qatar",
+      "area": "GCC",
+      "institution": "Cedars-Sinai",
+      "publisher": "The View Hospital",
+      "kind": "Hospital",
+      "title": "Specialist review and access to treatment in Los Angeles",
+      "url": "https://www.theviewhospital.com/about-us/cedars-sinai-affiliation",
+      "language": "English",
+      "use": "The View Hospital offers Cedars-Sinai specialist reviews in Qatar and coordinated access to Los Angeles treatment.",
+      "limit": "The View describes second opinions and coordination when needed. It provides no transfer or volume data.",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "ihb-0094-ref-2",
+      "market": "Kuwait",
+      "area": "GCC",
+      "institution": "Cleveland Clinic",
+      "publisher": "DAWI",
+      "kind": "International program",
+      "title": "Executive health packages in Abu Dhabi",
+      "url": "https://www.dawi.com/en/",
+      "language": "English",
+      "use": "DAWI lists Cleveland Clinic Abu Dhabi executive health packages for Kuwait customers.",
+      "limit": "The listed destination is Abu Dhabi. Package availability establishes neither a U.S. referral channel nor completed travel.",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "ihb-0097-ref-0",
+      "market": "Egypt",
+      "area": "Africa",
+      "institution": "Houston Methodist",
+      "publisher": "Alameda Healthcare",
+      "kind": "Newsroom",
+      "title": "Madinaty Hospital planning and commissioning agreement",
+      "url": "https://alameda-hc.com/blog/2026/09/21/%D8%A3%D9%84%D8%A7%D9%85%D9%8A%D8%AF%D8%A7-%D9%84%D9%84%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D9%88-%D9%87%D9%8A%D9%88%D8%B3%D8%AA%D9%86-%D9%85%D9%8A%D8%AB%D9%88%D8%AF/",
+      "language": "English",
+      "use": "Alameda reports a Houston Methodist project kickoff for the planned Madinaty Hospital in New Cairo.",
+      "limit": "The partners began planning work. The agreement covers commissioning and training. The source does not establish a hospital opening.",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "ihb-0098-ref-0",
+      "market": "Ireland",
+      "area": "Europe",
+      "institution": "UPMC",
+      "publisher": "UPMC Ireland",
+      "kind": "Hospital",
+      "title": "Limerick outpatient medical and radiation oncology",
+      "url": "https://upmc.ie/locations/hillman-cancer-centres/limerick",
+      "language": "English",
+      "use": "UPMC lists outpatient medical and radiation oncology at its Limerick centre with Bon Secours.",
+      "limit": "The provider lists current services, including 19 infusion chairs. The service page supplies no opening day or utilization figure.",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "ihb-0116-ref-0",
+      "market": "Egypt",
+      "area": "Africa",
+      "institution": "Mayo Clinic",
+      "publisher": "Mayo Clinic",
+      "kind": "International program",
+      "title": "Research training at Saudi German Hospital Cairo",
+      "url": "https://www.mayoclinic.org/about-mayo-clinic/care-network/amplified-expertise/saudi-german-hospital-cairo",
+      "language": "English",
+      "use": "Mayo helped Saudi German Hospital Cairo develop a research program through 12 virtual sessions.",
+      "limit": "Mayo describes a 32-person team in Cairo and lists the hospital as a network member. The sessions concern research training.",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "ihb-0119-ref-0",
+      "market": "United Arab Emirates",
+      "area": "GCC",
+      "institution": "Mayo Clinic",
+      "publisher": "Mayo Clinic",
+      "kind": "International program",
+      "title": "Gastroenterology assessment at American Hospital Dubai",
+      "url": "https://www.mayoclinic.org/about-mayo-clinic/care-network/increase-competitive-edge/ahd-gastroenterology-patient-journey",
+      "language": "English",
+      "use": "Mayo assessed gastroenterology at American Hospital Dubai. Its physicians can request specialist eConsults.",
+      "limit": "The on-site assessment and physician access serve the same hospital. The sources do not quantify transfers.",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "ihb-0121-ref-0",
+      "market": "Saudi Arabia",
+      "area": "GCC",
+      "institution": "Mayo Clinic",
+      "publisher": "Mayo Clinic",
+      "kind": "International program",
+      "title": "Saudi German Health cardiovascular program",
+      "url": "https://www.mayoclinic.org/about-mayo-clinic/care-network/increase-competitive-edge/saudi-german-health",
+      "language": "English",
+      "use": "Mayo lists Saudi German hospitals in Riyadh, Jeddah and Dammam and describes coaching on cardiovascular care.",
+      "limit": "One system relationship covers three listed Saudi hospitals. The group offers eConsults. The cardiovascular project is not attributed to all three sites.",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "ihb-0121-ref-3",
+      "market": "Saudi Arabia",
+      "area": "GCC",
+      "institution": "Mayo Clinic",
+      "publisher": "Saudi German Health",
+      "kind": "Hospital",
+      "title": "Mayo Clinic Care Network specialist consultations",
+      "url": "https://saudigermanhealth.com/en/patients-and-visitorshealthcare-education/mayo-network",
+      "language": "English",
+      "use": "Mayo lists Saudi German hospitals in Riyadh, Jeddah and Dammam and describes coaching on cardiovascular care.",
+      "limit": "One system relationship covers three listed Saudi hospitals. The group offers eConsults. The cardiovascular project is not attributed to all three sites.",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "ihb-0179-ref-0",
+      "market": "GCC",
+      "area": "GCC",
+      "institution": "Memorial Sloan Kettering",
+      "publisher": "Memorial Sloan Kettering",
+      "kind": "Research",
+      "title": "Gulf molecular tumor board collaborators",
+      "url": "https://www.mskcc.org/research-areas/research-teams/translational-oncology-partnership/national-and-international-collaborations-for-precision-oncology",
+      "language": "English",
+      "use": "MSK leads a virtual molecular tumor board with King Faisal in Saudi Arabia and Burjeel in the UAE.",
+      "limit": "One Gulf initiative spans two countries. It supports precision oncology decisions without establishing a referral pathway to New York.",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "ihb-0260-ref-0",
+      "market": "Bahrain",
+      "area": "GCC",
+      "institution": "Mayo Clinic",
+      "publisher": "American Mission Hospital",
+      "kind": "Hospital",
+      "title": "Mayo specialist consultation service in Bahrain",
+      "url": "https://www.amh.org.bh/mayoclinic/",
+      "language": "English",
+      "use": "King Hamad American Mission Hospital gives its physicians access to Mayo Clinic eConsults.",
+      "limit": "The 2024 network agreement provides a channel for clinicians in Bahrain to request specialist input. No U.S. referral volumes are stated.",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "ihb-0263-ref-0",
+      "market": "Hong Kong",
+      "area": "Asia Pacific",
+      "institution": "UCLA Health",
+      "publisher": "UCLA Health",
+      "kind": "Newsroom",
+      "title": "Nursing courses delivered with Hong Kong Sanatorium & Hospital",
+      "url": "https://www.uclahealth.org/news/article/nursings-partnership-with-hong-kong-sanatorium-hospital",
+      "language": "English",
+      "use": "UCLA Health reports 40 clinical and professional courses delivered with Hong Kong Sanatorium & Hospital.",
+      "limit": "The 40 courses are cumulative. A leadership program is planned for January 2027. Travel for medical care is not measured.",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "ihb-0263-ref-1",
+      "market": "Hong Kong",
+      "area": "Asia Pacific",
+      "institution": "UCLA Health",
+      "publisher": "HKSH Medical Group",
+      "kind": "Newsroom",
+      "title": "Three-year education agreement with UCLA Health",
+      "url": "https://www.hksh.com/news/celebrating15-year-collaboration-hksh-medical-group-and-ucla-health-continue-to-strengthen-leadership-training-for-healthcare-excellence",
+      "language": "English",
+      "use": "UCLA Health reports 40 clinical and professional courses delivered with Hong Kong Sanatorium & Hospital.",
+      "limit": "The 40 courses are cumulative. A leadership program is planned for January 2027. Travel for medical care is not measured.",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "ihb-0292-ref-0",
+      "market": "Australia",
+      "area": "Asia Pacific",
+      "institution": "Mayo Clinic",
+      "publisher": "TLC Healthcare",
+      "kind": "Hospital",
+      "title": "Hallam day surgery advisory role",
+      "url": "https://www.tlchealthcare.com.au/location/hallam/day-surgery/",
+      "language": "English",
+      "use": "Mayo Clinic Global Consulting advises TLC Healthcare on the planned Hallam day surgery service.",
+      "limit": "TLC contracted with Hansen Yuncken to build the precinct. Mayo advises on the day surgery service. The sources establish no Mayo ownership or facility opening.",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "ihb-0292-ref-3",
+      "market": "Australia",
+      "area": "Asia Pacific",
+      "institution": "Mayo Clinic",
+      "publisher": "The Weekly SOURCE",
+      "kind": "Newsroom",
+      "title": "TLC and Hansen Yuncken construction contract",
+      "url": "https://www.theweeklysource.com.au/tlc-healthcare-hansen-yuncken-200m-hallam-precinct/",
+      "language": "English",
+      "use": "Mayo Clinic Global Consulting advises TLC Healthcare on the planned Hallam day surgery service.",
+      "limit": "TLC contracted with Hansen Yuncken to build the precinct. Mayo advises on the day surgery service. The sources establish no Mayo ownership or facility opening.",
+      "checked": "2026-12-27"
     }
   ],
   "briefs": [
@@ -13598,7 +13864,7 @@
         },
         {
           "label": "Advisory mandate",
-          "text": "Cleveland Clinic advises Qiddiya Sports Medicine. King Faisal through Almather Hospital is the designated operator. The first Riyadh site was scheduled for Q1 2027.",
+          "text": "Cleveland Clinic advises Qiddiya on planning. King Faisal is the clinical operator for the Riyadh facility planned for 2027.",
           "sources": [
             "ag0",
             "ag1",
@@ -13641,6 +13907,20 @@
           "sources": [
             "air2"
           ]
+        },
+        {
+          "label": "Clinical partnerships",
+          "text": "Mayo lists three Saudi German hospitals. The group also worked with Mayo to design and implement cardiovascular services.",
+          "sources": [
+            "ihb-0121-ref-0"
+          ]
+        },
+        {
+          "label": "Precision oncology",
+          "text": "King Faisal and Burjeel in the UAE participate in one Gulf molecular tumor board led by MSK.",
+          "sources": [
+            "ihb-0179-ref-0"
+          ]
         }
       ],
       "tactics": {
@@ -13651,7 +13931,10 @@
       "gap": "No verified U.S. count by CAR T product, treatment center, patient residence or acuity.",
       "records": [
         "IHB-0033",
-        "IHB-0048"
+        "IHB-0048",
+        "IHB-0256",
+        "IHB-0121",
+        "IHB-0179"
       ],
       "headlineSources": [
         "sa-ref-23"
@@ -13776,6 +14059,20 @@
             "air2",
             "air3"
           ]
+        },
+        {
+          "label": "Precision oncology",
+          "text": "MSK leads a virtual Gulf molecular tumor board with Burjeel and Saudi Arabia’s King Faisal.",
+          "sources": [
+            "ihb-0179-ref-0"
+          ]
+        },
+        {
+          "label": "Local capacity",
+          "text": "Cleveland Clinic Abu Dhabi reported 49.4% more robotic procedures in January–September 2026 than a year earlier. The hospital gives no patient-origin breakdown.",
+          "sources": [
+            "ihb-0003-ref-2"
+          ]
         }
       ],
       "tactics": {
@@ -13785,7 +14082,9 @@
       },
       "gap": "The Dubai figures exclude other sponsors. Neither clinical complexity nor the share of self-pay demand is established.",
       "records": [
-        "IHB-0071"
+        "IHB-0071",
+        "IHB-0179",
+        "IHB-0003"
       ],
       "headlineSources": [
         "src-875d92f5ac",
@@ -13956,6 +14255,13 @@
           "sources": [
             "src-f44b449727"
           ]
+        },
+        {
+          "label": "Complex oncology",
+          "text": "Health City can refer complex cases to Dana-Farber. Peer review and training are also available. Referral volume is undisclosed.",
+          "sources": [
+            "ihb-0082-ref-0"
+          ]
         }
       ],
       "tactics": {
@@ -13965,7 +14271,8 @@
       },
       "gap": "No national U.S. volume, unique patient count or referral split by district was verified.",
       "records": [
-        "IHB-0020"
+        "IHB-0020",
+        "IHB-0082"
       ],
       "headlineSources": [
         "ky-cinico25"
@@ -14322,6 +14629,13 @@
           "sources": [
             "air2"
           ]
+        },
+        {
+          "label": "Specialist access",
+          "text": "The View offers Cedars-Sinai second opinions in Qatar and coordinates treatment in Los Angeles when needed.",
+          "sources": [
+            "ihb-0089-ref-0"
+          ]
         }
       ],
       "tactics": {
@@ -14330,7 +14644,9 @@
         "outreach": "Give families separate instructions for state approval, appointment scheduling and funding extensions."
       },
       "gap": "No current destination-by-service allocation or U.S. patient total was verified.",
-      "records": [],
+      "records": [
+        "IHB-0089"
+      ],
       "headlineSources": [
         "dl6"
       ]
@@ -14375,6 +14691,13 @@
             "src-22d3d3e876",
             "src-39c919ea09"
           ]
+        },
+        {
+          "label": "Virtual care",
+          "text": "Physicians at King Hamad American Mission Hospital can request Mayo eConsults. The source does not quantify patient travel.",
+          "sources": [
+            "ihb-0260-ref-0"
+          ]
         }
       ],
       "tactics": {
@@ -14383,7 +14706,9 @@
         "outreach": "Explain the decision sequence in Arabic and English. Leave the destination open until the center accepts the case."
       },
       "gap": "No U.S. allocation for pediatric marrow transplantation was established.",
-      "records": [],
+      "records": [
+        "IHB-0260"
+      ],
       "headlineSources": [
         "src-755c11ee86"
       ]

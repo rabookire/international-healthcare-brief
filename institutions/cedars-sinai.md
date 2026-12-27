@@ -16,7 +16,7 @@ Initial-inventory history is separate from lifecycle. Unknown means current stat
 | IHB-0086 | Cedars-Sinai | Singapore | Asia Pacific | T6 Representative service | Operational | [Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-singapore-office/) |
 | IHB-0087 | Cedars-Sinai | Mexico | Americas | T6 Representative service | Operational | [Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-unveils-mexico-city-office/) |
 | IHB-0088 | Cedars-Sinai | Ecuador | Americas | T6 Representative service | Operational | [Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-opens-ecuador-office/) |
-| IHB-0089 | Cedars-Sinai | Qatar | GCC | T5 Strategic affiliation/partnership | Unknown | [Source](https://www.theviewhospital.com/news/the-view-hospital-hosts-cedars-sinai-patient-experience-expert-class) |
+| IHB-0089 | Cedars-Sinai | Qatar | GCC | T5 Strategic affiliation/partnership | Operational | [Source](https://www.theviewhospital.com/about-us/cedars-sinai-affiliation) |
 | IHB-0090 | Cedars-Sinai | China | Asia Pacific | T4 Consulting/advisory | Unknown | [Source](https://www.szqhtkyy.com/szqh/qqzp/xxcz/index.html) |
 | IHB-0091 | Cedars-Sinai | China | Asia Pacific | T6 Representative service | Operational | [Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-flagship-outpatient-clinic-in-london/) |
 | IHB-0092 | Cedars-Sinai | Qatar | GCC | T6 Representative service | Operational | [Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-flagship-outpatient-clinic-in-london/) |
@@ -137,23 +137,23 @@ Change log: 2026-10-20: Added to the initial public-source inventory; source che
 
 Source scope: Chinese primary partner page; partnership support does not establish that Cedars-Sinai owns or operates the hospital. Government report separately confirms hospital open in 2024.
 
-### Date not disclosed — Cedars-Sinai and The View Hospital maintain a clinical affiliation
+### Date not disclosed — The View Hospital offers Cedars-Sinai specialist reviews in Qatar and coordinated access to Los Angeles treatment.
 
-IHB-0089 · Qatar · Unknown · T5 Strategic affiliation/partnership
+IHB-0089 · Qatar · Operational · T5 Strategic affiliation/partnership
 
-Analysis: An affiliation can extend a US institution’s care standards through a locally operated hospital.
-It creates a different risk and control profile from owning or managing the facility.
+Analysis: The local affiliation gives clinicians a route to obtain advice before considering travel.
 
-[Source](https://www.theviewhospital.com/news/the-view-hospital-hosts-cedars-sinai-patient-experience-expert-class) (Primary; source date: Not displayed; verified 2026-10-20).
+[Source](https://www.theviewhospital.com/about-us/cedars-sinai-affiliation) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+2026-12-27: Unknown → Operational. The View Hospital offers Cedars-Sinai specialist reviews in Qatar and coordinated access to Los Angeles treatment.
 
-Source scope: No ownership, management-contract or new opening inferred from this source.
+Source scope: The View describes second opinions and coordination when needed. It provides no transfer or volume data.
 
 ## Coverage notes
 
-2 source pages indexed for this institution at the December 2026 review. 9 registered relationships across all statuses. 0 dated evidence histories.
+3 indexed sources for this institution. 9 registered relationships across all statuses. 0 supplemental histories.
 
 The historical review covers selected material developments. Verify individual record dates before comparing periods.
 

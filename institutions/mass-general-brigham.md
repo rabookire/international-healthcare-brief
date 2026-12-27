@@ -13,25 +13,25 @@ Initial-inventory history is separate from lifecycle. Unknown means current stat
 | Record | Institution | Country | Region | Activity | Lifecycle | Source |
 | --- | --- | --- | --- | --- | --- | --- |
 | IHB-0051 | Mass General Brigham | China | Asia Pacific | T5 Strategic affiliation/partnership | Operational | [Source](https://jicc.jiahui.com/en_US/about/1.html) |
-| IHB-0081 | Mass General Brigham; Dana-Farber Cancer Institute | United Arab Emirates | GCC | T4 Consulting/advisory | Unknown | [Source](https://www.dana-farber.org/newsroom/news-releases/2023/mass-general-brigham-and-dana-farber-cancer-institute-collaborating-with-beeah-group-to-advise-on-a-new-patient-centered-health-care-system) |
+| IHB-0081 | Mass General Brigham; Dana-Farber Cancer Institute | United Arab Emirates | GCC | T4 Consulting/advisory | In development | [Source](https://beeahgroup.com/services/healthcare/jawaher-boston-medical-district/) |
 | IHB-0083 | Dana-Farber Cancer Institute; Mass General Brigham | Bermuda | Americas | T5 Strategic affiliation/partnership | Operational | [Source](https://www.cancer.bm/the-hub/centre-news/bermudas-cancer-care-story-presented-at-one-of-the-worlds-leading-oncology-conferences) |
 | IHB-0311 | Mass General Brigham | Bermuda | Americas | T7 Telemedicine/remote second opinion | Operational | [Source](https://www.massgeneralbrigham.org/en/patients-visitors/international/for-patients/bermuda) |
 
 ## Chronological timeline
 
-### 2023-05-12 — MGB and Dana-Farber advise BEEAH on Jawaher Boston Medical District
+### 2023-05-12 — BEEAH names Mass General Brigham and Dana-Farber as partners in the planned Jawaher Boston Medical District.
 
-IHB-0081 · United Arab Emirates · Unknown · T4 Consulting/advisory
+IHB-0081 · United Arab Emirates · In development · T4 Consulting/advisory
 
-Analysis: A shared advisory arrangement can bring multiple US specialties into one overseas development.
-Its competitive significance depends on execution, so a planned system should not be treated as open.
+Analysis: Separate completed planning work from a future hospital opening.
 
-[Source](https://www.dana-farber.org/newsroom/news-releases/2023/mass-general-brigham-and-dana-farber-cancer-institute-collaborating-with-beeah-group-to-advise-on-a-new-patient-centered-health-care-system) (Primary; source date: 2023-05-12; verified 2026-10-20).
+[Source](https://beeahgroup.com/services/healthcare/jawaher-boston-medical-district/) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+2026-12-27: Unknown → In development. BEEAH names Mass General Brigham and Dana-Farber as partners in the planned Jawaher Boston Medical District.
 
-Source scope: Shared deal: one record across both tracked institutions. Baseline records a pre-existing development/advisory relationship; no facility-opening claim.
+Source scope: Planning support was documented. BEEAH describes the district as upcoming. No opening or continuing advisory contract is established.
 
 ### Date not disclosed — Mass General Brigham helps Bermudian patients arrange in-person care. Initial virtual consultations, second opinions and follow-up may be possible.
 
@@ -75,7 +75,7 @@ Source scope: The Shanghai program documents local care with U.S. specialist inp
 
 ## Coverage notes
 
-7 source pages indexed for this institution at the December 2026 review. 4 registered relationships across all statuses. 10 dated evidence histories.
+8 indexed sources for this institution. 4 registered relationships across all statuses. 10 supplemental histories.
 
 The historical review covers selected material developments. Verify individual record dates before comparing periods.
 

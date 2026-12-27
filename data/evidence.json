@@ -50,19 +50,33 @@
   },
   "IHB-0003": {
     "seed_kind": "baseline",
-    "latest_event_date": "",
-    "verified_status": "Operating facility described by source",
-    "scope_note": "Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.",
-    "source_note": "Official current profile describes a multispecialty hospital on Al Maryah Island in Abu Dhabi and an agreement between Mubadala and Cleveland Clinic. No equity percentage asserted.",
+    "latest_event_date": "2026-12-23",
+    "verified_status": "Operational",
+    "scope_note": "The comparison is with January–September 2025 at this hospital. The measure covers procedures, with no breakdown by patient origin.",
+    "source_note": "Cleveland Clinic Abu Dhabi reported 49.4% growth in robotic surgery volume in the first nine months of 2026.",
     "sources": [
       {
         "url": "https://www.clevelandclinicabudhabi.ae/en/about-us/who-we-are",
         "type": "Primary",
         "date": ""
+      },
+      {
+        "url": "https://www.clevelandclinicabudhabi.ae/en/media-center/news/over-3000-robotic-surgeries-completed-at-ccad",
+        "type": "Primary",
+        "date": "2026-12-23"
       }
     ],
-    "status_note": "Operating facility described by source",
-    "facility_status": "Open"
+    "status_note": "The comparison is with January–September 2025 at this hospital. The measure covers procedures, with no breakdown by patient origin.",
+    "facility_status": "Open",
+    "events": [
+      {
+        "date": "2026-12-23",
+        "date_kind": "report",
+        "status": "Delivered",
+        "summary": "Robotic surgery volume at Cleveland Clinic Abu Dhabi rose 49.4% year over year in January–September 2026.",
+        "source_url": "https://www.clevelandclinicabudhabi.ae/en/media-center/news/over-3000-robotic-surgeries-completed-at-ccad"
+      }
+    ]
   },
   "IHB-0004": {
     "seed_kind": "baseline",
@@ -1015,8 +1029,8 @@
   "IHB-0046": {
     "seed_kind": "baseline",
     "latest_event_date": "",
-    "scope_note": "Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.",
-    "source_note": "Current project page identifies CMI facilities in Dubai and Riyadh and says Hopkins provides oversight, development and training services. Facility operational status not inferred.\n2026-10-22: Reopened the regional Active Projects section and matched this counterparty and market.",
+    "scope_note": "Johns Hopkins names neurosurgery, orthopaedic surgery and vascular surgery. Physician visits provide care in Dubai.",
+    "source_note": "Johns Hopkins combines facility support in Dubai with a visiting physician program at Clemenceau Medical Center.",
     "sources": [
       {
         "url": "https://www.hopkinsmedicine.org/international/health-care-consulting/emea/clemenceau-medicine-international",
@@ -1027,10 +1041,15 @@
         "url": "https://www.hopkinsmedicine.org/international/health-care-consulting/emea",
         "type": "Primary",
         "date": ""
+      },
+      {
+        "url": "https://www.hopkinsmedicine.org/international/health-care-consulting/emea/visiting-physician-program",
+        "type": "Primary",
+        "date": ""
       }
     ],
-    "status_note": "Active setup and management consultancy; excludes the separately completed visiting-physician program.",
-    "verified_status": "Official Active Projects section names this engagement."
+    "status_note": "Johns Hopkins names neurosurgery, orthopaedic surgery and vascular surgery. Physician visits provide care in Dubai.",
+    "verified_status": "Operational"
   },
   "IHB-0047": {
     "seed_kind": "baseline",
@@ -1076,16 +1095,22 @@
   "IHB-0049": {
     "seed_kind": "baseline",
     "latest_event_date": "",
-    "scope_note": "Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.",
-    "source_note": "Current official partner page explicitly lists Madrid, Spain under International Affiliate; no ownership or current bed count claimed.",
+    "scope_note": "Hospiten describes ongoing collaboration in Madrid. The affiliation does not establish U.S. ownership or referrals.",
+    "source_note": "MD Anderson Madrid and Houston collaborate on research and cancer diagnosis and treatment protocols.",
     "sources": [
       {
         "url": "https://www.mdanderson.org/about-md-anderson/our-locations/md-anderson-cancer-network/network-partners.dir.html/1000",
         "type": "Primary",
         "date": ""
+      },
+      {
+        "url": "https://jobs.hospiten.com/MDAnderson/content/Nosotros/?locale=es_ES",
+        "type": "Primary",
+        "date": ""
       }
     ],
-    "status_note": "Current status is not established. Inclusion in the initial inventory does not establish ongoing operation."
+    "status_note": "Hospiten describes ongoing collaboration in Madrid. The affiliation does not establish U.S. ownership or referrals.",
+    "verified_status": "Operational"
   },
   "IHB-0050": {
     "seed_kind": "backfill",
@@ -1735,9 +1760,9 @@
   },
   "IHB-0081": {
     "seed_kind": "baseline",
-    "verified_status": "Development / advisory relationship",
-    "scope_note": "Shared deal: one record across both tracked institutions. Baseline records a pre-existing development/advisory relationship; no facility-opening claim.",
-    "source_note": "May 2023 release describes an advisory collaboration for a planned Sharjah healthcare system and flagship hospital.",
+    "verified_status": "In development",
+    "scope_note": "Planning support was documented. BEEAH describes the district as upcoming. No opening or continuing advisory contract is established.",
+    "source_note": "BEEAH names Mass General Brigham and Dana-Farber as partners in the planned Jawaher Boston Medical District.",
     "sources": [
       {
         "url": "https://www.dana-farber.org/newsroom/news-releases/2023/mass-general-brigham-and-dana-farber-cancer-institute-collaborating-with-beeah-group-to-advise-on-a-new-patient-centered-health-care-system",
@@ -1748,15 +1773,20 @@
         "url": "https://www.dana-farber.org/about/collaborations",
         "type": "Primary",
         "date": ""
+      },
+      {
+        "url": "https://beeahgroup.com/services/healthcare/jawaher-boston-medical-district/",
+        "type": "Primary",
+        "date": ""
       }
     ],
-    "status_note": "Current status is not established. Inclusion in the initial inventory does not establish ongoing operation.",
+    "status_note": "Planning support was documented. BEEAH describes the district as upcoming. No opening or continuing advisory contract is established.",
     "facility_status": "Planned"
   },
   "IHB-0082": {
     "seed_kind": "baseline",
-    "scope_note": "Current Dana-Farber collaborations page continues to list Health City.",
-    "source_note": "Release describes peer review of complex oncology cases, clinician programs and a coordinated complex-cancer referral process.",
+    "scope_note": "Health City says complex cases may be referred to Dana-Farber. No automatic approval, number of transfers or exclusivity is reported.",
+    "source_note": "Health City Cayman Islands offers complex oncology case review and a referral route to Dana-Farber.",
     "sources": [
       {
         "url": "https://www.dana-farber.org/newsroom/news-releases/2023/dana-farber-cancer-institute-announces-collaboration-with-health-city-cayman-islands",
@@ -1767,9 +1797,16 @@
         "url": "https://www.dana-farber.org/about/collaborations",
         "type": "Primary",
         "date": ""
+      },
+      {
+        "url": "https://healthcitycaymanislands.com/oncology/",
+        "type": "Primary",
+        "date": ""
       }
     ],
-    "status_note": "Current status is not established. Inclusion in the initial inventory does not establish ongoing operation."
+    "status_note": "Health City says complex cases may be referred to Dana-Farber. No automatic approval, number of transfers or exclusivity is reported.",
+    "verified_status": "Operational",
+    "referral": true
   },
   "IHB-0083": {
     "seed_kind": "baseline",
@@ -1919,8 +1956,8 @@
   },
   "IHB-0089": {
     "seed_kind": "baseline",
-    "scope_note": "No ownership, management-contract or new opening inferred from this source.",
-    "source_note": "Current partner article explicitly describes an ongoing Cedars-Sinai affiliation and patient-experience collaboration.",
+    "scope_note": "The View describes second opinions and coordination when needed. It provides no transfer or volume data.",
+    "source_note": "The View Hospital offers Cedars-Sinai specialist reviews in Qatar and coordinated access to Los Angeles treatment.",
     "sources": [
       {
         "url": "https://www.theviewhospital.com/news/the-view-hospital-hosts-cedars-sinai-patient-experience-expert-class",
@@ -1931,9 +1968,21 @@
         "url": "https://www.cedars-sinai.org/newsroom/top-ranked-us-hospital-cedars-sinai-sending-expert-delegation-to-arab-health-2024/",
         "type": "Primary",
         "date": ""
+      },
+      {
+        "url": "https://www.theviewhospital.com/about-us/cedars-sinai-affiliation",
+        "type": "Primary",
+        "date": ""
+      },
+      {
+        "url": "https://www.theviewhospital.com/plan-your-visit/international-patients",
+        "type": "Primary",
+        "date": ""
       }
     ],
-    "status_note": "Current status is not established. Inclusion in the initial inventory does not establish ongoing operation."
+    "status_note": "The View describes second opinions and coordination when needed. It provides no transfer or volume data.",
+    "verified_status": "Operational",
+    "referral": true
   },
   "IHB-0090": {
     "seed_kind": "baseline",
@@ -2020,7 +2069,7 @@
     ]
   },
   "IHB-0094": {
-    "source_note": "Country represents the explicitly named Kuwait access market. Clinical care is at Cleveland Clinic Abu Dhabi in the UAE; no Kuwait clinic or telemedicine delivery is claimed. The agreement was signed January 14; earliest verified public announcement is January 15. Both sources describe the first phase in future tense, so status remains Announced.",
+    "source_note": "DAWI lists Cleveland Clinic Abu Dhabi executive health packages for Kuwait customers.",
     "seed_kind": "backfill",
     "latest_event_date": "2026-01-15",
     "sources": [
@@ -2033,15 +2082,25 @@
         "url": "https://www.wam.ae/en/article/by8o7ke-cleveland-clinic-abu-dhabi-partners-with",
         "type": "Primary",
         "date": "2026-01-15"
+      },
+      {
+        "url": "https://www.dawi.com/en/",
+        "type": "Primary",
+        "date": ""
       }
     ],
     "events": [
       {
         "date": "2026-01-15",
         "summary": "2026-01-15: Public announcement of agreement signed January 14 for a Kuwait digital access channel, with first-phase packages planned.",
-        "source_url": "https://www.clevelandclinicabudhabi.ae/en/media-center/news/ccad-to-partner-with-kuwait-based-dawi-for-advanced-regional-healthcare-delivery"
+        "source_url": "https://www.clevelandclinicabudhabi.ae/en/media-center/news/ccad-to-partner-with-kuwait-based-dawi-for-advanced-regional-healthcare-delivery",
+        "status": "Signed",
+        "date_kind": "event"
       }
-    ]
+    ],
+    "verified_status": "Operational",
+    "scope_note": "The listed destination is Abu Dhabi. Package availability establishes neither a U.S. referral channel nor completed travel.",
+    "status_note": "The listed destination is Abu Dhabi. Package availability establishes neither a U.S. referral channel nor completed travel."
   },
   "IHB-0095": {
     "source_note": "One investment relationship, represented under Singapore. The release explicitly names existing Pathology Asia operations in Singapore, Malaysia, Indonesia, Thailand, Vietnam, the Philippines and Australia and planned collaboration coverage in Southeast Asia, Australia and New Zealand. It does not establish a distinct new Mayo facility or new operating launch in each country. No investment amount, ownership percentage, close date, or market-by-market rollout date is disclosed. This is commercial laboratory expansion, rather than a standalone research item.",
@@ -2063,7 +2122,7 @@
     ]
   },
   "IHB-0096": {
-    "source_note": "One relationship covering two named facilities. Admitted narrowly for explicit facility-specific consulting and patient-case second-opinion services. Access is announced; the source does not demonstrate that a consultation was performed or that a particular implementation date has passed, so status remains Announced and operational date blank. No Mayo ownership, management contract, guaranteed referral volume or new Mayo hospital is claimed.",
+    "source_note": "Mayo lists Heyou International Health System in its Care Network, covering two Foshan facilities.",
     "seed_kind": "backfill",
     "latest_event_date": "2026-03-20",
     "sources": [
@@ -2071,22 +2130,32 @@
         "url": "https://newsnetwork.mayoclinic.org/discussion/heyou-hospital-and-heyou-pinnacle-medical-center-join-mayo-clinic-care-network/",
         "type": "Primary",
         "date": "2026-03-20"
+      },
+      {
+        "url": "https://www.mayoclinic.org/about-mayo-clinic/care-network/network-members",
+        "type": "Primary",
+        "date": ""
       }
     ],
     "events": [
       {
         "date": "2026-03-20",
         "summary": "Announced clinical advisory and patient-case consultation access for two independent Heyou facilities in Foshan.",
-        "source_url": "https://newsnetwork.mayoclinic.org/discussion/heyou-hospital-and-heyou-pinnacle-medical-center-join-mayo-clinic-care-network/"
+        "source_url": "https://newsnetwork.mayoclinic.org/discussion/heyou-hospital-and-heyou-pinnacle-medical-center-join-mayo-clinic-care-network/",
+        "status": "Announced",
+        "date_kind": "report"
       }
-    ]
+    ],
+    "verified_status": "Operational",
+    "scope_note": "Network access includes specialist eConsults and case conferences. Membership does not demonstrate completed consultations or transfers.",
+    "status_note": "Network access includes specialist eConsults and case conferences. Membership does not demonstrate completed consultations or transfers."
   },
   "IHB-0097": {
     "seed_kind": "backfill",
     "latest_event_date": "",
     "event_date_month": "2026-01",
-    "verified_status": "Partnership announced; hospital operational status not established",
-    "source_note": "Opened Khaleej Times staff article published 18 February 2026. It states that January brought announcement of a multi-year Houston Methodist partnership intended to improve care at New Cairo’s Madinaty Hospital. Month is January 2026 from the dated article context; no exact announcement day is proven. Secondary route used because the foreign partner’s specific primary release returned HTTP404 on repeated direct attempts. EnterpriseAM independently reports the partnership, but both stories may derive some material from the EFG statement; do not call them independent sources for a major-item test. Only the narrow strategic affiliation claim is published; not a JV, management contract, facility opening or any detailed consulting scope.",
+    "verified_status": "Operational",
+    "source_note": "Alameda reports a Houston Methodist project kickoff for the planned Madinaty Hospital in New Cairo.",
     "sources": [
       {
         "url": "https://www.khaleejtimes.com/business/efg-hermes-concludes-advisory-on-190-million-investment-in-alameda-healthcare?amp=1",
@@ -2097,22 +2166,32 @@
         "url": "https://enterpriseam.com/egypt/2026/02/19/dpi-and-alameda-seal-their-agreement-eyeing-local-and-regional-expansion/",
         "type": "Secondary",
         "date": "2026-02-19"
+      },
+      {
+        "url": "https://alameda-hc.com/blog/2026/09/21/%D8%A3%D9%84%D8%A7%D9%85%D9%8A%D8%AF%D8%A7-%D9%84%D9%84%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D9%88-%D9%87%D9%8A%D9%88%D8%B3%D8%AA%D9%86-%D9%85%D9%8A%D8%AB%D9%88%D8%AF/",
+        "type": "Primary",
+        "date": "2026-09-23"
       }
     ],
-    "timing_paraphrase": "The February 18 staff report identifies January as the month in which the hospital partnership was announced.",
+    "timing_paraphrase": "The release is headed January 2026 and marked updated September 23. Only one signing is counted.",
     "events": [
       {
         "date": "2026-01",
-        "summary": "Houston Methodist and Alameda announce a multi-year Madinaty Hospital partnership.",
-        "source_url": "https://www.khaleejtimes.com/business/efg-hermes-concludes-advisory-on-190-million-investment-in-alameda-healthcare?amp=1"
+        "date_kind": "event",
+        "status": "Signed",
+        "summary": "Houston Methodist and Alameda signed a multi-year agreement and held a project kickoff for Madinaty Hospital.",
+        "source_url": "https://alameda-hc.com/blog/2026/09/21/%D8%A3%D9%84%D8%A7%D9%85%D9%8A%D8%AF%D8%A7-%D9%84%D9%84%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D9%88-%D9%87%D9%8A%D9%88%D8%B3%D8%AA%D9%86-%D9%85%D9%8A%D8%AB%D9%88%D8%AF/"
       }
-    ]
+    ],
+    "scope_note": "The partners began planning work. The agreement covers commissioning and training. The source does not establish a hospital opening.",
+    "status_note": "The partners began planning work. The agreement covers commissioning and training. The source does not establish a hospital opening.",
+    "facility_status": "Planned"
   },
   "IHB-0098": {
     "seed_kind": "backfill",
     "latest_event_date": "2026-10-12",
-    "verified_status": "Under construction; not operational",
-    "source_note": "Opened Aedifica, the direct real-estate development counterparty, reporting that the Limerick cancer centre has entered its final construction phase. It identifies tenant CROAL as a UPMC–Bon Secours JV. The page’s JSON-LD datePublished and article:published_time both give 2026-10-12T07:00:32+00:00; dateModified gives the same calendar day. Date is the dated construction progress update, not a claimed opening/construction-start day. UPMC’s original announcement is explicitly dated May 21 2025. Both sources opened; no duplicate Limerick record found in existing CSV.",
+    "verified_status": "Operational",
+    "source_note": "UPMC lists outpatient medical and radiation oncology at its Limerick centre with Bon Secours.",
     "sources": [
       {
         "url": "https://aedifica.eu/4-irish-healthcare-projects-running-completed-totalling-e105-million/",
@@ -2123,22 +2202,26 @@
         "url": "https://upmc.ie/news-events/2025/21052025-upmc-and-bon-secours-to-enhance-cancer-care-across-mid-west",
         "type": "Primary",
         "date": "2025-05-21"
+      },
+      {
+        "url": "https://upmc.ie/locations/hillman-cancer-centres/limerick",
+        "type": "Primary",
+        "date": ""
       }
     ],
-    "date_evidence": {
-      "datePublished": "2026-10-12T07:00:32+00:00",
-      "article:published_time": "2026-10-12T07:00:32+00:00",
-      "dateModified": "2026-10-12T16:04:02+00:00",
-      "verification_route": "Public HTML metadata fetched from the same primary URL; body independently opened in web tool."
-    },
+    "date_evidence": "The October report describes construction. The current service page confirms care without supplying a first-treatment date.",
     "events": [
       {
         "date": "2026-10-12",
         "summary": "UPMC–Bon Secours Limerick cancer centre reaches its final construction phase.",
-        "source_url": "https://aedifica.eu/4-irish-healthcare-projects-running-completed-totalling-e105-million/"
+        "source_url": "https://aedifica.eu/4-irish-healthcare-projects-running-completed-totalling-e105-million/",
+        "status": "In development",
+        "date_kind": "report"
       }
     ],
-    "facility_status": "Under construction"
+    "facility_status": "Open",
+    "scope_note": "The provider lists current services, including 19 infusion chairs. The service page supplies no opening day or utilization figure.",
+    "status_note": "The provider lists current services, including 19 infusion chairs. The service page supplies no opening day or utilization figure."
   },
   "IHB-0099": {
     "seed_kind": "baseline",
@@ -2385,6 +2468,286 @@
         "url": "https://consultqd.clevelandclinic.org/keeping-care-local-expanding-expertise-inside-cleveland-clinic-connected",
         "type": "Primary",
         "date": "2026-05-01"
+      }
+    ]
+  },
+  "IHB-0116": {
+    "seed_kind": "new",
+    "sources": [
+      {
+        "url": "https://www.mayoclinic.org/about-mayo-clinic/care-network/amplified-expertise/saudi-german-hospital-cairo",
+        "type": "Primary",
+        "date": ""
+      },
+      {
+        "url": "https://www.mayoclinic.org/about-mayo-clinic/care-network/network-members",
+        "type": "Primary",
+        "date": ""
+      },
+      {
+        "url": "https://newsnetwork.mayoclinic.org/discussion/saudi-german-health-strengthens-relationship-with-mayo-clinic-becoming-largest-group-of-mayo-clinic-care-network-members-in-the-region/",
+        "type": "Primary",
+        "date": ""
+      }
+    ],
+    "verified_status": "Operational",
+    "source_note": "Mayo helped Saudi German Hospital Cairo develop a research program through 12 virtual sessions.",
+    "scope_note": "Mayo describes a 32-person team in Cairo and lists the hospital as a network member. The sessions concern research training.",
+    "status_note": "Mayo describes a 32-person team in Cairo and lists the hospital as a network member. The sessions concern research training."
+  },
+  "IHB-0119": {
+    "seed_kind": "new",
+    "sources": [
+      {
+        "url": "https://www.mayoclinic.org/about-mayo-clinic/care-network/increase-competitive-edge/ahd-gastroenterology-patient-journey",
+        "type": "Primary",
+        "date": ""
+      },
+      {
+        "url": "https://www.mayoclinic.org/about-mayo-clinic/care-network/network-members",
+        "type": "Primary",
+        "date": ""
+      },
+      {
+        "url": "https://www.ahdubai.com/mayo-clinic-care-network",
+        "type": "Primary",
+        "date": ""
+      }
+    ],
+    "verified_status": "Operational",
+    "source_note": "Mayo assessed gastroenterology at American Hospital Dubai. Its physicians can request specialist eConsults.",
+    "scope_note": "The on-site assessment and physician access serve the same hospital. The sources do not quantify transfers.",
+    "status_note": "The on-site assessment and physician access serve the same hospital. The sources do not quantify transfers.",
+    "events": [
+      {
+        "date": "2025-04",
+        "date_kind": "event",
+        "status": "Delivered",
+        "summary": "Mayo assessed the gastroenterology service at American Hospital Dubai and provided an assessment report.",
+        "source_url": "https://www.mayoclinic.org/about-mayo-clinic/care-network/increase-competitive-edge/ahd-gastroenterology-patient-journey"
+      }
+    ],
+    "event_date_month": "2025-04"
+  },
+  "IHB-0121": {
+    "seed_kind": "new",
+    "sources": [
+      {
+        "url": "https://www.mayoclinic.org/about-mayo-clinic/care-network/increase-competitive-edge/saudi-german-health",
+        "type": "Primary",
+        "date": ""
+      },
+      {
+        "url": "https://www.mayoclinic.org/about-mayo-clinic/care-network/network-members",
+        "type": "Primary",
+        "date": ""
+      },
+      {
+        "url": "https://newsnetwork.mayoclinic.org/discussion/saudi-german-health-strengthens-relationship-with-mayo-clinic-becoming-largest-group-of-mayo-clinic-care-network-members-in-the-region/",
+        "type": "Primary",
+        "date": ""
+      },
+      {
+        "url": "https://saudigermanhealth.com/en/patients-and-visitorshealthcare-education/mayo-network",
+        "type": "Primary",
+        "date": ""
+      }
+    ],
+    "verified_status": "Operational",
+    "source_note": "Mayo lists Saudi German hospitals in Riyadh, Jeddah and Dammam and describes coaching on cardiovascular care.",
+    "scope_note": "One system relationship covers three listed Saudi hospitals. The group offers eConsults. The cardiovascular project is not attributed to all three sites.",
+    "status_note": "One system relationship covers three listed Saudi hospitals. The group offers eConsults. The cardiovascular project is not attributed to all three sites.",
+    "events": [
+      {
+        "date": "2025-11",
+        "date_kind": "event",
+        "status": "Delivered",
+        "summary": "Mayo and Saudi German Health began cardiovascular program development, including work on a heart failure clinic.",
+        "source_url": "https://www.mayoclinic.org/about-mayo-clinic/care-network/increase-competitive-edge/saudi-german-health"
+      }
+    ],
+    "event_date_month": "2025-11"
+  },
+  "IHB-0179": {
+    "seed_kind": "new",
+    "sources": [
+      {
+        "url": "https://www.mskcc.org/research-areas/research-teams/translational-oncology-partnership/national-and-international-collaborations-for-precision-oncology",
+        "type": "Primary",
+        "date": ""
+      }
+    ],
+    "verified_status": "Operational",
+    "source_note": "MSK leads a virtual molecular tumor board with King Faisal in Saudi Arabia and Burjeel in the UAE.",
+    "scope_note": "One Gulf initiative spans two countries. It supports precision oncology decisions without establishing a referral pathway to New York.",
+    "status_note": "One Gulf initiative spans two countries. It supports precision oncology decisions without establishing a referral pathway to New York.",
+    "covered_countries": [
+      "United Arab Emirates",
+      "Saudi Arabia"
+    ]
+  },
+  "IHB-0256": {
+    "seed_kind": "new",
+    "sources": [
+      {
+        "url": "https://qiddiya.com/media-centre/media-centre-listing/qic-launches-qsm/",
+        "type": "Primary",
+        "date": ""
+      },
+      {
+        "url": "https://newsroom.clevelandclinic.org/2025/05/20/cleveland-clinic-king-faisal-specialist-hospital--research-centre-and-qiddiya-investment-company-explore-future-collaboration-around-sports-medicine--performance",
+        "type": "Primary",
+        "date": ""
+      },
+      {
+        "url": "https://qiddiya.com/media-centre/media-centre-listing/qic-collaborates-with-cleveland-clinic/",
+        "type": "Primary",
+        "date": ""
+      },
+      {
+        "url": "https://www.spa.gov.sa/en/N2744417",
+        "type": "Primary",
+        "date": ""
+      }
+    ],
+    "verified_status": "Operational",
+    "source_note": "Cleveland Clinic advises Qiddiya Sports Medicine on design and planning. King Faisal is the named clinical operator.",
+    "scope_note": "The first site at Almather Hospital in Riyadh is planned for 2027. The brand launch does not establish a facility opening.",
+    "status_note": "The first site at Almather Hospital in Riyadh is planned for 2027. The brand launch does not establish a facility opening.",
+    "facility_status": "Planned",
+    "latest_event_date": "2026-12-06",
+    "events": [
+      {
+        "date": "2026-12-06",
+        "date_kind": "report",
+        "status": "Update",
+        "summary": "Qiddiya launched its sports medicine brand. King Faisal is the clinical operator for the planned Riyadh site.",
+        "source_url": "https://www.spa.gov.sa/en/N2744417"
+      },
+      {
+        "date": "2026-09",
+        "date_kind": "report",
+        "status": "Signed",
+        "summary": "Qiddiya named Cleveland Clinic as adviser for design, development and operational planning.",
+        "source_url": "https://qiddiya.com/media-centre/media-centre-listing/qic-collaborates-with-cleveland-clinic/"
+      },
+      {
+        "date": "2025-05-20",
+        "date_kind": "report",
+        "status": "Signed",
+        "summary": "Cleveland Clinic, King Faisal and Qiddiya reported a sports medicine memorandum.",
+        "source_url": "https://newsroom.clevelandclinic.org/2025/05/20/cleveland-clinic-king-faisal-specialist-hospital--research-centre-and-qiddiya-investment-company-explore-future-collaboration-around-sports-medicine--performance"
+      }
+    ]
+  },
+  "IHB-0260": {
+    "seed_kind": "new",
+    "sources": [
+      {
+        "url": "https://www.amh.org.bh/mayoclinic/",
+        "type": "Primary",
+        "date": ""
+      },
+      {
+        "url": "https://newsnetwork.mayoclinic.org/discussion/american-mission-hospital-in-bahrain-joins-mayo-clinic-care-network/",
+        "type": "Primary",
+        "date": ""
+      },
+      {
+        "url": "https://www.mayoclinic.org/about-mayo-clinic/care-network/network-members",
+        "type": "Primary",
+        "date": ""
+      }
+    ],
+    "verified_status": "Operational",
+    "source_note": "King Hamad American Mission Hospital gives its physicians access to Mayo Clinic eConsults.",
+    "scope_note": "The 2024 network agreement provides a channel for clinicians in Bahrain to request specialist input. No U.S. referral volumes are stated.",
+    "status_note": "The 2024 network agreement provides a channel for clinicians in Bahrain to request specialist input. No U.S. referral volumes are stated.",
+    "events": [
+      {
+        "date": "2024-12-10",
+        "date_kind": "event",
+        "status": "Signed",
+        "summary": "King Hamad American Mission Hospital joined the Mayo Clinic Care Network in Bahrain.",
+        "source_url": "https://www.amh.org.bh/mayoclinic/"
+      }
+    ]
+  },
+  "IHB-0263": {
+    "seed_kind": "new",
+    "sources": [
+      {
+        "url": "https://www.uclahealth.org/news/article/nursings-partnership-with-hong-kong-sanatorium-hospital",
+        "type": "Primary",
+        "date": "2026-12-18"
+      },
+      {
+        "url": "https://www.hksh.com/news/celebrating15-year-collaboration-hksh-medical-group-and-ucla-health-continue-to-strengthen-leadership-training-for-healthcare-excellence",
+        "type": "Primary",
+        "date": ""
+      }
+    ],
+    "verified_status": "Operational",
+    "source_note": "UCLA Health reports 40 clinical and professional courses delivered with Hong Kong Sanatorium & Hospital.",
+    "scope_note": "The 40 courses are cumulative. A leadership program is planned for January 2027. Travel for medical care is not measured.",
+    "status_note": "The 40 courses are cumulative. A leadership program is planned for January 2027. Travel for medical care is not measured.",
+    "latest_event_date": "2026-12-18",
+    "events": [
+      {
+        "date": "2026-12-18",
+        "date_kind": "report",
+        "status": "Delivered",
+        "summary": "UCLA Health reported 40 courses delivered with Hong Kong Sanatorium & Hospital over 16 years.",
+        "source_url": "https://www.uclahealth.org/news/article/nursings-partnership-with-hong-kong-sanatorium-hospital"
+      },
+      {
+        "date": "2025-12-08",
+        "date_kind": "event",
+        "status": "Signed",
+        "summary": "HKSH and UCLA Health signed a three-year education agreement.",
+        "source_url": "https://www.hksh.com/news/celebrating15-year-collaboration-hksh-medical-group-and-ucla-health-continue-to-strengthen-leadership-training-for-healthcare-excellence"
+      }
+    ]
+  },
+  "IHB-0292": {
+    "seed_kind": "new",
+    "sources": [
+      {
+        "url": "https://www.tlchealthcare.com.au/location/hallam/day-surgery/",
+        "type": "Primary",
+        "date": ""
+      },
+      {
+        "url": "https://www.theweeklysource.com.au/tlc-healthcare-to-partner-with-mayo-clinic-global-consulting-on-hospital-day-surgery/",
+        "type": "Secondary",
+        "date": ""
+      },
+      {
+        "url": "https://www.theweeklysource.com.au/tlc-healthcare-hansen-yuncken-200m-hallam-precinct/",
+        "type": "Secondary",
+        "date": ""
+      }
+    ],
+    "verified_status": "Operational",
+    "source_note": "Mayo Clinic Global Consulting advises TLC Healthcare on the planned Hallam day surgery service.",
+    "scope_note": "TLC contracted with Hansen Yuncken to build the precinct. Mayo advises on the day surgery service. The sources establish no Mayo ownership or facility opening.",
+    "status_note": "TLC contracted with Hansen Yuncken to build the precinct. Mayo advises on the day surgery service. The sources establish no Mayo ownership or facility opening.",
+    "facility_status": "Planned",
+    "latest_event_date": "2026-12-21",
+    "events": [
+      {
+        "date": "2026-12-21",
+        "date_kind": "event",
+        "status": "Signed",
+        "summary": "TLC signed the Hallam construction contract with Hansen Yuncken. Mayo advises on the planned day surgery service.",
+        "source_url": "https://www.theweeklysource.com.au/tlc-healthcare-hansen-yuncken-200m-hallam-precinct/"
+      },
+      {
+        "date": "2026-08-20",
+        "date_kind": "report",
+        "status": "Signed",
+        "summary": "TLC reported its engagement of Mayo Clinic Global Consulting for day surgery planning.",
+        "source_url": "https://www.theweeklysource.com.au/tlc-healthcare-to-partner-with-mayo-clinic-global-consulting-on-hospital-day-surgery/"
       }
     ]
   },

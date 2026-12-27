@@ -113,7 +113,7 @@ test("multi-select and compound filters survive link serialization", () => {
     country: "United Arab Emirates",
     region: "GCC",
     tactic: "T4",
-    status: "Unknown",
+    status: "In development",
     footprint: "baseline",
     q: "BEEAH",
     record: "IHB-0081",

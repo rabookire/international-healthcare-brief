@@ -61,7 +61,7 @@ Source scope: The page describes treatment in New York without attributing indiv
 
 ## Coverage notes
 
-4 source pages indexed for this institution at the December 2026 review. 3 registered relationships across all statuses. 0 dated evidence histories.
+4 indexed sources for this institution. 3 registered relationships across all statuses. 0 supplemental histories.
 
 The historical review covers selected material developments. Verify individual record dates before comparing periods.
 

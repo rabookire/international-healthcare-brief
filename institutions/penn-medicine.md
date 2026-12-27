@@ -45,7 +45,7 @@ Source scope: This is the care-delivery component of the alliance, not a standal
 
 ## Coverage notes
 
-4 source pages indexed for this institution at the December 2026 review. 2 registered relationships across all statuses. 0 dated evidence histories.
+4 indexed sources for this institution. 2 registered relationships across all statuses. 0 supplemental histories.
 
 The historical review covers selected material developments. Verify individual record dates before comparing periods.
 

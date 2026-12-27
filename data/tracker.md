@@ -2,13 +2,13 @@
 
 [Sortable, filterable tracker](./index.html) · [Interactive map](../map/) · [Canonical CSV](./tracker.csv)
 
-156 sourced records. Generated from tracker.csv; inventory as of 2026-12-27. Unknown is not an absence of activity.
+164 sourced records. Generated from tracker.csv; inventory as of 2026-12-27. Unknown is not an absence of activity.
 
 | Record | Institution | Country | Region | Activity | Lifecycle | Source |
 | --- | --- | --- | --- | --- | --- | --- |
 | IHB-0001 | Cleveland Clinic | United Kingdom | Europe | T1 Owned/operated facility | Operational | [Source](https://newsroom.clevelandclinic.org/2026/04/01/cleveland-clinic-appoints-beri-ridgeway-md-as-president-of-cleveland-clinic-london) |
 | IHB-0002 | Cleveland Clinic | Canada | Americas | T1 Owned/operated facility | Operational | [Source](https://my.clevelandclinic.org/canada/about) |
-| IHB-0003 | Cleveland Clinic | United Arab Emirates | GCC | T1 Owned/operated facility | Operational | [Source](https://www.clevelandclinicabudhabi.ae/en/about-us/who-we-are) |
+| IHB-0003 | Cleveland Clinic | United Arab Emirates | GCC | T1 Owned/operated facility | Operational | [Source](https://www.clevelandclinicabudhabi.ae/en/media-center/news/over-3000-robotic-surgeries-completed-at-ccad) |
 | IHB-0004 | Cleveland Clinic | Bahamas | Americas | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/bahamas) |
 | IHB-0005 | Cleveland Clinic | Canada | Americas | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/canada) |
 | IHB-0006 | Cleveland Clinic | Dominican Republic | Americas | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/dominican-republic) |
@@ -51,10 +51,10 @@
 | IHB-0043 | Johns Hopkins Medicine International | Pakistan | Asia Pacific | T4 Consulting/advisory | Operational | [Source](https://www.hopkinsmedicine.org/international/health-care-consulting/asia-pacific/shalamar-institute-health-sciences) |
 | IHB-0044 | Johns Hopkins Medicine International | Turkey | Europe | T4 Consulting/advisory | Operational | [Source](https://www.hopkinsmedicine.org/international/health-care-consulting/emea/anadolu-medical-center) |
 | IHB-0045 | Johns Hopkins Medicine International | Lebanon | Middle East (non-GCC) | T4 Consulting/advisory | Operational | [Source](https://www.hopkinsmedicine.org/international/health-care-consulting/emea/clemenceau-medical-center) |
-| IHB-0046 | Johns Hopkins Medicine International | United Arab Emirates | GCC | T4 Consulting/advisory | Operational | [Source](https://www.hopkinsmedicine.org/international/health-care-consulting/emea/clemenceau-medicine-international) |
+| IHB-0046 | Johns Hopkins Medicine International | United Arab Emirates | GCC | T4 Consulting/advisory | Operational | [Source](https://www.hopkinsmedicine.org/international/health-care-consulting/emea/visiting-physician-program) |
 | IHB-0047 | Johns Hopkins Medicine International | Saudi Arabia | GCC | T4 Consulting/advisory | Operational | [Source](https://www.hopkinsmedicine.org/international/health-care-consulting/emea/clemenceau-medicine-international) |
 | IHB-0048 | Johns Hopkins Medicine International | Saudi Arabia | GCC | T2 Joint venture | Operational | [Source](https://www.hopkinsmedicine.org/international/health-care-consulting/emea/johns-hopkins-aramco-healthcare) |
-| IHB-0049 | MD Anderson Cancer Center | Spain | Europe | T5 Strategic affiliation/partnership | Unknown | [Source](https://www.mdanderson.org/about-md-anderson/our-locations/md-anderson-cancer-network/network-partners.dir.html/1000) |
+| IHB-0049 | MD Anderson Cancer Center | Spain | Europe | T5 Strategic affiliation/partnership | Operational | [Source](https://jobs.hospiten.com/MDAnderson/content/Nosotros/?locale=es_ES) |
 | IHB-0050 | Memorial Sloan Kettering | Qatar | GCC | T5 Strategic affiliation/partnership | Announced | [Source](https://www.mskcc.org/news-releases/msk-and-qatar-ministry-of-public-health-explore-potential-partnership-to-advance-cancer-care-in-middle-east) |
 | IHB-0051 | Mass General Brigham | China | Asia Pacific | T5 Strategic affiliation/partnership | Operational | [Source](https://jicc.jiahui.com/en_US/about/1.html) |
 | IHB-0052 | Houston Methodist | United Arab Emirates | GCC | T6 Representative service | Operational | [Source](https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/dubai/) |
@@ -86,24 +86,24 @@
 | IHB-0078 | NewYork-Presbyterian | Bermuda | Americas | T6 Representative service | Operational | [Source](https://www.nyp.org/globalservices/contact-global-services) |
 | IHB-0079 | Penn Medicine | Vietnam | Asia Pacific | T5 Strategic affiliation/partnership | Unknown | [Source](https://www.med.upenn.edu/vingroup-penn-alliance/clincial-care.html) |
 | IHB-0080 | Dana-Farber Cancer Institute | Saudi Arabia | GCC | T4 Consulting/advisory | Announced | [Source](https://www.dana-farber.org/newsroom/news-releases/2026/dana-farber-collaboration-with-oncoclinic-a-joint-venture-between-al-faisaliah-group-and-oncoclinicasco-will-bring-world-class-oncology-to-saudi-arabia) |
-| IHB-0081 | Mass General Brigham; Dana-Farber Cancer Institute | United Arab Emirates | GCC | T4 Consulting/advisory | Unknown | [Source](https://www.dana-farber.org/newsroom/news-releases/2023/mass-general-brigham-and-dana-farber-cancer-institute-collaborating-with-beeah-group-to-advise-on-a-new-patient-centered-health-care-system) |
-| IHB-0082 | Dana-Farber Cancer Institute | Cayman Islands | Americas | T5 Strategic affiliation/partnership | Unknown | [Source](https://www.dana-farber.org/newsroom/news-releases/2023/dana-farber-cancer-institute-announces-collaboration-with-health-city-cayman-islands) |
+| IHB-0081 | Mass General Brigham; Dana-Farber Cancer Institute | United Arab Emirates | GCC | T4 Consulting/advisory | In development | [Source](https://beeahgroup.com/services/healthcare/jawaher-boston-medical-district/) |
+| IHB-0082 | Dana-Farber Cancer Institute | Cayman Islands | Americas | T5 Strategic affiliation/partnership | Operational | [Source](https://healthcitycaymanislands.com/oncology/) |
 | IHB-0083 | Dana-Farber Cancer Institute; Mass General Brigham | Bermuda | Americas | T5 Strategic affiliation/partnership | Operational | [Source](https://www.cancer.bm/the-hub/centre-news/bermudas-cancer-care-story-presented-at-one-of-the-worlds-leading-oncology-conferences) |
 | IHB-0084 | Dana-Farber Cancer Institute | China | Asia Pacific | T5 Strategic affiliation/partnership | Unknown | [Source](https://www.sysu.edu.cn/sysuen/info/2961/47391.htm) |
 | IHB-0085 | Cedars-Sinai | United Kingdom | Europe | T1 Owned/operated facility | Operational | [Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-flagship-outpatient-clinic-in-london/) |
 | IHB-0086 | Cedars-Sinai | Singapore | Asia Pacific | T6 Representative service | Operational | [Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-singapore-office/) |
 | IHB-0087 | Cedars-Sinai | Mexico | Americas | T6 Representative service | Operational | [Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-unveils-mexico-city-office/) |
 | IHB-0088 | Cedars-Sinai | Ecuador | Americas | T6 Representative service | Operational | [Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-opens-ecuador-office/) |
-| IHB-0089 | Cedars-Sinai | Qatar | GCC | T5 Strategic affiliation/partnership | Unknown | [Source](https://www.theviewhospital.com/news/the-view-hospital-hosts-cedars-sinai-patient-experience-expert-class) |
+| IHB-0089 | Cedars-Sinai | Qatar | GCC | T5 Strategic affiliation/partnership | Operational | [Source](https://www.theviewhospital.com/about-us/cedars-sinai-affiliation) |
 | IHB-0090 | Cedars-Sinai | China | Asia Pacific | T4 Consulting/advisory | Unknown | [Source](https://www.szqhtkyy.com/szqh/qqzp/xxcz/index.html) |
 | IHB-0091 | Cedars-Sinai | China | Asia Pacific | T6 Representative service | Operational | [Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-flagship-outpatient-clinic-in-london/) |
 | IHB-0092 | Cedars-Sinai | Qatar | GCC | T6 Representative service | Operational | [Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-flagship-outpatient-clinic-in-london/) |
 | IHB-0093 | Cleveland Clinic | United Kingdom | Europe | T11 Insurer Partnership | Operational | [Source](https://newsroom.clevelandclinic.org/2026/07/23/cleveland-clinic-london-and-bupa-launch-valuebased-cardiac-care-pilot) |
-| IHB-0094 | Cleveland Clinic | Kuwait | GCC | T5 Strategic affiliation/partnership | Announced | [Source](https://www.clevelandclinicabudhabi.ae/en/media-center/news/ccad-to-partner-with-kuwait-based-dawi-for-advanced-regional-healthcare-delivery) |
+| IHB-0094 | Cleveland Clinic | Kuwait | GCC | T5 Strategic affiliation/partnership | Operational | [Source](https://www.dawi.com/en/) |
 | IHB-0095 | Mayo Clinic | Singapore | Asia Pacific | T5 Strategic affiliation/partnership | Announced | [Source](https://news.mayocliniclabs.com/2026/09/23/mayo-clinic-laboratories-invests-in-pathology-asia-holdings-and-lifestrands-genomics-to-advance-diagnostics-and-precision-medicine/) |
-| IHB-0096 | Mayo Clinic | China | Asia Pacific | T4 Consulting/advisory | Announced | [Source](https://newsnetwork.mayoclinic.org/discussion/heyou-hospital-and-heyou-pinnacle-medical-center-join-mayo-clinic-care-network/) |
-| IHB-0097 | Houston Methodist | Egypt | Africa | T5 Strategic affiliation/partnership | Announced | [Source](https://www.khaleejtimes.com/business/efg-hermes-concludes-advisory-on-190-million-investment-in-alameda-healthcare?amp=1) |
-| IHB-0098 | UPMC | Ireland | Europe | T1 Owned/operated facility | In development | [Source](https://aedifica.eu/4-irish-healthcare-projects-running-completed-totalling-e105-million/) |
+| IHB-0096 | Mayo Clinic | China | Asia Pacific | T4 Consulting/advisory | Operational | [Source](https://www.mayoclinic.org/about-mayo-clinic/care-network/network-members) |
+| IHB-0097 | Houston Methodist | Egypt | Africa | T4 Consulting/advisory | Operational | [Source](https://alameda-hc.com/blog/2026/09/21/%D8%A3%D9%84%D8%A7%D9%85%D9%8A%D8%AF%D8%A7-%D9%84%D9%84%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D9%88-%D9%87%D9%8A%D9%88%D8%B3%D8%AA%D9%86-%D9%85%D9%8A%D8%AB%D9%88%D8%AF/) |
+| IHB-0098 | UPMC | Ireland | Europe | T1 Owned/operated facility | Operational | [Source](https://upmc.ie/locations/hillman-cancer-centres/limerick) |
 | IHB-0099 | Memorial Sloan Kettering | Australia | Asia Pacific | T10 Research partnership | Operational | [Source](https://www.mskcc.org/research-areas/research-teams/translational-oncology-partnership/national-and-international-collaborations-for-precision-oncology) |
 | IHB-0100 | Memorial Sloan Kettering | Brazil | Americas | T10 Research partnership | Operational | [Source](https://www.mskcc.org/research-areas/research-teams/translational-oncology-partnership/national-and-international-collaborations-for-precision-oncology) |
 | IHB-0101 | Memorial Sloan Kettering | Nigeria | Africa | T10 Research partnership | Operational | [Source](https://www.mskcc.org/hcp-education-training/international/global-cancer-research-training-program/work) |
@@ -116,6 +116,14 @@
 | IHB-0108 | Penn Medicine | Botswana | Africa | T5 Strategic affiliation/partnership | Operational | [Source](https://www.pennmedicine.org/news/a-model-global-health-academic-partnership-flourishes-in-botswana) |
 | IHB-0109 | Cleveland Clinic | Croatia | Europe | T4 Consulting/advisory | Operational | [Source](https://newsroom.clevelandclinic.org/2025/08/11/radiochirurgia-zagreb-becomes-a-cleveland-clinic-connected-member) |
 | IHB-0110 | Cleveland Clinic | Uzbekistan | Asia Pacific | T4 Consulting/advisory | Operational | [Source](https://newsroom.clevelandclinic.org/2025/08/27/cleveland-clinic-and-central-asian-university-sign-strategic-agreement-to-collaborate-on-central-asian-university-hospital-in-uzbekistan) |
+| IHB-0116 | Mayo Clinic | Egypt | Africa | T4 Consulting/advisory | Operational | [Source](https://www.mayoclinic.org/about-mayo-clinic/care-network/amplified-expertise/saudi-german-hospital-cairo) |
+| IHB-0119 | Mayo Clinic | United Arab Emirates | GCC | T4 Consulting/advisory | Operational | [Source](https://www.mayoclinic.org/about-mayo-clinic/care-network/increase-competitive-edge/ahd-gastroenterology-patient-journey) |
+| IHB-0121 | Mayo Clinic | Saudi Arabia | GCC | T4 Consulting/advisory | Operational | [Source](https://www.mayoclinic.org/about-mayo-clinic/care-network/increase-competitive-edge/saudi-german-health) |
+| IHB-0179 | Memorial Sloan Kettering | United Arab Emirates | GCC | T5 Strategic affiliation/partnership | Operational | [Source](https://www.mskcc.org/research-areas/research-teams/translational-oncology-partnership/national-and-international-collaborations-for-precision-oncology) |
+| IHB-0256 | Cleveland Clinic | Saudi Arabia | GCC | T4 Consulting/advisory | Operational | [Source](https://qiddiya.com/media-centre/media-centre-listing/qic-launches-qsm/) |
+| IHB-0260 | Mayo Clinic | Bahrain | GCC | T5 Strategic affiliation/partnership | Operational | [Source](https://www.amh.org.bh/mayoclinic/) |
+| IHB-0263 | UCLA Health | Hong Kong | Asia Pacific | T8 Education/training | Operational | [Source](https://www.uclahealth.org/news/article/nursings-partnership-with-hong-kong-sanatorium-hospital) |
+| IHB-0292 | Mayo Clinic | Australia | Asia Pacific | T4 Consulting/advisory | Operational | [Source](https://www.tlchealthcare.com.au/location/hallam/day-surgery/) |
 | IHB-0305 | Cleveland Clinic | Bermuda | Americas | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/bermuda) |
 | IHB-0306 | Houston Methodist | Qatar | GCC | T6 Representative service | Operational | [Source](https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/doha/) |
 | IHB-0307 | Houston Methodist | Ecuador | Americas | T6 Representative service | Operational | [Source](https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/guayaquil/) |
