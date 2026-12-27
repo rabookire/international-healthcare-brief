@@ -28,6 +28,7 @@ AMERICAS = {'Canada','Mexico','Argentina','Bolivia','Brazil','Chile','Colombia',
 EUROPE = {'United Kingdom','UK','Ireland','France','Spain','Portugal','Germany','Italy','Austria','Belgium','Netherlands','Switzerland','Sweden','Norway','Denmark','Finland','Iceland','Poland','Czechia','Czech Republic','Slovakia','Hungary','Romania','Bulgaria','Greece','Turkey','Türkiye','Croatia','Slovenia','Serbia','Montenegro','Bosnia and Herzegovina','North Macedonia','Albania','Kosovo','Estonia','Latvia','Lithuania','Ukraine','Belarus','Moldova','Russia','Malta','Cyprus','Luxembourg','Monaco','Andorra','Liechtenstein','San Marino','Vatican City'}
 ASIA = {'India','China','Japan','South Korea','North Korea','Korea','Vietnam','Viet Nam','Thailand','Singapore','Malaysia','Indonesia','Philippines','Cambodia','Laos','Myanmar','Brunei','Timor-Leste','Australia','New Zealand','Bangladesh','Pakistan','Sri Lanka','Nepal','Bhutan','Maldives','Afghanistan','Mongolia','Taiwan','Hong Kong','Macau','Kazakhstan','Uzbekistan','Kyrgyzstan','Tajikistan','Turkmenistan','Fiji','Papua New Guinea','Samoa','Tonga','Solomon Islands','Vanuatu','Palau','Micronesia','Marshall Islands','Kiribati','Nauru','Tuvalu'}
 OTHER = {'Lebanon','Jordan','Israel','Palestine','Iraq','Iran','Syria','Yemen','Egypt','Morocco','Algeria','Tunisia','Libya','Sudan','South Sudan','Ethiopia','Eritrea','Djibouti','Somalia','Kenya','Tanzania','Uganda','Rwanda','Burundi','Democratic Republic of the Congo','Republic of the Congo','Congo','Gabon','Equatorial Guinea','Cameroon','Nigeria','Niger','Chad','Central African Republic','Ghana','Togo','Benin','Burkina Faso','Mali','Senegal','Mauritania','Guinea','Guinea-Bissau','Liberia','Sierra Leone',"Côte d’Ivoire",'Ivory Coast','Gambia','Cape Verde','Cabo Verde','South Africa','Namibia','Botswana','Zimbabwe','Zambia','Malawi','Mozambique','Angola','Lesotho','Eswatini','Madagascar','Mauritius','Seychelles','Comoros','São Tomé and Príncipe','Armenia','Azerbaijan','Georgia'}
+ASIA.add('Hong Kong')
 MIDDLE_EAST = {'Lebanon','Jordan','Israel','Palestine','Iraq','Iran','Syria','Yemen'}
 CAUCASUS = {'Armenia','Azerbaijan','Georgia'}
 MIDDLE_EAST |= CAUCASUS
@@ -258,7 +259,18 @@ def validate_records(csv_text, institutions, evidence=None, as_of='2026-10-20'):
                 iso(history_date,f'{label} historical event date',True)
                 if history_date > as_of: raise DataError(f'{label}: future historical event')
             direct_url(event.get('source_url',''),f'{label} historical event')
-            r['events'].append({'date':history_date,'summary':event['summary'].strip(),'source_url':event['source_url']})
+            item = {'date':history_date,'summary':event['summary'].strip(),'source_url':event['source_url']}
+            if 'status' in event:
+                if event['status'] not in {'Announced','Signed','Delivered','Listed','Update','Referral','Statistics','In development','Unknown'}:
+                    raise DataError(f'{label}: invalid historical event status')
+                if official and event['status'] != 'Announced':
+                    raise DataError(f'{label}: social evidence can only establish an announcement')
+                item['status'] = event['status']
+            if 'date_kind' in event:
+                if event['date_kind'] not in {'event', 'report'}:
+                    raise DataError(f'{label}: invalid historical event date basis')
+                item['date_kind'] = event['date_kind']
+            r['events'].append(item)
         dedup = (';'.join(sorted(x.casefold() for x in r['institutions'])),) + tuple(r[k].casefold() for k in ('partner','country','tactic_primary'))
         if dedup in deals: raise DataError(f'{label}: potential duplicate deal; update existing record or distinguish the facility/partner')
         deals.add(dedup)
@@ -431,4 +443,3 @@ def main():
 
 if __name__=='__main__':
     raise SystemExit(main())
-

@@ -315,8 +315,8 @@ export function model({
       timeline.push({
         key: r.id + "." + i,
         date: ev.date,
-        dateKind: "report",
-        status: r.status === "Operational" ? "Update" : r.status,
+        dateKind: ev.date_kind || "report",
+        status: ev.status || (r.status === "Operational" ? "Update" : r.status),
         summary: ev.summary.replace(/^\d{4}-\d\d-\d\d:\s*/, ""),
         source: ev.source_url,
         publisher: r.institution,
