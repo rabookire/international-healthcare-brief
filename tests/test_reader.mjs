@@ -41,13 +41,26 @@ test("all five filter dimensions combine without leaking records", () => {
       tactic: "T7",
       region: "Asia Pacific",
       country: "China",
-      status: "Unknown",
+      status: "Operational",
       footprint: "baseline",
     }),
   );
   assert.deepEqual(
     result.map((r) => r.id),
     ["IHB-0073", "IHB-0074", "IHB-0075", "IHB-0076"],
+  );
+  assert.equal(
+    filterRecords(
+      rows,
+      state({
+        institution: ["UCLA Health"],
+        tactic: "T7",
+        country: "China",
+        status: "Unknown",
+        footprint: "baseline",
+      }),
+    ).length,
+    0,
   );
   assert.equal(
     filterRecords(rows, state({ region: "GCC", tactic: "T3" })).length,

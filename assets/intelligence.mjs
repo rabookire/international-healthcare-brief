@@ -1,0 +1,636 @@
+// All counts on the reader pass through this module. Event history, market research,
+// directory reach and registered operating relationships remain separate universes.
+import {
+  countriesOf,
+  institutionsOf,
+  isCurrentRecord,
+  readState,
+  csvCell,
+} from "./core.mjs";
+import { activityTags, LENSES, regionMatches } from "./research.mjs";
+export const activities = {
+  T6: "Representatives",
+  T9: "Patient access",
+  T11: "Payer agreements",
+  T7: "Virtual care",
+  T4: "Advisory",
+  T3: "Management",
+  T5: "Clinical partnerships",
+  T12: "Local clinical services",
+  T8: "Education & training",
+  T10: "Research",
+  T1: "Facilities",
+  T2: "Joint ventures",
+  cons: "Conferences",
+  dipl: "Embassy relations",
+  hire: "Hiring & appointments",
+  txn: "Transactions",
+};
+export const regions = [
+  "GCC",
+  "Caribbean",
+  "Latin America",
+  "Americas",
+  "Asia Pacific",
+  "Europe",
+  "Middle East (non-GCC)",
+  "Africa",
+];
+export const labels = {
+  "United Arab Emirates": "UAE",
+  "Saudi Arabia": "Saudi Arabia",
+  "Dominican Republic": "Dominican Rep.",
+  "Johns Hopkins Medicine International": "Johns Hopkins",
+  "Memorial Sloan Kettering": "Memorial Sloan Kettering",
+  "Children's Hospital of Philadelphia": "CHOP",
+  "MD Anderson Cancer Center": "MD Anderson",
+  "Dana-Farber Cancer Institute": "Dana-Farber",
+  "Children’s National Hospital": "Children’s National",
+  "Memorial Hermann–Texas Medical Center & TIRR Memorial Hermann":
+    "Memorial Hermann",
+  "Ann & Robert H. Lurie Children’s Hospital of Chicago": "Lurie Children’s",
+  "University of California, San Francisco (UCSF) Health": "UCSF Health",
+  "University of California, San Diego (UCSD) Health": "UC San Diego Health",
+  "The James Cancer Hospital at The Ohio State University":
+    "Ohio State The James",
+  "Shriners Hospitals for Children": "Shriners Children’s",
+};
+export const short = (x) => labels[x] || x;
+export const aliases = {
+  "United Arab Emirates": "UAE Dubai Abu Dhabi Sharjah",
+  "Saudi Arabia": "KSA Riyadh Jeddah Kingdom",
+  "Mass General Brigham":
+    "MGB Partners MGH Massachusetts General Brigham Women's",
+  "Dominican Republic": "DR República Dominicana Santo Domingo",
+  "Johns Hopkins Medicine International": "JHMI JHM Johns Hopkins Hospital",
+  "Children's Hospital of Philadelphia": "CHOP",
+  "Memorial Sloan Kettering": "MSK MSKCC",
+  "Boston Children's Hospital": "BCH",
+  "Children’s National Hospital": "CNH CNMC",
+  China: "PRC Shanghai",
+  Canada: "Ontario British Columbia Quebec Alberta OHIP",
+  "United Kingdom": "UK London",
+  "Cleveland Clinic": "CCF",
+  "Mayo Clinic": "Mayo Clinic International",
+  T6: "liaisons representative offices reps patient advocates",
+  T7: "telemedicine remote second opinions consultations econsult",
+  T9: "inbound international patient programs referrals",
+  T10: "clinical trials",
+  T8: "observerships fellows education capacity building exchange alumni",
+  T11: "insurance insurers covered contracts sponsorship",
+  T1: "operator building open hospital operations",
+  T4: "consulting management advisory development",
+  cons: "Exhibition event summit conferences",
+  dipl: "embassy diplomacy missions Washington",
+  txn: "merger acquisition clinical venture investment facility",
+};
+export const uniq = (a) => Array.from(new Set(a.filter(Boolean)));
+export const alpha = (a, b) =>
+  String(a).localeCompare(String(b), "en", {
+    sensitivity: "base",
+    numeric: true,
+  });
+export const norm = (s) =>
+  String(s || "")
+    .normalize("NFKD")
+    .replace(/\p{M}+/gu, "")
+    .toLowerCase()
+    .replace(/[’']/g, "")
+    .replace(/[^a-z0-9\p{L}]+/gu, " ")
+    .trim();
+export const searchFor = (hay, q) => {
+  const h = norm(hay);
+  return (
+    !q ||
+    norm(q)
+      .split(" ")
+      .every((w) => h.includes(w))
+  );
+};
+export const keyText = (v) =>
+  [v, labels[v], aliases[v], activities[v]].filter(Boolean).join(" ");
+export const fmtDate = (v, year = true) => {
+  if (!v) return "Date unavailable";
+  if (/^\d{4}$/.test(v)) return v;
+  if (!/^\d{4}-\d\d(-\d\d)?$/.test(v)) return v;
+  return new Date(
+    v + (v.length === 7 ? "-01" : "") + "T12:00:00Z",
+  ).toLocaleDateString("en-US", {
+    month: "short",
+    day: v.length === 10 ? "numeric" : undefined,
+    year: year || v.length === 7 ? "numeric" : undefined,
+    timeZone: "UTC",
+  });
+};
+export const number = (x) =>
+  typeof x === "number"
+    ? x.toLocaleString("en-US", { maximumFractionDigits: 6 })
+    : "—";
+export function figure(x, unit, brief = false) {
+  if (!Number.isFinite(x)) return "—";
+  const money = /^[A-Z]{3}$/.test(unit);
+  const n =
+    brief && x >= 1e6
+      ? number(Number((x / 1e6).toPrecision(4))) + "m"
+      : number(x);
+  return money ? unit + " " + n : unit === "%" ? n + "%" : n;
+}
+export const marketsOf = (r) => r.markets || countriesOf(r);
+export const namesOf = (r) => r.institutions || institutionsOf(r);
+export const tagsOf = (r) => r.activity || activityTags(r);
+export const countNames = (rows) => uniq(rows.flatMap(namesOf));
+export const countMarkets = (rows) => uniq(rows.flatMap(marketsOf));
+export const index = (arr, f) => new Map(arr.map((item) => [f(item), item]));
+const select = (v, opts, fallback = "") => (opts.includes(v) ? v : fallback);
+export const pageKeys = [
+  "home",
+  "map",
+  "markets",
+  "institutions",
+  "activity",
+  "updates",
+  "compare",
+  "care",
+  "sources",
+  "tracker",
+  "methodology",
+  "coverage",
+  "briefs",
+];
+export const paths = Object.fromEntries(
+  pageKeys.map((k) => [
+    k,
+    k === "home" ? "" : k === "tracker" ? "data/" : k + "/",
+  ]),
+);
+export const tabs = [
+  "overview",
+  "presence",
+  "access",
+  "clinical",
+  "demand",
+  "approach",
+];
+export function parseDesk(query, page = "home") {
+  const p = new URLSearchParams(query),
+    state = readState(query, {
+      defaultView: page === "tracker" ? "list" : "map",
+    });
+  const view = select(p.get("view"), ["map", "list", "markets"], state.view);
+  const optIn = p.get("evidence") === "1";
+  const peers = uniq([
+    ...p.getAll("peer"),
+    ...p.getAll("compare"),
+    ...(page === "compare" ? state.institution : []),
+  ]).slice(0, 3);
+  return {
+    ...state,
+    page: select(page, pageKeys, "home"),
+    evidence: optIn,
+    peer: peers,
+    institution: page === "compare" ? [] : state.institution,
+    footprint: "all",
+    status: optIn ? state.status : "",
+    view,
+    section: select(p.get("section"), tabs, "overview"),
+    service: p.get("service") || "",
+    kind: p.get("kind") || "",
+    channel: p.get("channel") || "",
+    period: p.get("period") || "",
+    sort: p.get("sort") || "",
+    item: p.get("item") || "",
+    source: p.get("source") || "",
+    pathway: p.get("pathway") || "",
+    filter: p.get("filter") || "",
+    limit: Math.max(20, Math.min(2000, parseInt(p.get("limit"), 10) || 20)),
+  };
+}
+export function deskQuery(s, standalone = false) {
+  const p = new URLSearchParams();
+  if (standalone && s.page !== "home") p.set("page", s.page);
+  for (const name of (s.page === "compare" ? s.peer : s.institution) || [])
+    p.append("institution", name);
+  if (s.page !== "compare")
+    for (const name of s.peer || []) p.append("peer", name);
+  for (const key of [
+    "country",
+    "tactic",
+    "region",
+    "lens",
+    "q",
+    "year",
+    "from",
+    "to",
+    "service",
+    "kind",
+    "channel",
+    "period",
+    "sort",
+    "filter",
+    "record",
+    "item",
+    "pathway",
+    "source",
+  ])
+    if (s[key]) p.set(key, s[key]);
+  if (s.evidence) {
+    p.set("evidence", "1");
+    if (s.status) p.set("status", s.status);
+  }
+  if (s.view && s.view !== (s.page === "tracker" ? "list" : "map"))
+    p.set("view", s.view);
+  if (s.section && s.section !== "overview") p.set("section", s.section);
+  if (s.limit > 20) p.set("limit", String(s.limit));
+  return p.toString();
+}
+export function model({
+  tracker,
+  roster,
+  research,
+  access = [],
+  relationships = [],
+  world,
+  places,
+}) {
+  const records = tracker.records,
+    official = records.filter(isCurrentRecord);
+  const members = roster.members.map((x) => x.name),
+    markets = new Map(),
+    geo = new Map();
+  for (const c of research.channels)
+    if (c.market !== "Global" && c.market !== "United States")
+      geo.set(c.market, c.area);
+  for (const r of records)
+    for (const m of countriesOf(r)) if (!geo.has(m)) geo.set(m, r.region);
+  const areas = (market) => geo.get(market) || "Other";
+  const links = index(records, (r) => r.id),
+    offices = new Map();
+  for (const a of access) if (a.related) offices.set(a.related, a);
+  const src = index(research.channels, (c) => c.id),
+    history = index(relationships, (r) => r.id);
+  const timeline = [];
+  const decorate = (r) => {
+    const office = offices.get(r.id);
+    const search = [
+      r.id,
+      ...namesOf(r),
+      ...marketsOf(r),
+      ...tagsOf(r),
+      r.partner,
+      r.city,
+      r.summary,
+      r.headline,
+      r.analysis,
+      office?.model,
+      office?.location,
+      office?.summary,
+      r.status,
+      ...(r.events || []).map((x) => x.summary),
+    ];
+    r.search = search.filter(Boolean).map(keyText).join(" ");
+  };
+  for (const r of records) decorate(r);
+  for (const r of relationships) {
+    r.markets = r.markets || [r.market];
+    r.institutions = r.institutions || [r.institution];
+    decorate(r);
+    for (const [i, ev] of r.events.entries())
+      if (!ev.corroboration)
+        timeline.push({ ...ev, key: r.id + "." + i, rel: r });
+  }
+  const related = new Set(relationships.map((r) => r.related).filter(Boolean));
+  for (const r of records) {
+    for (const [i, ev] of (r.events || []).entries()) {
+      if (
+        related.has(r.id) &&
+        relationships.some(
+          (x) =>
+            x.related === r.id &&
+            x.events.some(
+              (e) => e.source === ev.source_url || e.date === ev.date,
+            ),
+        )
+      )
+        continue;
+      timeline.push({
+        key: r.id + "." + i,
+        date: ev.date,
+        dateKind: "report",
+        status: r.status === "Operational" ? "Update" : r.status,
+        summary: ev.summary.replace(/^\d{4}-\d\d-\d\d:\s*/, ""),
+        source: ev.source_url,
+        publisher: r.institution,
+        rel: r,
+      });
+    }
+  }
+  const briefs = index(research.briefs, (m) => m.market);
+  const regionMatchesMarket = (m, region) => {
+    const area = areas(m);
+    return (
+      !region ||
+      area === region ||
+      (region === "Americas" &&
+        [
+          "Latin America",
+          "Caribbean",
+          "Bermuda",
+          "Canada",
+          "Americas",
+        ].includes(area)) ||
+      regionMatches(area, region)
+    );
+  };
+  const allMarkets = uniq([
+    ...countMarkets(records),
+    ...relationships.flatMap(marketsOf),
+    ...briefs.keys(),
+    ...research.metrics.map((a) => a.market),
+    ...research.pathways.map((a) => a.market),
+    ...research.routes.map((a) => a.market),
+  ]).sort(alpha);
+  for (const name of allMarkets) {
+    const active = official.filter((r) => marketsOf(r).includes(name)),
+      brief = briefs.get(name);
+    markets.set(name, {
+      name,
+      active,
+      brief,
+      region: areas(name),
+      numbers: research.metrics.filter((x) => x.market === name),
+      care: research.pathways.filter((x) => x.market === name),
+      payers: research.routes.filter((x) => x.market === name),
+    });
+  }
+  const rank = profileRank(members, official, relationships);
+  const latest = timeline.sort(
+    (a, b) => b.date.localeCompare(a.date) || alpha(a.key, b.key),
+  );
+  const byChannel = index(roster.members, (x) => x.name);
+  return {
+    tracker,
+    records,
+    official,
+    members,
+    roster,
+    byChannel,
+    access,
+    relationships,
+    links,
+    src,
+    history,
+    offices,
+    rank,
+    markets,
+    allMarkets,
+    briefs,
+    research,
+    areas,
+    regionMatchesMarket,
+    latest,
+    world,
+    places,
+  };
+}
+export function profileRank(members, current, supplemental = []) {
+  return members
+    .map((name) => {
+      const rows = current.filter((r) => namesOf(r).includes(name));
+      const hist = supplemental.filter((r) => namesOf(r).includes(name));
+      return {
+        name,
+        rows,
+        reach: countMarkets(rows).length,
+        context: hist.length,
+        events:
+          hist
+            .flatMap((r) => r.events)
+            .map((ev) => ev.date)
+            .sort()
+            .at(-1) || "",
+      };
+    })
+    .sort(
+      (a, b) =>
+        b.reach - a.reach ||
+        b.rows.length - a.rows.length ||
+        b.context - a.context ||
+        alpha(a.name, b.name),
+    );
+}
+export function visibleMarkets(r, state, d) {
+  return marketsOf(r).filter(
+    (m) =>
+      (!state.country || state.country === m) &&
+      d.regionMatchesMarket(m, state.region),
+  );
+}
+export function narrow(d, rows, state) {
+  const s = state;
+  return rows.filter((r) => {
+    const tags = tagsOf(r);
+    if (
+      s.institution?.length &&
+      !s.institution.some((n) => namesOf(r).includes(n))
+    )
+      return false;
+    if (
+      s.tactic &&
+      !tags.includes(s.tactic) &&
+      !(s.tactic === "txn" && r.transaction)
+    )
+      return false;
+    if (s.lens && !LENSES[s.lens]?.tactics.some((t) => tags.includes(t)))
+      return false;
+    if (!visibleMarkets(r, s, d).length || !searchFor(r.search, s.q))
+      return false;
+    if (s.year && !r.operational_date?.startsWith(s.year)) return false;
+    if (s.from || s.to) {
+      const dates = uniq([
+        ...(r.events || []).map((x) => x.date),
+        r.latest_event_date,
+        r.latest_event_month,
+        r.operational_date,
+        r.announcement_date,
+      ]);
+      if (!dates.some((date) => inPeriod(date, s))) return false;
+    }
+    return true;
+  });
+}
+export function inPeriod(date, s) {
+  if (!date) return !(s.from || s.to);
+  return (
+    (!s.from || date >= s.from.slice(0, date.length)) && (!s.to || date <= s.to)
+  );
+}
+export const isDocumented = (ev) =>
+  [
+    "Signed",
+    "Delivered",
+    "Listed",
+    "Update",
+    "Referral",
+    "Rule",
+    "Statistics",
+  ].includes(ev.status);
+export function slice(d, s) {
+  const rows = narrow(d, d.records, s),
+    active = rows.filter(isCurrentRecord),
+    evidence = rows.filter(
+      (r) => !isCurrentRecord(r) && (!s.status || r.status === s.status),
+    );
+  const context = narrow(d, d.relationships, s).filter(
+    (r) => s.evidence || r.events.some(isDocumented),
+  );
+  const latest = d.latest.filter((ev) => {
+    if (!inPeriod(ev.date, s)) return false;
+    if (!isDocumented(ev) && !s.evidence) return false;
+    if (s.kind && s.page === "updates" && ev.status !== s.kind) return false;
+    return ev.rel.markets ? context.includes(ev.rel) : rows.includes(ev.rel);
+  });
+  const shown = s.evidence ? [...active, ...evidence] : active;
+  const markets = uniq(active.flatMap((r) => visibleMarkets(r, s, d)));
+  return {
+    active,
+    evidence,
+    shown,
+    context,
+    latest,
+    markets,
+    names: countNames(active),
+  };
+}
+export function marketGroups(rows, s, d) {
+  const groups = new Map();
+  for (const row of rows)
+    for (const market of visibleMarkets(row, s, d)) {
+      if (!groups.has(market)) groups.set(market, []);
+      groups.get(market).push(row);
+    }
+  return Array.from(groups, ([name, items]) => ({
+    name,
+    rows: items,
+    names: countNames(items),
+  })).sort(
+    (a, b) =>
+      b.names.length - a.names.length ||
+      b.rows.length - a.rows.length ||
+      alpha(a.name, b.name),
+  );
+}
+export function routeList(d, s) {
+  return d.research.pathways.filter(
+    (p) =>
+      (!s.country || p.market === s.country) &&
+      d.regionMatchesMarket(p.market, s.region) &&
+      (!s.service || s.service === p.service) &&
+      (!s.channel || s.channel === p.channel) &&
+      (!s.kind || s.kind === p.basis) &&
+      searchFor(
+        [
+          keyText(p.market),
+          p.service,
+          p.indication,
+          p.payer,
+          p.basis,
+          p.rule,
+          p.authority,
+          p.process,
+          p.destinations,
+          p.channel,
+          p.limit,
+          ...p.events.map((e) => e.text),
+        ].join(" "),
+        s.q,
+      ),
+  );
+}
+export function sourceList(d, s) {
+  const related = new Set();
+  if (s.country) {
+    const m = d.markets.get(s.country);
+    for (const id of m?.brief?.headlineSources || []) related.add(id);
+    for (const r of [
+      ...(m?.care || []),
+      ...(m?.payers || []),
+      ...(m?.brief?.facts || []),
+      ...(m?.numbers || []),
+    ])
+      for (const id of [...(r.sources || []), r.source, r.method])
+        if (id) related.add(id);
+  }
+  return d.research.channels.filter(
+    (c) =>
+      (!s.country ||
+        c.market === s.country ||
+        c.markets?.includes(s.country) ||
+        related.has(c.id)) &&
+      [c.market, ...(c.markets || [])].some((m) =>
+        d.regionMatchesMarket(m, s.region),
+      ) &&
+      (!s.institution?.length ||
+        s.institution.some(
+          (v) => c.institution === v || c.institutions?.includes(v),
+        )) &&
+      (!s.kind || c.kind === s.kind) &&
+      (!s.channel || c.language === s.channel) &&
+      searchFor(
+        [
+          keyText(c.market),
+          keyText(c.institution),
+          ...(c.markets || []).map(keyText),
+          ...(c.institutions || []).map(keyText),
+          ...(c.record_ids || []),
+          c.publisher,
+          c.kind,
+          c.language,
+          c.title,
+          c.use,
+          c.limit,
+          new URL(c.url).hostname,
+        ].join(" "),
+        s.q,
+      ),
+  );
+}
+export function makeCSV(rows) {
+  if (!rows.length) return "";
+  const fields = uniq(rows.flatMap((x) => Object.keys(x)));
+  return [
+    fields,
+    ...rows.map((x) =>
+      fields.map((k) => (Array.isArray(x[k]) ? x[k].join(" | ") : x[k])),
+    ),
+  ]
+    .map((row) =>
+      row
+        .map((x) =>
+          csvCell(
+            typeof x === "string" && /^[\s\u0000-\u001F]*[=+@-]/.test(x)
+              ? "'" + x
+              : (x ?? ""),
+          ),
+        )
+        .join(","),
+    )
+    .join("\r\n");
+}
+export function scenario(values) {
+  if (
+    values.length !== 4 ||
+    values.some(
+      (x) =>
+        x == null || String(x).trim() === "" || !Number.isFinite(Number(x)),
+    )
+  )
+    return null;
+  const [total, ...rates] = values.map(Number);
+  if (
+    total < 0 ||
+    !Number.isSafeInteger(total) ||
+    rates.some((x) => x < 0 || x > 100)
+  )
+    return null;
+  return rates.reduce((n, v) => (n * v) / 100, total);
+}
