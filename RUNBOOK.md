@@ -8,7 +8,7 @@ No material news means no edition. Record the completed scan in the editorial lo
 
 ## Daily production flow
 
-1. Scan the 19 Tier 1 institutions’ official newsrooms and international-arm pages, foreign counterparties’ official announcements, relevant governments, reputable secondary outlets and verified official LinkedIn company pages. Use individual social posts only as leads to acceptable evidence. Sweep Tier 2 weekly.
+1. Scan the 19 Tier 1 institutions’ official newsrooms and international-arm pages, foreign counterparties’ official announcements, relevant governments, reputable secondary outlets and public organization announcements on LinkedIn. Check USCIPP and hospital pages manually where accessible. Keep personal accounts and private leads outside the repository. Sweep Tier 2 weekly.
 2. Apply [the methodology](./METHODOLOGY.md) to every candidate: actor eligibility, in-scope operational substance and exclusions, needle test, then sourcing. Fail any step and exclude; hold borderline items.
 3. Open the exact source. Check every proposed factual claim, figure, name, country and event date. Distinguish an MOU or intention from a signed agreement, construction and operation. Save the evidence scope and link. Do not use internal knowledge.
 4. Deduplicate against Record IDs and existing institution/partner/country relationships. Update the original record for signing, opening, expansion, renewal, ownership change, restructuring or exit. Never delete an exited record. Record the original event date and latest update separately.
@@ -33,12 +33,25 @@ Backfill items are tracker records with actual event dates, never fabricated his
 - Acceptable source type, direct working URL and correct source date?
 - Every fact and number found in a linked source, with no private knowledge or inferred operating status?
 - Major opening, JV, management agreement or exit supported by a primary source or two independent reputable reports?
-- Official LinkedIn source verified as the company page, substantive facts present, full text and date archived, and press-release upgrade checked?
+- For LinkedIn, have you verified the organization, attributed the announcement and checked for an institutional release?
 - Institution and counterparty names exactly as sourced; shared deals stored once?
 - Country where the activity occurs, correct region, and tactics assigned by substance and tiebreak order?
 - Original dates, latest-event date, status and evidence-scope notes consistent?
 - Deduplicated Record ID; status changes and corrections in change log; no silent deletions?
 - Needle-test relevance and two-line analysis explicit, with no new factual claims in analysis?
+
+## LinkedIn review
+
+Verify the organization against its own website and open the public post. A search result alone is insufficient. Use the direct HTTPS post link under the matching organization slug in `/posts/`, without tracking parameters. Hold inaccessible, personal or ambiguous posts outside the repository. Never copy the post or save credentials. Check institutional and partner newsrooms for a stronger source before publication.
+
+Use `Official LinkedIn` only for an attributed `Announced` row. For its existing record ID, put a `linkedin_review` object in `data/evidence.json` with these fields.
+
+- `publisher`, `organization_url` (canonical company page), `post_url` (same as CSV), `official_verified: true`, `reviewed: true`.
+- `canonical_id` matching the record, `supported_status: "Announced"`, and `paraphrase` matching the reviewed factual headline, up to 320 characters.
+- `post_date` and `checked_date` matching Source date and Last verified. Use `event_date` for the sourced day or month. If unknown, use JSON `null`, leaving the CSV event dates blank. Do not infer an event from the posting date.
+- `corroboration` containing `upgrade_checked: true` and `urls`, an array of direct independent evidence links. Leave it empty only after a search found none.
+
+When stronger evidence supports a status change, replace the source, remove the LinkedIn review from the current row and document the correction on the same ID. Recheck linked editions. Run generation, tests and `python3 scripts/package_site.py` to check the complete public package before a separately approved release.
 
 ## Partial dates and historical milestones
 

@@ -70,11 +70,11 @@ class EditorialBoundaries(unittest.TestCase):
         evidence={'IHB-0001':{'seed_kind':'baseline','sources':[{'url':'https://reputable-a.example/news/a','type':'Secondary'},{'url':'https://reputable-b.example/news/b','type':'Secondary'}]}}
         self.assertEqual(len(self.valid([secondary],evidence)),1)
 
-    def test_linkedin_archive_is_mandatory(self):
+    def test_linkedin_requires_review_and_rejects_archives(self):
         linkedin=row(**{'Source type':'Official LinkedIn','Source URL':'https://www.linkedin.com/posts/company-factual-post'})
-        with self.assertRaisesRegex(g.DataError,'archive'): self.valid([linkedin])
+        with self.assertRaisesRegex(g.DataError,'LinkedIn review'): self.valid([linkedin])
         ev={'IHB-0001':{'seed_kind':'baseline','linkedin_archive':{'full_text':'The institution named a partner and country.','post_date':'2026-09-01','official_verified':True}}}
-        self.assertEqual(len(self.valid([linkedin],ev)),1)
+        with self.assertRaises(g.DataError): self.valid([linkedin],ev)
 
     def test_update_to_old_deal_retains_original_dates(self):
         old=row(Status='Operational',**{'Announcement date':'2019-11-13','Operational date':'2020-01-01'})
