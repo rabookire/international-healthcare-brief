@@ -1,5 +1,42 @@
 # Production runbook
 
+## Refresh the research
+
+Keep incoming files and the review queue outside the checkout. Start with a public source and one factual claim. Record a direct link, the organization and market, the date or period it describes, the date checked and the limit on the claim. Use a distinct source for each change in status. A recheck alone never creates a news event.
+
+| Finding | Edit here | Reader effect |
+| --- | --- | --- |
+| Hospital activity, status or verified referral route | `data/tracker.csv` and the same ID in `data/evidence.json` | Map, counts, hospital and market views, compare and exports |
+| Directory appointments or representatives | `data/access.json` linked to the tracker ID | Market served, contact location and referral distinction |
+| A dated development | Add an event with its own source to the existing evidence. Use `data/relationships.json` for supplemental histories, linking the related tracker ID when present. | Latest and relevant briefs. Never duplicate a milestone across feeds. |
+| Payer decision, therapy or official figure | `data/market-research.json` under routes, pathways or metrics | Payer, clinical and demand sections. Cite channel IDs. Keep U.S. and total figures separate, with year, scope, unit and table reference. |
+| A changed market conclusion | Update the brief headline and facts with their supporting channel IDs. Keep interpretation in tactics. | Short finding with supporting links behind the citation icon |
+| A newly useful public page | Add one entry to channels and associate the source ID in `data/member-directory.json` where appropriate | Searchable Sources. A page listing alone creates no activity. |
+
+### Private comparison
+
+A candidate CSV can use the full tracker header or the following subset. The ID and status are optional for new leads.
+
+```csv
+Record ID,Institution,Country,Partner/Counterparty,Status,Source URL
+```
+
+Run from the checkout. Give each output a fresh filename. The second example asks for sources and tracker rows checked at least 30 days ago. Choose a lookback suitable for the question.
+
+```sh
+python3 scripts/research_review.py --compare ../candidates.csv --output ../review.csv
+python3 scripts/research_review.py --recheck-days 30 --output ../rechecks.csv
+```
+
+The comparison checks IDs, parties, markets and links. It flags conflicts and possible matches for manual review. Open both sources. Same domain, brand or meeting does not prove a shared relationship. One shared initiative can cover multiple sites or markets. Document geographic scope without multiplying agreements. Preserve existing IDs, source history and dated corrections. Keep unpublished candidates and personal posts out of the repository. No network requests, collection or publication occur in either command.
+
+### Before updating the reader
+
+1. Verify who provides the service, where, who pays, who approves and whether delivery is documented. Keep unknown values blank or null. Separate local capabilities, payer rules and actual referrals.
+2. Edit the inputs above and the release metadata. Refresh coverage descriptions for affected institutions. Use the source publication date for reports, the event date for actions and the actual review date for verification. Retain the precision of the source.
+3. Run `python3 scripts/generate.py`, `npm run check`, `npm run format:check`, then `python3 scripts/package_site.py`. The package step checks research references, date bounds and scoped totals. It cannot decide whether a source supports a claim.
+4. Trace the change in the packaged reader from the relevant market and hospital to the original source. Check Latest for duplicates and confirm that unverified activity is absent from operational counts. Review the changed files, then open a draft PR against main. Merging and publication require approval.
+
 ## Cadence and coverage window
 
 When an editorial monitoring process is staffed, the target cadence is weekday mornings in **America/New_York**, observing daylight saving time. Cover the prior 24 hours; Monday covers Friday’s prior run through the weekend. Record exact start/end timestamps and the scan time in edition metadata. Run a Tier 2 sweep weekly. A launch seed is an inventory, not an edition.

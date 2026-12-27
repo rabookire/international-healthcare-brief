@@ -7,9 +7,9 @@ import shutil
 from tempfile import TemporaryDirectory
 
 if __name__ == '__main__' and not __package__:
-    import generate
+    import generate, research_checks
 else:
-    from scripts import generate
+    from scripts import generate, research_checks
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'_site'
@@ -61,6 +61,8 @@ def validate_package(stage):
         if not path.is_file() or path.read_text(encoding='utf-8') != expected:
             raise generate.DataError(f'Stale or missing projection: {path.relative_to(stage)}')
     tracker = json.loads(projections[stage/'data/tracker.json'])
+    if (stage/'assets/desk.mjs').exists():
+        research_checks.validate(stage, tracker, generate)
     approved = generate.approved_social_links(tracker['records'])
     for path in stage.rglob('*'):
         if not path.is_file():
