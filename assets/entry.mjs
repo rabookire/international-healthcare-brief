@@ -1,3 +1,7 @@
+// Resolve the site icon before client-side navigation changes the document URL.
+const siteIcon = document.querySelector('link[rel="icon"]');
+if (siteIcon) siteIcon.setAttribute("href", siteIcon.href);
+
 const classic =
   new URLSearchParams(location.search).get("reader") === "classic";
 if (
