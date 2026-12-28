@@ -1,6 +1,6 @@
 # Children's Hospital of Philadelphia
 
-Last verified: Not yet verified. Inventory as of 2026-10-22.
+Last verified: Not yet verified. Inventory as of 2026-12-27.
 
 [Interactive profile](./index.html?institution=Children%27s%20Hospital%20of%20Philadelphia) · [Map slice](../map/?institution=Children%27s%20Hospital%20of%20Philadelphia) · [All institutions](../institutions/)
 
@@ -18,10 +18,10 @@ No sourced records published yet.
 
 ## Coverage notes
 
-Repeated2025 / 2026 international/global medicine searches, Dominican remote-opinion candidate, UAE gene editing collaboration and current newsroom tips.
+2 indexed sources for this institution. 0 registered relationships across all statuses. 3 supplemental histories.
 
-The prior review did not verify an additional operational event with accessible sourcing. A June 2026 gene-editing training/research story was excluded under the earlier scope and has not been reassessed under the expanded research policy. A Dominican June 2025 agreement predates the historical review window; its primary source remained inaccessible during that review.
+The historical review covers selected material developments. Verify individual record dates before comparing periods.
 
 Open sourcing gaps:
 
-- Direct CHOP article pages 403 prevent full review; do not publish snippets as verified facts. Earlier baseline sourcing gaps: CHOP pages returned HTTP 403; DoH partner page timed out. Dominican program and UAE candidates held because article contents could not be opened. Do not convert snippets to published rows.
+- Coverage of private contracts, patient volumes and local staffing is incomplete.

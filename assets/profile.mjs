@@ -14,7 +14,8 @@ export const PROFILE_LABELS = {
   ...TACTICS,
   T1: "Facilities",
   T5: "Partnerships",
-  T6: "In-Country Representative",
+  T6: "Representative service",
+  T12: "Local clinical services",
 };
 export const PROFILE_COLORS = {
   ...COLORS,
@@ -22,6 +23,7 @@ export const PROFILE_COLORS = {
   T5: "#7c3b96",
   T6: "#2470d8",
   T11: "#b06a14",
+  T12: "#862641",
 };
 export const profileEventDate = (r) =>
   r.latest_event_date || r.latest_event_month || r.announcement_date || "";

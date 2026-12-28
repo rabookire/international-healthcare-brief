@@ -1,6 +1,28 @@
+# International Healthcare Brief · map and market research
+
+## December 27, 2026 · reader 2026-12-27.4
+
+![Browser-rendered desktop homepage](docs/verification/research-reader/explore.png)
+
+[Phone layout](docs/verification/research-reader/phone.png) · [Featured comparison at 320 px](docs/verification/research-reader/chart.png)
+
+Chromium rendered the actual package. The full-width comparison uses the green design reference at 1487 × 1058 pixels and a screenshot at 1486 × 1058 CSS pixels with device scale 1. The one-pixel difference required no rescaling. The phone capture uses 390 × 844 CSS pixels at device scale 1. The chart image shows the component at a 320px viewport.
+
+- Earlier dark surfaces and low-contrast labels made the map difficult to read. Light surfaces, opaque label backgrounds and the green scale passed the targeted axe color contrast check. Tested light and dark browser preferences, including map labels and hover states.
+- The duplicated view switch and record controls were removed. Three filters remain. The market directory opens from Market. Briefs reveal the sources for one finding through a single labeled button. Focus returned on dismissal.
+- Checked keyboard and emulated touch at 1440, 720, 390 and 320px widths, including cluster lists and isolation of the expanded map. No horizontal page overflow occurred in the sampled layouts. The 720px reflow check is a proxy for a 1440px viewport at 200% zoom.
+- Tested the market, institution and activity filters, evidence selection, comparison, clinical view, spotlight source drawer, selected reporting year and direct publisher links. No uncaught exceptions, browser console errors or HTTP failures were observed on the journeys checked.
+- The initial digest used hardcoded labels. It now takes headlines from the corresponding events and reads program, period, figures and source IDs from reviewed metrics. The 320px chart retains the period, authority, units and source access.
+
+No unresolved P0, P1 or P2 visual issue was observed within this pass. Physical-device gestures, actual browser zoom, assistive technology and the deployed site require separate checks.
+
+final result: passed
+
+---
+
 # International partnerships reader redesign — October 22, 2026
 
-final result: blocked
+Historical October result was blocked.
 
 October 23 resumption: the exact PR source was restored in a fresh environment; all 78 automated tests, formatting and packaging passed again. Cloud Chrome remained unable to reach the preview (connection refused on localhost; `ERR_BLOCKED_BY_CLIENT` on the environment host route). No final rendered screenshot or visual pass was obtained. See [the resumption record](docs/verification/pr4-resume/README.md). The earlier failed preview observations below remain historical context.
 

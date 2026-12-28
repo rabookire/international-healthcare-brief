@@ -1,6 +1,6 @@
 # UCLA Health
 
-Last verified: 2026-10-20. Inventory as of 2026-10-22.
+Last verified: 2026-12-27. Inventory as of 2026-12-27.
 
 [Interactive profile](./index.html?institution=UCLA%20Health) · [Map slice](../map/?institution=UCLA%20Health) · [All institutions](../institutions/)
 
@@ -13,68 +13,81 @@ Initial-inventory history is separate from lifecycle. Unknown means current stat
 | Record | Institution | Country | Region | Activity | Lifecycle | Source |
 | --- | --- | --- | --- | --- | --- | --- |
 | IHB-0072 | UCLA Health | Jordan | Middle East (non-GCC) | T4 Consulting/advisory | Operational | [Source](https://www.uclahealth.org/international-services/consulting-education-services/greenfield-hospital-development/kingdom-university-hospital) |
-| IHB-0073 | UCLA Health | China | Asia Pacific | T5 Strategic affiliation/partnership | Unknown | [Source](https://www.uclahealth.org/international-services/consulting-education-services/international-projects/case-studies/second-affiliated-hospital-zhejiang-university-china) |
-| IHB-0074 | UCLA Health | China | Asia Pacific | T7 Telemedicine/remote second opinion | Unknown | [Source](https://www.uclahealth.org/international-services/become-patient/referring-providers/referral-partners) |
-| IHB-0075 | UCLA Health | China | Asia Pacific | T7 Telemedicine/remote second opinion | Unknown | [Source](https://www.uclahealth.org/international-services/become-patient/referring-providers/referral-partners) |
-| IHB-0076 | UCLA Health | China | Asia Pacific | T7 Telemedicine/remote second opinion | Unknown | [Source](https://www.uclahealth.org/international-services/become-patient/referring-providers/referral-partners) |
+| IHB-0073 | UCLA Health | China | Asia Pacific | T7 Telemedicine/remote second opinion | Operational | [Source](https://www.uclahealth.org/international-services/become-patient/referring-providers/referral-partners) |
+| IHB-0074 | UCLA Health | China | Asia Pacific | T7 Telemedicine/remote second opinion | Operational | [Source](https://www.uclahealth.org/international-services/become-patient/referring-providers/referral-partners) |
+| IHB-0075 | UCLA Health | China | Asia Pacific | T7 Telemedicine/remote second opinion | Operational | [Source](https://www.uclahealth.org/international-services/become-patient/referring-providers/referral-partners) |
+| IHB-0076 | UCLA Health | China | Asia Pacific | T7 Telemedicine/remote second opinion | Operational | [Source](https://www.uclahealth.org/international-services/become-patient/referring-providers/referral-partners) |
+| IHB-0263 | UCLA Health | Hong Kong | Asia Pacific | T8 Education/training | Operational | [Source](https://www.uclahealth.org/news/article/nursings-partnership-with-hong-kong-sanatorium-hospital) |
 
 ## Chronological timeline
 
-### Date not disclosed — UCLA Health lists Saint Lucia Consulting as a China remote-second-opinion referral partner
+### 2026-12-18 — UCLA Health reports 40 clinical and professional courses delivered with Hong Kong Sanatorium & Hospital.
 
-IHB-0076 · China · Unknown · T7 Telemedicine/remote second opinion
+IHB-0263 · Hong Kong · Operational · T8 Education/training
 
-Analysis: Named referral agreements provide a care-access channel without facility ownership.
-They can matter to strategists evaluating how specialist opinions reach overseas patients.
+Analysis: Training histories distinguish an established teaching partner from a new program proposal.
 
-[Source](https://www.uclahealth.org/international-services/become-patient/referring-providers/referral-partners) (Primary; source date: Not displayed; verified 2026-10-20).
+[Source](https://www.uclahealth.org/news/article/nursings-partnership-with-hong-kong-sanatorium-hospital) (Primary; source date: 2026-12-18; verified 2026-12-27).
 
-Change log: 2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.
-2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+Change log: 2026-12-27: UCLA Health reports 40 clinical and professional courses delivered with Hong Kong Sanatorium & Hospital.
 
-Source scope: UCLA explicitly limits the relationship to receiving patient referrals; do not imply broader affiliation.
+Source scope: The 40 courses are cumulative. A leadership program is planned for January 2027. Travel for medical care is not measured.
 
-### Date not disclosed — UCLA Health lists Jiahui Health as a China remote-second-opinion referral partner
+### Date not disclosed — UCLA accepts referrals through Saint Lucia Consulting for remote second opinions in China.
 
-IHB-0075 · China · Unknown · T7 Telemedicine/remote second opinion
+IHB-0076 · China · Operational · T7 Telemedicine/remote second opinion
 
-Analysis: Named referral agreements provide a care-access channel without facility ownership.
-They can matter to strategists evaluating how specialist opinions reach overseas patients.
+Analysis: Patients can also approach UCLA directly.
 
-[Source](https://www.uclahealth.org/international-services/become-patient/referring-providers/referral-partners) (Primary; source date: Not displayed; verified 2026-10-20).
+[Source](https://www.uclahealth.org/international-services/become-patient/referring-providers/referral-partners) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+2026-12-27: Verified current service on a primary provider page. Scope limited to the listed function.
 
-Source scope: UCLA explicitly limits the relationship to receiving patient referrals; do not imply broader affiliation.
+Source scope: Patients can also approach UCLA directly.
 
-### Date not disclosed — UCLA Health lists Auro Medical Consulting as a China remote-second-opinion referral partner
+### Date not disclosed — UCLA accepts referrals through Jiahui Health for remote second opinions in China.
 
-IHB-0074 · China · Unknown · T7 Telemedicine/remote second opinion
+IHB-0075 · China · Operational · T7 Telemedicine/remote second opinion
 
-Analysis: Named referral agreements provide a care-access channel without facility ownership.
-They can matter to strategists evaluating how specialist opinions reach overseas patients.
+Analysis: Patients can also approach UCLA directly.
 
-[Source](https://www.uclahealth.org/international-services/become-patient/referring-providers/referral-partners) (Primary; source date: Not displayed; verified 2026-10-20).
-
-Change log: 2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.
-2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
-
-Source scope: UCLA explicitly limits the relationship to receiving patient referrals; do not imply broader affiliation.
-
-### Date not disclosed — UCLA Health and SAHZU maintain a clinical collaboration including telemedicine
-
-IHB-0073 · China · Unknown · T5 Strategic affiliation/partnership
-
-Analysis: An operational clinical affiliation can combine local care support with a referral pathway.
-This creates a different competitive footprint from owning an overseas hospital.
-
-[Source](https://www.uclahealth.org/international-services/consulting-education-services/international-projects/case-studies/second-affiliated-hospital-zhejiang-university-china) (Primary; source date: Not displayed; verified 2026-10-20).
+[Source](https://www.uclahealth.org/international-services/become-patient/referring-providers/referral-partners) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+2026-12-27: Verified current service on a primary provider page. Scope limited to the listed function.
 
-Source scope: Exact historical signing date not supplied; no exact date or current volume is inferred.
+Source scope: Patients can also approach UCLA directly.
+
+### Date not disclosed — UCLA accepts referrals through Auro Medical Consulting for remote second opinions in China.
+
+IHB-0074 · China · Operational · T7 Telemedicine/remote second opinion
+
+Analysis: Patients can also approach UCLA directly.
+
+[Source](https://www.uclahealth.org/international-services/become-patient/referring-providers/referral-partners) (Primary; source date: Not displayed; verified 2026-12-27).
+
+Change log: 2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.
+2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+2026-12-27: Verified current service on a primary provider page. Scope limited to the listed function.
+
+Source scope: Patients can also approach UCLA directly.
+
+### Date not disclosed — UCLA accepts referrals through Second Affiliated Hospital Zhejiang University for remote second opinions in China.
+
+IHB-0073 · China · Operational · T7 Telemedicine/remote second opinion
+
+Analysis: Patients can also approach UCLA directly.
+
+[Source](https://www.uclahealth.org/international-services/become-patient/referring-providers/referral-partners) (Primary; source date: Not displayed; verified 2026-12-27).
+
+Change log: 2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.
+2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+2026-12-27: Verified current service on a primary provider page. Scope limited to the listed function.
+
+Source scope: Patients can also approach UCLA directly.
 
 ### Date not disclosed — UCLA Health advises development of Kingdom University Hospital in Amman
 
@@ -94,10 +107,10 @@ Source scope: Baseline means a pre-existing advisory engagement, not an operatio
 
 ## Coverage notes
 
-October 20, 2025–October 19, 2026 targeted searches for operational partnerships, overseas facilities, offices, payer agreements, exits, international-specific leadership and primary institutional/partner announcements; compared with existing tracker IDs.
+8 indexed sources for this institution. 6 registered relationships across all statuses. 0 supplemental histories.
 
-No additional qualifying dated deal/opening/payer/office/exit event verified in the twelve-month bounded sweep.
+The historical review covers selected material developments. Verify individual record dates before comparing periods.
 
 Open sourcing gaps:
 
-- Bounded public-source sweep, not an exhaustive historical archive. No absence-of-activity or complete-footprint claim. Undated current footprint is not treated as a new historical event. Earlier baseline sourcing gaps: Inventory is source-backed but not exhaustive; older announcements do not establish absence of later change.
+- Coverage of private contracts, patient volumes and local staffing is incomplete.

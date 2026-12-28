@@ -1,5 +1,48 @@
 # Production runbook
 
+## Refresh the research
+
+Keep incoming files and the review queue outside the checkout. Start with a public source and one factual claim. Record a direct link, the organization and market, the date or period it describes, the date checked and the limit on the claim. Use a distinct source for each change in status. A recheck alone never creates a news event.
+
+| Finding | Edit here | Reader effect |
+| --- | --- | --- |
+| Hospital activity, status or verified referral route | `data/tracker.csv` and the same ID in `data/evidence.json` | Map, counts, hospital and market views, compare and exports |
+| Directory appointments or representatives | `data/access.json` linked to the tracker ID | Market served, contact location and referral distinction |
+| A dated development | Add an event with its own source to the existing evidence. Use `data/relationships.json` for supplemental histories, linking the related tracker ID when present. | Latest and relevant briefs. Never duplicate a milestone across feeds. |
+| Payer decision, therapy or official figure | `data/market-research.json` under routes, pathways or metrics | Payer, clinical and demand sections. Cite channel IDs. Keep U.S. and total figures separate, with year, scope, unit and table reference. |
+| A changed market conclusion | Update the brief headline and facts with their supporting channel IDs. Keep interpretation in tactics. | Short finding with supporting links behind the citation icon |
+| A newly useful public page | Add one entry to channels and associate the source ID in `data/member-directory.json` where appropriate | Searchable Sources. A page listing alone creates no activity. |
+
+### Updating the homepage
+
+Latest sorts sourced milestones by event or report date. A supplemental event can carry a short `headline` for the home digest. Use `date_kind` and `status` on a tracker event when the event differs from the current relationship. A signing stays a signing after a service opens.
+
+To change the featured comparison, update `spotlight` in `data/market-research.json`. Supply a title, one factual headline and two to four metric IDs with U.S. and all-destination figures from the same market, reporting period and program. The chart calculates shares, links the original sources and opens that period in Demand. Verify the headline against the numbers before review. Remove the spotlight entry when there is no defensible comparison.
+
+### Private comparison
+
+A candidate CSV can use the full tracker header or the following subset. The ID and status are optional for new leads.
+
+```csv
+Record ID,Institution,Country,Partner/Counterparty,Status,Source URL
+```
+
+Run from the checkout. Give each output a fresh filename. The second example asks for sources and tracker rows checked at least 30 days ago. Choose a lookback suitable for the question.
+
+```sh
+python3 scripts/research_review.py --compare ../candidates.csv --output ../review.csv
+python3 scripts/research_review.py --recheck-days 30 --output ../rechecks.csv
+```
+
+The comparison checks IDs, parties, markets and links. It flags conflicts and possible matches for manual review. Open both sources. Same domain, brand or meeting does not prove a shared relationship. One shared initiative can cover multiple sites or markets. Document geographic scope without multiplying agreements. Preserve existing IDs, source history and dated corrections. Keep unpublished candidates and personal posts out of the repository. No network requests, collection or publication occur in either command.
+
+### Before updating the reader
+
+1. Verify who provides the service, where, who pays, who approves and whether delivery is documented. Keep unknown values blank or null. Separate local capabilities, payer rules and actual referrals.
+2. Edit the inputs above and the release metadata. Refresh coverage descriptions for affected institutions. Use the source publication date for reports, the event date for actions and the actual review date for verification. Retain the precision of the source.
+3. Run `python3 scripts/generate.py`, `npm run check`, `npm run format:check`, then `python3 scripts/package_site.py`. The package step checks research references, date bounds and scoped totals. It cannot decide whether a source supports a claim.
+4. Trace the change in the packaged reader from the relevant market and hospital to the original source. Check Latest for duplicates and confirm that unverified activity is absent from operational counts. Review the changed files, then open a draft PR against main. Merging and publication require approval.
+
 ## Cadence and coverage window
 
 When an editorial monitoring process is staffed, the target cadence is weekday mornings in **America/New_York**, observing daylight saving time. Cover the prior 24 hours; Monday covers Friday’s prior run through the weekend. Record exact start/end timestamps and the scan time in edition metadata. Run a Tier 2 sweep weekly. A launch seed is an inventory, not an edition.
@@ -8,7 +51,7 @@ No material news means no edition. Record the completed scan in the editorial lo
 
 ## Daily production flow
 
-1. Scan the 19 Tier 1 institutions’ official newsrooms and international-arm pages, foreign counterparties’ official announcements, relevant governments, reputable secondary outlets and verified official LinkedIn company pages. Use individual social posts only as leads to acceptable evidence. Sweep Tier 2 weekly.
+1. Scan the 19 Tier 1 institutions’ official newsrooms and international-arm pages, foreign counterparties’ official announcements, relevant governments, reputable secondary outlets and public organization announcements on LinkedIn. Check USCIPP and hospital pages manually where accessible. Keep personal accounts and private leads outside the repository. Sweep Tier 2 weekly.
 2. Apply [the methodology](./METHODOLOGY.md) to every candidate: actor eligibility, in-scope operational substance and exclusions, needle test, then sourcing. Fail any step and exclude; hold borderline items.
 3. Open the exact source. Check every proposed factual claim, figure, name, country and event date. Distinguish an MOU or intention from a signed agreement, construction and operation. Save the evidence scope and link. Do not use internal knowledge.
 4. Deduplicate against Record IDs and existing institution/partner/country relationships. Update the original record for signing, opening, expansion, renewal, ownership change, restructuring or exit. Never delete an exited record. Record the original event date and latest update separately.
@@ -33,12 +76,25 @@ Backfill items are tracker records with actual event dates, never fabricated his
 - Acceptable source type, direct working URL and correct source date?
 - Every fact and number found in a linked source, with no private knowledge or inferred operating status?
 - Major opening, JV, management agreement or exit supported by a primary source or two independent reputable reports?
-- Official LinkedIn source verified as the company page, substantive facts present, full text and date archived, and press-release upgrade checked?
+- For LinkedIn, have you verified the organization, attributed the announcement and checked for an institutional release?
 - Institution and counterparty names exactly as sourced; shared deals stored once?
 - Country where the activity occurs, correct region, and tactics assigned by substance and tiebreak order?
 - Original dates, latest-event date, status and evidence-scope notes consistent?
 - Deduplicated Record ID; status changes and corrections in change log; no silent deletions?
 - Needle-test relevance and two-line analysis explicit, with no new factual claims in analysis?
+
+## LinkedIn review
+
+Verify the organization against its own website and open the public post. A search result alone is insufficient. Use the direct HTTPS post link under the matching organization slug in `/posts/`, without tracking parameters. Hold inaccessible, personal or ambiguous posts outside the repository. Never copy the post or save credentials. Check institutional and partner newsrooms for a stronger source before publication.
+
+Use `Official LinkedIn` only for an attributed `Announced` row. For its existing record ID, put a `linkedin_review` object in `data/evidence.json` with these fields.
+
+- `publisher`, `organization_url` (canonical company page), `post_url` (same as CSV), `official_verified: true`, `reviewed: true`.
+- `canonical_id` matching the record, `supported_status: "Announced"`, and `paraphrase` matching the reviewed factual headline, up to 320 characters.
+- `post_date` and `checked_date` matching Source date and Last verified. Use `event_date` for the sourced day or month. If unknown, use JSON `null`, leaving the CSV event dates blank. Do not infer an event from the posting date.
+- `corroboration` containing `upgrade_checked: true` and `urls`, an array of direct independent evidence links. Leave it empty only after a search found none.
+
+When stronger evidence supports a status change, replace the source, remove the LinkedIn review from the current row and document the correction on the same ID. Recheck linked editions. Run generation, tests and `python3 scripts/package_site.py` to check the complete public package before a separately approved release.
 
 ## Partial dates and historical milestones
 

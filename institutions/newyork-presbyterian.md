@@ -1,6 +1,6 @@
 # NewYork-Presbyterian
 
-Last verified: 2026-10-20. Inventory as of 2026-10-22.
+Last verified: 2026-12-27. Inventory as of 2026-12-27.
 
 [Interactive profile](./index.html?institution=NewYork-Presbyterian) · [Map slice](../map/?institution=NewYork-Presbyterian) · [All institutions](../institutions/)
 
@@ -12,45 +12,59 @@ Initial-inventory history is separate from lifecycle. Unknown means current stat
 
 | Record | Institution | Country | Region | Activity | Lifecycle | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| IHB-0077 | NewYork-Presbyterian | United Arab Emirates | GCC | T5 Strategic affiliation/partnership | Unknown | [Source](https://www.nyp.org/globalservices/about-global-services/collaborations) |
-| IHB-0078 | NewYork-Presbyterian | Bermuda | Americas | T5 Strategic affiliation/partnership | Unknown | [Source](https://www.nyp.org/globalservices/about-global-services/collaborations) |
+| IHB-0077 | NewYork-Presbyterian | United Arab Emirates | GCC | T5 Strategic affiliation/partnership | Operational | [Source](https://www.nyp.org/globalservices/about-global-services/collaborations) |
+| IHB-0078 | NewYork-Presbyterian | Bermuda | Americas | T6 Representative service | Operational | [Source](https://www.nyp.org/globalservices/contact-global-services) |
+| IHB-0338 | NewYork-Presbyterian | Dominican Republic | Americas | T6 Representative service | Operational | [Source](https://www.nyp.org/globalservices/contact-global-services) |
 
 ## Chronological timeline
 
-### Date not disclosed — NewYork-Presbyterian supports clinical cardiology at Bermuda’s CORE Heart Center
+### Date not disclosed — NewYork-Presbyterian lists a Dominican Republic ambassador under its international representatives for Latin America.
 
-IHB-0078 · Bermuda · Unknown · T5 Strategic affiliation/partnership
+IHB-0338 · Dominican Republic · Operational · T6 Representative service
 
-Analysis: Clinician deployment can create a substantive overseas presence without hospital ownership.
-This model may be relevant where local specialty capacity and US expertise are complementary.
+Analysis: The directory gives no physical office location.
 
-[Source](https://www.nyp.org/globalservices/about-global-services/collaborations) (Primary; source date: Not displayed; verified 2026-10-20).
+[Source](https://www.nyp.org/globalservices/contact-global-services) (Primary; source date: Not displayed; verified 2026-12-27).
 
-Change log: 2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.
-2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+Change log: 2026-12-27: Registered the current service from the provider’s public directory. Review date only. Original start date unavailable.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The directory gives no physical office location.
 
-### Date not disclosed — NewYork-Presbyterian collaborates with KidsHeart on pediatric cardiac care
+### Date not disclosed — NewYork-Presbyterian names a Bermuda representative affiliated with the Bermuda Heart Foundation and CORE Heart Health Center.
 
-IHB-0077 · United Arab Emirates · Unknown · T5 Strategic affiliation/partnership
+IHB-0078 · Bermuda · Operational · T6 Representative service
 
-Analysis: A focused clinical relationship can connect in-country care with access to specialist treatment.
-It illustrates how a pediatric service line can underpin an international patient channel.
+Analysis: The representative listing gives no office address.
 
-[Source](https://www.nyp.org/globalservices/about-global-services/collaborations) (Primary; source date: Not displayed; verified 2026-10-20).
+[Source](https://www.nyp.org/globalservices/contact-global-services) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+2026-12-27: Verified current service on a primary provider page. Scope limited to the listed function.
+2026-12-27: Verified the representative service. The scope of a wider clinical partnership remains unconfirmed.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: The representative listing gives no office address.
+
+### Date not disclosed — KidsHeart in Dubai works with NewYork-Presbyterian on pediatric cardiac care and access to treatment options for UAE families.
+
+IHB-0077 · United Arab Emirates · Operational · T5 Strategic affiliation/partnership
+
+Analysis: The page describes treatment in New York without attributing individual referrals to KidsHeart.
+
+[Source](https://www.nyp.org/globalservices/about-global-services/collaborations) (Primary; source date: Not displayed; verified 2026-12-27).
+
+Change log: 2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.
+2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+2026-12-27: Verified current service on a primary provider page. Scope limited to the listed function.
+
+Source scope: The page describes treatment in New York without attributing individual referrals to KidsHeart.
 
 ## Coverage notes
 
-October 20, 2025–October 19, 2026 targeted searches for operational partnerships, overseas facilities, offices, payer agreements, exits, international-specific leadership and primary institutional/partner announcements; compared with existing tracker IDs.
+4 indexed sources for this institution. 3 registered relationships across all statuses. 0 supplemental histories.
 
-No additional qualifying dated deal/opening/payer/office/exit event verified in the twelve-month bounded sweep.
+The historical review covers selected material developments. Verify individual record dates before comparing periods.
 
 Open sourcing gaps:
 
-- Bounded public-source sweep, not an exhaustive historical archive. No absence-of-activity or complete-footprint claim. Undated current footprint is not treated as a new historical event. Earlier baseline sourcing gaps: Inventory is source-backed but not exhaustive; older announcements do not establish absence of later change.
+- Coverage of private contracts, patient volumes and local staffing is incomplete.

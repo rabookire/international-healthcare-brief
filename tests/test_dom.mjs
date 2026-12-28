@@ -386,13 +386,14 @@ test("inactive deep links preserve evidence without entering current aggregates"
   assert.ok(!activityIDs(r).includes("IHB-0081"));
   assert.equal(r.$("dialog").open, true);
   assert.match(r.$("dialog").textContent, /outside the verified current view/);
-  assert.match(r.$("dialog").textContent, /Status not established/);
+  assert.match(r.$("dialog").textContent, /In development/);
+  assert.match(r.$("dialog").textContent, /Planned/);
   assert.equal(r.errors.length, 0);
 });
 test("tracker search, sort and CSV retain the selected current source context", async (t) => {
   const r = await reader(t, "data/");
   const search = r.$("#record-search");
-  search.value = "Nuria";
+  search.value = "IHB-0008";
   search.dispatchEvent(new r.w.Event("input", { bubbles: true }));
   await settle();
   assert.equal(r.all("tbody tr").length, 1);
@@ -417,7 +418,13 @@ test("coverage and releases preserve research limitations outside primary surfac
   const r = await reader(t, "coverage/");
   assert.equal(r.all(".coverage-list details").length, 19);
   assert.ok(
-    r.all(".coverage-stats strong").some((n) => n.textContent === "29"),
+    r
+      .all(".coverage-stats strong")
+      .some(
+        (n) =>
+          n.textContent ===
+          String(dataset.records.filter((x) => x.status === "Unknown").length),
+      ),
   );
   const update = await reader(t, "updates/");
   assert.match(update.$("main").textContent, /No edition has been published/);
@@ -526,7 +533,16 @@ test("unfiltered served-market cluster preserves its geography on selection", as
   const cayman = r
     .all("[data-map-cluster]")
     .find(
-      (n) => n.getAttribute("aria-label") === "2 activities in Cayman Islands",
+      (n) =>
+        n.getAttribute("aria-label") ===
+        String(
+          active.filter(
+            (x) =>
+              x.country === "Cayman Islands" ||
+              x.covered_countries?.includes("Cayman Islands"),
+          ).length,
+        ) +
+          " activities in Cayman Islands",
     );
   assert.ok(cayman);
   cayman.dispatchEvent(

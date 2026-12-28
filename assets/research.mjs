@@ -12,7 +12,7 @@ export const LENSES = {
   patient: { label: "Patient access", tactics: ["T6", "T7", "T9", "T11"] },
   clinical: {
     label: "Care delivery & clinical collaboration",
-    tactics: ["T1", "T5", "T7"],
+    tactics: ["T1", "T5", "T7", "T12"],
   },
   advisory: { label: "Advisory & management", tactics: ["T3", "T4"] },
   investment: { label: "Ownership & joint ventures", tactics: ["T1", "T2"] },

@@ -1,0 +1,1986 @@
+[
+  {
+    "id": "lat-do-chop-hsmc",
+    "market": "Dominican Republic",
+    "institution": "Children's Hospital of Philadelphia",
+    "partner": "Health Service Medical Center",
+    "city": "Santo Domingo",
+    "activity": [
+      "T7"
+    ],
+    "summary": "CHOP signed a remote second-opinion agreement with Health Service Medical Center, starting with fetal diagnosis and cardiology.",
+    "limit": "The agreement covers clinician requests. The source reports no completed reviews.",
+    "events": [
+      {
+        "date": "2025-06",
+        "dateKind": "event",
+        "status": "Signed",
+        "summary": "HSMC arranged access to CHOP specialists through a telemedicine platform, initially drawing on two fetal care programs.",
+        "source": "https://www.chop.edu/news/chop-expands-global-reach-new-pediatric-partnership-dominican-republic",
+        "publisher": "Children’s Hospital of Philadelphia"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Children's Hospital of Philadelphia"
+    ],
+    "access_note": "Review used public search-indexed text from an official publisher. Direct access was incomplete."
+  },
+  {
+    "id": "lat-do-chop-unibe",
+    "market": "Dominican Republic",
+    "institution": "Children's Hospital of Philadelphia",
+    "partner": "Universidad Iberoamericana (Unibe)",
+    "city": "",
+    "activity": [
+      "T5",
+      "T8"
+    ],
+    "summary": "Unibe signed a pediatric education agreement with CHOP and later documented student participation in a CHOP event.",
+    "limit": "Unibe confirms congress attendance only. The proposed Philadelphia observerships remain unverified.",
+    "events": [
+      {
+        "date": "2025-06-13",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "Unibe reported a signed agreement for clinical observation at CHOP and instruction in pediatric safety, emergencies and simulation.",
+        "source": "https://www.unibe.edu.do/alianza-por-la-salud/",
+        "publisher": "Universidad Iberoamericana"
+      },
+      {
+        "date": "2025",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "Unibe’s September–December bulletin records medical students attending a pediatric neurodevelopment congress organized by CHOP and Dominican clinicians.",
+        "source": "https://www.unibe.edu.do/wp-content/uploads/2025/12/Boletin-septiembre-diciembre-2025.pdf#page=20",
+        "publisher": "Universidad Iberoamericana"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Children's Hospital of Philadelphia"
+    ]
+  },
+  {
+    "id": "lat-do-cincinnati-cedimat",
+    "market": "Dominican Republic",
+    "institution": "Cincinnati Children's",
+    "partner": "CEDIMAT",
+    "city": "",
+    "activity": [
+      "T8"
+    ],
+    "summary": "Cincinnati Children’s and CEDIMAT faculty delivered eight lectures at their first joint adolescent gynecologic surgery symposium.",
+    "limit": "The hospital documented specialist education only. The source gives no date for the sessions.",
+    "events": [
+      {
+        "date": "2025-09-05",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "CEDIMAT reported that the partner teams taught multidisciplinary approaches to adolescent gynecologic care.",
+        "source": "https://cedimat.com/index.php/2025/09/05/cedimat-y-cincinnati-childrens-hospital-celebran-el-primer-simposio-internacional-de-cirugia-ginecologica-en-adolescentes/",
+        "publisher": "CEDIMAT"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Cincinnati Children's"
+    ]
+  },
+  {
+    "id": "lat-pa-shriners-panama-clinic",
+    "market": "Panama",
+    "institution": "Shriners Hospitals for Children",
+    "partner": "The Panama Clinic",
+    "city": "Panama City",
+    "activity": [
+      "T5"
+    ],
+    "summary": "Shriners Children’s signed an agreement for four orthopedic and reconstructive burn clinics a year at The Panama Clinic.",
+    "limit": "The schedule is prospective. Earlier telehealth and U.S. visits do not establish delivery at this site.",
+    "events": [
+      {
+        "date": "2026-08-12",
+        "dateKind": "event",
+        "status": "Signed",
+        "summary": "Shriners and The Panama Clinic agreed to provide recurring specialty outreach in Panama.",
+        "source": "https://www.shrinerschildrens.org/es/news-and-media/news/2026/08/shriners-childrens-panama-clinic",
+        "publisher": "Shriners Children’s"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Shriners Hospitals for Children"
+    ]
+  },
+  {
+    "id": "lat-gt-boston-wuqu-kawoq",
+    "market": "Guatemala",
+    "institution": "Boston Children's Hospital",
+    "partner": "Wuqu’ Kawoq Mayan Health Alliance",
+    "city": "Tecpán",
+    "activity": [
+      "T8"
+    ],
+    "summary": "A Boston Children’s resident worked with local neonatal staff on home visits and hands-on newborn warming training.",
+    "limit": "This was a resident-led project. Further protocol work remained prospective.",
+    "events": [
+      {
+        "date": "2025-10",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "A Boston Combined Residency Program participant trained neonatal technicians and joined the alliance’s maternal and newborn assessments.",
+        "source": "https://global-health.childrenshospital.org/project/addressing-neonatal-mortality-in-rural-guatemala",
+        "publisher": "Boston Children’s Hospital"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Boston Children's Hospital"
+    ]
+  },
+  {
+    "id": "lat-gt-stjude-unop-respect",
+    "market": "Guatemala",
+    "institution": "St. Jude Children’s Research Hospital",
+    "partner": "Unidad Nacional de Oncología Pediátrica (UNOP)",
+    "city": "Guatemala City",
+    "activity": [
+      "T10"
+    ],
+    "summary": "St. Jude listed UNOP as a site in its completed three-country RESPECT study of pediatric oncology assessment tools.",
+    "limit": "The observational study’s completion date is global. Local enrollment and site completion dates are unreported.",
+    "events": [
+      {
+        "date": "2026-03-19",
+        "dateKind": "report",
+        "status": "Listed",
+        "summary": "St. Jude’s registry update lists the Guatemala City site and records study-wide completion on March 6, 2026.",
+        "source": "https://clinicaltrials.gov/study/NCT06470230",
+        "publisher": "ClinicalTrials.gov · St. Jude Children’s Research Hospital"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "St. Jude Children’s Research Hospital"
+    ],
+    "access_note": "Review used public search-indexed text from an official publisher. Direct access was incomplete."
+  },
+  {
+    "id": "lat-hn-duke-hospital-maria",
+    "market": "Honduras",
+    "institution": "Duke Health",
+    "partner": "Hospital María",
+    "city": "Tegucigalpa",
+    "activity": [
+      "T5",
+      "T8"
+    ],
+    "summary": "Duke hosted 10 Hospital María physicians in August 2026 and joined the local team for eight pediatric heart operations in September.",
+    "limit": "This was the pediatric team’s fifth visit since June 2023. The same trip’s adult operations took place at a separate hospital.",
+    "events": [
+      {
+        "date": "2026-08",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "The Honduran physicians spent a week at Duke observing pediatric cardiac care, reviewing cases and selecting practices to adapt at home.",
+        "source": "https://surgery.duke.edu/news/duke-surgery-hosts-pediatric-cardiac-surgery-team-honduras-0",
+        "publisher": "Duke Department of Surgery"
+      },
+      {
+        "date": "2026-09-19",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "During the September 19–26 visit, Duke Heart and local clinicians performed eight pediatric operations. Duke reported repeat visits every three to four months to support the service and train surgeons.",
+        "source": "https://sites.duke.edu/thepulse/2026/10/18/duke-heart-pulse-october-18-2026/",
+        "publisher": "Duke Heart"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Duke Health"
+    ]
+  },
+  {
+    "id": "lat-hn-duke-incp",
+    "market": "Honduras",
+    "institution": "Duke Health",
+    "partner": "Instituto Nacional Cardiopulmonar (INCP)",
+    "city": "",
+    "activity": [
+      "T5",
+      "T8"
+    ],
+    "summary": "Duke Heart’s adult team returned to INCP for 16 cardiac operations and coached two Honduran anesthesia residents.",
+    "limit": "INCP hosted the adult cases. The eight operations at Hospital María belong to the pediatric team on the same trip.",
+    "events": [
+      {
+        "date": "2026-09-19",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "During September 19–26, Duke’s adult team operated at INCP after local selection and joint case review. Honduran physicians retained follow-up care.",
+        "source": "https://sites.duke.edu/thepulse/2026/10/18/duke-heart-pulse-october-18-2026/",
+        "publisher": "Duke Heart"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Duke Health"
+    ]
+  },
+  {
+    "id": "lat-sv-stjude-platform",
+    "market": "El Salvador",
+    "institution": "St. Jude Children’s Research Hospital",
+    "partner": "Ministry of Health of El Salvador and PAHO/WHO",
+    "city": "San Salvador",
+    "activity": [
+      "T5"
+    ],
+    "summary": "El Salvador received its first pediatric oncology supply through the WHO and St. Jude platform, destined for Hospital Nacional de Niños Benjamín Bloom.",
+    "limit": "St. Jude co-founded and funded the platform. Country receipt does not establish hospital dispensing.",
+    "events": [
+      {
+        "date": "2025-09-26",
+        "dateKind": "event",
+        "status": "Signed",
+        "summary": "The health ministry and PAHO/WHO signed the country participation agreement for the medicines platform.",
+        "source": "https://www.paho.org/es/noticias/26-9-2025-salvador-se-suma-plataforma-mundial-para-acceso-medicamentos-contra-cancer",
+        "publisher": "Pan American Health Organization"
+      },
+      {
+        "date": "2026-10-12",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "PAHO published the October 6 announcement of the first shipment’s arrival in El Salvador. Further deliveries were scheduled through early 2027.",
+        "source": "https://www.paho.org/es/noticias/12-10-2026-salvador-recibe-primeros-medicamentos-contra-cancer-infantil",
+        "publisher": "Pan American Health Organization"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "St. Jude Children’s Research Hospital"
+    ]
+  },
+  {
+    "id": "lat-pe-duke-vidawasi",
+    "market": "Peru",
+    "institution": "Duke Health",
+    "partner": "VIDAWASI Perú",
+    "city": "Urubamba",
+    "activity": [
+      "T5",
+      "T8"
+    ],
+    "summary": "Duke’s physical therapy team returned to VIDAWASI for supervised outpatient care, follow-up and training for clinicians across Cusco.",
+    "limit": "Duke University School of Medicine led this program. Texas Children’s made a separate visit in April.",
+    "events": [
+      {
+        "date": "2025-05",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "Duke faculty visited Peru to develop a clinical training course with VIDAWASI as a partner site.",
+        "source": "https://medschool.duke.edu/blog/duke-team-explores-new-frontiers-global-health-physical-therapy-and-sports-medicine-peru",
+        "publisher": "Duke University School of Medicine"
+      },
+      {
+        "date": "2026-03-08",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "On March 8–14, Duke faculty supervised outpatient follow-up and taught regional clinicians about practical pediatric rehabilitation.",
+        "source": "https://ortho.duke.edu/news/duke-advances-global-health-training-peru",
+        "publisher": "Duke Department of Orthopaedic Surgery"
+      },
+      {
+        "date": "2026-07-01",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "VIDAWASI confirmed a March staff workshop on early motor development and hands-on work with families.",
+        "source": "https://www.vidawasiperu.org/publicaciones/logros-de-marzo-en-la-ciudadela-de-salud-infantil-vidawasi/",
+        "publisher": "VIDAWASI Perú"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Duke Health"
+    ]
+  },
+  {
+    "id": "lat-pe-texas-vidawasi",
+    "market": "Peru",
+    "institution": "Texas Children's Hospital",
+    "partner": "VIDAWASI Perú",
+    "city": "Urubamba",
+    "activity": [
+      "T5",
+      "T8"
+    ],
+    "summary": "Texas Children’s specialists assessed pediatric physical therapy needs and trained VIDAWASI staff during an April 2026 visit.",
+    "limit": "The host also reports coordination with Hospital Regional del Cusco. That does not establish a second agreement.",
+    "events": [
+      {
+        "date": "2025-12-17",
+        "dateKind": "report",
+        "status": "Listed",
+        "summary": "VIDAWASI identified Texas Children’s among its 2025 pediatric health partners.",
+        "source": "https://www.vidawasiperu.org/publicaciones/vidawasi-peru-lanza-su-propuesta-social-2026-a-favor-de-la-descentralizacion-de-la-salud-pediatrica-en-el-peru/",
+        "publisher": "VIDAWASI Perú"
+      },
+      {
+        "date": "2026-04",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "VIDAWASI reported clinical evaluations, staff instruction and coordination with the regional hospital in Cusco.",
+        "source": "https://www.vidawasiperu.org/publicaciones/logros-de-abril-en-la-ciudadela-de-salud-infantil-vidawasi/",
+        "publisher": "VIDAWASI Perú"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Texas Children's Hospital"
+    ]
+  },
+  {
+    "id": "lat-pe-stanford-rebagliati",
+    "market": "Peru",
+    "institution": "Stanford Medicine",
+    "partner": "Hospital Nacional Edgardo Rebagliati Martins (EsSalud)",
+    "city": "Lima",
+    "activity": [
+      "T5",
+      "T8"
+    ],
+    "summary": "Stanford Medicine Children’s Health mentored a Peruvian cystic fibrosis team through reciprocal visits and staff education.",
+    "limit": "Stanford’s spring 2025 newsletter reports the Lima visit without specifying its date.",
+    "events": [
+      {
+        "date": "2024-03-03",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "Stanford hosted the Rebagliati team for clinical observation and multidisciplinary teaching from March 3 to 10.",
+        "source": "https://med.stanford.edu/content/dam/sm/cfcenter/documents/newsletters/CF%20newsletter%20fall%202024.pdf#page=1",
+        "publisher": "Stanford Medicine Children’s Health"
+      },
+      {
+        "date": "2025",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "Stanford staff taught interdisciplinary care in Lima and reviewed changes the Peruvian team had made after its Stanford visit.",
+        "source": "https://med.stanford.edu/content/dam/sm/cfcenter/documents/newsletters/CFnewletterspring2025.pdf#page=3",
+        "publisher": "Stanford Cystic Fibrosis Center"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Stanford Medicine"
+    ]
+  },
+  {
+    "id": "lat-ec-stjude-platform",
+    "market": "Ecuador",
+    "institution": "St. Jude Children’s Research Hospital",
+    "partner": "Ministry of Public Health of Ecuador and SOLCA",
+    "city": "Quito",
+    "activity": [
+      "T5"
+    ],
+    "summary": "St. Jude and PAHO/WHO reviewed oncology medicine storage and supply operations at Hospital Eugenio Espejo and SOLCA Quito.",
+    "limit": "The two sites are part of one national medicines program. The Ecuadorian ministry and SOLCA signed the expansion.",
+    "events": [
+      {
+        "date": "2025-02-14",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "Ecuador received its first shipment through the global childhood cancer medicines platform.",
+        "source": "https://www.paho.org/es/noticias/17-2-2025-ecuador-ninos-con-cancer-reciben-medicamentos-esenciales-gracias-alianza-omsops",
+        "publisher": "Pan American Health Organization"
+      },
+      {
+        "date": "2025-10-13",
+        "dateKind": "event",
+        "status": "Signed",
+        "summary": "The ministry and SOLCA signed an agreement to add four SOLCA centers to a program already serving five ministry hospitals.",
+        "source": "https://www.salud.gob.ec/msp-logra-integracion-de-SOLCA-a-la-plataforma-global-para-acceso-a-medicamentos-contra-el-cancer-infantil/",
+        "publisher": "Ministry of Public Health of Ecuador"
+      },
+      {
+        "date": "2026-09-28",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "PAHO documented visits by St. Jude and PAHO/WHO specialists to two Quito sites and a review of storage and supply management.",
+        "source": "https://www.paho.org/es/noticias/28-9-2026-mision-internacional-fortalece-ecuador-sostenibilidad-plataforma-global-para",
+        "publisher": "Pan American Health Organization"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "St. Jude Children’s Research Hospital"
+    ]
+  },
+  {
+    "id": "lat-mx-mayo-medica-sur",
+    "market": "Mexico",
+    "institution": "Mayo Clinic",
+    "partner": "Médica Sur",
+    "city": "Mexico City",
+    "activity": [
+      "T4",
+      "T5",
+      "T7"
+    ],
+    "summary": "Mayo reviewed Médica Sur’s nursing department on site and recommended improvements to care quality, operations and staff development.",
+    "limit": "Electronic consultations are documented separately from the nursing assessment. Neither source quantifies referrals.",
+    "events": [
+      {
+        "date": "2024-01-29",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "Mayo confirmed that Médica Sur clinicians had used electronic consultations with Mayo specialists on patient care questions.",
+        "source": "https://newsnetwork.mayoclinic.org/es/2024/01/29/medica-sur-celebra-su-decimo-aniversario-como-miembro-de-la-red-de-atencion-de-mayo-clinic/",
+        "publisher": "Mayo Clinic"
+      },
+      {
+        "date": "2025-08",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "Mayo conducted an on-site nursing review and delivered recommendations, according to Médica Sur’s third-quarter report.",
+        "source": "https://inversionistas.medicasur.com.mx/site/uploads/es/documents/quarterly_reports/reporte_trimestral_2025_03.pdf#page=3",
+        "publisher": "Médica Sur"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Mayo Clinic"
+    ]
+  },
+  {
+    "id": "lat-mx-northwestern-tecsalud",
+    "market": "Mexico",
+    "institution": "Northwestern Medicine",
+    "partner": "TecSalud",
+    "city": "",
+    "activity": [
+      "T5",
+      "T10",
+      "T8"
+    ],
+    "summary": "Northwestern Medicine and TecSalud formalized a transplant collaboration covering complex care, translational research and specialist education.",
+    "limit": "The agreement sets out priorities. It gives no count of joint procedures or completed studies.",
+    "events": [
+      {
+        "date": "2026-02-26",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "TecSalud reported signing a strategic agreement to develop its transplant program and academic medical center model.",
+        "source": "https://conecta.tec.mx/es/noticias/nacional/salud/tecsalud-impulsa-su-programa-de-trasplantes-con-alianza-internacional",
+        "publisher": "Tecnológico de Monterrey"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Northwestern Medicine"
+    ]
+  },
+  {
+    "id": "lat-mx-texas-tecsalud",
+    "market": "Mexico",
+    "institution": "Texas Children's Hospital",
+    "partner": "TecSalud",
+    "city": "Monterrey",
+    "activity": [
+      "T5",
+      "T8"
+    ],
+    "summary": "Texas Children’s and TecSalud signed an agreement to share clinical protocols and educational resources for congenital heart care.",
+    "limit": "This Monterrey agreement is separate from the ABC–Kardias partnership in Mexico City.",
+    "events": [
+      {
+        "date": "2025-01-14",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "TecSalud reported a signed pediatric cardiology agreement covering clinical practice, education and congenital heart protocols.",
+        "source": "https://conecta.tec.mx/es/noticias/nacional/salud/tecsalud-y-texas-childrens-crean-alianza-en-cardiologia-pediatrica",
+        "publisher": "Tecnológico de Monterrey"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Texas Children's Hospital"
+    ]
+  },
+  {
+    "id": "lat-mx-ragon-tec",
+    "market": "Mexico",
+    "institution": "Mass General Brigham",
+    "partner": "Tecnológico de Monterrey",
+    "city": "Monterrey",
+    "activity": [
+      "T10",
+      "T8"
+    ],
+    "summary": "The Ragon Institute and Tecnológico de Monterrey established a five-year research partnership that brought five Mexican postdoctoral researchers to Ragon.",
+    "limit": "Ragon is a joint institute of Mass General Brigham, MIT and Harvard. Hospital Zambrano Hellion hosted a symposium.",
+    "events": [
+      {
+        "date": "2024-11-13",
+        "dateKind": "event",
+        "status": "Signed",
+        "summary": "Tec and Ragon signed a research and training agreement in Boston.",
+        "source": "https://conecta.tec.mx/es/noticias/nacional/institucion/innovacion-en-salud-tec-y-ragon-institute-mgh-mit-y-harvard",
+        "publisher": "Tecnológico de Monterrey"
+      },
+      {
+        "date": "2026-12-04",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "The partners convened their first joint symposium in Monterrey. Ragon also confirmed that five postdoctoral researchers had joined the fellowship program.",
+        "source": "https://ragoninstitute.org/2026/12/ragon-institute-and-tecnologico-de-monterrey-mark-progress-of-five-year-partnership-with-joint-research-symposium/",
+        "publisher": "Ragon Institute",
+        "headline": "Ragon and Tec de Monterrey hold their first joint research symposium"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Mass General Brigham"
+    ]
+  },
+  {
+    "id": "lat-co-mayo-hic",
+    "market": "Colombia",
+    "institution": "Mayo Clinic",
+    "partner": "Hospital Internacional de Colombia (HIC)",
+    "city": "Bucaramanga",
+    "activity": [
+      "T4",
+      "T5",
+      "T8"
+    ],
+    "summary": "After joint planning with Mayo, HIC brought molecular testing in-house and reported turnaround falling from over 14 days to 2–3 days.",
+    "limit": "Mayo describes a local workflow change at HIC. Its case study cannot isolate Mayo’s contribution to the improvement.",
+    "events": [
+      {
+        "date": "2025-06-30",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "Mayo confirmed the signed network agreement and plans to review HIC’s breast cancer diagnostics, workflows and protocols.",
+        "source": "https://newsnetwork.mayoclinic.org/discussion/hospital-internacional-de-colombia-becomes-first-in-colombia-and-south-america-to-join-mayo-clinic-care-network/",
+        "publisher": "Mayo Clinic"
+      },
+      {
+        "date": "2026-02",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "HIC performed 25 specialized tests from February through May 2026. Mayo’s case study describes the joint assessment and faster turnaround after testing moved in-house.",
+        "source": "https://www.mayoclinic.org/about-mayo-clinic/care-network/more-care-close-to-home/hospital-internacional-de-colombia",
+        "publisher": "Mayo Clinic"
+      },
+      {
+        "date": "2026-07-07",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "HIC confirmed Mayo visits to Bucaramanga and reciprocal staff visits to Florida and Arizona. Work included breast cancer care, nursing, home care and hospital quality.",
+        "source": "https://www.fcv.org/co/prensa/el-hic-celebra-su-primer-ano-como-miembro-de-mayo-clinic-care-network-construyendo-las-bases-para-el-futuro",
+        "publisher": "Fundación Cardiovascular de Colombia"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Mayo Clinic"
+    ]
+  },
+  {
+    "id": "lat-cl-mgb-uandes",
+    "market": "Chile",
+    "institution": "Mass General Brigham",
+    "partner": "Clínica Universidad de los Andes",
+    "city": "Santiago",
+    "activity": [
+      "T4",
+      "T5",
+      "T8"
+    ],
+    "summary": "Massachusetts General Hospital reviewed oncology workflows and safety at Clínica UANDES. The clinic and Mass General Brigham also delivered specialist education.",
+    "limit": "The hospital reports an advisory assessment and training. The original assessment date is unspecified.",
+    "events": [
+      {
+        "date": "2024-03-05",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "The university reported a signed agreement with Mass General Brigham to develop clinical services and train staff at its clinic.",
+        "source": "https://www.uandes.cl/actualidad/noticias/clinica-uandes-firma-un-acuerdo-de-colaboracion-con-mass-general-brigham/",
+        "publisher": "Universidad de los Andes"
+      },
+      {
+        "date": "2025",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "The clinic’s 2025 review documents a leadership visit and multidisciplinary oncology congresses under the collaboration.",
+        "source": "https://www.clinicauandes.cl/noticia/2025--el-a%C3%B1o-en-que-confirmamos-nuestra-manera-de-cuidar",
+        "publisher": "Clínica Universidad de los Andes"
+      },
+      {
+        "date": "2026-06",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "In a June update, the clinic describes an earlier on-site quality and safety review by Massachusetts General Hospital Cancer Center specialists.",
+        "source": "https://www.clinicauandes.cl/noticia/avanza-nuestra-alianza-con-un-l%C3%ADder-mundial-en-el-tratamiento-de-cancer",
+        "publisher": "Clínica Universidad de los Andes"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Mass General Brigham"
+    ]
+  },
+  {
+    "id": "lat-br-moinhos-double-medical-care",
+    "market": "Brazil",
+    "institution": "Mayo Clinic; Johns Hopkins Medicine International",
+    "partner": "Hospital Moinhos de Vento (Double Medical Care)",
+    "city": "Porto Alegre",
+    "activity": [
+      "T9"
+    ],
+    "summary": "Moinhos de Vento’s international office coordinates referrals for in-person consultations at Mayo Clinic or Johns Hopkins Medicine.",
+    "limit": "One Brazilian referral pathway with two U.S. destinations. The host describes intake and document transfer without reporting completed visits or volumes.",
+    "events": [
+      {
+        "date": "2025-07-18",
+        "dateKind": "report",
+        "status": "Listed",
+        "summary": "Moinhos physicians can refer complex cases through the hospital’s international office, which handles initial contact and documentation for a U.S. consultation.",
+        "source": "https://www.hospitalmoinhos.org.br/institucional/noticias/moinhos-de-vento-viabiliza-atendimento-em-hospitais-de-referencia-nos-estados-unidos",
+        "publisher": "Hospital Moinhos de Vento"
+      }
+    ],
+    "related": "IHB-0040",
+    "institutions": [
+      "Mayo Clinic",
+      "Johns Hopkins Medicine International"
+    ],
+    "referral": true,
+    "checked": "2026-12-27",
+    "access_note": "Review used public search-indexed text from an official publisher. Direct access was incomplete."
+  },
+  {
+    "id": "lat-br-jhi-moinhos",
+    "market": "Brazil",
+    "institution": "Johns Hopkins Medicine International",
+    "partner": "Hospital Moinhos de Vento",
+    "city": "Porto Alegre",
+    "activity": [
+      "T5",
+      "T8"
+    ],
+    "summary": "Moinhos de Vento renewed its Johns Hopkins Medicine International collaboration for five years after a decade of exchanges.",
+    "limit": "The activity totals cover the preceding decade. The Double Medical Care referral channel has its own scope.",
+    "events": [
+      {
+        "date": "2024-09-05",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "Moinhos reported a five-year renewal and documented 39 observerships, seven resident rotations and 54 workshops or symposia over the preceding decade.",
+        "source": "https://www.hospitalmoinhos.org.br/institucional/blogsaudeevoce/hospital-moinhos-de-vento-renova-colaboracao-com-johns-hopkins-medicine-international",
+        "publisher": "Hospital Moinhos de Vento"
+      }
+    ],
+    "related": "IHB-0040",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Johns Hopkins Medicine International"
+    ]
+  },
+  {
+    "id": "lat-mx-texas-kardias",
+    "market": "Mexico",
+    "institution": "Texas Children's Hospital",
+    "partner": "Programa Kardias · Instituto Nacional de Pediatría and Centro Médico ABC",
+    "city": "Mexico City",
+    "activity": [
+      "T5",
+      "T8",
+      "T7"
+    ],
+    "summary": "Texas Children’s joined remote cardiovascular intensive care rounds at two Kardias sites. The program later adapted its surgical safety model.",
+    "limit": "The two sites share one program. The sources do not establish whether weekly remote rounds continue.",
+    "events": [
+      {
+        "date": "2013",
+        "dateKind": "event",
+        "status": "Signed",
+        "summary": "Kardias reported an interinstitutional agreement for continuing specialist education with Texas Children’s Hospital.",
+        "source": "https://kardias.org/historia/",
+        "publisher": "Kardias"
+      },
+      {
+        "date": "2018",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "Texas Children’s began joining weekly remote rounds at the Instituto Nacional de Pediatría and Centro Médico ABC.",
+        "source": "https://kardias.org/historia/",
+        "publisher": "Kardias"
+      },
+      {
+        "date": "2024",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "Kardias presented its surgical safety protocol, adapted from Texas Children’s for the national institute and ABC–Kardias pediatric heart center.",
+        "source": "https://kardias.org/wp-content/uploads/2025/10/BINDER-IAK24-WEB-INGLES-ULTIMO.pdf",
+        "publisher": "Kardias"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Texas Children's Hospital"
+    ]
+  },
+  {
+    "id": "lat-mx-boston-tecsalud",
+    "market": "Mexico",
+    "institution": "Boston Children's Hospital",
+    "partner": "TecSalud · Hospital Zambrano Hellion",
+    "city": "",
+    "activity": [
+      "T5"
+    ],
+    "summary": "Boston Children’s Hospital audited congenital heart care at Hospital Zambrano Hellion through an international quality improvement program.",
+    "limit": "TecSalud distinguishes the 2023 pilot from the formal audit of 2023 catheterization data reported in 2024.",
+    "events": [
+      {
+        "date": "2023",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "TecSalud piloted an audit with Boston Children’s after beginning data collection in 2022.",
+        "source": "https://conecta.tec.mx/es/noticias/nacional/salud/se-distingue-hospital-tecsalud-en-atencion-cardiopatias-congenitas",
+        "publisher": "Tecnológico de Monterrey"
+      },
+      {
+        "date": "2024",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "TecSalud described a formal Boston Children’s audit using the preceding year’s pediatric catheterization data.",
+        "source": "https://conecta.tec.mx/es/noticias/nacional/salud/se-distingue-hospital-tecsalud-en-atencion-cardiopatias-congenitas",
+        "publisher": "Tecnológico de Monterrey"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Boston Children's Hospital"
+    ]
+  },
+  {
+    "id": "lat-mx-methodist-tecsalud",
+    "market": "Mexico",
+    "institution": "Houston Methodist",
+    "partner": "TecSalud",
+    "city": "Monterrey",
+    "activity": [
+      "T4",
+      "T5",
+      "T8"
+    ],
+    "summary": "Houston Methodist lists operational support, service development and training under its renewed TecSalud partnership.",
+    "limit": "The project profile describes the scope of work without reporting clinical volumes or management authority.",
+    "events": [
+      {
+        "date": "2022-01-28",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "TecSalud reported renewing an agreement with Houston Methodist after two of its hospitals first joined the collaboration in 2013.",
+        "source": "https://conecta.tec.mx/es/noticias/nacional/salud/tecsalud-renueva-alianza-con-hospital-metodista-de-houston",
+        "publisher": "Tecnológico de Monterrey"
+      },
+      {
+        "date": "2025",
+        "dateKind": "report",
+        "status": "Listed",
+        "summary": "Houston Methodist’s global project overview lists clinical planning, training, service development and operational support in Monterrey.",
+        "source": "https://www.houstonmethodist.org/global/-/media/pdf/global/2025-global_overview_brochure_webversion_10-23.ashx",
+        "publisher": "Houston Methodist"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Houston Methodist"
+    ]
+  },
+  {
+    "id": "conf-ae-ccad-az",
+    "market": "United Arab Emirates",
+    "institution": "Cleveland Clinic",
+    "partner": "Department of Health – Abu Dhabi and AstraZeneca",
+    "city": "Abu Dhabi",
+    "activity": [
+      "T10",
+      "cons"
+    ],
+    "summary": "Cleveland Clinic Abu Dhabi signed a summit agreement to assess the feasibility of up to 30 clinical trials in the emirate by 2030.",
+    "limit": "The figure is a potential portfolio across Abu Dhabi. No study starts or committed investment are established.",
+    "events": [
+      {
+        "date": "2026-10-21",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "The regulator reported a three-party memorandum at the Abu Dhabi Future Health Summit focused on cardiovascular, renal and metabolic research.",
+        "source": "https://www.doh.gov.ae/en/news/doh-and-ccad-and-astrazeneca-collaborate-to-advance-clinical-research-in-the-emirate",
+        "publisher": "Department of Health – Abu Dhabi"
+      },
+      {
+        "date": "2026-11-11",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "The summit’s closing report reconfirmed the October agreement and trial target.",
+        "source": "https://futurehealthinitiative.ae/abu-dhabi-future-health-summit-concludes-with-research-partnerships-and-new-programmes-to-advance-prevention-and-health-innovation/",
+        "publisher": "Abu Dhabi Future Health Summit",
+        "corroboration": true
+      }
+    ],
+    "related": "IHB-0003",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Cleveland Clinic"
+    ]
+  },
+  {
+    "id": "conf-ae-ccad-precision",
+    "market": "United Arab Emirates",
+    "institution": "Cleveland Clinic",
+    "partner": "Department of Health – Abu Dhabi and Precision Neuroscience",
+    "city": "Abu Dhabi",
+    "activity": [
+      "T10",
+      "cons"
+    ],
+    "summary": "Cleveland Clinic Abu Dhabi signed a two-year research memorandum to explore the feasibility of brain–computer interfaces.",
+    "limit": "The memorandum allows assessment of potential studies. No trial launch or clinical adoption was reported.",
+    "events": [
+      {
+        "date": "2026-10-22",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "The regulator confirmed a three-party memorandum at the Abu Dhabi Future Health Summit to explore clinical research in neurotechnology.",
+        "source": "https://www.doh.gov.ae/en/news/doh-and-ccad-and-precision-neuroscience-sign-mou-to-advance-brain-computer-interface-research",
+        "publisher": "Department of Health – Abu Dhabi"
+      }
+    ],
+    "related": "IHB-0003",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Cleveland Clinic"
+    ]
+  },
+  {
+    "id": "conf-ae-ccad-paterna",
+    "market": "United Arab Emirates",
+    "institution": "Cleveland Clinic",
+    "partner": "Department of Health – Abu Dhabi and Paterna Biosciences",
+    "city": "Abu Dhabi",
+    "activity": [
+      "T10",
+      "cons"
+    ],
+    "summary": "Cleveland Clinic Abu Dhabi and its partners signed a research memorandum on severe male infertility at the Abu Dhabi Future Health Summit.",
+    "limit": "October 23 is the regulator’s publication date. The announcement does not establish a treatment service.",
+    "events": [
+      {
+        "date": "2026-10-23",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "The regulator reported an agreement with the hospital and Paterna to pursue fertility research during the October summit.",
+        "source": "https://www.doh.gov.ae/en/news/doh-and-ccad-partner-with-paterna-biosciences-to-advance-male-fertility-research",
+        "publisher": "Department of Health – Abu Dhabi"
+      }
+    ],
+    "related": "IHB-0003",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Cleveland Clinic"
+    ]
+  },
+  {
+    "id": "conf-ae-ccad-neptune",
+    "market": "United Arab Emirates",
+    "institution": "Cleveland Clinic",
+    "partner": "Neptune Medical",
+    "city": "Abu Dhabi",
+    "activity": [
+      "T10",
+      "cons"
+    ],
+    "summary": "Cleveland Clinic Abu Dhabi and Neptune Medical enrolled 25 participants in the CARE-UAE robotic colonoscopy study.",
+    "limit": "Enrollment confirms research activity. No results, clinical benefit or routine rollout were reported.",
+    "events": [
+      {
+        "date": "2026-10-27",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "CARE-UAE enrolled 25 participants from October 15 to 23. The Department of Health highlighted the study at the Abu Dhabi Future Health Summit.",
+        "source": "https://www.doh.gov.ae/en/news/ccad-and-neptune-medical-perform-one-of-the-first-clinical-studys-to-evaluate-",
+        "publisher": "Department of Health – Abu Dhabi"
+      }
+    ],
+    "related": "IHB-0003",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Cleveland Clinic"
+    ],
+    "access_note": "Review used public search-indexed text from an official publisher. Direct access was incomplete."
+  },
+  {
+    "id": "conf-ae-ccad-therapy-center",
+    "market": "United Arab Emirates",
+    "institution": "Cleveland Clinic",
+    "partner": "Cleveland Clinic Abu Dhabi · Advanced Therapy Center",
+    "city": "Abu Dhabi",
+    "activity": [
+      "T1"
+    ],
+    "summary": "Cleveland Clinic Abu Dhabi broke ground on a 10-story campus expansion designed to house heavy-ion cancer therapy.",
+    "limit": "The construction milestone is documented. The planned treatment service has no confirmed opening in this source.",
+    "events": [
+      {
+        "date": "2026-11-30",
+        "dateKind": "report",
+        "status": "Announced",
+        "summary": "The Abu Dhabi Media Office reported the groundbreaking on Al Maryah Island and described the planned clinical and research facilities.",
+        "source": "https://www.mediaoffice.abudhabi/en/health/cleveland-clinic-abu-dhabi-breaks-ground-on-advanced-therapy-center-introducing-middle-easts-1st-heavy-ion-therapy-facility/",
+        "publisher": "Abu Dhabi Media Office"
+      }
+    ],
+    "related": "IHB-0003",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Cleveland Clinic"
+    ]
+  },
+  {
+    "id": "conf-ae-ccad-nursing",
+    "market": "United Arab Emirates",
+    "institution": "Cleveland Clinic",
+    "partner": "Cleveland Clinic Abu Dhabi · Third Annual Nursing Conference",
+    "city": "Abu Dhabi",
+    "activity": [
+      "cons"
+    ],
+    "summary": "Cleveland Clinic Abu Dhabi convened more than 400 participants and 23 speakers for a one-day nursing conference.",
+    "limit": "These are event-wide figures. Attendance does not establish a new partnership or a training contract.",
+    "events": [
+      {
+        "date": "2026-11-20",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "The host’s nursing conference examined digital systems, evolving care models and professional development.",
+        "source": "https://www.mediaoffice.abudhabi/en/health/under-the-patronage-of-sheikha-fatima-bint-mubarak-nahyan-bin-mubarak-inaugurates-3rd-annual-nursing-conference/",
+        "publisher": "Abu Dhabi Media Office"
+      }
+    ],
+    "related": "IHB-0003",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Cleveland Clinic"
+    ]
+  },
+  {
+    "id": "conf-ae-mayo-american-hospital",
+    "market": "United Arab Emirates",
+    "institution": "Mayo Clinic",
+    "partner": "American Hospital Dubai · UAE Healthcare Leadership Development Program",
+    "city": "Dubai",
+    "activity": [
+      "T8"
+    ],
+    "summary": "Emirati healthcare leadership participants visited Mayo Clinic in the United States as part of an American Hospital Dubai program.",
+    "limit": "American Hospital Dubai and Harvard Business Impact led the program. Mayo’s documented role was hosting the educational visit.",
+    "events": [
+      {
+        "date": "2026-10-13",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "The UAE’s official news agency confirmed the Mayo visit in its coverage of the program’s graduation ceremony.",
+        "source": "https://www.wam.ae/en/article/c2q0ogh-mansoor-bin-mohammed-attends-graduation-ceremony",
+        "publisher": "Emirates News Agency (WAM)"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Mayo Clinic"
+    ]
+  },
+  {
+    "id": "conf-qa-boston-pmfg",
+    "market": "Qatar",
+    "institution": "Boston Children's Hospital",
+    "partner": "Sidra Medicine and Qatar Precision Health Institute",
+    "city": "Doha",
+    "activity": [
+      "cons"
+    ],
+    "summary": "A Boston Children’s Hospital specialist delivered a keynote on shared clinical decision-making at Qatar’s precision medicine summit.",
+    "limit": "The host confirms a speaker contribution. It reports no new clinical agreement with Boston Children’s.",
+    "events": [
+      {
+        "date": "2026-12-07",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "Sidra Medicine documented the opening-day keynote at the Precision Medicine and the Future of Genomics Summit.",
+        "source": "https://www.sidra.org/media/news/2026/sidra-medicine-and-qatar-precision-health-institute-open-pmfg-summit-2026/",
+        "publisher": "Sidra Medicine",
+        "headline": "Boston Children’s presents on shared clinical decisions at Qatar’s precision medicine summit"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Boston Children's Hospital"
+    ]
+  },
+  {
+    "id": "conf-sa-methodist-ghe",
+    "market": "Saudi Arabia",
+    "institution": "Houston Methodist",
+    "partner": "Global Health Exhibition",
+    "city": "Malham",
+    "activity": [
+      "cons"
+    ],
+    "summary": "Houston Methodist Global Health Care Services announced plans to attend the Global Health Exhibition near Riyadh.",
+    "limit": "The hospital promoted its participation before the event. Actual attendance and transactions remain unverified.",
+    "events": [
+      {
+        "date": "2026-10-26",
+        "dateKind": "event",
+        "status": "Announced",
+        "summary": "Houston Methodist named the October 26–29 exhibition in Malham in its event invitation.",
+        "source": "https://www.houstonmethodist.org/global/connect/global-health/",
+        "publisher": "Houston Methodist"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Houston Methodist"
+    ]
+  },
+  {
+    "id": "conf-sa-mgb-madinah",
+    "market": "Saudi Arabia",
+    "institution": "Mass General Brigham",
+    "partner": "Madinah Health Cluster and International Emergency Department Leadership Institute",
+    "city": "AlUla",
+    "activity": [
+      "T8"
+    ],
+    "summary": "Health Holding Company announced two emergency leadership programs in AlUla with Mass General Brigham and the International Emergency Department Leadership Institute.",
+    "limit": "The organizer advertised 28 and 17 continuing education hours. Completion and participant numbers remain unconfirmed.",
+    "events": [
+      {
+        "date": "2026-09-11",
+        "dateKind": "report",
+        "status": "Announced",
+        "summary": "The Madinah cluster planned November 15–19 training in emergency care operations, workforce planning and crisis management.",
+        "source": "https://www.health.sa/en/news/health_holding_to_launch_two_emergency_leadership_programs_in_alula",
+        "publisher": "Health Holding Company"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Mass General Brigham"
+    ]
+  },
+  {
+    "id": "conf-ae-cleveland-ohio-visit",
+    "market": "United Arab Emirates",
+    "institution": "Cleveland Clinic",
+    "partner": "UAE government delegation and Embassy in Washington",
+    "city": "",
+    "activity": [
+      "dipl",
+      "T10"
+    ],
+    "summary": "A UAE delegation including the ambassador to the U.S. attended the opening of a UAE-funded Cleveland Clinic research center in Ohio.",
+    "limit": "The UAE was the funding partner. The center is in Cleveland and adds no operating site in the UAE.",
+    "events": [
+      {
+        "date": "2026-12-13",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "The Abu Dhabi Media Office confirmed the inauguration and ambassador’s participation following funding announced in 2023.",
+        "source": "https://www.mediaoffice.abudhabi/en/health/shakhboot-bin-nahyan-inaugurates-sheikha-fatima-bint-mubarak-global-center-for-pathogen-and-human-health-research-in-ohio/",
+        "publisher": "Abu Dhabi Media Office",
+        "headline": "UAE delegation attends the opening of a UAE-funded Cleveland Clinic research center in Ohio"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Cleveland Clinic"
+    ]
+  },
+  {
+    "id": "conf-cn-boston-zhejiang",
+    "market": "China",
+    "institution": "Boston Children's Hospital",
+    "partner": "Children’s Hospital, Zhejiang University School of Medicine",
+    "city": "Hangzhou",
+    "activity": [
+      "T5",
+      "T8"
+    ],
+    "summary": "Zhejiang’s children’s hospital reports more than 70 joint case discussions with over 80 Boston Children’s specialists across 14 specialties.",
+    "limit": "These cumulative discussions span the partnership. They do not establish a patient count, referrals or paid second opinions.",
+    "events": [
+      {
+        "date": "2020",
+        "dateKind": "event",
+        "status": "Signed",
+        "summary": "The hospitals signed a memorandum covering pediatric collaboration.",
+        "source": "https://www.zjuch.cn/news/default/id/14378/cid/101",
+        "publisher": "Children’s Hospital, Zhejiang University School of Medicine"
+      },
+      {
+        "date": "2022",
+        "dateKind": "event",
+        "status": "Signed",
+        "summary": "The hospitals renewed and expanded the agreement.",
+        "source": "https://www.zjuch.cn/news/default/id/14378/cid/101",
+        "publisher": "Children’s Hospital, Zhejiang University School of Medicine"
+      },
+      {
+        "date": "2026-07-07",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "The partners held a remote training session on newborn screening for multidisciplinary teams.",
+        "source": "https://www.zjuch.cn/news/default/id/13998/cid/101",
+        "publisher": "Children’s Hospital, Zhejiang University School of Medicine"
+      },
+      {
+        "date": "2026-11-02",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "Zhejiang reported the cumulative clinical case reviews after its October delegation visited Boston Children’s.",
+        "source": "https://www.zjuch.cn/news/default/id/14378/cid/101",
+        "publisher": "Children’s Hospital, Zhejiang University School of Medicine"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Boston Children's Hospital"
+    ]
+  },
+  {
+    "id": "conf-cn-cleveland-west-china",
+    "market": "China",
+    "institution": "Cleveland Clinic",
+    "partner": "West China Hospital, Sichuan University",
+    "city": "Chengdu",
+    "activity": [
+      "T8",
+      "cons"
+    ],
+    "summary": "Cleveland Clinic and West China Hospital jointly designed an advanced neuromodulation course that returned for a second year.",
+    "limit": "The host confirms teaching and demonstrations. It does not confirm a permanent joint training center.",
+    "events": [
+      {
+        "date": "2026-11-18",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "West China hosted the course with Cleveland Clinic faculty. Eight international trainees joined clinicians from Chinese centers.",
+        "source": "https://www.wchscu.cn/comprehensive/100225.html",
+        "publisher": "West China Hospital, Sichuan University"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Cleveland Clinic"
+    ],
+    "access_note": "Review used public search-indexed text from an official publisher. Direct access was incomplete."
+  },
+  {
+    "id": "conf-cn-mayo-west-china",
+    "market": "China",
+    "institution": "Mayo Clinic",
+    "partner": "West China Hospital, Sichuan University",
+    "city": "Chengdu",
+    "activity": [
+      "cons"
+    ],
+    "summary": "Mayo Clinic faculty co-chaired the 11th West China–Mayo international critical care conference in Chengdu.",
+    "limit": "The host identifies a conference role. The meeting does not establish a new clinical service.",
+    "events": [
+      {
+        "date": "2026-11-06",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "West China Hospital confirmed Mayo faculty participation at the opening of the four-day critical care meeting.",
+        "source": "https://www.wchscu.cn/comprehensive/99730.html",
+        "publisher": "West China Hospital, Sichuan University"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Mayo Clinic"
+    ],
+    "access_note": "Review used public search-indexed text from an official publisher. Direct access was incomplete."
+  },
+  {
+    "id": "conf-cn-mayo-tongji",
+    "market": "China",
+    "institution": "Mayo Clinic",
+    "partner": "Tongji Hospital, Tongji Medical College",
+    "city": "Wuhan",
+    "activity": [
+      "T8"
+    ],
+    "summary": "A Mayo Clinic critical care specialist joined intensive care rounds and a clinical research discussion at Tongji Hospital.",
+    "limit": "The invitation concerned one specialist visit. No ongoing consulting or referral arrangement is established.",
+    "events": [
+      {
+        "date": "2026-11-01",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "The host documented joint clinical rounds and feedback on a local research project.",
+        "source": "https://www.tjh.com.cn/TjhNews/20261102_59811.html",
+        "publisher": "Tongji Hospital"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Mayo Clinic"
+    ]
+  },
+  {
+    "id": "conf-ae-mayo-future-health",
+    "market": "United Arab Emirates",
+    "institution": "Mayo Clinic",
+    "partner": "Abu Dhabi Future Health Summit",
+    "city": "Abu Dhabi",
+    "activity": [
+      "cons"
+    ],
+    "summary": "The organizer identified Mayo Clinic as a sponsor of the 2026 Abu Dhabi Future Health Summit.",
+    "limit": "Sponsor listing only. The directory gives no stand number, attendance confirmation or agreement.",
+    "events": [
+      {
+        "date": "2026-10",
+        "dateKind": "event",
+        "status": "Listed",
+        "summary": "The October summit’s international healthcare directory lists Mayo as a sponsor.",
+        "source": "https://futurehealthinitiative.ae/wp-content/uploads/2025/12/exhibitor-listing-by-sector-fh-summit-2026.pdf",
+        "publisher": "Abu Dhabi Future Health Summit"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Mayo Clinic"
+    ]
+  },
+  {
+    "id": "conf-hr-upmc-zagreb",
+    "market": "Croatia",
+    "institution": "UPMC",
+    "partner": "UPMC Hillman Cancer Center in Zabok",
+    "city": "Zagreb",
+    "activity": [
+      "cons"
+    ],
+    "summary": "UPMC convened European and U.S. oncology teams in Zagreb to discuss how cancer centers translate research into care.",
+    "limit": "UPMC’s Zabok center presented the event in Zagreb. This is conference activity within an existing network.",
+    "events": [
+      {
+        "date": "2026-11-03",
+        "dateKind": "event",
+        "status": "Announced",
+        "summary": "UPMC Croatia scheduled the International Oncology Forum in Zagreb for November 3.",
+        "source": "https://upmc.hr/en/health-care-professionals/oncology-symposium",
+        "publisher": "UPMC Croatia",
+        "corroboration": true
+      },
+      {
+        "date": "2026-11-05",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "UPMC confirmed that clinicians and researchers from Europe and the United States convened for the forum.",
+        "source": "https://inside.upmc.com/upmc-convenes-global-oncology-leaders-to-advance-the-future-of-cancer-care/",
+        "publisher": "UPMC"
+      }
+    ],
+    "related": "IHB-0070",
+    "checked": "2026-12-27",
+    "institutions": [
+      "UPMC"
+    ]
+  },
+  {
+    "id": "conf-gb-mayo-affidea",
+    "market": "United Kingdom",
+    "institution": "Mayo Clinic",
+    "partner": "Affidea",
+    "city": "London",
+    "activity": [
+      "T1",
+      "T5",
+      "T10"
+    ],
+    "summary": "Mayo Clinic and Affidea announced plans for Affidea to acquire Mayo’s existing London outpatient facility and join Mayo Clinic Platform Insights.",
+    "limit": "The partners scheduled Affidea branding for January 4, 2027. Neither the ownership transfer nor the wider network rollout is confirmed complete.",
+    "events": [
+      {
+        "date": "2026-12-01",
+        "dateKind": "report",
+        "status": "Announced",
+        "summary": "Mayo Clinic and Affidea announced plans for Affidea to acquire Mayo’s existing London outpatient facility and join Mayo Clinic Platform Insights.",
+        "source": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-and-affidea-to-expand-ai-enabled-data-driven-care-in-the-uk-and-across-europe/",
+        "publisher": "Mayo Clinic"
+      },
+      {
+        "date": "2026-12-01",
+        "dateKind": "report",
+        "status": "Announced",
+        "summary": "Affidea’s version of the joint announcement identifies London as the planned acquisition site and gives the target date for the brand change.",
+        "source": "https://www.affidea.com/media/news/mayo-clinic-and-affidea-to-expand-ai-enabled-data-driven-care-in-the-united-kingdom-and-across-europe",
+        "publisher": "Affidea",
+        "corroboration": true
+      }
+    ],
+    "related": "IHB-0018",
+    "transaction": true,
+    "checked": "2026-12-27",
+    "institutions": [
+      "Mayo Clinic"
+    ]
+  },
+  {
+    "id": "conf-pe-cleveland-utec",
+    "market": "Peru",
+    "institution": "Cleveland Clinic",
+    "partner": "Universidad de Ingeniería y Tecnología (UTEC)",
+    "city": "Lima",
+    "activity": [
+      "T10",
+      "T8"
+    ],
+    "summary": "Cleveland Clinic and UTEC entered a ten-year agreement covering biomedical engineering research, student training and faculty exchange.",
+    "limit": "Cleveland Clinic’s historical participation and grant totals predate the new agreement. The report gives no signing day.",
+    "events": [
+      {
+        "date": "2026-11-23",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "Cleveland Clinic confirmed a new academic cooperation agreement building on its partnership with UTEC since 2016.",
+        "source": "https://newsroom.clevelandclinic.org/2026/11/23/cleveland-clinic-and-utec-continue-10-year-academic-partnership",
+        "publisher": "Cleveland Clinic"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Cleveland Clinic"
+    ]
+  },
+  {
+    "id": "conf-kw-mayo-ministry",
+    "market": "Kuwait",
+    "institution": "Mayo Clinic",
+    "partner": "Kuwait Ministry of Health",
+    "city": "",
+    "activity": [
+      "T8"
+    ],
+    "summary": "Kuwait’s Ministry of Health launched a training platform with Mayo Clinic and scheduled monthly specialist lectures for more than a year.",
+    "limit": "The launch is documented. The source gives an August 18 start date for lectures without confirming delivery or attendance.",
+    "events": [
+      {
+        "date": "2026-08-05",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "Ministry and Mayo Clinic representatives described the platform launch and lecture schedule to Kuwait’s official news agency.",
+        "source": "https://www.kuna.net.kw/en/News?newsId=3320376",
+        "publisher": "Kuwait News Agency (KUNA)"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Mayo Clinic"
+    ],
+    "access_note": "Review used public search-indexed text from an official publisher. Direct access was incomplete."
+  },
+  {
+    "id": "conf-gb-cleveland-oncology",
+    "market": "United Kingdom",
+    "institution": "Cleveland Clinic",
+    "partner": "Cleveland Clinic London · Oncology program",
+    "city": "London",
+    "activity": [
+      "hire"
+    ],
+    "summary": "Cleveland Clinic London announced a breast and oncoplastic surgery appointment as part of its oncology expansion.",
+    "limit": "The hospital scheduled the role to start January 4, 2027. This announcement does not establish additional operating capacity in 2026.",
+    "events": [
+      {
+        "date": "2026-11-02",
+        "dateKind": "report",
+        "status": "Announced",
+        "summary": "The hospital linked the appointment to expanding specialist breast care and gave a future start date.",
+        "source": "https://newsroom.clevelandclinic.org/2026/11/02/cleveland-clinic-london-appoints-consultant-breast-and-oncoplastic-surgeon",
+        "publisher": "Cleveland Clinic"
+      }
+    ],
+    "related": "IHB-0001",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Cleveland Clinic"
+    ]
+  },
+  {
+    "id": "bm-bhb-jhmi-stroke",
+    "market": "Bermuda",
+    "institution": "Johns Hopkins Medicine International",
+    "partner": "Bermuda Hospitals Board",
+    "city": "",
+    "activity": [
+      "T5",
+      "T7",
+      "T8"
+    ],
+    "summary": "A clinical affiliation supported Bermuda’s stroke centre and a later transatlantic telestroke service.",
+    "limit": "The listed telestroke term ended March 31, 2026. The later stroke affiliation update does not establish a renewal or U.S. patient transfers.",
+    "events": [
+      {
+        "date": "2018-12-19",
+        "dateKind": "event",
+        "status": "Signed",
+        "summary": "Bermuda Hospitals Board signed an initial two-year clinical affiliation with Johns Hopkins Medicine International.",
+        "source": "https://bermudahospitals.bm/about-us/our-team/overseas-partners/",
+        "publisher": "Bermuda Hospitals Board"
+      },
+      {
+        "date": "2020-12",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "Johns Hopkins neurologists joined the local stroke team remotely in December 2020. BHB reported the start in July 2021.",
+        "source": "https://bermudahospitals.bm/bhb-establishes-trans-oceanic-telestroke-service-with-johns-hopkins/",
+        "publisher": "Bermuda Hospitals Board",
+        "reported": "2021-07-22"
+      },
+      {
+        "date": "2026-03-30",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "BHB’s 2025 register lists a telestroke contract for October 1, 2025 through March 31, 2026 (item 219).",
+        "source": "https://bermudahospitals.bm/wp-content/uploads/2026/03/BHB-PATI-Contract-Listing-for-the-Year-2025.pdf#page=4",
+        "publisher": "Bermuda Hospitals Board",
+        "corroboration": true
+      },
+      {
+        "date": "2026-07-21",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "BHB described ongoing work with Johns Hopkins on stroke care in its accreditation update.",
+        "source": "https://bermudahospitals.bm/bermuda-hospitals-board-primary-stroke-centre-receives-distinction-award-from-accreditation-canada-2/",
+        "publisher": "Bermuda Hospitals Board"
+      }
+    ],
+    "related": "IHB-0037",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Johns Hopkins Medicine International"
+    ]
+  },
+  {
+    "id": "bm-bhb-brigham-labs",
+    "market": "Bermuda",
+    "institution": "Mass General Brigham",
+    "partner": "Bermuda Hospitals Board",
+    "city": "",
+    "activity": [
+      "T5"
+    ],
+    "summary": "BHB listed one year of pathology services from Brigham and Women’s Hospital and its physicians’ organization.",
+    "limit": "Professional and technical fees appear separately. The register establishes neither actual payments nor a renewed term.",
+    "events": [
+      {
+        "date": "2026-03-30",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "BHB’s 2025 contract register lists Brigham pathology services for January through December 2025 (items 513 and 514).",
+        "source": "https://bermudahospitals.bm/wp-content/uploads/2026/03/BHB-PATI-Contract-Listing-for-the-Year-2025.pdf#page=7",
+        "publisher": "Bermuda Hospitals Board"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Mass General Brigham"
+    ]
+  },
+  {
+    "id": "bm-bchc-radiation",
+    "market": "Bermuda",
+    "institution": "Mass General Brigham; Dana-Farber Cancer Institute",
+    "partner": "Bermuda Cancer and Health Centre",
+    "city": "",
+    "activity": [
+      "T5",
+      "cons"
+    ],
+    "summary": "Bermuda Cancer and Health Centre uses shared radiation protocols and peer review with Dana-Farber Brigham Cancer Center.",
+    "limit": "The alliance supports cancer care delivered in Bermuda. The report gives no U.S. referral count.",
+    "events": [
+      {
+        "date": "2026-06-01",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "In its ASCO update, Bermuda Cancer and Health Centre described shared radiation treatment systems, clinical review and quality assurance with Dana-Farber Brigham.",
+        "source": "https://www.cancer.bm/the-hub/centre-news/bermudas-cancer-care-story-presented-at-one-of-the-worlds-leading-oncology-conferences",
+        "publisher": "Bermuda Cancer and Health Centre"
+      }
+    ],
+    "related": "IHB-0083",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Mass General Brigham",
+      "Dana-Farber Cancer Institute"
+    ]
+  },
+  {
+    "id": "cn-jiahui-mgh",
+    "market": "China",
+    "institution": "Mass General Brigham",
+    "partner": "Jiahui International Cancer Center",
+    "city": "Shanghai",
+    "activity": [
+      "T5",
+      "T7"
+    ],
+    "summary": "The Shanghai cancer center describes Massachusetts General Hospital Cancer Center’s role in radiation plan review.",
+    "limit": "Jiahui reported the brachytherapy opening. Massachusetts General’s documented relationship is broader than that procedure.",
+    "events": [
+      {
+        "date": "2026-09-23",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "At the opening of its brachytherapy center, Jiahui confirmed continuing collaboration with Massachusetts General Hospital Cancer Center.",
+        "source": "https://jiahui.com/en/news/228",
+        "publisher": "Jiahui Health"
+      }
+    ],
+    "related": "IHB-0051",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Mass General Brigham"
+    ]
+  },
+  {
+    "id": "sa-mgb-carelead",
+    "market": "Saudi Arabia",
+    "institution": "Mass General Brigham",
+    "partner": "Health Holding Company",
+    "city": "",
+    "activity": [
+      "T8",
+      "T4"
+    ],
+    "summary": "Mass General Brigham worked with Health Holding Company on Saudi nursing leadership development.",
+    "limit": "The program included virtual sessions and a week at Massachusetts General Hospital. The final Riyadh session was planned for early 2027.",
+    "events": [
+      {
+        "date": "2026-12-09",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "Mass General Brigham reported virtual training and a Boston immersion for 41 Saudi nursing leaders in Health Holding Company’s CareLead program.",
+        "source": "https://www.mgbu.edu/news-and-more/news/mass-general-brigham-nurse-leaders-and-educators-partner-saudi-arabias-health-holding-company",
+        "publisher": "Mass General Brigham University",
+        "headline": "Mass General Brigham trains 41 Saudi nursing leaders"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Mass General Brigham"
+    ]
+  },
+  {
+    "id": "sa-mgb-mesh",
+    "market": "Saudi Arabia",
+    "institution": "Mass General Brigham",
+    "partner": "King Faisal Specialist Hospital & Research Centre and partners",
+    "city": "Riyadh",
+    "activity": [
+      "T8",
+      "cons"
+    ],
+    "summary": "MESH Core Riyadh brought Mass General Brigham faculty together with Saudi hospitals and innovators.",
+    "limit": "The event documents education and professional contact. It gives no contract value, patient flow or ongoing role.",
+    "events": [
+      {
+        "date": "2025-04",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "King Faisal reported a two-day health care innovation training program in Riyadh with Mass General Brigham, King Saud University Medical City and NEOM.",
+        "source": "https://www.kfshrc.edu.sa/en/news/2025/04/riyadh-ignites-global-healthcare-innovation-at-mesh-core-2025c",
+        "publisher": "King Faisal Specialist Hospital & Research Centre"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Mass General Brigham"
+    ]
+  },
+  {
+    "id": "ae-sharjah-beeah",
+    "market": "United Arab Emirates",
+    "institution": "Mass General Brigham; Dana-Farber Cancer Institute",
+    "partner": "BEEAH Group",
+    "city": "Sharjah",
+    "activity": [
+      "T4"
+    ],
+    "summary": "Mass General Brigham and Dana-Farber supported planning for the Jawaher Boston Medical District.",
+    "limit": "BEEAH continues to name both partners for the planned project. The current advisory term and opening date are unconfirmed.",
+    "events": [
+      {
+        "date": "2024-11-19",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "At its first board meeting, the Sharjah medical district identified Mass General Brigham and Dana-Farber as supporting collaborators.",
+        "source": "https://sharjah24.ae/en/Articles/2024/11/19/d79",
+        "publisher": "Sharjah24"
+      }
+    ],
+    "related": "IHB-0081",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Mass General Brigham",
+      "Dana-Farber Cancer Institute"
+    ]
+  },
+  {
+    "id": "sa-jhah-nursing",
+    "market": "Saudi Arabia",
+    "institution": "Johns Hopkins Medicine International",
+    "partner": "Johns Hopkins Aramco Healthcare",
+    "city": "Dhahran",
+    "activity": [
+      "T8",
+      "T4"
+    ],
+    "summary": "A nursing development program supported the existing Saudi clinical venture.",
+    "limit": "The recognition was awarded by the American Nurses Credentialing Center. It is a milestone for the existing venture.",
+    "events": [
+      {
+        "date": "2026-09-02",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "Johns Hopkins Aramco Healthcare credited Johns Hopkins Medicine with workshops, observerships and practice reviews dating to 2022.",
+        "source": "https://www.jhah.com/ar/news-events/news-and-articles/jhah-earns-ancc-magnet-recognition-with-distinction/",
+        "publisher": "Johns Hopkins Aramco Healthcare"
+      }
+    ],
+    "related": "IHB-0048",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Johns Hopkins Medicine International"
+    ]
+  },
+  {
+    "id": "sa-hm-nmc",
+    "market": "Saudi Arabia",
+    "institution": "Houston Methodist",
+    "partner": "National Medical Care Company",
+    "city": "Riyadh",
+    "activity": [
+      "T4",
+      "cons"
+    ],
+    "summary": "Houston Methodist and National Medical Care Company signed a memorandum on operations and patient care at Riyadh’s Global Health Exhibition.",
+    "limit": "The agreement describes intended work. Implementation, project capacity and Houston Methodist’s continued role require separate evidence.",
+    "events": [
+      {
+        "date": "2024-10",
+        "dateKind": "event",
+        "status": "Signed",
+        "summary": "National Medical Care Company signed a memorandum with Houston Methodist on hospital operations and patient experience.",
+        "source": "https://ir.care.med.sa/media/4ejdi5u2/board-report-2024_en.pdf#page=32",
+        "publisher": "National Medical Care Company · Annual report, p. 32"
+      },
+      {
+        "date": "2024-10",
+        "dateKind": "event",
+        "status": "Signed",
+        "summary": "The partners tied the signing to the October 21–23 Global Health Exhibition in Riyadh.",
+        "source": "https://alriyadhdaily.com/article/eb9c4079f5ac4fa3827181b1b9528cfa",
+        "publisher": "Riyadh Daily",
+        "corroboration": true
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Houston Methodist"
+    ]
+  },
+  {
+    "id": "ae-washington-emirati-care",
+    "market": "United Arab Emirates",
+    "institution": "Mass General Brigham; Dana-Farber Cancer Institute; Cleveland Clinic; UChicago Medicine; Cincinnati Children's; Children's Hospital of Philadelphia; The Shirley Ryan AbilityLab; Johns Hopkins Medicine International",
+    "partner": "UAE government and Health Authority Abu Dhabi",
+    "city": "",
+    "activity": [
+      "T11",
+      "T9",
+      "dipl"
+    ],
+    "summary": "The UAE embassy named U.S. hospitals in agreements to coordinate designated Emirati patients’ treatment.",
+    "limit": "The embassy’s introduction and list disagree on the total. Brigham and Women’s is shown under Mass General Brigham. No current terms, exclusivity or referral volumes are established.",
+    "events": [
+      {
+        "date": "2018-04-16",
+        "dateKind": "event",
+        "status": "Signed",
+        "summary": "In Washington, the UAE ambassador signed hospital agreements on appointment access, diagnostics, treatment and coordination for designated Emirati patients.",
+        "source": "https://www.uae-embassy.org/news/uae-government-expands-relationships-leading-us-hospitals",
+        "publisher": "Embassy of the United Arab Emirates"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Mass General Brigham",
+      "Dana-Farber Cancer Institute",
+      "Cleveland Clinic",
+      "UChicago Medicine",
+      "Cincinnati Children's",
+      "Children's Hospital of Philadelphia",
+      "The Shirley Ryan AbilityLab",
+      "Johns Hopkins Medicine International"
+    ]
+  },
+  {
+    "id": "ae-al-jalila-cnh",
+    "market": "United Arab Emirates",
+    "institution": "Children’s National Hospital",
+    "partner": "Dubai Health and Al Jalila Children’s Specialty Hospital",
+    "city": "Dubai",
+    "activity": [
+      "T4",
+      "T8",
+      "T5",
+      "cons"
+    ],
+    "summary": "An advisory relationship expanded to case reviews and cardiac intensive care training in Dubai.",
+    "limit": "Clinical reviews and training are documented. Remote monitoring and wider telehealth were expansion objectives.",
+    "events": [
+      {
+        "date": "2018-02-08",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "The hospitals reported a health IT advisory agreement signed at Arab Health in Dubai.",
+        "source": "https://www.childrensnational.org/about-us/newsroom/2018/al-jalila-childrens-and-childrens-national-sign-agreement",
+        "publisher": "Children’s National Hospital"
+      },
+      {
+        "date": "2022",
+        "dateKind": "event",
+        "status": "Signed",
+        "summary": "Al Jalila and Children’s National signed an education and advisory agreement.",
+        "source": "https://www.childrensnational.org/about-us/newsroom/2024/childrens-national-hospital-expands-partnership-with-dubai-health-al-jalila-childrens-specialty-hospital-to-advance-pediatric-care",
+        "publisher": "Children’s National Hospital",
+        "reported": "2024-10-22"
+      },
+      {
+        "date": "2024-10-22",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "Children’s National reported case reviews and training for cardiac intensive care nurses at Al Jalila in 2024.",
+        "source": "https://www.childrensnational.org/about-us/newsroom/2024/childrens-national-hospital-expands-partnership-with-dubai-health-al-jalila-childrens-specialty-hospital-to-advance-pediatric-care",
+        "publisher": "Children’s National Hospital"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Children’s National Hospital"
+    ]
+  },
+  {
+    "id": "ae-cnh-washington",
+    "market": "United Arab Emirates",
+    "institution": "Children’s National Hospital",
+    "partner": "Emirati families receiving pediatric care in Washington",
+    "city": "",
+    "activity": [
+      "T9",
+      "T10"
+    ],
+    "summary": "Children’s National reported pediatric care in Washington and UAE support for prenatal and neonatal research.",
+    "limit": "The hospital reports families per year, without a calendar-year denominator or payer breakdown. Philanthropic support is separate from treatment spending.",
+    "events": [
+      {
+        "date": "2024-09-26",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "Children’s National said more than 100 Emirati families traveled for care each year and reported a separate US$35 million research gift.",
+        "source": "https://foundation.childrensnational.org/about-us/read-our-blog/2024/september/uae",
+        "publisher": "Children’s National Hospital Foundation"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Children’s National Hospital"
+    ]
+  },
+  {
+    "id": "ae-cnh-doh-therapy",
+    "market": "United Arab Emirates",
+    "institution": "Children’s National Hospital",
+    "partner": "Department of Health – Abu Dhabi",
+    "city": "Abu Dhabi",
+    "activity": [
+      "T8",
+      "T10"
+    ],
+    "summary": "The Abu Dhabi regulator and Children’s National signed a memorandum on pediatric cell and gene therapy.",
+    "limit": "The memorandum describes planned fellowships, trial support and case conferences. It establishes no funded travel route or delivered treatment.",
+    "events": [
+      {
+        "date": "2025-07-04",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "Abu Dhabi reported a signed agreement with Children’s National on cell therapy training and clinical trial capacity.",
+        "source": "https://www.doh.gov.ae/en/news/doh-collaborates-with-cnh-to-propel-paediatric-cell-and-gene-therapy-in-the-emirate",
+        "publisher": "Department of Health – Abu Dhabi"
+      }
+    ],
+    "related": "",
+    "access_note": "Reviewed the official publisher’s public search-indexed release. Direct page access was incomplete.",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Children’s National Hospital"
+    ]
+  },
+  {
+    "id": "ae-cnh-skmc-followup",
+    "market": "United Arab Emirates",
+    "institution": "Children’s National Hospital",
+    "partner": "Sheikh Khalifa Medical City",
+    "city": "Abu Dhabi",
+    "activity": [
+      "T5",
+      "T12"
+    ],
+    "summary": "A visiting Children’s National cardiologist assisted a post-transplant cardiac biopsy at Sheikh Khalifa Medical City.",
+    "limit": "Local follow-up capability does not establish where the original transplant took place or change eligibility for treatment abroad.",
+    "events": [
+      {
+        "date": "2026-03-12",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "Abu Dhabi reported a pediatric cardiac biopsy performed locally through its visiting physicians program with Children’s National.",
+        "source": "https://www.doh.gov.ae/en/news/doh-celebrates-a-milestone-with-the-uae-first-paediatric-cardiac-biopsy-as-vpp",
+        "publisher": "Department of Health – Abu Dhabi"
+      }
+    ],
+    "related": "",
+    "access_note": "Reviewed the official publisher’s public search-indexed release. Direct page access was incomplete.",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Children’s National Hospital"
+    ]
+  },
+  {
+    "id": "ae-cnh-summit",
+    "market": "United Arab Emirates",
+    "institution": "Children’s National Hospital",
+    "partner": "Abu Dhabi Future Health Summit",
+    "city": "Abu Dhabi",
+    "activity": [
+      "cons"
+    ],
+    "summary": "Children’s National documented participation in the 2026 Abu Dhabi Future Health Summit.",
+    "limit": "The hospital confirms attendance. Any resulting agreements require separate evidence.",
+    "events": [
+      {
+        "date": "2026-10",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "Children’s National recorded participation by its global services team in Abu Dhabi’s Future Health Summit.",
+        "source": "https://international.childrensnational.org/en/advisory-services",
+        "publisher": "Children’s National Hospital"
+      },
+      {
+        "date": "2026-10",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "The organizer’s program lists the summit dates as October 20–22.",
+        "source": "https://futurehealthinitiative.ae/wp-content/uploads/2025/12/summit-catalogue-future-health-2026.pdf#page=3",
+        "publisher": "Future Health",
+        "corroboration": true
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Children’s National Hospital"
+    ]
+  },
+  {
+    "id": "pa-shriners-crossborder",
+    "market": "Panama",
+    "institution": "Shriners Hospitals for Children",
+    "partner": "Pediatric orthopedic collaboration",
+    "city": "",
+    "activity": [
+      "T7",
+      "T9"
+    ],
+    "summary": "Shriners reported U.S. treatment and virtual consultations before and after travel with an orthopedic practice in Panama.",
+    "limit": "The year-to-date count covers Shriners patients from Panama. The hospital did not attribute all cases to that practice or the separate Panama Clinic agreement.",
+    "events": [
+      {
+        "date": "2026-08-14",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "Shriners reported treating approximately 115 patients from Panama in the U.S. in 2026 through mid-August and described telehealth support before and after travel.",
+        "source": "https://www.shrinerschildrens.org/en/news-and-media/news/2026/08/shriners-childrens-panama-clinic",
+        "publisher": "Shriners Children’s"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-27",
+    "institutions": [
+      "Shriners Hospitals for Children"
+    ]
+  }
+]

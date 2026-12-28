@@ -13,7 +13,8 @@ export const TACTICS = {
   T3: "Management contract",
   T4: "Consulting / advisory",
   T5: "Strategic partnership",
-  T6: "In-Country Representative",
+  T6: "Representative service",
+  T12: "Local clinical services",
   T7: "Remote care / second opinion",
   T8: "Education / training",
   T9: "Inbound patient channel",
@@ -32,6 +33,7 @@ export const COLORS = {
   T9: "#4C5969",
   T10: "#6D4596",
   T11: "#b06a14",
+  T12: "#862641",
 };
 export const STATUSES = Object.keys(STATUS_LABELS);
 export const REGIONS = [

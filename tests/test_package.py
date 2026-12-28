@@ -15,7 +15,14 @@ class PublicPackage(unittest.TestCase):
             r=Path(d)
             required += ['assets/profile.mjs','assets/profile.css','assets/presentation.mjs','assets/reader.css','assets/icons/shield.svg','assets/icons/globe.svg','assets/icons/home.svg','assets/icons/link.svg','assets/icons/briefcase.svg','assets/icons/users.svg','assets/icons/book-open.svg']
             for name in required:
-                target=r/name;target.parent.mkdir(parents=True,exist_ok=True);target.write_text('test')
+                target=r/name;target.parent.mkdir(parents=True,exist_ok=True)
+                target.write_text('[]' if target.suffix in {'.json','.geojson'} else 'test')
+            (r/'data/institutions.json').write_bytes((ROOT/'data/institutions.json').read_bytes())
+            (r/'data/evidence.json').write_text('{}')
+            (r/'data/tracker.csv').write_text((ROOT/'data/tracker.csv').read_text(encoding='utf-8-sig').splitlines()[0]+'\n')
+            outputs, _ = module.generate.build(r)
+            for path, content in outputs.items():
+                path.write_text(content)
             (r/'tests').mkdir();(r/'tests/private.txt').write_text('not public')
             (r/'assets/.private').write_text('not public')
             (r/'design-qa.md').write_text('engineering history')

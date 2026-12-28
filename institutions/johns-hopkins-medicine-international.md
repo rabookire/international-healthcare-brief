@@ -1,6 +1,6 @@
 # Johns Hopkins Medicine International
 
-Last verified: 2026-10-22. Inventory as of 2026-10-22.
+Last verified: 2026-12-27. Inventory as of 2026-12-27.
 
 [Interactive profile](./index.html?institution=Johns%20Hopkins%20Medicine%20International) · [Map slice](../map/?institution=Johns%20Hopkins%20Medicine%20International) · [All institutions](../institutions/)
 
@@ -12,7 +12,7 @@ Initial-inventory history is separate from lifecycle. Unknown means current stat
 
 | Record | Institution | Country | Region | Activity | Lifecycle | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| IHB-0037 | Johns Hopkins Medicine International | Bermuda | Americas | T4 Consulting/advisory | Operational | [Source](https://www.hopkinsmedicine.org/international/health-care-consulting/americas/bermuda-hospitals-board) |
+| IHB-0037 | Johns Hopkins Medicine International | Bermuda | Americas | T4 Consulting/advisory | Operational | [Source](https://bermudahospitals.bm/bermuda-hospitals-board-primary-stroke-centre-receives-distinction-award-from-accreditation-canada-2/) |
 | IHB-0038 | Johns Hopkins Medicine International | Bermuda | Americas | T11 Insurer Partnership | Operational | [Source](https://www.hopkinsmedicine.org/international/health-care-consulting/americas/bermuda-life-insurance) |
 | IHB-0039 | Johns Hopkins Medicine International | Colombia | Americas | T4 Consulting/advisory | Operational | [Source](https://www.hopkinsmedicine.org/international/health-care-consulting/americas/fundacion-santafe-de-bogota) |
 | IHB-0040 | Johns Hopkins Medicine International | Brazil | Americas | T4 Consulting/advisory | Operational | [Source](https://www.hopkinsmedicine.org/international/health-care-consulting/americas/hospital-moinhos-de-vento) |
@@ -21,7 +21,7 @@ Initial-inventory history is separate from lifecycle. Unknown means current stat
 | IHB-0043 | Johns Hopkins Medicine International | Pakistan | Asia Pacific | T4 Consulting/advisory | Operational | [Source](https://www.hopkinsmedicine.org/international/health-care-consulting/asia-pacific/shalamar-institute-health-sciences) |
 | IHB-0044 | Johns Hopkins Medicine International | Turkey | Europe | T4 Consulting/advisory | Operational | [Source](https://www.hopkinsmedicine.org/international/health-care-consulting/emea/anadolu-medical-center) |
 | IHB-0045 | Johns Hopkins Medicine International | Lebanon | Middle East (non-GCC) | T4 Consulting/advisory | Operational | [Source](https://www.hopkinsmedicine.org/international/health-care-consulting/emea/clemenceau-medical-center) |
-| IHB-0046 | Johns Hopkins Medicine International | United Arab Emirates | GCC | T4 Consulting/advisory | Operational | [Source](https://www.hopkinsmedicine.org/international/health-care-consulting/emea/clemenceau-medicine-international) |
+| IHB-0046 | Johns Hopkins Medicine International | United Arab Emirates | GCC | T4 Consulting/advisory | Operational | [Source](https://www.hopkinsmedicine.org/international/health-care-consulting/emea/visiting-physician-program) |
 | IHB-0047 | Johns Hopkins Medicine International | Saudi Arabia | GCC | T4 Consulting/advisory | Operational | [Source](https://www.hopkinsmedicine.org/international/health-care-consulting/emea/clemenceau-medicine-international) |
 | IHB-0048 | Johns Hopkins Medicine International | Saudi Arabia | GCC | T2 Joint venture | Operational | [Source](https://www.hopkinsmedicine.org/international/health-care-consulting/emea/johns-hopkins-aramco-healthcare) |
 | IHB-0105 | Johns Hopkins Medicine International | United Arab Emirates | GCC | T5 Strategic affiliation/partnership | Operational | [Source](https://www.hopkinsmedicine.org/neurology-neurosurgery/specialty-areas/khalifa-stroke-institute) |
@@ -68,19 +68,20 @@ Change log: 2026-10-20: Seeded from linked public primary source; original dates
 
 Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
 
-### Date not disclosed — Johns Hopkins supports development and oversight for Clemenceau’s Dubai facility.
+### Date not disclosed — Johns Hopkins combines facility support in Dubai with a visiting physician program at Clemenceau Medical Center.
 
 IHB-0046 · United Arab Emirates · Operational · T4 Consulting/advisory
 
-Analysis: Operational expertise can extend market presence through local partners. Assess the scope of the engagement before treating it as ownership or direct hospital management.
+Analysis: The visiting program adds specialty delivery to the existing advisory relationship.
 
-[Source](https://www.hopkinsmedicine.org/international/health-care-consulting/emea/clemenceau-medicine-international) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://www.hopkinsmedicine.org/international/health-care-consulting/emea/visiting-physician-program) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Reverified under the official Active Projects section; completed projects remain excluded. (https://www.hopkinsmedicine.org/international/health-care-consulting/emea).
+2026-12-27: Johns Hopkins combines facility support in Dubai with a visiting physician program at Clemenceau Medical Center.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: Johns Hopkins names neurosurgery, orthopaedic surgery and vascular surgery. Physician visits provide care in Dubai.
 
 ### Date not disclosed — Johns Hopkins collaborates with Clemenceau Medical Center in Beirut.
 
@@ -195,26 +196,27 @@ Change log: 2026-10-20: Seeded from linked public primary source; original dates
 
 Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
 
-### Date not disclosed — Johns Hopkins provides clinical-operations consulting to Bermuda Hospitals Board.
+### Date not disclosed — Bermuda Hospitals Board and Johns Hopkins maintain a clinical affiliation covering stroke care and other clinical services.
 
 IHB-0037 · Bermuda · Operational · T4 Consulting/advisory
 
-Analysis: Operational expertise can extend market presence through local partners. Assess the scope of the engagement before treating it as ownership or direct hospital management.
+Analysis: BHB records a telestroke term through March 31, 2026. Its July report confirms the broader affiliation. Renewal of the specific service contract remains unverified.
 
-[Source](https://www.hopkinsmedicine.org/international/health-care-consulting/americas/bermuda-hospitals-board) (Primary; source date: Not displayed; verified 2026-10-22).
+[Source](https://bermudahospitals.bm/bermuda-hospitals-board-primary-stroke-centre-receives-distinction-award-from-accreditation-canada-2/) (Primary; source date: 2026-07-21; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Reverified under the official Active Projects section; completed projects remain excluded. (https://www.hopkinsmedicine.org/international/health-care-consulting/americas).
+2026-12-27: Preserved the December 2018 affiliation and December 2020 service milestone under one agreement. The specific contract’s expiry is separate from the broader relationship.
 
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+Source scope: BHB records a telestroke term through March 31, 2026. Its July report confirms the broader affiliation. Renewal of the specific service contract remains unverified.
 
 ## Coverage notes
 
-Official international active-project pages and targeted 2025–2026 hospital/partner searches, including Bermuda, Vietnam, Brazil and Saudi Arabia; Maryland regulator records screened for international payer changes. October 22, 2026 bounded reconciliation: Matched each of 12 existing Unknown rows to official Active Projects sections; preserved the distinction from completed projects. Added the operating UAE stroke institute from its exact primary page.
+14 indexed sources for this institution. 13 registered relationships across all statuses. 5 supplemental histories.
 
-No additional fully opened and verified material event admitted in this bounded twelve-month sweep. Scope: October 20, 2025–October 19, 2026. This is a bounded public-source sweep, not a guarantee of complete historical capture.
+The historical review covers selected material developments. Verify individual record dates before comparing periods.
 
 Open sourcing gaps:
 
-- Completed Singapore, HCL, Tokyo and other project pages remain outside active footprint. Al Madinah service delivery is attributed to Kennedy Krieger, with JHMI facilitating; held for role/materiality review. Bezmialem training-only boundary remains held.
+- Coverage of private contracts, patient volumes and local staffing is incomplete.

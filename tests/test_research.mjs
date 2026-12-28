@@ -26,8 +26,14 @@ test("active filtering includes operating baseline facilities without promoting 
   const active = filterRecords(rows, state({ status: "Operational" }));
   for (const id of ["IHB-0003", "IHB-0018", "IHB-0070"])
     assert.ok(active.some((r) => r.id === id));
-  assert.equal(active.length, 74);
-  assert.equal(filterRecords(rows, state({ status: "Unknown" })).length, 29);
+  assert.deepEqual(
+    active,
+    rows.filter((r) => r.status === "Operational"),
+  );
+  assert.deepEqual(
+    filterRecords(rows, state({ status: "Unknown" })),
+    rows.filter((r) => r.status === "Unknown"),
+  );
   assert.ok(!active.some((r) => r.id === "IHB-0081"));
   assert.equal(rows.find((r) => r.id === "IHB-0003").seed_kind, "baseline");
   assert.ok(rows.every((r) => r.last_verified <= data.generated_as_of));
@@ -38,16 +44,29 @@ test("legacy baseline and Other URLs remain useful after migration", () => {
   assert.equal(old.status, "");
   assert.equal(old.footprint, "baseline");
   assert.ok(filterRecords(rows, old).every((r) => r.seed_kind === "baseline"));
-  assert.equal(filterRecords(rows, readState("region=Other")).length, 7);
+  assert.deepEqual(
+    filterRecords(rows, readState("region=Other")),
+    rows.filter((r) => ["Africa", "Middle East (non-GCC)"].includes(r.region)),
+  );
   assert.ok(!stateQuery(old).includes("status=Baseline"));
 });
 
 test("secondary filters explain matches and reviewed research becomes discoverable", () => {
   const s = state({ lens: "patient", tactic: "T9" }),
     result = filterRecords(rows, s);
-  assert.equal(result.length, 45);
+  assert.deepEqual(
+    result,
+    rows.filter(
+      (r) => r.tactic_primary === "T9" || r.tactic_secondary.includes("T9"),
+    ),
+  );
   assert.ok(secondaryMatch(result[0], s, TACTICS).includes("Inbound patient"));
-  assert.equal(filterRecords(rows, state({ lens: "research" })).length, 6);
+  assert.deepEqual(
+    filterRecords(rows, state({ lens: "research" })),
+    rows.filter(
+      (r) => r.tactic_primary === "T10" || r.tactic_secondary.includes("T10"),
+    ),
+  );
   assert.equal(
     filterRecords(rows, state({ lens: "does-not-exist" })).length,
     0,
@@ -63,8 +82,22 @@ test("secondary filters explain matches and reviewed research becomes discoverab
 test("shared agreements remain one record across institution comparison membership", () => {
   const a = institutionSummary(rows, "Mass General Brigham"),
     b = institutionSummary(rows, "Dana-Farber Cancer Institute");
-  assert.equal(a.rows.length, 2);
-  assert.equal(b.rows.length, 5);
+  assert.deepEqual(
+    a.rows.map((r) => r.id).sort(),
+    rows
+      .filter((r) => r.institution.split("; ").includes("Mass General Brigham"))
+      .map((r) => r.id)
+      .sort(),
+  );
+  assert.deepEqual(
+    b.rows.map((r) => r.id).sort(),
+    rows
+      .filter((r) =>
+        r.institution.split("; ").includes("Dana-Farber Cancer Institute"),
+      )
+      .map((r) => r.id)
+      .sort(),
+  );
   assert.ok(a.rows.some((r) => r.id === "IHB-0081"));
   assert.ok(b.rows.some((r) => r.id === "IHB-0081"));
   assert.equal(rows.filter((r) => r.id === "IHB-0081").length, 1);

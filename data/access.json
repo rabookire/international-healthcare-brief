@@ -1,0 +1,2323 @@
+[
+  {
+    "id": "acc-mayo-19",
+    "institution": "Mayo Clinic",
+    "markets": [
+      "Canada"
+    ],
+    "location": "Canada",
+    "model": "Local liaison",
+    "partner": "Canadian patient advocate",
+    "summary": "A Canada-based patient advocate helps arrange U.S. appointments.",
+    "limit": "Mayo gives no office address or walk-in service.",
+    "url": "https://www.mayoclinic.org/international/support/representative-offices/canada",
+    "urls": [
+      "https://www.mayoclinic.org/international/support/representative-offices/canada",
+      "https://www.mayoclinic.org/international/support/representative-offices"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0019",
+    "tactics": [
+      "T6",
+      "T9"
+    ],
+    "referral": false
+  },
+  {
+    "id": "acc-mayo-20",
+    "institution": "Mayo Clinic",
+    "markets": [
+      "Cayman Islands"
+    ],
+    "location": "Grand Cayman",
+    "model": "Office",
+    "partner": "Mayo Clinic representative office · Grand Cayman",
+    "summary": "The Grand Cayman office assists people seeking appointments at Mayo in the U.S.",
+    "limit": "The directory documents coordination. It gives no patient volume or payer agreement.",
+    "url": "https://www.mayoclinic.org/international/support/representative-offices/cayman-islands",
+    "urls": [
+      "https://www.mayoclinic.org/international/support/representative-offices/cayman-islands",
+      "https://www.mayoclinic.org/international/support/representative-offices"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0020",
+    "tactics": [
+      "T6",
+      "T9"
+    ],
+    "referral": false
+  },
+  {
+    "id": "acc-mayo-102",
+    "institution": "Mayo Clinic",
+    "markets": [
+      "China"
+    ],
+    "location": "Shanghai",
+    "model": "Authorized appointment service",
+    "partner": "Authorized appointment service and referral network",
+    "summary": "Mayo lists appointment support in Shanghai and a separate directory of authorized referral organizations in China.",
+    "limit": "Both resources serve one market. The referral directory does not establish Mayo ownership of the listed organizations.",
+    "url": "https://www.mayoclinic.org/international/support/representative-offices/shanghai-china",
+    "urls": [
+      "https://www.mayoclinic.org/international/support/representative-offices/shanghai-china",
+      "https://www.mayoclinic.org/international/support/china-authorized-representative-offices",
+      "https://www.mayoclinic.org/international/support/representative-offices"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0102",
+    "tactics": [
+      "T6",
+      "T9"
+    ],
+    "referral": true
+  },
+  {
+    "id": "acc-mayo-21",
+    "institution": "Mayo Clinic",
+    "markets": [
+      "Colombia"
+    ],
+    "location": "Bogotá",
+    "model": "Office",
+    "partner": "Mayo Clinic representative office · Bogotá",
+    "summary": "The Bogotá office assists people seeking appointments at Mayo in the U.S.",
+    "limit": "The directory documents coordination. It gives no patient volume or payer agreement.",
+    "url": "https://www.mayoclinic.org/international/support/representative-offices/bogota-colombia",
+    "urls": [
+      "https://www.mayoclinic.org/international/support/representative-offices/bogota-colombia",
+      "https://www.mayoclinic.org/international/support/representative-offices"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0021",
+    "tactics": [
+      "T6",
+      "T9"
+    ],
+    "referral": false
+  },
+  {
+    "id": "acc-mayo-22",
+    "institution": "Mayo Clinic",
+    "markets": [
+      "Dominican Republic"
+    ],
+    "location": "Santo Domingo",
+    "model": "Office",
+    "partner": "Mayo Clinic representative office · Santo Domingo",
+    "summary": "The Santo Domingo office assists people seeking appointments at Mayo in the U.S.",
+    "limit": "The directory documents coordination. It gives no patient volume or payer agreement.",
+    "url": "https://www.mayoclinic.org/international/support/representative-offices/santo-domingo-dominican-republic",
+    "urls": [
+      "https://www.mayoclinic.org/international/support/representative-offices/santo-domingo-dominican-republic",
+      "https://www.mayoclinic.org/international/support/representative-offices"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0022",
+    "tactics": [
+      "T6",
+      "T9"
+    ],
+    "referral": false
+  },
+  {
+    "id": "acc-mayo-23",
+    "institution": "Mayo Clinic",
+    "markets": [
+      "Ecuador"
+    ],
+    "location": "Guayaquil",
+    "model": "Office",
+    "partner": "Mayo Clinic representative office · Guayaquil",
+    "summary": "The Guayaquil office assists people seeking appointments at Mayo in the U.S.",
+    "limit": "The directory documents coordination. It gives no patient volume or payer agreement.",
+    "url": "https://www.mayoclinic.org/international/support/representative-offices/guayaquil-ecuador",
+    "urls": [
+      "https://www.mayoclinic.org/international/support/representative-offices/guayaquil-ecuador",
+      "https://www.mayoclinic.org/international/support/representative-offices"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0023",
+    "tactics": [
+      "T6",
+      "T9"
+    ],
+    "referral": false
+  },
+  {
+    "id": "acc-mayo-103",
+    "institution": "Mayo Clinic",
+    "markets": [
+      "Ecuador"
+    ],
+    "location": "Quito",
+    "model": "Office",
+    "partner": "Mayo Clinic representative office · Quito",
+    "summary": "The Quito office assists people seeking appointments at Mayo in the U.S.",
+    "limit": "The directory documents coordination. It gives no patient volume or payer agreement.",
+    "url": "https://www.mayoclinic.org/international/support/representative-offices/quito-ecuador",
+    "urls": [
+      "https://www.mayoclinic.org/international/support/representative-offices/quito-ecuador",
+      "https://www.mayoclinic.org/international/support/representative-offices"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0103",
+    "tactics": [
+      "T6",
+      "T9"
+    ],
+    "referral": false
+  },
+  {
+    "id": "acc-mayo-24",
+    "institution": "Mayo Clinic",
+    "markets": [
+      "El Salvador"
+    ],
+    "location": "San Salvador",
+    "model": "Office",
+    "partner": "Mayo Clinic representative office · San Salvador",
+    "summary": "The San Salvador office assists people seeking appointments at Mayo in the U.S.",
+    "limit": "The directory documents coordination. It gives no patient volume or payer agreement.",
+    "url": "https://www.mayoclinic.org/international/support/representative-offices/san-salvador-el-salvador",
+    "urls": [
+      "https://www.mayoclinic.org/international/support/representative-offices/san-salvador-el-salvador",
+      "https://www.mayoclinic.org/international/support/representative-offices"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0024",
+    "tactics": [
+      "T6",
+      "T9"
+    ],
+    "referral": false
+  },
+  {
+    "id": "acc-mayo-25",
+    "institution": "Mayo Clinic",
+    "markets": [
+      "Guatemala"
+    ],
+    "location": "Guatemala City",
+    "model": "Office",
+    "partner": "Mayo Clinic representative office · Guatemala City",
+    "summary": "The Guatemala City office assists people seeking appointments at Mayo in the U.S.",
+    "limit": "The directory documents coordination. It gives no patient volume or payer agreement.",
+    "url": "https://www.mayoclinic.org/international/support/representative-offices/guatemala-city-guatemala",
+    "urls": [
+      "https://www.mayoclinic.org/international/support/representative-offices/guatemala-city-guatemala",
+      "https://www.mayoclinic.org/international/support/representative-offices"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0025",
+    "tactics": [
+      "T6",
+      "T9"
+    ],
+    "referral": false
+  },
+  {
+    "id": "acc-mayo-26",
+    "institution": "Mayo Clinic",
+    "markets": [
+      "Honduras"
+    ],
+    "location": "San Pedro Sula",
+    "model": "Office",
+    "partner": "Mayo Clinic representative office · San Pedro Sula",
+    "summary": "The San Pedro Sula office assists people seeking appointments at Mayo in the U.S.",
+    "limit": "The directory documents coordination. It gives no patient volume or payer agreement.",
+    "url": "https://www.mayoclinic.org/international/support/representative-offices/san-pedro-sula-honduras",
+    "urls": [
+      "https://www.mayoclinic.org/international/support/representative-offices/san-pedro-sula-honduras",
+      "https://www.mayoclinic.org/international/support/representative-offices"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0026",
+    "tactics": [
+      "T6",
+      "T9"
+    ],
+    "referral": false
+  },
+  {
+    "id": "acc-mayo-27",
+    "institution": "Mayo Clinic",
+    "markets": [
+      "India"
+    ],
+    "location": "Mumbai",
+    "model": "Office",
+    "partner": "Mayo Clinic representative office · Mumbai",
+    "summary": "The Mumbai office assists people seeking appointments at Mayo in the U.S.",
+    "limit": "The directory documents coordination. It gives no patient volume or payer agreement.",
+    "url": "https://www.mayoclinic.org/international/support/representative-offices/mumbai-india",
+    "urls": [
+      "https://www.mayoclinic.org/international/support/representative-offices/mumbai-india",
+      "https://www.mayoclinic.org/international/support/representative-offices"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0027",
+    "tactics": [
+      "T6",
+      "T9"
+    ],
+    "referral": false
+  },
+  {
+    "id": "acc-mayo-28",
+    "institution": "Mayo Clinic",
+    "markets": [
+      "Indonesia"
+    ],
+    "location": "Jakarta",
+    "model": "Office",
+    "partner": "Mayo Clinic representative office · Jakarta",
+    "summary": "The Jakarta office assists people seeking appointments at Mayo in the U.S.",
+    "limit": "The directory documents coordination. It gives no patient volume or payer agreement.",
+    "url": "https://www.mayoclinic.org/international/support/representative-offices/jakarta-indonesia",
+    "urls": [
+      "https://www.mayoclinic.org/international/support/representative-offices/jakarta-indonesia",
+      "https://www.mayoclinic.org/international/support/representative-offices"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0028",
+    "tactics": [
+      "T6",
+      "T9"
+    ],
+    "referral": false
+  },
+  {
+    "id": "acc-mayo-104",
+    "institution": "Mayo Clinic",
+    "markets": [
+      "Mexico"
+    ],
+    "location": "Mexico City",
+    "model": "Office",
+    "partner": "Mayo Clinic representative office · Mexico City",
+    "summary": "The Mexico City office assists people seeking appointments at Mayo in the U.S.",
+    "limit": "The directory documents coordination. It gives no patient volume or payer agreement.",
+    "url": "https://www.mayoclinic.org/international/support/representative-offices/mexico-city-mexico",
+    "urls": [
+      "https://www.mayoclinic.org/international/support/representative-offices/mexico-city-mexico",
+      "https://www.mayoclinic.org/international/support/representative-offices"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0104",
+    "tactics": [
+      "T6",
+      "T9"
+    ],
+    "referral": false
+  },
+  {
+    "id": "acc-mayo-29",
+    "institution": "Mayo Clinic",
+    "markets": [
+      "Mexico"
+    ],
+    "location": "Monterrey",
+    "model": "Office",
+    "partner": "Mayo Clinic representative office · Monterrey",
+    "summary": "The Monterrey office assists people seeking appointments at Mayo in the U.S.",
+    "limit": "The directory documents coordination. It gives no patient volume or payer agreement.",
+    "url": "https://www.mayoclinic.org/international/support/representative-offices/monterrey-mexico",
+    "urls": [
+      "https://www.mayoclinic.org/international/support/representative-offices/monterrey-mexico",
+      "https://www.mayoclinic.org/international/support/representative-offices"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0029",
+    "tactics": [
+      "T6",
+      "T9"
+    ],
+    "referral": false
+  },
+  {
+    "id": "acc-mayo-30",
+    "institution": "Mayo Clinic",
+    "markets": [
+      "Panama"
+    ],
+    "location": "Panama City",
+    "model": "Office",
+    "partner": "Mayo Clinic representative office · Panama City",
+    "summary": "The Panama City office assists people seeking appointments at Mayo in the U.S.",
+    "limit": "The directory documents coordination. It gives no patient volume or payer agreement.",
+    "url": "https://www.mayoclinic.org/international/support/representative-offices/panama-city-panama",
+    "urls": [
+      "https://www.mayoclinic.org/international/support/representative-offices/panama-city-panama",
+      "https://www.mayoclinic.org/international/support/representative-offices"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0030",
+    "tactics": [
+      "T6",
+      "T9"
+    ],
+    "referral": false
+  },
+  {
+    "id": "acc-mayo-31",
+    "institution": "Mayo Clinic",
+    "markets": [
+      "Paraguay"
+    ],
+    "location": "Asunción",
+    "model": "Office",
+    "partner": "Mayo Clinic representative office · Asunción",
+    "summary": "The Asunción office assists people seeking appointments at Mayo in the U.S.",
+    "limit": "The directory documents coordination. It gives no patient volume or payer agreement.",
+    "url": "https://www.mayoclinic.org/international/support/representative-offices/asuncion-paraguay",
+    "urls": [
+      "https://www.mayoclinic.org/international/support/representative-offices/asuncion-paraguay",
+      "https://www.mayoclinic.org/international/support/representative-offices"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0031",
+    "tactics": [
+      "T6",
+      "T9"
+    ],
+    "referral": false
+  },
+  {
+    "id": "acc-mayo-32",
+    "institution": "Mayo Clinic",
+    "markets": [
+      "Peru"
+    ],
+    "location": "Miraflores",
+    "model": "Office",
+    "partner": "Mayo Clinic representative office · Miraflores",
+    "summary": "The Miraflores office assists people seeking appointments at Mayo in the U.S.",
+    "limit": "The directory documents coordination. It gives no patient volume or payer agreement.",
+    "url": "https://www.mayoclinic.org/international/support/representative-offices/miraflores-peru",
+    "urls": [
+      "https://www.mayoclinic.org/international/support/representative-offices/miraflores-peru",
+      "https://www.mayoclinic.org/international/support/representative-offices"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0032",
+    "tactics": [
+      "T6",
+      "T9"
+    ],
+    "referral": false
+  },
+  {
+    "id": "acc-mayo-33",
+    "institution": "Mayo Clinic",
+    "markets": [
+      "Saudi Arabia"
+    ],
+    "location": "Riyadh",
+    "model": "Office",
+    "partner": "Mayo Clinic representative office · Riyadh",
+    "summary": "The Riyadh office assists people seeking appointments at Mayo in the U.S.",
+    "limit": "The directory documents coordination. It gives no patient volume or payer agreement.",
+    "url": "https://www.mayoclinic.org/international/support/representative-offices/riyadh-saudi-arabia",
+    "urls": [
+      "https://www.mayoclinic.org/international/support/representative-offices/riyadh-saudi-arabia",
+      "https://www.mayoclinic.org/international/support/representative-offices"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0033",
+    "tactics": [
+      "T6",
+      "T9"
+    ],
+    "referral": false
+  },
+  {
+    "id": "acc-mayo-34",
+    "institution": "Mayo Clinic",
+    "markets": [
+      "Trinidad and Tobago"
+    ],
+    "location": "Port of Spain",
+    "model": "Office",
+    "partner": "Mayo Clinic representative office · Port of Spain",
+    "summary": "The Port of Spain office assists people seeking appointments at Mayo in the U.S.",
+    "limit": "The directory documents coordination. It gives no patient volume or payer agreement.",
+    "url": "https://www.mayoclinic.org/international/support/representative-offices/port-of-spain-trinidad",
+    "urls": [
+      "https://www.mayoclinic.org/international/support/representative-offices/port-of-spain-trinidad",
+      "https://www.mayoclinic.org/international/support/representative-offices"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0034",
+    "tactics": [
+      "T6",
+      "T9"
+    ],
+    "referral": false
+  },
+  {
+    "id": "acc-mayo-35",
+    "institution": "Mayo Clinic",
+    "markets": [
+      "United Arab Emirates"
+    ],
+    "location": "Dubai",
+    "model": "Office",
+    "partner": "Mayo Clinic representative office · Dubai",
+    "summary": "The Dubai office assists people seeking appointments at Mayo in the U.S.",
+    "limit": "The directory documents coordination. It gives no patient volume or payer agreement.",
+    "url": "https://www.mayoclinic.org/international/support/representative-offices/dubai-united-arab-emirates-uae",
+    "urls": [
+      "https://www.mayoclinic.org/international/support/representative-offices/dubai-united-arab-emirates-uae",
+      "https://www.mayoclinic.org/international/support/representative-offices"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0035",
+    "tactics": [
+      "T6",
+      "T9"
+    ],
+    "referral": false
+  },
+  {
+    "id": "acc-mayo-36",
+    "institution": "Mayo Clinic",
+    "markets": [
+      "Uruguay"
+    ],
+    "location": "Montevideo",
+    "model": "Office",
+    "partner": "Mayo Clinic representative office · Montevideo",
+    "summary": "The Montevideo office assists people seeking appointments at Mayo in the U.S.",
+    "limit": "The directory documents coordination. It gives no patient volume or payer agreement.",
+    "url": "https://www.mayoclinic.org/international/support/representative-offices/montevideo-uruguay",
+    "urls": [
+      "https://www.mayoclinic.org/international/support/representative-offices/montevideo-uruguay",
+      "https://www.mayoclinic.org/international/support/representative-offices"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0036",
+    "tactics": [
+      "T6",
+      "T9"
+    ],
+    "referral": false
+  },
+  {
+    "id": "acc-cleveland-4",
+    "institution": "Cleveland Clinic",
+    "markets": [
+      "Bahamas",
+      "Cayman Islands"
+    ],
+    "model": "Regional liaison",
+    "location": "",
+    "partner": "Representative service · Bahamas, Cayman Islands",
+    "summary": "One directory entry covers Bahamas, Cayman Islands for appointment support.",
+    "limit": "The directory does not establish a separate office or permanent staff in each country.",
+    "url": "https://my.clevelandclinic.org/patients/international/locations/bahamas",
+    "urls": [
+      "https://my.clevelandclinic.org/patients/international/locations/bahamas",
+      "https://my.clevelandclinic.org/patients/international/locations"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0004",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-cleveland-bermuda",
+    "institution": "Cleveland Clinic",
+    "markets": [
+      "Bermuda"
+    ],
+    "model": "Remote liaison",
+    "location": "Contiguous United States",
+    "partner": "U.S. liaison for Bermuda",
+    "summary": "Cleveland Clinic explicitly serves Bermuda through a U.S.-based representative.",
+    "limit": "The hospital’s footnote places the representative in the contiguous United States. The Allshores payer arrangement is a separate relationship.",
+    "url": "https://my.clevelandclinic.org/patients/international/locations/bermuda",
+    "urls": [
+      "https://my.clevelandclinic.org/patients/international/locations/bermuda",
+      "https://my.clevelandclinic.org/patients/international/locations"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0305",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-cleveland-5",
+    "institution": "Cleveland Clinic",
+    "markets": [
+      "Canada"
+    ],
+    "model": "Local liaison",
+    "location": "Canada",
+    "partner": "Representative service · Canada",
+    "summary": "Cleveland Clinic lists a representative for Canada to help patients arrange care.",
+    "limit": "The hospital identifies a representative. It does not establish a physical office or a patient count.",
+    "url": "https://my.clevelandclinic.org/patients/international/locations/canada",
+    "urls": [
+      "https://my.clevelandclinic.org/patients/international/locations/canada",
+      "https://my.clevelandclinic.org/patients/international/locations"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0005",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-cleveland-6",
+    "institution": "Cleveland Clinic",
+    "markets": [
+      "Dominican Republic"
+    ],
+    "model": "Local liaison",
+    "location": "Dominican Republic",
+    "partner": "Representative service · Dominican Republic",
+    "summary": "Cleveland Clinic lists a representative for Dominican Republic to help patients arrange care.",
+    "limit": "The hospital identifies a representative. It does not establish a physical office or a patient count.",
+    "url": "https://my.clevelandclinic.org/patients/international/locations/dominican-republic",
+    "urls": [
+      "https://my.clevelandclinic.org/patients/international/locations/dominican-republic",
+      "https://my.clevelandclinic.org/patients/international/locations"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0006",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-cleveland-7",
+    "institution": "Cleveland Clinic",
+    "markets": [
+      "Ecuador",
+      "Colombia"
+    ],
+    "model": "Regional liaison",
+    "location": "",
+    "partner": "Representative service · Ecuador, Colombia",
+    "summary": "One directory entry covers Ecuador, Colombia for appointment support.",
+    "limit": "The directory does not establish a separate office or permanent staff in each country.",
+    "url": "https://my.clevelandclinic.org/patients/international/locations/ecuador",
+    "urls": [
+      "https://my.clevelandclinic.org/patients/international/locations/ecuador",
+      "https://my.clevelandclinic.org/patients/international/locations"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0007",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-cleveland-8",
+    "institution": "Cleveland Clinic",
+    "markets": [
+      "El Salvador"
+    ],
+    "model": "Local liaison",
+    "location": "El Salvador",
+    "partner": "Representative service · El Salvador",
+    "summary": "Cleveland Clinic lists a representative for El Salvador to help patients arrange care.",
+    "limit": "The hospital identifies a representative. It does not establish a physical office or a patient count.",
+    "url": "https://my.clevelandclinic.org/patients/international/locations/el-salvador",
+    "urls": [
+      "https://my.clevelandclinic.org/patients/international/locations/el-salvador",
+      "https://my.clevelandclinic.org/patients/international/locations"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0008",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-cleveland-9",
+    "institution": "Cleveland Clinic",
+    "markets": [
+      "Guatemala"
+    ],
+    "model": "Local liaison",
+    "location": "Guatemala",
+    "partner": "Representative service · Guatemala",
+    "summary": "Cleveland Clinic lists a representative for Guatemala to help patients arrange care.",
+    "limit": "The hospital identifies a representative. It does not establish a physical office or a patient count.",
+    "url": "https://my.clevelandclinic.org/patients/international/locations/guatemala",
+    "urls": [
+      "https://my.clevelandclinic.org/patients/international/locations/guatemala",
+      "https://my.clevelandclinic.org/patients/international/locations"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0009",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-cleveland-10",
+    "institution": "Cleveland Clinic",
+    "markets": [
+      "India"
+    ],
+    "model": "Local liaison",
+    "location": "India",
+    "partner": "Representative service · India",
+    "summary": "Cleveland Clinic lists a representative for India to help patients arrange care.",
+    "limit": "The hospital identifies a representative. It does not establish a physical office or a patient count.",
+    "url": "https://my.clevelandclinic.org/patients/international/locations/india",
+    "urls": [
+      "https://my.clevelandclinic.org/patients/international/locations/india",
+      "https://my.clevelandclinic.org/patients/international/locations"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0010",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-cleveland-11",
+    "institution": "Cleveland Clinic",
+    "markets": [
+      "Mexico"
+    ],
+    "model": "Local liaison",
+    "location": "Mexico",
+    "partner": "Representative service · Mexico",
+    "summary": "Cleveland Clinic lists a representative for Mexico to help patients arrange care.",
+    "limit": "The hospital identifies a representative. It does not establish a physical office or a patient count.",
+    "url": "https://my.clevelandclinic.org/patients/international/locations/mexico",
+    "urls": [
+      "https://my.clevelandclinic.org/patients/international/locations/mexico",
+      "https://my.clevelandclinic.org/patients/international/locations"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0011",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-cleveland-12",
+    "institution": "Cleveland Clinic",
+    "markets": [
+      "Nigeria"
+    ],
+    "model": "Local liaison",
+    "location": "Nigeria",
+    "partner": "Representative service · Nigeria",
+    "summary": "Cleveland Clinic lists a representative for Nigeria to help patients arrange care.",
+    "limit": "The hospital identifies a representative. It does not establish a physical office or a patient count.",
+    "url": "https://my.clevelandclinic.org/patients/international/locations/nigeria",
+    "urls": [
+      "https://my.clevelandclinic.org/patients/international/locations/nigeria",
+      "https://my.clevelandclinic.org/patients/international/locations"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0012",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-cleveland-13",
+    "institution": "Cleveland Clinic",
+    "markets": [
+      "Panama",
+      "Honduras",
+      "Costa Rica"
+    ],
+    "model": "Regional liaison",
+    "location": "",
+    "partner": "Representative service · Panama, Honduras, Costa Rica",
+    "summary": "One directory entry covers Panama, Honduras, Costa Rica for appointment support.",
+    "limit": "The directory does not establish a separate office or permanent staff in each country.",
+    "url": "https://my.clevelandclinic.org/patients/international/locations/panama",
+    "urls": [
+      "https://my.clevelandclinic.org/patients/international/locations/panama",
+      "https://my.clevelandclinic.org/patients/international/locations"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0013",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-cleveland-14",
+    "institution": "Cleveland Clinic",
+    "markets": [
+      "Peru"
+    ],
+    "model": "Local liaison",
+    "location": "Peru",
+    "partner": "Representative service · Peru",
+    "summary": "Cleveland Clinic lists a representative for Peru to help patients arrange care.",
+    "limit": "The hospital identifies a representative. It does not establish a physical office or a patient count.",
+    "url": "https://my.clevelandclinic.org/patients/international/locations/peru",
+    "urls": [
+      "https://my.clevelandclinic.org/patients/international/locations/peru",
+      "https://my.clevelandclinic.org/patients/international/locations"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0014",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-cleveland-15",
+    "institution": "Cleveland Clinic",
+    "markets": [
+      "Saudi Arabia"
+    ],
+    "model": "Local liaison",
+    "location": "Saudi Arabia",
+    "partner": "Representative service · Saudi Arabia",
+    "summary": "Cleveland Clinic lists a representative for Saudi Arabia to help patients arrange care.",
+    "limit": "The hospital identifies a representative. It does not establish a physical office or a patient count.",
+    "url": "https://my.clevelandclinic.org/patients/international/locations/saudi-arabia",
+    "urls": [
+      "https://my.clevelandclinic.org/patients/international/locations/saudi-arabia",
+      "https://my.clevelandclinic.org/patients/international/locations"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0015",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-cleveland-16",
+    "institution": "Cleveland Clinic",
+    "markets": [
+      "United Arab Emirates"
+    ],
+    "model": "Local liaison",
+    "location": "United Arab Emirates",
+    "partner": "Representative service · United Arab Emirates",
+    "summary": "Cleveland Clinic lists a representative for United Arab Emirates to help patients arrange care.",
+    "limit": "The hospital identifies a representative. It does not establish a physical office or a patient count.",
+    "url": "https://my.clevelandclinic.org/patients/international/locations/united-arab-emirates",
+    "urls": [
+      "https://my.clevelandclinic.org/patients/international/locations/united-arab-emirates",
+      "https://my.clevelandclinic.org/patients/international/locations"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0016",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-hm-qatar",
+    "institution": "Houston Methodist",
+    "markets": [
+      "Qatar"
+    ],
+    "location": "Doha",
+    "model": "Local liaison",
+    "partner": "Global patient services · Doha",
+    "summary": "The Qatar representative offers appointment assistance for care in Houston.",
+    "limit": "The contact page does not establish a staffed clinic or office.",
+    "url": "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/doha/",
+    "urls": [
+      "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/doha/",
+      "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0306",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-hm-52",
+    "institution": "Houston Methodist",
+    "markets": [
+      "United Arab Emirates"
+    ],
+    "location": "Dubai",
+    "model": "Office",
+    "partner": "Global patient services · Dubai",
+    "summary": "The Dubai office supports Houston appointments. A regional representative also serves Abu Dhabi and the rest of the Emirates.",
+    "limit": "The Abu Dhabi page covers the wider UAE. It does not establish a second office.",
+    "url": "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/dubai/",
+    "urls": [
+      "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/dubai/",
+      "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/",
+      "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/abu-dhabi/",
+      "https://www.houstonmethodist.org/international-locations/"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0052",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-hm-53",
+    "institution": "Houston Methodist",
+    "markets": [
+      "Saudi Arabia"
+    ],
+    "location": "Riyadh",
+    "model": "Office",
+    "partner": "Global patient services · Riyadh",
+    "summary": "The Riyadh office helps patients arrange care at Houston Methodist.",
+    "limit": "The office supports access to Houston. Local treatment is outside the stated scope.",
+    "url": "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/riyadh/",
+    "urls": [
+      "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/riyadh/",
+      "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/",
+      "https://www.houstonmethodist.org/international-locations/"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0053",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-hm-54",
+    "institution": "Houston Methodist",
+    "markets": [
+      "Mexico"
+    ],
+    "location": "Houston, United States",
+    "model": "Remote liaison",
+    "partner": "Guadalajara appointment service",
+    "summary": "A Houston team helps people in Guadalajara book Houston appointments.",
+    "limit": "The general directory also lists a Guadalajara contact. The dedicated page identifies the coordinating team in Houston. Local staffing remains unresolved.",
+    "url": "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/guadalajara/",
+    "urls": [
+      "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/guadalajara/",
+      "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/",
+      "https://www.houstonmethodist.org/international-locations/"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0054",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-hm-55",
+    "institution": "Houston Methodist",
+    "markets": [
+      "Guatemala"
+    ],
+    "location": "Guatemala City",
+    "model": "Local liaison",
+    "partner": "Global patient services · Guatemala City",
+    "summary": "A Guatemala City representative helps patients plan Houston care.",
+    "limit": "A representative listing does not establish an office.",
+    "url": "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/guatemala-city/",
+    "urls": [
+      "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/guatemala-city/",
+      "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/",
+      "https://www.houstonmethodist.org/international-locations/"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0055",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-hm-ecuador",
+    "institution": "Houston Methodist",
+    "markets": [
+      "Ecuador"
+    ],
+    "location": "Guayaquil",
+    "model": "Local liaison",
+    "partner": "Global patient services · Guayaquil",
+    "summary": "The Guayaquil representative helps patients arrange care in Houston.",
+    "limit": "The patient site lists this service separately from the general locations directory.",
+    "url": "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/guayaquil/",
+    "urls": [
+      "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/guayaquil/",
+      "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0307",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-hm-57",
+    "institution": "Houston Methodist",
+    "markets": [
+      "Mexico"
+    ],
+    "location": "Mexico City",
+    "model": "Local liaison",
+    "partner": "Global patient services · Mexico City",
+    "summary": "The Mexico City representative supports patients seeking care in Houston.",
+    "limit": "The service is separate from the Monterrey contact and the Houston team serving Guadalajara.",
+    "url": "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/mexico-city/",
+    "urls": [
+      "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/mexico-city/",
+      "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/",
+      "https://www.houstonmethodist.org/international-locations/"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0057",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-hm-58",
+    "institution": "Houston Methodist",
+    "markets": [
+      "Mexico"
+    ],
+    "location": "Monterrey",
+    "model": "Local liaison",
+    "partner": "Global patient services · Monterrey",
+    "summary": "The Monterrey representative helps patients arrange Houston care.",
+    "limit": "The city listing does not establish an office or local care facility.",
+    "url": "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/monterrey/",
+    "urls": [
+      "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/monterrey/",
+      "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/",
+      "https://www.houstonmethodist.org/international-locations/"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0058",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-hm-60",
+    "institution": "Houston Methodist",
+    "markets": [
+      "Honduras"
+    ],
+    "location": "Tegucigalpa",
+    "model": "Local liaison",
+    "partner": "Global patient services · Tegucigalpa",
+    "summary": "A Tegucigalpa-based representative supports patients in Honduras seeking care in Houston.",
+    "limit": "The city listing does not establish a clinical facility.",
+    "url": "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/tegucigalpa/",
+    "urls": [
+      "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/tegucigalpa/",
+      "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/",
+      "https://www.houstonmethodist.org/international-locations/"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0060",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-hm-56",
+    "institution": "Houston Methodist",
+    "markets": [
+      "Nicaragua"
+    ],
+    "location": "Managua",
+    "model": "Representative listing",
+    "partner": "Global patient services · Managua",
+    "summary": "Houston Methodist’s international locations directory offers a patient contact for Managua.",
+    "limit": "The separate patient site omits Managua. The listing supports access only. Staffing and an office are unconfirmed.",
+    "url": "https://www.houstonmethodist.org/international-locations/",
+    "urls": [
+      "https://www.houstonmethodist.org/international-locations/",
+      "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0056",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-hm-59",
+    "institution": "Houston Methodist",
+    "markets": [
+      "El Salvador"
+    ],
+    "location": "San Salvador",
+    "model": "Representative listing",
+    "partner": "Global patient services · San Salvador",
+    "summary": "Houston Methodist’s international locations directory offers a patient contact for San Salvador.",
+    "limit": "The separate patient site omits San Salvador. The listing supports access only. Staffing and an office are unconfirmed.",
+    "url": "https://www.houstonmethodist.org/international-locations/",
+    "urls": [
+      "https://www.houstonmethodist.org/international-locations/",
+      "https://www.houstonmethodist.org/global/why-choose-houston-methodist/global-locations-collaborations/"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0059",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-cnh-0",
+    "institution": "Children’s National Hospital",
+    "markets": [
+      "Kuwait"
+    ],
+    "location": "Kuwait",
+    "model": "Local liaison",
+    "partner": "Global ambassador · Kuwait",
+    "summary": "Children’s National lists an ambassador in Kuwait who coordinates with referring physicians, families and insurers.",
+    "limit": "A coordination role does not imply a payer contract, a U.S. treatment or a completed transfer.",
+    "url": "https://international.childrensnational.org/en/about-us/in-country-global-ambassadors",
+    "checked": "2026-12-27",
+    "related": "IHB-0308",
+    "tactics": [
+      "T6",
+      "T9"
+    ],
+    "urls": [
+      "https://international.childrensnational.org/en/about-us/in-country-global-ambassadors"
+    ]
+  },
+  {
+    "id": "acc-cnh-1",
+    "institution": "Children’s National Hospital",
+    "markets": [
+      "Peru"
+    ],
+    "location": "Lima",
+    "model": "Local liaison",
+    "partner": "Global ambassador · Lima",
+    "summary": "Children’s National lists an ambassador in Lima who coordinates with referring physicians, families and insurers.",
+    "limit": "A coordination role does not imply a payer contract, a U.S. treatment or a completed transfer.",
+    "url": "https://international.childrensnational.org/en/about-us/in-country-global-ambassadors",
+    "checked": "2026-12-27",
+    "related": "IHB-0309",
+    "tactics": [
+      "T6",
+      "T9"
+    ],
+    "urls": [
+      "https://international.childrensnational.org/en/about-us/in-country-global-ambassadors"
+    ]
+  },
+  {
+    "id": "acc-cnh-2",
+    "institution": "Children’s National Hospital",
+    "markets": [
+      "Mexico"
+    ],
+    "location": "Mexico City",
+    "model": "Local liaison",
+    "partner": "Global ambassador · Mexico City",
+    "summary": "Children’s National lists an ambassador in Mexico City who coordinates with referring physicians, families and insurers.",
+    "limit": "A coordination role does not imply a payer contract, a U.S. treatment or a completed transfer.",
+    "url": "https://international.childrensnational.org/en/about-us/in-country-global-ambassadors",
+    "checked": "2026-12-27",
+    "related": "IHB-0310",
+    "tactics": [
+      "T6",
+      "T9"
+    ],
+    "urls": [
+      "https://international.childrensnational.org/en/about-us/in-country-global-ambassadors"
+    ]
+  },
+  {
+    "id": "acc-mgb-bm",
+    "institution": "Mass General Brigham",
+    "markets": [
+      "Bermuda"
+    ],
+    "location": "",
+    "model": "Patient service",
+    "partner": "Bermuda patient program",
+    "summary": "Mass General Brigham helps Bermudian patients arrange in-person care. Initial virtual consultations, second opinions and follow-up may be possible.",
+    "limit": "The provider determines virtual eligibility. The patient must check insurance coverage separately.",
+    "url": "https://www.massgeneralbrigham.org/en/patients-visitors/international/for-patients/bermuda",
+    "checked": "2026-12-27",
+    "related": "IHB-0311",
+    "tactics": [
+      "T7",
+      "T9"
+    ],
+    "urls": [
+      "https://www.massgeneralbrigham.org/en/patients-visitors/international/for-patients/bermuda"
+    ]
+  },
+  {
+    "id": "acc-baptist-caribbean",
+    "institution": "Baptist Health South Florida",
+    "markets": [
+      "Antigua and Barbuda",
+      "Aruba",
+      "Barbados",
+      "Grenada",
+      "Haiti",
+      "Jamaica",
+      "Saint Kitts and Nevis",
+      "Saint Lucia",
+      "Saint Vincent and the Grenadines",
+      "Trinidad and Tobago",
+      "Turks and Caicos Islands"
+    ],
+    "location": "",
+    "model": "Regional liaison",
+    "partner": "Regional liaison · Antigua and Barbuda",
+    "summary": "One manager connects patients and referring clinicians across 11 Caribbean markets with Baptist facilities in South Florida.",
+    "limit": "Baptist does not identify the manager’s base.",
+    "url": "https://baptisthealth.net/international-services/antigua-and-barbuda",
+    "urls": [
+      "https://baptisthealth.net/international-services/antigua-and-barbuda",
+      "https://baptisthealth.net/international-services/aruba",
+      "https://baptisthealth.net/international-services/barbados",
+      "https://baptisthealth.net/international-services/grenada",
+      "https://baptisthealth.net/international-services/haiti",
+      "https://baptisthealth.net/international-services/jamaica",
+      "https://baptisthealth.net/international-services/saint-kitts-and-nevis",
+      "https://baptisthealth.net/international-services/saint-lucia",
+      "https://baptisthealth.net/international-services/saint-vincent-and-the-grenadines",
+      "https://baptisthealth.net/international-services/trinidad-and-tobago",
+      "https://baptisthealth.net/international-services/turks-and-caicos",
+      "https://baptisthealth.net/international-services"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0312",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-baptist-panama-colombia",
+    "institution": "Baptist Health South Florida",
+    "markets": [
+      "Colombia",
+      "Panama"
+    ],
+    "location": "",
+    "model": "Regional liaison",
+    "partner": "Regional liaison · Colombia",
+    "summary": "One manager connects patients, families and medical institutions in both markets with Baptist facilities in South Florida.",
+    "limit": "Baptist does not identify the manager’s base.",
+    "url": "https://baptisthealth.net/international-services/colombia",
+    "urls": [
+      "https://baptisthealth.net/international-services/colombia",
+      "https://baptisthealth.net/international-services/panama"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0313",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-baptist-bahamas",
+    "institution": "Baptist Health South Florida",
+    "markets": [
+      "Bahamas"
+    ],
+    "location": "New Providence, Bahamas",
+    "model": "Office",
+    "partner": "Office · New Providence, Bahamas",
+    "summary": "Baptist lists an administrative office and a country team that connects patients and referring institutions with care in South Florida.",
+    "limit": "The office listing describes administrative support.",
+    "url": "https://baptisthealth.net/es/international-services/bahamas",
+    "checked": "2026-12-27",
+    "related": "IHB-0314",
+    "urls": [
+      "https://baptisthealth.net/es/international-services/bahamas"
+    ],
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-baptist-cayman-imaging",
+    "institution": "Baptist Health South Florida",
+    "markets": [
+      "Cayman Islands"
+    ],
+    "location": "George Town, Cayman Islands",
+    "model": "Patient service",
+    "partner": "Patient service · George Town, Cayman Islands",
+    "summary": "Baptist provides PET and diagnostic CT imaging on Grand Cayman.",
+    "limit": "The listing covers local imaging. It gives no onward referral count.",
+    "url": "https://baptisthealth.net/international-services/cayman-islands",
+    "checked": "2026-12-27",
+    "related": "IHB-0315",
+    "urls": [
+      "https://baptisthealth.net/international-services/cayman-islands"
+    ],
+    "tactics": [
+      "T12"
+    ]
+  },
+  {
+    "id": "acc-baptist-ecuador-guayaquil",
+    "institution": "Baptist Health South Florida",
+    "markets": [
+      "Ecuador"
+    ],
+    "location": "",
+    "model": "Representative listing",
+    "partner": "Assigned liaison · Guayaquil",
+    "summary": "Baptist lists a Guayaquil manager who connects patients and medical institutions with its South Florida facilities.",
+    "limit": "The city identifies the manager’s assignment. No office address is given.",
+    "url": "https://baptisthealth.net/international-services/ecuador",
+    "urls": [
+      "https://baptisthealth.net/international-services/ecuador",
+      "https://baptisthealth.net/international-services"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0316",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-baptist-ecuador-quito",
+    "institution": "Baptist Health South Florida",
+    "markets": [
+      "Ecuador"
+    ],
+    "location": "",
+    "model": "Representative listing",
+    "partner": "Assigned liaison · Quito",
+    "summary": "Baptist lists a separate Quito manager for patients and medical institutions seeking care in South Florida.",
+    "limit": "The city identifies the manager’s assignment. No office address is given.",
+    "url": "https://baptisthealth.net/international-services/ecuador",
+    "urls": [
+      "https://baptisthealth.net/international-services/ecuador",
+      "https://baptisthealth.net/international-services"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0317",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-baptist-guatemala",
+    "institution": "Baptist Health South Florida",
+    "markets": [
+      "Guatemala"
+    ],
+    "location": "",
+    "model": "Representative listing",
+    "partner": "Representative listing · Guatemala",
+    "summary": "Baptist lists a country manager for patients and referring institutions in Guatemala seeking care in South Florida.",
+    "limit": "The listing gives no location for the team.",
+    "url": "https://baptisthealth.net/international-services/guatemala",
+    "urls": [
+      "https://baptisthealth.net/international-services/guatemala",
+      "https://baptisthealth.net/international-services"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0318",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-baptist-honduras",
+    "institution": "Baptist Health South Florida",
+    "markets": [
+      "Honduras"
+    ],
+    "location": "",
+    "model": "Representative listing",
+    "partner": "Representative listing · Honduras",
+    "summary": "A country manager and coordinator connect patients and referring institutions in Honduras with care in South Florida.",
+    "limit": "The listing gives no location for the team.",
+    "url": "https://baptisthealth.net/international-services/honduras",
+    "urls": [
+      "https://baptisthealth.net/international-services/honduras",
+      "https://baptisthealth.net/international-services"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0319",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-baptist-mexico",
+    "institution": "Baptist Health South Florida",
+    "markets": [
+      "Mexico"
+    ],
+    "location": "",
+    "model": "Representative listing",
+    "partner": "Representative listing · Mexico",
+    "summary": "Baptist lists a country manager for patients and referring institutions in Mexico seeking care in South Florida.",
+    "limit": "The listing gives no location for the team.",
+    "url": "https://baptisthealth.net/international-services/mexico",
+    "urls": [
+      "https://baptisthealth.net/international-services/mexico",
+      "https://baptisthealth.net/international-services"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0320",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-baptist-nicaragua",
+    "institution": "Baptist Health South Florida",
+    "markets": [
+      "Nicaragua"
+    ],
+    "location": "",
+    "model": "Representative listing",
+    "partner": "Representative listing · Nicaragua",
+    "summary": "Baptist lists a country manager for patients and referring institutions in Nicaragua seeking care in South Florida.",
+    "limit": "The listing gives no location for the team.",
+    "url": "https://baptisthealth.net/international-services/nicaragua",
+    "urls": [
+      "https://baptisthealth.net/international-services/nicaragua",
+      "https://baptisthealth.net/international-services"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0321",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-baptist-peru",
+    "institution": "Baptist Health South Florida",
+    "markets": [
+      "Peru"
+    ],
+    "location": "",
+    "model": "Representative listing",
+    "partner": "Representative listing · Peru",
+    "summary": "Baptist lists a country manager for patients and referring institutions in Peru seeking care in South Florida.",
+    "limit": "The listing gives no location for the team.",
+    "url": "https://baptisthealth.net/international-services/peru",
+    "urls": [
+      "https://baptisthealth.net/international-services/peru",
+      "https://baptisthealth.net/international-services"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0322",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-hss-colombia",
+    "institution": "Hospital for Special Surgery",
+    "markets": [
+      "Colombia"
+    ],
+    "location": "Colombia",
+    "model": "Local liaison",
+    "partner": "Local liaison · Colombia",
+    "summary": "An ambassador based in Colombia helps families arrange HSS appointments and, when appropriate, trauma transfers.",
+    "limit": "HSS requires a valid visa to schedule a U.S. visit.",
+    "url": "https://www.hss.edu/patient-care/patients-visitors/international",
+    "checked": "2026-12-27",
+    "related": "IHB-0323",
+    "urls": [
+      "https://www.hss.edu/patient-care/patients-visitors/international"
+    ],
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-hss-dominican-republic",
+    "institution": "Hospital for Special Surgery",
+    "markets": [
+      "Dominican Republic"
+    ],
+    "location": "Dominican Republic",
+    "model": "Local liaison",
+    "partner": "Local liaison · Dominican Republic",
+    "summary": "An ambassador based in the Dominican Republic helps families arrange HSS appointments and, when appropriate, trauma transfers.",
+    "limit": "HSS requires a valid visa to schedule a U.S. visit.",
+    "url": "https://www.hss.edu/patient-care/patients-visitors/international",
+    "checked": "2026-12-27",
+    "related": "IHB-0324",
+    "urls": [
+      "https://www.hss.edu/patient-care/patients-visitors/international"
+    ],
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-hss-ecuador",
+    "institution": "Hospital for Special Surgery",
+    "markets": [
+      "Ecuador"
+    ],
+    "location": "Ecuador",
+    "model": "Local liaison",
+    "partner": "Local liaison · Ecuador",
+    "summary": "An ambassador based in Ecuador helps families arrange HSS appointments and, when appropriate, trauma transfers.",
+    "limit": "HSS requires a valid visa to schedule a U.S. visit.",
+    "url": "https://www.hss.edu/patient-care/patients-visitors/international",
+    "checked": "2026-12-27",
+    "related": "IHB-0325",
+    "urls": [
+      "https://www.hss.edu/patient-care/patients-visitors/international"
+    ],
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-hss-guatemala",
+    "institution": "Hospital for Special Surgery",
+    "markets": [
+      "Guatemala"
+    ],
+    "location": "Guatemala",
+    "model": "Local liaison",
+    "partner": "Local liaison · Guatemala",
+    "summary": "An ambassador based in Guatemala helps families arrange HSS appointments and, when appropriate, trauma transfers.",
+    "limit": "HSS requires a valid visa to schedule a U.S. visit.",
+    "url": "https://www.hss.edu/patient-care/patients-visitors/international",
+    "checked": "2026-12-27",
+    "related": "IHB-0326",
+    "urls": [
+      "https://www.hss.edu/patient-care/patients-visitors/international"
+    ],
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-hss-mexico",
+    "institution": "Hospital for Special Surgery",
+    "markets": [
+      "Mexico"
+    ],
+    "location": "Mexico",
+    "model": "Local liaison",
+    "partner": "Local liaison · Mexico",
+    "summary": "An ambassador based in Mexico helps families arrange HSS appointments and, when appropriate, trauma transfers.",
+    "limit": "HSS requires a valid visa to schedule a U.S. visit.",
+    "url": "https://www.hss.edu/patient-care/patients-visitors/international",
+    "checked": "2026-12-27",
+    "related": "IHB-0327",
+    "urls": [
+      "https://www.hss.edu/patient-care/patients-visitors/international"
+    ],
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-hss-panama",
+    "institution": "Hospital for Special Surgery",
+    "markets": [
+      "Panama"
+    ],
+    "location": "Panama",
+    "model": "Local liaison",
+    "partner": "Local liaison · Panama",
+    "summary": "An ambassador based in Panama helps families arrange HSS appointments and, when appropriate, trauma transfers.",
+    "limit": "HSS requires a valid visa to schedule a U.S. visit.",
+    "url": "https://www.hss.edu/patient-care/patients-visitors/international",
+    "checked": "2026-12-27",
+    "related": "IHB-0328",
+    "urls": [
+      "https://www.hss.edu/patient-care/patients-visitors/international"
+    ],
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-hss-peru",
+    "institution": "Hospital for Special Surgery",
+    "markets": [
+      "Peru"
+    ],
+    "location": "Peru",
+    "model": "Local liaison",
+    "partner": "Local liaison · Peru",
+    "summary": "An ambassador based in Peru helps families arrange HSS appointments and, when appropriate, trauma transfers.",
+    "limit": "HSS requires a valid visa to schedule a U.S. visit.",
+    "url": "https://www.hss.edu/patient-care/patients-visitors/international",
+    "checked": "2026-12-27",
+    "related": "IHB-0329",
+    "urls": [
+      "https://www.hss.edu/patient-care/patients-visitors/international"
+    ],
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-hss-uae",
+    "institution": "Hospital for Special Surgery",
+    "markets": [
+      "United Arab Emirates"
+    ],
+    "location": "",
+    "model": "Representative listing",
+    "partner": "Representative listing · United Arab Emirates",
+    "summary": "HSS lists an ambassador for the United Arab Emirates to help coordinate appointments, treatment and eligible trauma transfers.",
+    "limit": "The ambassador directory identifies the market but gives no office address.",
+    "url": "https://www.hss.edu/patient-care/patients-visitors/international",
+    "checked": "2026-12-27",
+    "related": "IHB-0330",
+    "urls": [
+      "https://www.hss.edu/patient-care/patients-visitors/international"
+    ],
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-hss-china-saint-lucia",
+    "institution": "Hospital for Special Surgery",
+    "markets": [
+      "China"
+    ],
+    "location": "",
+    "model": "Patient service",
+    "partner": "Saint Lucia Consulting",
+    "summary": "HSS authorizes Saint Lucia Consulting to help patients in China request referrals for care in New York.",
+    "limit": "HSS requires a valid visa for appointment scheduling.",
+    "url": "https://www.hss.edu/patient-care/patients-visitors/international",
+    "checked": "2026-12-27",
+    "related": "IHB-0331",
+    "referral": true,
+    "urls": [
+      "https://www.hss.edu/patient-care/patients-visitors/international"
+    ],
+    "tactics": [
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-ucla-china-auro",
+    "institution": "UCLA Health",
+    "markets": [
+      "China"
+    ],
+    "location": "",
+    "model": "Patient service",
+    "partner": "Auro Medical Consulting",
+    "summary": "UCLA accepts referrals through Auro Medical Consulting for remote second opinions in China.",
+    "limit": "Patients can also approach UCLA directly.",
+    "url": "https://www.uclahealth.org/international-services/become-patient/referring-providers/referral-partners",
+    "checked": "2026-12-27",
+    "related": "IHB-0074",
+    "referral": true,
+    "urls": [
+      "https://www.uclahealth.org/international-services/become-patient/referring-providers/referral-partners"
+    ],
+    "tactics": [
+      "T7",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-ucla-china-jiahui",
+    "institution": "UCLA Health",
+    "markets": [
+      "China"
+    ],
+    "location": "",
+    "model": "Patient service",
+    "partner": "Jiahui Health",
+    "summary": "UCLA accepts referrals through Jiahui Health for remote second opinions in China.",
+    "limit": "Patients can also approach UCLA directly.",
+    "url": "https://www.uclahealth.org/international-services/become-patient/referring-providers/referral-partners",
+    "checked": "2026-12-27",
+    "related": "IHB-0075",
+    "referral": true,
+    "urls": [
+      "https://www.uclahealth.org/international-services/become-patient/referring-providers/referral-partners"
+    ],
+    "tactics": [
+      "T7",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-ucla-china-saint-lucia",
+    "institution": "UCLA Health",
+    "markets": [
+      "China"
+    ],
+    "location": "",
+    "model": "Patient service",
+    "partner": "Saint Lucia Consulting",
+    "summary": "UCLA accepts referrals through Saint Lucia Consulting for remote second opinions in China.",
+    "limit": "Patients can also approach UCLA directly.",
+    "url": "https://www.uclahealth.org/international-services/become-patient/referring-providers/referral-partners",
+    "checked": "2026-12-27",
+    "related": "IHB-0076",
+    "referral": true,
+    "urls": [
+      "https://www.uclahealth.org/international-services/become-patient/referring-providers/referral-partners"
+    ],
+    "tactics": [
+      "T7",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-ucla-china-zhejiang",
+    "institution": "UCLA Health",
+    "markets": [
+      "China"
+    ],
+    "location": "",
+    "model": "Patient service",
+    "partner": "Second Affiliated Hospital Zhejiang University",
+    "summary": "UCLA accepts referrals through Second Affiliated Hospital Zhejiang University for remote second opinions in China.",
+    "limit": "Patients can also approach UCLA directly.",
+    "url": "https://www.uclahealth.org/international-services/become-patient/referring-providers/referral-partners",
+    "checked": "2026-12-27",
+    "related": "IHB-0073",
+    "referral": true,
+    "urls": [
+      "https://www.uclahealth.org/international-services/become-patient/referring-providers/referral-partners"
+    ],
+    "tactics": [
+      "T7",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-nicklaus-dominican-republic",
+    "institution": "Nicklaus Children’s Hospital",
+    "markets": [
+      "Dominican Republic"
+    ],
+    "location": "Dominican Republic",
+    "model": "Local liaison",
+    "partner": "Local liaison · Dominican Republic",
+    "summary": "Nicklaus lists an in-country manager for the Dominican Republic on its Global Health team.",
+    "limit": "The directory gives no city or office address.",
+    "url": "https://www.nicklauschildrens.org/programs/global-health/meet-the-team?lang=en",
+    "checked": "2026-12-27",
+    "related": "IHB-0332",
+    "urls": [
+      "https://www.nicklauschildrens.org/programs/global-health/meet-the-team?lang=en"
+    ],
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-nicklaus-ecuador",
+    "institution": "Nicklaus Children’s Hospital",
+    "markets": [
+      "Ecuador"
+    ],
+    "location": "Ecuador",
+    "model": "Local liaison",
+    "partner": "Local liaison · Ecuador",
+    "summary": "Nicklaus lists an in-country representative for Ecuador on its Global Health team.",
+    "limit": "The directory gives no city or office address.",
+    "url": "https://www.nicklauschildrens.org/programs/global-health/meet-the-team?lang=en",
+    "checked": "2026-12-27",
+    "related": "IHB-0333",
+    "urls": [
+      "https://www.nicklauschildrens.org/programs/global-health/meet-the-team?lang=en"
+    ],
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-nicklaus-panama",
+    "institution": "Nicklaus Children’s Hospital",
+    "markets": [
+      "Panama"
+    ],
+    "location": "Panama",
+    "model": "Local liaison",
+    "partner": "Local liaison · Panama",
+    "summary": "Nicklaus lists an in-country manager for Panama on its Global Health team.",
+    "limit": "The directory gives no city or office address.",
+    "url": "https://www.nicklauschildrens.org/programs/global-health/meet-the-team?lang=en",
+    "checked": "2026-12-27",
+    "related": "IHB-0334",
+    "urls": [
+      "https://www.nicklauschildrens.org/programs/global-health/meet-the-team?lang=en"
+    ],
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-cedars-ecuador",
+    "institution": "Cedars-Sinai",
+    "markets": [
+      "Ecuador"
+    ],
+    "location": "Quito, Ecuador",
+    "model": "Office",
+    "partner": "Hospital de los Valles",
+    "summary": "The Quito office at Hospital de los Valles assesses care needs and connects patients with Cedars-Sinai specialists in Los Angeles.",
+    "limit": "Cedars-Sinai lists it as a referral office.",
+    "url": "https://www.cedars-sinai.org/newsroom/cedars-sinai-opens-ecuador-office/",
+    "urls": [
+      "https://www.cedars-sinai.org/newsroom/cedars-sinai-opens-ecuador-office/",
+      "https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-flagship-outpatient-clinic-in-london/"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0088",
+    "referral": true,
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-cedars-mexico",
+    "institution": "Cedars-Sinai",
+    "markets": [
+      "Mexico"
+    ],
+    "location": "Mexico City, Mexico",
+    "model": "Office",
+    "partner": "Office · Mexico City, Mexico",
+    "summary": "The Mexico City office assists with referrals to Los Angeles and scheduling telehealth consultations.",
+    "limit": "Cedars-Sinai says this office provides no on-site patient care.",
+    "url": "https://www.cedars-sinai.org/newsroom/cedars-sinai-unveils-mexico-city-office/",
+    "urls": [
+      "https://www.cedars-sinai.org/newsroom/cedars-sinai-unveils-mexico-city-office/",
+      "https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-flagship-outpatient-clinic-in-london/"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0087",
+    "referral": true,
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-cedars-singapore",
+    "institution": "Cedars-Sinai",
+    "markets": [
+      "Singapore"
+    ],
+    "location": "Singapore",
+    "model": "Office",
+    "partner": "Office · Singapore",
+    "summary": "The Singapore team assists families seeking specialist care in Los Angeles, including cardiology, oncology and neurology.",
+    "limit": "The listed role is referral support.",
+    "url": "https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-singapore-office/",
+    "urls": [
+      "https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-singapore-office/",
+      "https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-flagship-outpatient-clinic-in-london/"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0086",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-cedars-qatar",
+    "institution": "Cedars-Sinai",
+    "markets": [
+      "Qatar"
+    ],
+    "location": "Doha, Qatar",
+    "model": "Office",
+    "partner": "Office · Doha, Qatar",
+    "summary": "Cedars-Sinai identifies Doha as its patient referral office in Qatar.",
+    "limit": "Cedars-Sinai confirmed the office in May 2026 without reporting referral volume.",
+    "url": "https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-flagship-outpatient-clinic-in-london/",
+    "urls": [
+      "https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-flagship-outpatient-clinic-in-london/",
+      "https://www.cedars-sinai.org/newsroom/cedars-sinai-opens-ecuador-office/"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0092",
+    "referral": true,
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-cedars-china",
+    "institution": "Cedars-Sinai",
+    "markets": [
+      "China"
+    ],
+    "location": "Shanghai, China",
+    "model": "Office",
+    "partner": "Office · Shanghai, China",
+    "summary": "Cedars-Sinai identifies Shanghai as its patient referral office in China.",
+    "limit": "Cedars-Sinai confirmed the office in May 2026 without reporting referral volume.",
+    "url": "https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-flagship-outpatient-clinic-in-london/",
+    "urls": [
+      "https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-flagship-outpatient-clinic-in-london/",
+      "https://www.cedars-sinai.org/newsroom/cedars-sinai-opens-ecuador-office/"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0091",
+    "referral": true,
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-northwell-bermuda",
+    "institution": "Northwell Health",
+    "markets": [
+      "Bermuda"
+    ],
+    "location": "Bermuda",
+    "model": "Patient service",
+    "partner": "Patient service · Bermuda",
+    "summary": "Northwell offers in-person and virtual visits in Bermuda across ten specialties, including cardiology, neurosurgery and hepatology.",
+    "limit": "Northwell does not specify which specialties use each visit format.",
+    "url": "https://international.northwell.edu/international-patient-services",
+    "checked": "2026-12-27",
+    "related": "IHB-0335",
+    "urls": [
+      "https://international.northwell.edu/international-patient-services"
+    ],
+    "tactics": [
+      "T12",
+      "T7"
+    ]
+  },
+  {
+    "id": "acc-northwell-panama",
+    "institution": "Northwell Health",
+    "markets": [
+      "Panama"
+    ],
+    "location": "",
+    "model": "Patient service",
+    "partner": "CliniLab",
+    "summary": "CliniLab connects patients in Panama with Northwell specialists for virtual second opinions.",
+    "limit": "The listing covers remote review only.",
+    "url": "https://international.northwell.edu/international-patient-services",
+    "checked": "2026-12-27",
+    "related": "IHB-0336",
+    "urls": [
+      "https://international.northwell.edu/international-patient-services"
+    ],
+    "tactics": [
+      "T7"
+    ]
+  },
+  {
+    "id": "acc-northwell-dominican-republic",
+    "institution": "Northwell Health",
+    "markets": [
+      "Dominican Republic"
+    ],
+    "location": "",
+    "model": "Local liaison",
+    "partner": "Local liaison · Dominican Republic",
+    "summary": "Northwell lists a Dominican Republic ambassador and lets patients book appointments locally.",
+    "limit": "The page gives no street address for the ambassador.",
+    "url": "https://international.northwell.edu/international-patient-services",
+    "checked": "2026-12-27",
+    "related": "IHB-0337",
+    "urls": [
+      "https://international.northwell.edu/international-patient-services"
+    ],
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-nyp-bermuda",
+    "institution": "NewYork-Presbyterian",
+    "markets": [
+      "Bermuda"
+    ],
+    "location": "",
+    "model": "Local liaison",
+    "partner": "Bermuda Heart Foundation",
+    "summary": "NewYork-Presbyterian names a Bermuda representative affiliated with the Bermuda Heart Foundation and CORE Heart Health Center.",
+    "limit": "The representative listing gives no office address.",
+    "url": "https://www.nyp.org/globalservices/contact-global-services",
+    "urls": [
+      "https://www.nyp.org/globalservices/contact-global-services",
+      "https://www.nyp.org/globalservices/about-global-services/collaborations"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0078",
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-nyp-dominican-republic",
+    "institution": "NewYork-Presbyterian",
+    "markets": [
+      "Dominican Republic"
+    ],
+    "location": "",
+    "model": "Local liaison",
+    "partner": "Local liaison · Dominican Republic",
+    "summary": "NewYork-Presbyterian lists a Dominican Republic ambassador under its international representatives for Latin America.",
+    "limit": "The directory gives no physical office location.",
+    "url": "https://www.nyp.org/globalservices/contact-global-services",
+    "checked": "2026-12-27",
+    "related": "IHB-0338",
+    "urls": [
+      "https://www.nyp.org/globalservices/contact-global-services"
+    ],
+    "tactics": [
+      "T6",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-nyp-kidsheart-dubai",
+    "institution": "NewYork-Presbyterian",
+    "markets": [
+      "United Arab Emirates"
+    ],
+    "location": "Dubai, United Arab Emirates",
+    "model": "Patient service",
+    "partner": "KidsHeart American Children’s Medical Center",
+    "summary": "KidsHeart in Dubai works with NewYork-Presbyterian on pediatric cardiac care and access to treatment options for UAE families.",
+    "limit": "The page describes treatment in New York without attributing individual referrals to KidsHeart.",
+    "url": "https://www.nyp.org/globalservices/about-global-services/collaborations",
+    "checked": "2026-12-27",
+    "related": "IHB-0077",
+    "urls": [
+      "https://www.nyp.org/globalservices/about-global-services/collaborations"
+    ],
+    "tactics": [
+      "T5",
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-ucsd-mexico",
+    "institution": "University of California, San Diego (UCSD) Health",
+    "markets": [
+      "Mexico"
+    ],
+    "location": "",
+    "model": "Appointment channel",
+    "partner": "Appointment channel · Mexico",
+    "summary": "UC San Diego Health designates a contact for patients in Mexico and the wider Latin American region.",
+    "limit": "Mexico is the only named country in this contact listing. The contact’s base is unspecified.",
+    "url": "https://health.ucsd.edu/care/international/becoming-a-patient/",
+    "checked": "2026-12-27",
+    "related": "IHB-0339",
+    "urls": [
+      "https://health.ucsd.edu/care/international/becoming-a-patient/"
+    ],
+    "tactics": [
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-henry-ford-canada",
+    "institution": "Henry Ford Health",
+    "markets": [
+      "Canada"
+    ],
+    "location": "",
+    "model": "Patient service",
+    "partner": "Patient service · Canada",
+    "summary": "Henry Ford coordinates U.S. appointments, cost estimates, records and follow-up for Canadian patients, including those seeking imaging or joint replacement.",
+    "limit": "The service page does not establish provincial reimbursement.",
+    "url": "https://www.henryford.com/visitors/international-patients/canadian-patients",
+    "checked": "2026-12-27",
+    "related": "IHB-0340",
+    "urls": [
+      "https://www.henryford.com/visitors/international-patients/canadian-patients"
+    ],
+    "tactics": [
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-keck-china-telepathology",
+    "institution": "Keck Medicine of the University of Southern California",
+    "markets": [
+      "China"
+    ],
+    "location": "",
+    "model": "Patient service",
+    "partner": "Nanshan Hospital and Shantou University Medical College",
+    "summary": "Keck pathologists work with both Chinese teams to review digital slides for diagnosis and second opinions on complex cases.",
+    "limit": "This is clinician-to-clinician review. Patient self-referral through these institutions is unspecified.",
+    "url": "https://www.keckmedicine.org/international-health/telemedicine/",
+    "checked": "2026-12-27",
+    "related": "IHB-0341",
+    "urls": [
+      "https://www.keckmedicine.org/international-health/telemedicine/"
+    ],
+    "tactics": [
+      "T5",
+      "T7"
+    ]
+  },
+  {
+    "id": "acc-md-anderson-international-center",
+    "institution": "MD Anderson Cancer Center",
+    "markets": [
+      "Canada",
+      "China",
+      "Japan",
+      "Mexico",
+      "United Arab Emirates"
+    ],
+    "location": "",
+    "model": "Appointment channel",
+    "partner": "Appointment channel · Canada",
+    "summary": "The International Center offers a toll-free line for Canada and Mexico and appointment instructions for patients in China, Japan and the UAE.",
+    "limit": "All five markets use the same U.S. center. No local office is identified.",
+    "url": "https://www.mdanderson.org/patients-family/becoming-our-patient/international-center.html",
+    "urls": [
+      "https://www.mdanderson.org/patients-family/becoming-our-patient/international-center.html",
+      "https://www.mdanderson.org/for-physicians/refer-a-patient/international-referrals.html",
+      "https://www.mdanderson.org/about-md-anderson/foreign-countries/china.html",
+      "https://www.mdanderson.org/about-md-anderson/foreign-countries/japan.html",
+      "https://www.mdanderson.org/about-md-anderson/foreign-countries/uae.html"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0342",
+    "tactics": [
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-shriners-canada",
+    "institution": "Shriners Hospitals for Children",
+    "markets": [
+      "Canada"
+    ],
+    "location": "",
+    "model": "Appointment channel",
+    "partner": "Appointment channel · Canada",
+    "summary": "Shriners publishes a dedicated referral number for clinicians calling from Canada about children under 18.",
+    "limit": "Coordinators match eligible patients to services. A U.S. destination is not specified.",
+    "url": "https://www.shrinerschildrens.org/en/providers-and-research/for-health-professionals/patient-referrals-and-transfers",
+    "checked": "2026-12-27",
+    "related": "IHB-0343",
+    "referral": true,
+    "urls": [
+      "https://www.shrinerschildrens.org/en/providers-and-research/for-health-professionals/patient-referrals-and-transfers"
+    ],
+    "tactics": [
+      "T9"
+    ]
+  },
+  {
+    "id": "acc-shriners-mexico-city",
+    "institution": "Shriners Hospitals for Children",
+    "markets": [
+      "Mexico"
+    ],
+    "location": "Mexico City, Mexico",
+    "model": "Patient service",
+    "partner": "Patient service · Mexico City, Mexico",
+    "summary": "Shriners’ Mexico City hospital directs referrals and transfers to social work. It treats pediatric orthopedic conditions and burn injuries after the acute phase.",
+    "limit": "The hospital excludes acute burn treatment.",
+    "url": "https://www.shrinerschildrens.org/en/locations/mexico/contact-us",
+    "urls": [
+      "https://www.shrinerschildrens.org/en/locations/mexico/contact-us",
+      "https://www.shrinerschildrens.org/en/locations/mexico"
+    ],
+    "checked": "2026-12-27",
+    "related": "IHB-0344",
+    "tactics": [
+      "T12"
+    ]
+  },
+  {
+    "id": "acc-shriners-guadalajara",
+    "institution": "Shriners Hospitals for Children",
+    "markets": [
+      "Mexico"
+    ],
+    "location": "Guadalajara, Mexico",
+    "model": "Patient service",
+    "partner": "Patient service · Guadalajara, Mexico",
+    "summary": "Shriners schedules pediatric orthopedic visits at a clinic inside Hospital Angeles del Carmen in Guadalajara.",
+    "limit": "Appointments are required. Walk-in emergencies are excluded.",
+    "url": "https://www.shrinerschildrens.org/en/locations/mexico/clinics/guadalajara-clinic",
+    "checked": "2026-12-27",
+    "related": "IHB-0345",
+    "urls": [
+      "https://www.shrinerschildrens.org/en/locations/mexico/clinics/guadalajara-clinic"
+    ],
+    "tactics": [
+      "T12"
+    ]
+  },
+  {
+    "id": "acc-shriners-monterrey",
+    "institution": "Shriners Hospitals for Children",
+    "markets": [
+      "Mexico"
+    ],
+    "location": "Monterrey, Mexico",
+    "model": "Patient service",
+    "partner": "Patient service · Monterrey, Mexico",
+    "summary": "The Monterrey clinic schedules first visits for pediatric orthopedic care inside Christus Muguerza Hospital Sur.",
+    "limit": "The clinic serves northeastern Mexico.",
+    "url": "https://www.shrinerschildrens.org/en/Locations/Mexico/Clinics/Monterrey",
+    "checked": "2026-12-27",
+    "related": "IHB-0346",
+    "urls": [
+      "https://www.shrinerschildrens.org/en/Locations/Mexico/Clinics/Monterrey"
+    ],
+    "tactics": [
+      "T12"
+    ]
+  },
+  {
+    "id": "acc-shriners-tijuana",
+    "institution": "Shriners Hospitals for Children",
+    "markets": [
+      "Mexico"
+    ],
+    "location": "Tijuana, Mexico",
+    "model": "Patient service",
+    "partner": "Patient service · Tijuana, Mexico",
+    "summary": "Shriners lists appointments in Tijuana for orthopedics and plastic reconstructive surgery.",
+    "limit": "The clinic lists weekday hours.",
+    "url": "https://www.shrinerschildrens.org/en/Locations/Mexico/Clinics/Tijuana-Clinic",
+    "checked": "2026-12-27",
+    "related": "IHB-0347",
+    "urls": [
+      "https://www.shrinerschildrens.org/en/Locations/Mexico/Clinics/Tijuana-Clinic"
+    ],
+    "tactics": [
+      "T12"
+    ]
+  },
+  {
+    "id": "acc-paley-warsaw",
+    "institution": "The Paley Institute at St. Mary’s Medical Center",
+    "markets": [
+      "Poland"
+    ],
+    "location": "Warsaw, Poland",
+    "model": "Appointment channel",
+    "partner": "Appointment channel · Warsaw, Poland",
+    "summary": "The Paley Institute lists a local contact and appointment request for the Paley European Institute in Warsaw.",
+    "limit": "The appointment listing does not establish a U.S. referral agreement.",
+    "url": "https://paleyinstitute.org/locations/",
+    "checked": "2026-12-27",
+    "related": "IHB-0348",
+    "urls": [
+      "https://paleyinstitute.org/locations/"
+    ],
+    "tactics": [
+      "T12"
+    ]
+  },
+  {
+    "id": "acc-paley-abu-dhabi",
+    "institution": "The Paley Institute at St. Mary’s Medical Center",
+    "markets": [
+      "United Arab Emirates"
+    ],
+    "location": "Abu Dhabi, United Arab Emirates",
+    "model": "Appointment channel",
+    "partner": "Appointment channel · Abu Dhabi, United Arab Emirates",
+    "summary": "The Paley Institute lists a local contact and appointment request for its Middle East clinic at Burjeel Medical City.",
+    "limit": "The directory does not specify ownership or transfers to Florida.",
+    "url": "https://paleyinstitute.org/locations/",
+    "checked": "2026-12-27",
+    "related": "IHB-0349",
+    "urls": [
+      "https://paleyinstitute.org/locations/"
+    ],
+    "tactics": [
+      "T12"
+    ]
+  },
+  {
+    "id": "acc-paley-medellin",
+    "institution": "The Paley Institute at St. Mary’s Medical Center",
+    "markets": [
+      "Colombia"
+    ],
+    "location": "Medellín, Colombia",
+    "model": "Appointment channel",
+    "partner": "Appointment channel · Medellín, Colombia",
+    "summary": "The Paley Institute lists a local contact and appointment request for Instituto Paley Latinoamerica in Medellín.",
+    "limit": "The appointment listing does not establish a U.S. referral agreement.",
+    "url": "https://paleyinstitute.org/locations/",
+    "checked": "2026-12-27",
+    "related": "IHB-0350",
+    "urls": [
+      "https://paleyinstitute.org/locations/"
+    ],
+    "tactics": [
+      "T12"
+    ]
+  }
+]

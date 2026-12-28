@@ -1,6 +1,6 @@
 # Cedars-Sinai
 
-Last verified: 2026-10-22. Inventory as of 2026-10-22.
+Last verified: 2026-12-27. Inventory as of 2026-12-27.
 
 [Interactive profile](./index.html?institution=Cedars-Sinai) · [Map slice](../map/?institution=Cedars-Sinai) · [All institutions](../institutions/)
 
@@ -13,13 +13,13 @@ Initial-inventory history is separate from lifecycle. Unknown means current stat
 | Record | Institution | Country | Region | Activity | Lifecycle | Source |
 | --- | --- | --- | --- | --- | --- | --- |
 | IHB-0085 | Cedars-Sinai | United Kingdom | Europe | T1 Owned/operated facility | Operational | [Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-flagship-outpatient-clinic-in-london/) |
-| IHB-0086 | Cedars-Sinai | Singapore | Asia Pacific | T6 In-Country Representative | Unknown | [Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-singapore-office/) |
-| IHB-0087 | Cedars-Sinai | Mexico | Americas | T6 In-Country Representative | Unknown | [Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-unveils-mexico-city-office/) |
-| IHB-0088 | Cedars-Sinai | Ecuador | Americas | T4 Consulting/advisory | Unknown | [Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-opens-ecuador-office/) |
-| IHB-0089 | Cedars-Sinai | Qatar | GCC | T5 Strategic affiliation/partnership | Unknown | [Source](https://www.theviewhospital.com/news/the-view-hospital-hosts-cedars-sinai-patient-experience-expert-class) |
+| IHB-0086 | Cedars-Sinai | Singapore | Asia Pacific | T6 Representative service | Operational | [Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-singapore-office/) |
+| IHB-0087 | Cedars-Sinai | Mexico | Americas | T6 Representative service | Operational | [Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-unveils-mexico-city-office/) |
+| IHB-0088 | Cedars-Sinai | Ecuador | Americas | T6 Representative service | Operational | [Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-opens-ecuador-office/) |
+| IHB-0089 | Cedars-Sinai | Qatar | GCC | T5 Strategic affiliation/partnership | Operational | [Source](https://www.theviewhospital.com/about-us/cedars-sinai-affiliation) |
 | IHB-0090 | Cedars-Sinai | China | Asia Pacific | T4 Consulting/advisory | Unknown | [Source](https://www.szqhtkyy.com/szqh/qqzp/xxcz/index.html) |
-| IHB-0091 | Cedars-Sinai | China | Asia Pacific | T6 In-Country Representative | Unknown | [Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-flagship-outpatient-clinic-in-london/) |
-| IHB-0092 | Cedars-Sinai | Qatar | GCC | T6 In-Country Representative | Unknown | [Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-flagship-outpatient-clinic-in-london/) |
+| IHB-0091 | Cedars-Sinai | China | Asia Pacific | T6 Representative service | Operational | [Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-flagship-outpatient-clinic-in-london/) |
+| IHB-0092 | Cedars-Sinai | Qatar | GCC | T6 Representative service | Operational | [Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-flagship-outpatient-clinic-in-london/) |
 | IHB-0107 | Cedars-Sinai | Israel | Middle East (non-GCC) | T5 Strategic affiliation/partnership | Operational | [Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-expands-medical-and-research-ties-with-israel-healthcare-partners/) |
 
 ## Chronological timeline
@@ -40,47 +40,48 @@ Change log: 2026-10-20: Added to the initial public-source inventory; source che
 
 Source scope: The new flagship clinic was publicly described as planned on January 16, 2026 and confirmed open on May 20, 2026. Both fall within the twelve-month history window. The prior Wimpole Street clinic is context, not a duplicate record. Exact first patient day remains blank.
 
-### 2025-06-05 — Cedars-Sinai combines a Quito office with Hospital de los Valles collaboration
+### 2025-06-05 — The Quito office at Hospital de los Valles assesses care needs and connects patients with Cedars-Sinai specialists in Los Angeles.
 
-IHB-0088 · Ecuador · Unknown · T4 Consulting/advisory
+IHB-0088 · Ecuador · Operational · T6 Representative service
 
-Analysis: Co-locating patient access with an operational partner can link local quality work and referrals.
-The relationship gives strategists a model for extending reach through an existing provider.
+Analysis: Cedars-Sinai lists it as a referral office.
 
-[Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-opens-ecuador-office/) (Primary; source date: 2025-06-05; verified 2026-10-20).
-
-Change log: 2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.
-2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
-
-Source scope: One bundled record for the partner relationship and co-located office. Office opening is an update; exact original partnership date is not supplied.
-
-### 2024-03-13 — Cedars-Sinai maintains a Singapore patient-access office
-
-IHB-0086 · Singapore · Unknown · T6 In-Country Representative
-
-Analysis: Local representation can reduce friction for patients considering care abroad.
-It provides market access without the operating burden of a local hospital.
-
-[Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-singapore-office/) (Primary; source date: 2024-03-13; verified 2026-10-20).
+[Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-opens-ecuador-office/) (Primary; source date: 2025-06-05; verified 2026-12-27).
 
 Change log: 2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+2026-12-27: Verified current service on a primary provider page. Scope limited to the listed function.
+2026-12-27: Current evidence establishes Quito referral support. The prior consulting scope remains historically documented only.
 
-Source scope: Singapore office also listed in the June 2025 Ecuador office release.
+Source scope: Cedars-Sinai lists it as a referral office.
 
-### 2023-10-05 — Cedars-Sinai maintains a Mexico City referral coordination office
+### 2024-03-13 — The Singapore team assists families seeking specialist care in Los Angeles, including cardiology, oncology and neurology.
 
-IHB-0087 · Mexico · Unknown · T6 In-Country Representative
+IHB-0086 · Singapore · Operational · T6 Representative service
 
-Analysis: An office can provide a local front door for cross-border specialty care.
-Its role should be distinguished from a facility that treats patients on site.
+Analysis: The listed role is referral support.
 
-[Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-unveils-mexico-city-office/) (Primary; source date: 2023-10-05; verified 2026-10-20).
+[Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-singapore-office/) (Primary; source date: 2024-03-13; verified 2026-12-27).
 
 Change log: 2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+2026-12-27: Verified current service on a primary provider page. Scope limited to the listed function.
 
-Source scope: This is the newer Mexico City office; the source acknowledges earlier offices. Also listed June 2025.
+Source scope: The listed role is referral support.
+
+### 2023-10-05 — The Mexico City office assists with referrals to Los Angeles and scheduling telehealth consultations.
+
+IHB-0087 · Mexico · Operational · T6 Representative service
+
+Analysis: Cedars-Sinai says this office provides no on-site patient care.
+
+[Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-unveils-mexico-city-office/) (Primary; source date: 2023-10-05; verified 2026-12-27).
+
+Change log: 2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.
+2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+2026-12-27: Verified current service on a primary provider page. Scope limited to the listed function.
+
+Source scope: Cedars-Sinai says this office provides no on-site patient care.
 
 ### Date not disclosed — Cedars-Sinai and Sheba maintain clinical-care and research collaborations.
 
@@ -94,31 +95,33 @@ Change log: 2026-10-22: Added verified current footprint from opened public prim
 
 Source scope: One bilateral relationship. Implementation at other Israeli centers is not automatically a separate agreement; no ownership, exact original agreement date or Tel Aviv city location is inferred. Research is described factually, but no separate material research-program commitment is inferred from individual projects; primary classification is T5 only.
 
-### Date not disclosed — Cedars-Sinai lists a patient referral office in Qatar.
+### Date not disclosed — Cedars-Sinai identifies Doha as its patient referral office in Qatar.
 
-IHB-0092 · Qatar · Unknown · T6 In-Country Representative
+IHB-0092 · Qatar · Operational · T6 Representative service
 
-Analysis: In-country referral representation can support patient access and coordination with the US program.
+Analysis: Cedars-Sinai confirmed the office in May 2026 without reporting referral volume.
 
-[Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-flagship-outpatient-clinic-in-london/) (Primary; source date: 2026-05-20; verified 2026-10-20).
-
-Change log: 2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.
-2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
-
-Source scope: The May 20, 2026 institutional release explicitly lists an office in this country. It does not establish a city, opening date, staffing level or independent care-delivery facility. Older city-specific references are not treated as current city evidence.
-
-### Date not disclosed — Cedars-Sinai lists a patient referral office in China.
-
-IHB-0091 · China · Unknown · T6 In-Country Representative
-
-Analysis: In-country referral representation can support patient access and coordination with the US program.
-
-[Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-flagship-outpatient-clinic-in-london/) (Primary; source date: 2026-05-20; verified 2026-10-20).
+[Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-flagship-outpatient-clinic-in-london/) (Primary; source date: 2026-05-20; verified 2026-12-27).
 
 Change log: 2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+2026-12-27: Verified current service on a primary provider page. Scope limited to the listed function.
 
-Source scope: The May 20, 2026 institutional release explicitly lists an office in this country. It does not establish a city, opening date, staffing level or independent care-delivery facility. Older city-specific references are not treated as current city evidence.
+Source scope: Cedars-Sinai confirmed the office in May 2026 without reporting referral volume.
+
+### Date not disclosed — Cedars-Sinai identifies Shanghai as its patient referral office in China.
+
+IHB-0091 · China · Operational · T6 Representative service
+
+Analysis: Cedars-Sinai confirmed the office in May 2026 without reporting referral volume.
+
+[Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-flagship-outpatient-clinic-in-london/) (Primary; source date: 2026-05-20; verified 2026-12-27).
+
+Change log: 2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.
+2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+2026-12-27: Verified current service on a primary provider page. Scope limited to the listed function.
+
+Source scope: Cedars-Sinai confirmed the office in May 2026 without reporting referral volume.
 
 ### Date not disclosed — Cedars-Sinai supports Qianhai Taikang hospital’s clinical and operational development
 
@@ -134,26 +137,26 @@ Change log: 2026-10-20: Added to the initial public-source inventory; source che
 
 Source scope: Chinese primary partner page; partnership support does not establish that Cedars-Sinai owns or operates the hospital. Government report separately confirms hospital open in 2024.
 
-### Date not disclosed — Cedars-Sinai and The View Hospital maintain a clinical affiliation
+### Date not disclosed — The View Hospital offers Cedars-Sinai specialist reviews in Qatar and coordinated access to Los Angeles treatment.
 
-IHB-0089 · Qatar · Unknown · T5 Strategic affiliation/partnership
+IHB-0089 · Qatar · Operational · T5 Strategic affiliation/partnership
 
-Analysis: An affiliation can extend a US institution’s care standards through a locally operated hospital.
-It creates a different risk and control profile from owning or managing the facility.
+Analysis: The local affiliation gives clinicians a route to obtain advice before considering travel.
 
-[Source](https://www.theviewhospital.com/news/the-view-hospital-hosts-cedars-sinai-patient-experience-expert-class) (Primary; source date: Not displayed; verified 2026-10-20).
+[Source](https://www.theviewhospital.com/about-us/cedars-sinai-affiliation) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+2026-12-27: Unknown → Operational. The View Hospital offers Cedars-Sinai specialist reviews in Qatar and coordinated access to Los Angeles treatment.
 
-Source scope: No ownership, management-contract or new opening inferred from this source.
+Source scope: The View describes second opinions and coordination when needed. It provides no transfer or volume data.
 
 ## Coverage notes
 
-October 20, 2025–October 19, 2026 targeted searches for operational partnerships, overseas facilities, offices, payer agreements, exits, international-specific leadership and primary institutional/partner announcements; compared with existing tracker IDs. October 22, 2026 bounded reconciliation: Opened May 21, 2026 primary account and admitted the established Sheba clinical-care/research collaboration as one relationship.
+3 indexed sources for this institution. 9 registered relationships across all statuses. 0 supplemental histories.
 
-Existing IHB-0085 qualifies: planned-clinic source Jan 16, 2026 and opened confirmation May 20, 2026.
+The historical review covers selected material developments. Verify individual record dates before comparing periods.
 
 Open sourcing gaps:
 
-- Other Israeli institutions mentioned in the source are not automatically distinct agreements. Previously unresolved original dates and current-status questions for other footprint rows remain open.
+- Coverage of private contracts, patient volumes and local staffing is incomplete.

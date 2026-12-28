@@ -66,7 +66,7 @@ Research partnerships became eligible under the policy revision of October 21, 2
 
 1. **Primary sources first:** the tracked institution's newsroom/press release; the foreign partner's official announcement; a government/ministry/embassy/regulator announcement.
 2. **Reputable secondary only when no primary exists, flagged as secondary:** Becker's Hospital Review, Modern Healthcare, Fierce Healthcare, Reuters, Bloomberg, AP, STAT, established regional outlets of record.
-3. **LinkedIn rule:** a post on an institution's **official, verified LinkedIn company page** counts as primary when it states substantive facts (partner, country, nature of the deal); archive the post's date and full text in the record (posts can be edited/deleted) and upgrade the link when a press release appears. **Individual employees' posts — including CEOs and international presidents — are never sources**; they are tips only.
+3. **LinkedIn.** An editor may cite a public organization post as an attributed **Announced** item after verifying the publisher and reviewing the specific claim. A post alone cannot establish delivery, operations, patient flows or an exclusive relationship. Individual accounts, including executives, may suggest leads for private review only. Seek direct institutional evidence and update the same record when it becomes available.
 4. **Never acceptable:** aggregators, content farms, PR-syndication mirrors, Wikipedia, personal social posts, blogs, unidentifiable outlets.
 5. **Every factual claim traces to the linked source.** Figures (deal value, beds, volumes, timelines) appear only if in a linked source. Direct links to the specific article/release, never homepages.
 6. **Announced ≠ operational.** Wording follows exactly what the source proves (MOU/intent vs signed vs under construction vs open).
@@ -94,7 +94,7 @@ The canonical data is `data/tracker.csv`. Deterministic generators create the ma
 
 A structural validator checks dates, taxonomy, registered tracked institutions, stable IDs, direct HTTPS source links, overlapping deal identities and generated-file agreement. It cannot decide whether a source entails a factual claim or whether an item passes the needle test. An editor must do both.
 
-For major secondary-sourced items, two source domains are a minimum structural check; the editor must also establish that the reporting is independent and reputable. Official LinkedIn sources require dated full-text archives and an explicit verified-company-page check. Individual posts remain tips only.
+For major secondary-sourced items, two source domains are a minimum structural check; the editor must also establish that the reporting is independent and reputable. For LinkedIn, retain only a short factual paraphrase, publisher, organization and post links, record ID, supported status, review and corroboration details. Record publication, event and verification dates separately. An undisclosed event date stays unknown. Keep copies of posts, personal account details and internal notes out of the publication.
 
 ## Reuse and comparison
 

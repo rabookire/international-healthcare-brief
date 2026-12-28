@@ -47,6 +47,7 @@ test("explicit regions partition the legacy Other view and survive shared links"
   assert.deepEqual(africa.map((r) => r.country).sort(), [
     "Botswana",
     "Egypt",
+    "Egypt",
     "Nigeria",
     "Nigeria",
   ]);
@@ -81,7 +82,7 @@ test("profile updates use sourced dates, honor filters, and never date an undate
   );
   assert.deepEqual(
     recentDevelopments(clinic).map((r) => r.id),
-    ["IHB-0017", "IHB-0093", "IHB-0008"],
+    ["IHB-0003", "IHB-0256", "IHB-0017"],
   );
   assert.deepEqual(
     recentDevelopments(filterRecords(clinic, state({ tactic: "T6" }))).map(

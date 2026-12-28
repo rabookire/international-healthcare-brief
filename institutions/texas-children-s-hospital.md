@@ -1,6 +1,6 @@
 # Texas Children's Hospital
 
-Last verified: Not yet verified. Inventory as of 2026-10-22.
+Last verified: Not yet verified. Inventory as of 2026-12-27.
 
 [Interactive profile](./index.html?institution=Texas%20Children%27s%20Hospital) · [Map slice](../map/?institution=Texas%20Children%27s%20Hospital) · [All institutions](../institutions/)
 
@@ -18,10 +18,10 @@ No sourced records published yet.
 
 ## Coverage notes
 
-Expanded international/destination-medicine searches for 2025 / 2026 foreign partners, insurer/government agreements and country-specific operations. Reviewed available international program and2025 annual-report search results.
+7 indexed sources for this institution. 0 registered relationships across all statuses. 3 supplemental histories.
 
-No qualifying commercial/operational event verified; returned candidates mainly domestic, global health, research or conferences.
+The historical review covers selected material developments. Verify individual record dates before comparing periods.
 
 Open sourcing gaps:
 
-- A negative search is not proof no international activity exists. No country/partner inferred from generic service-capability statements. Earlier baseline sourcing gaps: Dominant overseas findings are explicitly excluded global-health/philanthropic/technical-assistance activity; generic destination services lack country-specific commercial commitments. No footprint row asserted.
+- Coverage of private contracts, patient volumes and local staffing is incomplete.
