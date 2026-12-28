@@ -1,6 +1,6 @@
 # Maxim Healthcare
 
-Last verified: Not yet verified. Inventory as of 2026-12-27.
+Last verified: Not yet verified. Inventory as of 2026-12-28.
 
 [Interactive profile](./index.html?institution=Maxim%20Healthcare) · [Map slice](../map/?institution=Maxim%20Healthcare) · [All institutions](../institutions/)
 

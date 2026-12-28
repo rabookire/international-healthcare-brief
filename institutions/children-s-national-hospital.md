@@ -1,6 +1,6 @@
 # Children’s National Hospital
 
-Last verified: 2026-12-27. Inventory as of 2026-12-27.
+Last verified: 2026-12-27. Inventory as of 2026-12-28.
 
 [Interactive profile](./index.html?institution=Children%E2%80%99s%20National%20Hospital) · [Map slice](../map/?institution=Children%E2%80%99s%20National%20Hospital) · [All institutions](../institutions/)
 

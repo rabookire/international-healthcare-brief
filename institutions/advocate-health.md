@@ -1,6 +1,6 @@
 # Advocate Health
 
-Last verified: Not yet verified. Inventory as of 2026-12-27.
+Last verified: Not yet verified. Inventory as of 2026-12-28.
 
 [Interactive profile](./index.html?institution=Advocate%20Health) · [Map slice](../map/?institution=Advocate%20Health) · [All institutions](../institutions/)
 

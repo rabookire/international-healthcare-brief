@@ -1,6 +1,6 @@
 # Memorial Hermann–Texas Medical Center & TIRR Memorial Hermann
 
-Last verified: Not yet verified. Inventory as of 2026-12-27.
+Last verified: Not yet verified. Inventory as of 2026-12-28.
 
 [Interactive profile](./index.html?institution=Memorial%20Hermann%E2%80%93Texas%20Medical%20Center%20%26%20TIRR%20Memorial%20Hermann) · [Map slice](../map/?institution=Memorial%20Hermann%E2%80%93Texas%20Medical%20Center%20%26%20TIRR%20Memorial%20Hermann) · [All institutions](../institutions/)
 

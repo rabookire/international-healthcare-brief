@@ -1,6 +1,6 @@
 # Keck Medicine of the University of Southern California
 
-Last verified: 2026-12-27. Inventory as of 2026-12-27.
+Last verified: 2026-12-27. Inventory as of 2026-12-28.
 
 [Interactive profile](./index.html?institution=Keck%20Medicine%20of%20the%20University%20of%20Southern%20California) · [Map slice](../map/?institution=Keck%20Medicine%20of%20the%20University%20of%20Southern%20California) · [All institutions](../institutions/)
 

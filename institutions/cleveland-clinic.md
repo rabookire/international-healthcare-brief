@@ -1,6 +1,6 @@
 # Cleveland Clinic
 
-Last verified: 2026-12-27. Inventory as of 2026-12-27.
+Last verified: 2026-12-27. Inventory as of 2026-12-28.
 
 [Interactive profile](./index.html?institution=Cleveland%20Clinic) · [Map slice](../map/?institution=Cleveland%20Clinic) · [All institutions](../institutions/)
 
@@ -361,7 +361,7 @@ Source scope: Pre-existing relationship listed by the linked primary source as c
 
 ## Coverage notes
 
-30 indexed sources for this institution. 23 registered relationships across all statuses. 11 supplemental histories.
+34 indexed sources for this institution. 23 registered relationships across all statuses. 13 supplemental histories.
 
 The historical review covers selected material developments. Verify individual record dates before comparing periods.
 

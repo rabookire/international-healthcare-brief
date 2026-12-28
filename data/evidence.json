@@ -2274,8 +2274,8 @@
   "IHB-0102": {
     "seed_kind": "baseline",
     "latest_event_date": "",
-    "source_note": "Mayo lists appointment support in Shanghai and a separate directory of authorized referral organizations in China.",
-    "scope_note": "Both resources serve one market. The referral directory does not establish Mayo ownership of the listed organizations.",
+    "source_note": "Mayo lists an appointment service in Shanghai and four referral organizations. Beijing Saint Lucia and Huimei Healthcare are in Beijing, Health Hub in Shanghai and Guangzhou Concord Cancer Center in Guangzhou.",
+    "scope_note": "The four organizations assist with referrals. Mayo gives no patient volumes, exclusive terms or ownership claim.",
     "verified_status": "Official source describes the specific service currently offered.",
     "status_note": "",
     "facility_status": "Not applicable",
@@ -2297,7 +2297,7 @@
       }
     ],
     "referral": true,
-    "representative_location_note": "Authorized appointment service · Shanghai. Both resources serve one market. The referral directory does not establish Mayo ownership of the listed organizations."
+    "representative_location_note": "Authorized appointment service · Shanghai. The four organizations assist with referrals. Mayo gives no patient volumes, exclusive terms or ownership claim."
   },
   "IHB-0103": {
     "seed_kind": "baseline",

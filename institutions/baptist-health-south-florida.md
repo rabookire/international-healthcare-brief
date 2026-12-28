@@ -1,6 +1,6 @@
 # Baptist Health South Florida
 
-Last verified: 2026-12-27. Inventory as of 2026-12-27.
+Last verified: 2026-12-27. Inventory as of 2026-12-28.
 
 [Interactive profile](./index.html?institution=Baptist%20Health%20South%20Florida) · [Map slice](../map/?institution=Baptist%20Health%20South%20Florida) · [All institutions](../institutions/)
 

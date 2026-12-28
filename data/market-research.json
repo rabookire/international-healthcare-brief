@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "channels": [
     {
       "id": "src-c32a2ce849",
@@ -2475,9 +2475,9 @@
       "title": "CINICO annual report (2024)",
       "url": "https://www.cinico.ky/wp-content/uploads/2025/06/CINICO_Annual-Report_2024.pdf#page=20",
       "language": "English",
-      "use": "U.S. medical referrals coordinated for insured members.",
+      "use": "U.S. medical referrals and separate quarterly air ambulance coordination for members.",
       "limit": "The 2024 figure differs from the figure in the 2025 report.",
-      "checked": "2026-12-27"
+      "checked": "2026-12-28"
     },
     {
       "id": "ky-cinico25",
@@ -2489,9 +2489,9 @@
       "title": "CINICO annual report (2025) · reproduced PDF",
       "url": "https://caymancompass.s3.amazonaws.com/wp-content/uploads/2026/07/CINICO-2025-Annual-Report-1.pdf#page=20",
       "language": "English",
-      "use": "The original publication on p. 20 reports U.S. referrals. The accessible copy is hosted by the Cayman Compass.",
+      "use": "Page 20 reports U.S. referrals and off-island air ambulance coordination separately. Cayman Compass hosts this copy.",
       "limit": "The prior-year comparator of 2,698 conflicts with 2,668 in the 2024 publication.",
-      "checked": "2026-12-27"
+      "checked": "2026-12-28"
     },
     {
       "id": "ky-report-list",
@@ -3079,7 +3079,7 @@
       "language": "English",
       "use": "Mayo describes local coordination for travel and appointments.",
       "limit": "Verify whether the service overlaps the broader referral network before counting providers.",
-      "checked": "2026-12-27"
+      "checked": "2026-12-28"
     },
     {
       "id": "cn-amcare",
@@ -9029,7 +9029,7 @@
       "language": "English",
       "use": "Compare local ophthalmology, visiting specialists and urgent transfer decisions.",
       "limit": "Testimony describes selected cases. No blanket specialty exclusion is established.",
-      "checked": "2026-12-27"
+      "checked": "2026-12-28"
     },
     {
       "id": "src-952eb15ae0",
@@ -11315,17 +11315,17 @@
     },
     {
       "id": "src-9b5897d077",
-      "market": "United States",
-      "area": "United States",
+      "market": "China",
+      "area": "Asia Pacific",
       "institution": "Mayo Clinic",
       "publisher": "Mayo Clinic",
       "kind": "International program",
-      "title": "Authorized offices in China",
+      "title": "Four authorized referral organizations in China",
       "url": "https://www.mayoclinic.org/international/support/china-authorized-representative-offices",
       "language": "English",
       "use": "Identify organizations authorized to support referrals from China.",
       "limit": "Authorization does not establish Mayo ownership.",
-      "checked": "2026-12-27"
+      "checked": "2026-12-28"
     },
     {
       "id": "src-a8e1943f7c",
@@ -11465,7 +11465,7 @@
       "language": "English",
       "use": "Verify representative locations and territories served through country pages.",
       "limit": "London is a clinical site. Track authorized offices separately.",
-      "checked": "2026-12-27"
+      "checked": "2026-12-28"
     },
     {
       "id": "src-e5bc7df0f1",
@@ -13818,6 +13818,104 @@
       "use": "Mayo Clinic Global Consulting advises TLC Healthcare on the planned Hallam day surgery service.",
       "limit": "TLC contracted with Hansen Yuncken to build the precinct. Mayo advises on the day surgery service. The sources establish no Mayo ownership or facility opening.",
       "checked": "2026-12-27"
+    },
+    {
+      "id": "cl-redsalud-council",
+      "market": "Chile",
+      "area": "Latin America",
+      "institution": "Cleveland Clinic",
+      "publisher": "Cleveland Clinic",
+      "kind": "Newsroom",
+      "title": "RedSalud joint advisory council",
+      "url": "https://newsroom.clevelandclinic.org/2023/10/10/cleveland-clinic-and-chile-based-redsalud-establish-a-joint-advisory-council",
+      "language": "English",
+      "use": "Guidance on operations, growth and patient experience.",
+      "limit": "The council’s formation does not establish a hospital management contract.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "cl-redsalud-agreement",
+      "market": "Chile",
+      "area": "Latin America",
+      "institution": "Cleveland Clinic",
+      "publisher": "RedSalud",
+      "kind": "Newsroom",
+      "title": "Collaboration with Cleveland Clinic",
+      "url": "https://www.redsalud.cl/noticias/cleveland-clinic-elige-a-redsalud-para-sellar-acuerdo-de-colaboracion",
+      "language": "Spanish",
+      "use": "Local confirmation of the 2023 agreement.",
+      "limit": "The source gives a report date and no referral volume.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "cl-redsalud-concepcion",
+      "market": "Chile",
+      "area": "Latin America",
+      "institution": "Cleveland Clinic",
+      "publisher": "RedSalud",
+      "kind": "Newsroom",
+      "title": "Clinical education in Concepción",
+      "url": "https://www.redsalud.cl/noticias/redsalud-y-cleveland-clinic-llevan-la-vanguardia-medica-internacional",
+      "language": "Spanish",
+      "use": "Clinical teaching and discussions with Sanatorio Alemán under the existing alliance.",
+      "limit": "No current management mandate or patient transfers are documented.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "bs-baptist-wellness",
+      "market": "Bahamas",
+      "area": "Caribbean",
+      "institution": "Baptist Health South Florida",
+      "publisher": "Baptist Health International",
+      "kind": "Newsroom",
+      "title": "Bahamas Wellness agreement on second opinions and referrals",
+      "url": "https://baptisthealth.net/newsroom/press-release/baptist-health-international-and-bahamas-wellness-health-system-formalize-collaboration",
+      "language": "English",
+      "use": "Signed framework for second opinions, advanced-care referral support and clinical training.",
+      "limit": "Teleconsultation remains exploratory. No patient transfers or completed training are reported.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "kz-umc-cleveland",
+      "market": "Kazakhstan",
+      "area": "Asia Pacific",
+      "institution": "Cleveland Clinic",
+      "publisher": "Kazakhstan Ministry of Artificial Intelligence and Digital Development",
+      "kind": "Newsroom",
+      "title": "Cleveland Clinic and University Medical Center memorandum",
+      "url": "https://www.gov.kz/org/maidd/press/news/details/1351197?lang=en",
+      "language": "English",
+      "use": "Signed framework for discussions about clinical programs, quality and training.",
+      "limit": "Working groups will assess potential projects. No service launch or paid mandate is established.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "tc-nhib-original",
+      "market": "Turks and Caicos Islands",
+      "area": "Caribbean",
+      "institution": "",
+      "publisher": "Turks and Caicos Islands Ministry of Finance",
+      "kind": "Financial report",
+      "title": "NHIB overseas travel and subsistence estimates (FY2026/27)",
+      "url": "https://gov.tc/mof/wp-content/uploads/2026/05/Approved-Turks-and-Caicos-Islands-26-27-Estimates-1.pdf#page=643",
+      "language": "English",
+      "use": "Original National Health Insurance Board estimates, page 7.92. Travel and subsistence are separate from treatment and emergency evacuation.",
+      "limit": "Forward estimates cover all destinations. Subsequent amendments and actual payments are excluded.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "tc-nhib-assumptions",
+      "market": "Turks and Caicos Islands",
+      "area": "Caribbean",
+      "institution": "",
+      "publisher": "Turks and Caicos Islands Ministry of Finance",
+      "kind": "Financial report",
+      "title": "NHIB assumptions for treatment abroad (FY2026/27)",
+      "url": "https://gov.tc/mof/wp-content/uploads/2026/05/Approved-Turks-and-Caicos-Islands-26-27-Estimates-1.pdf#page=639",
+      "language": "English",
+      "use": "Page 7.88 explains travel, subsistence, referral location changes and the balancing item in the treatment budget.",
+      "limit": "Budget assumptions do not establish actual case counts, spending or destinations.",
+      "checked": "2026-12-28"
     }
   ],
   "briefs": [
@@ -15616,6 +15714,15 @@
           "text": "The government reported US$40m (2024) and US$61m (2025) for the Treatment Abroad Programme across destinations. Hospital fees and U.S. expenditure are not isolated.",
           "sources": [
             "tc-tap"
+          ]
+        },
+        {
+          "label": "Travel costs",
+          "text": "NHIB’s original FY2026/27 estimates separate overseas travel (US$11.08m) and subsistence (US$2.27m) from treatment. Parliament discussed changes in November 2026.",
+          "sources": [
+            "tc-nhib-original",
+            "tc-nhib-assumptions",
+            "src-952d014258"
           ]
         },
         {
@@ -18837,6 +18944,149 @@
       "parts": [],
       "method": "",
       "market": "India"
+    },
+    {
+      "id": "ky-air-2025",
+      "source": "ky-cinico25",
+      "group": "Volume",
+      "scope": "CINICO members",
+      "period": "2025",
+      "label": "Off-island emergency air ambulances",
+      "unit": "air ambulances coordinated",
+      "all": 29,
+      "us": null,
+      "detail": "CINICO reports coordination only. Destinations, completed flights and unique patient counts are unspecified. Keep separate from medical referrals.",
+      "where": "Table 1 · Air Ambulance Coordination · PDF p. 20",
+      "parts": [
+        {
+          "label": "Q1",
+          "all": 6,
+          "us": null
+        },
+        {
+          "label": "Q2",
+          "all": 12,
+          "us": null
+        },
+        {
+          "label": "Q3",
+          "all": 9,
+          "us": null
+        },
+        {
+          "label": "Q4",
+          "all": 2,
+          "us": null
+        }
+      ],
+      "method": "",
+      "market": "Cayman Islands"
+    },
+    {
+      "id": "ky-air-2024",
+      "source": "ky-cinico",
+      "group": "Volume",
+      "scope": "CINICO members",
+      "period": "2024",
+      "label": "Off-island emergency air ambulances",
+      "unit": "air ambulances coordinated",
+      "all": 30,
+      "us": null,
+      "detail": "CINICO reports coordination only. Destinations, completed flights and unique patient counts are unspecified. Keep separate from medical referrals.",
+      "where": "Table 1 · Air Ambulance Coordination · PDF p. 20",
+      "parts": [
+        {
+          "label": "Q1",
+          "all": 5,
+          "us": null
+        },
+        {
+          "label": "Q2",
+          "all": 6,
+          "us": null
+        },
+        {
+          "label": "Q3",
+          "all": 7,
+          "us": null
+        },
+        {
+          "label": "Q4",
+          "all": 12,
+          "us": null
+        }
+      ],
+      "method": "ky-cinico25",
+      "market": "Cayman Islands"
+    },
+    {
+      "id": "ky-air-2023",
+      "source": "ky-cinico",
+      "group": "Volume",
+      "scope": "CINICO members",
+      "period": "2023",
+      "label": "Off-island emergency air ambulances",
+      "unit": "air ambulances coordinated",
+      "all": 42,
+      "us": null,
+      "detail": "CINICO reports coordination only. Destinations, completed flights and unique patient counts are unspecified. Keep separate from medical referrals.",
+      "where": "Table 1 · Air Ambulance Coordination · PDF p. 20",
+      "parts": [
+        {
+          "label": "Q1",
+          "all": 18,
+          "us": null
+        },
+        {
+          "label": "Q2",
+          "all": 6,
+          "us": null
+        },
+        {
+          "label": "Q3",
+          "all": 7,
+          "us": null
+        },
+        {
+          "label": "Q4",
+          "all": 11,
+          "us": null
+        }
+      ],
+      "method": "",
+      "market": "Cayman Islands"
+    },
+    {
+      "id": "tc-nhib-travel-26",
+      "source": "tc-nhib-original",
+      "group": "Budget",
+      "scope": "National Health Insurance Board · original estimate",
+      "period": "FY2026/27",
+      "label": "Overseas travel",
+      "unit": "USD",
+      "all": 11078994,
+      "us": null,
+      "detail": "April 2026–March 2027 forward estimate. The FY2025/26 forecast was US$10,538,141. Excludes treatment, medical evacuation and subsequent budget changes.",
+      "where": "NHIB · Healthcare Expenses · p. 7.92 (PDF p. 643)",
+      "parts": [],
+      "method": "tc-nhib-assumptions",
+      "market": "Turks and Caicos Islands"
+    },
+    {
+      "id": "tc-nhib-subsistence-26",
+      "source": "tc-nhib-original",
+      "group": "Budget",
+      "scope": "National Health Insurance Board · original estimate",
+      "period": "FY2026/27",
+      "label": "Overseas subsistence",
+      "unit": "USD",
+      "all": 2274323,
+      "us": null,
+      "detail": "April 2026–March 2027 forward estimate. The FY2025/26 forecast was US$2,203,644. Excludes treatment, medical evacuation and subsequent budget changes.",
+      "where": "NHIB · Healthcare Expenses · p. 7.92 (PDF p. 643)",
+      "parts": [],
+      "method": "tc-nhib-assumptions",
+      "market": "Turks and Caicos Islands"
     }
   ],
   "pathways": [

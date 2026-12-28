@@ -1,6 +1,6 @@
 # Tampa General Hospital
 
-Last verified: Not yet verified. Inventory as of 2026-12-27.
+Last verified: Not yet verified. Inventory as of 2026-12-28.
 
 [Interactive profile](./index.html?institution=Tampa%20General%20Hospital) · [Map slice](../map/?institution=Tampa%20General%20Hospital) · [All institutions](../institutions/)
 

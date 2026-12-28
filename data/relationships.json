@@ -1982,5 +1982,110 @@
     "institutions": [
       "Shriners Hospitals for Children"
     ]
+  },
+  {
+    "id": "cl-cleveland-redsalud",
+    "market": "Chile",
+    "institution": "Cleveland Clinic",
+    "partner": "RedSalud",
+    "city": "Concepción",
+    "activity": [
+      "T4",
+      "T5",
+      "T8"
+    ],
+    "summary": "Cleveland Clinic and RedSalud formed an advisory council. Their collaboration later included clinical teaching in Concepción.",
+    "limit": "The sources establish advisory work and clinical education. They give no management mandate, renewal date or U.S. referral commitment.",
+    "events": [
+      {
+        "date": "2023-10-10",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "Cleveland Clinic reported forming a joint council with RedSalud to advise on operations, growth and patient experience.",
+        "source": "https://newsroom.clevelandclinic.org/2023/10/10/cleveland-clinic-and-chile-based-redsalud-establish-a-joint-advisory-council",
+        "publisher": "Cleveland Clinic"
+      },
+      {
+        "date": "2023-10-12",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "RedSalud confirmed the collaboration agreement covered its network in Chile.",
+        "source": "https://www.redsalud.cl/noticias/cleveland-clinic-elige-a-redsalud-para-sellar-acuerdo-de-colaboracion",
+        "publisher": "RedSalud",
+        "corroboration": true
+      },
+      {
+        "date": "2026-06-02",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "RedSalud reported a Cleveland Clinic teaching session on obesity and fertility with local gynecologists and meetings at Sanatorio Alemán.",
+        "source": "https://www.redsalud.cl/noticias/redsalud-y-cleveland-clinic-llevan-la-vanguardia-medica-internacional",
+        "publisher": "RedSalud",
+        "headline": "Cleveland Clinic teaches gynecologists in Concepción"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-28",
+    "institutions": [
+      "Cleveland Clinic"
+    ]
+  },
+  {
+    "id": "bs-baptist-wellness",
+    "market": "Bahamas",
+    "institution": "Baptist Health South Florida",
+    "partner": "Bahamas Wellness Health System",
+    "city": "",
+    "activity": [
+      "T5",
+      "T8",
+      "T9"
+    ],
+    "summary": "The signed memorandum gives Bahamas Wellness patients a route to seek Baptist Health second opinions and help with advanced-care referrals.",
+    "limit": "The parties also discussed training and possible teleconsultations. No completed referral, payer approval or start date is reported.",
+    "events": [
+      {
+        "date": "2026-03-19",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "Baptist Health International confirmed a signed memorandum with Bahamas Wellness Health System. The release gives no signing day.",
+        "source": "https://baptisthealth.net/newsroom/press-release/baptist-health-international-and-bahamas-wellness-health-system-formalize-collaboration",
+        "publisher": "Baptist Health International",
+        "headline": "Baptist Health reports a Bahamas agreement on second opinions and referrals"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-28",
+    "institutions": [
+      "Baptist Health South Florida"
+    ]
+  },
+  {
+    "id": "kz-cleveland-umc",
+    "market": "Kazakhstan",
+    "institution": "Cleveland Clinic",
+    "partner": "University Medical Center and Kazakhstan’s health and digital development ministries",
+    "city": "",
+    "activity": [
+      "T5"
+    ],
+    "summary": "Cleveland Clinic signed a framework with University Medical Center and two ministries to explore clinical programs, quality improvement and training.",
+    "limit": "The parties plan to assess projects. The memorandum establishes no operating role, advisory contract or referral pathway.",
+    "events": [
+      {
+        "date": "2026-12-17",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "Kazakhstan reported a signed memorandum and proposed working groups to assess healthcare and technology projects. The signing day was undisclosed.",
+        "source": "https://www.gov.kz/org/maidd/press/news/details/1351197?lang=en",
+        "publisher": "Kazakhstan Ministry of Artificial Intelligence and Digital Development",
+        "headline": "Kazakhstan reports a signed exploratory memorandum with Cleveland Clinic"
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-28",
+    "institutions": [
+      "Cleveland Clinic"
+    ]
   }
 ]

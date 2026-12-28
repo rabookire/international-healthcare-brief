@@ -1,6 +1,6 @@
 # Fred Hutchinson Cancer Center
 
-Last verified: Not yet verified. Inventory as of 2026-12-27.
+Last verified: Not yet verified. Inventory as of 2026-12-28.
 
 [Interactive profile](./index.html?institution=Fred%20Hutchinson%20Cancer%20Center) · [Map slice](../map/?institution=Fred%20Hutchinson%20Cancer%20Center) · [All institutions](../institutions/)
 

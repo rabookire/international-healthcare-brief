@@ -1,6 +1,6 @@
 # Mayo Clinic
 
-Last verified: 2026-12-27. Inventory as of 2026-12-27.
+Last verified: 2026-12-28. Inventory as of 2026-12-28.
 
 [Interactive profile](./index.html?institution=Mayo%20Clinic) · [Map slice](../map/?institution=Mayo%20Clinic) · [All institutions](../institutions/)
 
@@ -168,18 +168,19 @@ Change log: 2026-10-22: Added verified current footprint from opened public prim
 
 Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
 
-### Date not disclosed — Mayo lists appointment support in Shanghai and a separate directory of authorized referral organizations in China.
+### Date not disclosed — Mayo lists an appointment service in Shanghai and four referral organizations. Beijing Saint Lucia and Huimei Healthcare are in Beijing, Health Hub in Shanghai and Guangzhou Concord Cancer Center in Guangzhou.
 
 IHB-0102 · China · Operational · T6 Representative service
 
-Analysis: Both resources serve one market. The referral directory does not establish Mayo ownership of the listed organizations.
+Analysis: The four organizations assist with referrals. Mayo gives no patient volumes, exclusive terms or ownership claim.
 
-[Source](https://www.mayoclinic.org/international/support/representative-offices/shanghai-china) (Primary; source date: Not displayed; verified 2026-12-27).
+[Source](https://www.mayoclinic.org/international/support/representative-offices/shanghai-china) (Primary; source date: Not displayed; verified 2026-12-28).
 
 Change log: 2026-10-22: Added verified current footprint from opened public primary evidence; original date left blank unless explicitly established. (https://www.mayoclinic.org/international/support/china-authorized-representative-offices).
 2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
+2026-12-28: Identified the four authorized referral organizations separately from Shanghai appointment support. Kept one market and the original relationship ID.
 
-Source scope: Both resources serve one market. The referral directory does not establish Mayo ownership of the listed organizations.
+Source scope: The four organizations assist with referrals. Mayo gives no patient volumes, exclusive terms or ownership claim.
 
 ### Date not disclosed — The Montevideo office assists people seeking appointments at Mayo in the U.S.
 
