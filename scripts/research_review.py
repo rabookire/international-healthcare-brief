@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compare an external source list with the reader. No requests, writes to the site or automatic decisions."""
+"""Build a private source worklist or compare leads. No collection, publishing or scheduling."""
 import argparse
 import csv
 from collections import Counter, defaultdict
@@ -27,7 +27,8 @@ def link_key(url):
 
 
 def normalize_market(name):
-    return {'uae': 'unitedarabemirates', 'ksa': 'saudiarabia', 'dr': 'dominicanrepublic'}.get(norm(name), norm(name))
+    return {'uae': 'unitedarabemirates', 'ksa': 'saudiarabia', 'dr': 'dominicanrepublic',
+            'thebahamas': 'bahamas'}.get(norm(name), norm(name))
 
 
 def social(url):
@@ -35,10 +36,13 @@ def social(url):
     return any(host == n or host.endswith('.' + n) for n in ('linkedin.com', 'lnkd.in'))
 
 
-def rows(records, incoming, names):
+def rows(records, incoming, names, histories=(), access=()):
     """An exact ID can denote a change. Shared names, markets and URLs are leads only."""
     ids, entities, markets, links = {}, defaultdict(set), defaultdict(set), defaultdict(set)
     known = {norm(n) for n in names}
+    additional = defaultdict(set)
+    for a in access:
+        additional[a['related']].update(a.get('urls', []))
     for r in records:
         key = r['id']
         ids[key] = r
@@ -47,17 +51,32 @@ def rows(records, incoming, names):
                 pair = (norm(name), normalize_market(place))
                 markets[pair].add(key)
                 entities[pair + (norm(r['partner']),)].add(key)
-                for ref in [r['source_url']] + [s['url'] for s in r.get('sources', [])]:
+                refs = {r['source_url'], *additional[key]}
+                refs.update(s['url'] for s in r.get('sources', []))
+                refs.update(e['source_url'] for e in r.get('events', []))
+                for ref in refs:
                     links[pair + link_key(ref)].add(key)
+    # Historical work can be documented before a current operating role exists.
+    # A hit here is a review prompt, never evidence for a tracker status.
+    history_by_name, history_by_url = defaultdict(set), defaultdict(set)
+    for h in histories:
+        for name in h['institutions']:
+            for place in h.get('markets') or [h['market']]:
+                pair = norm(name), normalize_market(place)
+                history_by_name[pair + (norm(h['partner']),)].add(h['id'])
+                for ev in h['events']:
+                    history_by_url[pair + link_key(ev['source'])].add(h['id'])
     for item in incoming:
         rid, name, market, partner, status, url = (
             (item.get(k) or '').strip() for k in ('Record ID', 'Institution', 'Country',
                                                   'Partner/Counterparty', 'Status', 'Source URL'))
         pairs = [(norm(n), normalize_market(market)) for n in name.split(';') if n.strip()]
-        by_name, by_url = set(), set()
+        by_name, by_url, history = set(), set(), set()
         for pair in pairs:
             by_name.update(entities[pair + (norm(partner),)])
             by_url.update(links[pair + link_key(url)])
+            history.update(history_by_name[pair + (norm(partner),)])
+            history.update(history_by_url[pair + link_key(url)])
         candidates = by_name | by_url
         if rid in ids:
             candidates.add(rid)
@@ -78,11 +97,13 @@ def rows(records, incoming, names):
             reason, action = 'Status conflict', 'Reopen both sources. Keep prior dates and record the decision on the original ID.'
         elif rid in ids and rid in by_name and rid in by_url:
             reason, action = 'Already linked', 'Check for new facts or dates before editing the existing record.'
+        elif history:
+            reason, action = 'History overlap', 'Check the existing timeline and linked record before adding a milestone. A report alone cannot establish ongoing operations.'
         elif rid in ids or candidates:
             reason, action = 'Possible overlap', 'Check partner, scope and milestones. Reuse the original ID when this is the same relationship.'
         else:
             reason, action = 'Check evidence', 'Verify the underlying claim, role, date and scope. An unmatched entry may still duplicate an existing relationship.'
-        yield [reason, rid, ', '.join(sorted(candidates)), name, market, partner, status,
+        yield [reason, rid, ', '.join(sorted(candidates | history)), name, market, partner, status,
                old['status'] if old else '', url, old['source_url'] if old else '',
                old['last_verified'] if old else '', action]
 
@@ -98,6 +119,67 @@ def rechecks(records, channels, as_of, days):
                    s['kind'], '', s['url'], s['checked'], 'Revisit linked figures, payer rules and service availability.']
 
 
+# Ordered by the type of review, not by how recently a URL was checked.
+# An annual report remains in the monthly worklist even when there is no new edition.
+CADENCES = {
+    'daily': {'Newsroom', 'Conference'},
+    'weekly': {'International program', 'Hospital', 'Payer', 'Referral rules', 'Regulator',
+               'Research', 'Contracts'},
+    'monthly': {'Official statistics', 'Financial report', 'Airport schedule', 'Airline schedule'},
+}
+TASKS = {
+    'daily': 'Look for new releases from both parties. Check the status and original event date.',
+    'weekly': 'Check current service, location, eligibility and decision authority against the prior source.',
+    'monthly': 'Check for revised figures, definitions, coverage, changes in access and implications for the brief.',
+}
+PLAN_FIELDS = ['Cadence', 'Institution', 'Market', 'Publisher', 'Type', 'Source', 'URL',
+               'Source IDs', 'Related IDs', 'Oldest check', 'Review task', 'Outcome', 'Checked on', 'Evidence link']
+
+
+def worklist(channels, records, histories, primary, cadence):
+    """One document per review. Preserve every source ID, including distinct PDF pages."""
+    linked = defaultdict(set)
+    for r in records:
+        refs = {r['source_url'], *(s['url'] for s in r.get('sources', []))}
+        refs.update(ev['source_url'] for ev in r.get('events', []))
+        for url in refs:
+            linked[link_key(url)].add(r['id'])
+    for h in histories:
+        for event in h['events']:
+            linked[link_key(event['source'])].add(h['id'])
+    groups = defaultdict(list)
+    for source in channels:
+        if social(source['url']):
+            # LinkedIn is reviewed manually, without extracting posts, profiles or credentials.
+            continue
+        lane = next((k for k, kinds in CADENCES.items() if source['kind'] in kinds), None)
+        if lane is None:
+            raise ValueError('Unclassified source type: ' + source['kind'])
+        if cadence in ('all', lane):
+            groups[lane, link_key(source['url'])].append(source)
+
+    def join(group, field):
+        return ' | '.join(dict.fromkeys(item[field] for item in group if item[field]))
+
+    def priority(key):
+        lane, url = key
+        items = groups[key]
+        return (list(CADENCES).index(lane), not any(i['institution'] in primary for i in items),
+                join(items, 'institution') or join(items, 'publisher'), min(i['checked'] for i in items),
+                join(items, 'title'), str(url))
+
+    if cadence in ('all', 'daily'):
+        yield ['daily', '', 'Global', 'USCIPP and hospital organizations', 'Manual review',
+               'Public organization announcements', '', '', '', '',
+               'Open public posts individually. Look for an official release. Keep personal leads private.',
+               '', '', '']
+    for lane, key in sorted(groups, key=priority):
+        group = groups[lane, key]
+        yield [lane, join(group, 'institution'), join(group, 'market'), join(group, 'publisher'),
+               join(group, 'kind'), join(group, 'title'), group[0]['url'], join(group, 'id'),
+               ' | '.join(sorted(linked[key])), min(i['checked'] for i in group), TASKS[lane], '', '', '']
+
+
 def cell(value):
     return "'" + value if value.lstrip().startswith(('=', '+', '-', '@')) else value
 
@@ -111,13 +193,16 @@ def private_path(path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--cadence', choices=[*CADENCES, 'all'], help='List sources for manual review by cadence')
     parser.add_argument('--compare', type=Path, help='External CSV with the tracker headers or the six fields in RUNBOOK.md')
     parser.add_argument('--recheck-days', type=int, help='Include sources and records last checked at least this many days ago')
     parser.add_argument('--as-of', type=date.fromisoformat, default=date.today())
     parser.add_argument('--output', required=True, type=Path, help='New private CSV outside this repository')
     args = parser.parse_args()
-    if args.recheck_days is None and not args.compare:
-        parser.error('Choose --compare and/or --recheck-days.')
+    if args.cadence and (args.compare or args.recheck_days is not None):
+        parser.error('Use a separate file for the source worklist.')
+    if not args.cadence and args.recheck_days is None and not args.compare:
+        parser.error('Choose --cadence, --compare or --recheck-days.')
     if args.recheck_days is not None and args.recheck_days < 0:
         parser.error('Days must be nonnegative.')
     def data(name):
@@ -125,18 +210,21 @@ def main():
     records = data('tracker')['records']
     names = [m['name'] for m in data('member-directory')['members']]
     report = []
+    if args.cadence:
+        report.extend(worklist(data('market-research')['channels'], records, data('relationships'),
+                               set(data('institutions')), args.cadence))
     if args.compare:
         with private_path(args.compare).open(encoding='utf-8-sig', newline='') as source:
             reader = csv.DictReader(source)
             if not {'Institution', 'Country', 'Partner/Counterparty', 'Source URL'} <= set(reader.fieldnames or []):
                 parser.error('Missing Institution, Country, Partner/Counterparty or Source URL column.')
-            report.extend(rows(records, reader, names))
+            report.extend(rows(records, reader, names, data('relationships'), data('access')))
     if args.recheck_days is not None:
         report.extend(rechecks(records, data('market-research')['channels'], args.as_of, args.recheck_days))
     dest = private_path(args.output)
     with os.fdopen(os.open(dest, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600), 'w', encoding='utf-8-sig', newline='') as out:
         writer = csv.writer(out)
-        writer.writerow(FIELDS)
+        writer.writerow(PLAN_FIELDS if args.cadence else FIELDS)
         writer.writerows([cell(v) for v in entry] for entry in report)
     print(json.dumps(dict(Counter(r[0] for r in report)), sort_keys=True))
 

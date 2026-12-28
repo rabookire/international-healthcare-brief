@@ -121,3 +121,50 @@ class ReviewQueue(unittest.TestCase):
         self.assertFalse(list(review.rechecks([self.item], [], date(2026, 12, 30), 30)))
         self.assertEqual(len(list(review.rechecks([self.item], [], date(2026, 12, 31), 30))), 1)
         self.assertEqual(self.item['last_verified'], '2026-12-01')
+
+    def test_existing_report_in_history_does_not_become_an_operation(self):
+        report = dict(id='supplement', institutions=['Example Center'], market='United Arab Emirates',
+                      partner='Local Hospital', events=[dict(source='https://example.org/meeting', status='Signed')])
+        entry = dict(self.entry, **{'Record ID': '', 'Source URL': 'https://example.org/meeting',
+                                   'Status': 'Operational'})
+        row, = review.rows([], [entry], ['Example Center'], [report])
+        self.assertEqual((row[0], row[2], row[7]), ('History overlap', 'supplement', ''))
+        self.assertEqual(report['events'][0]['status'], 'Signed')
+        row, = review.rows([], [dict(entry, Country='Brazil')], ['Example Center'], [report])
+        self.assertEqual(row[0], 'Check evidence')
+
+    def test_access_and_tracker_event_links_are_compared(self):
+        item = dict(self.item, events=[dict(source_url='https://example.org/renewal')])
+        access = [dict(related=self.item['id'], urls=['https://example.org/clinic'])]
+        for source in ('clinic', 'renewal'):
+            lead = dict(self.entry, **{'Record ID': '', 'Source URL': 'https://example.org/' + source,
+                                      'Partner/Counterparty': 'Alternative name'})
+            row, = review.rows([item], [lead], ['Example Center'], [], access)
+            self.assertEqual((row[0], row[2]), ('Possible overlap', 'IHB-0010'))
+
+    def test_cadence_is_offline_complete_and_does_not_mark_anything_reviewed(self):
+        sources = data('market-research')['channels']
+        before = copy.deepcopy(sources)
+        plan = list(review.worklist(sources, data('tracker')['records'], data('relationships'),
+                                    set(data('institutions')), 'all'))
+        self.assertEqual(sources, before)
+        self.assertTrue(all(len(row) == len(review.PLAN_FIELDS) and row[-3:] == ['', '', ''] for row in plan))
+        self.assertCountEqual((key for row in plan for key in row[7].split(' | ') if key),
+                              [s['id'] for s in sources if not review.social(s['url'])])
+        self.assertEqual({x[0] for x in plan}, {'daily', 'weekly', 'monthly'})
+        self.assertEqual(len({(x[0], review.link_key(x[6])) for x in plan}), len(plan))
+        monthly = next(row for row in plan if 'tc-nhib-original' in row[7])
+        self.assertIn('tc-nhib-assumptions', monthly[7])
+        self.assertEqual(monthly[0], 'monthly')
+        cl = next(row for row in plan if 'cl-redsalud-concepcion' in row[7])
+        self.assertIn('cl-cleveland-redsalud', cl[8])
+
+    def test_planner_handles_new_categories_and_never_exports_social_links(self):
+        fake = dict(kind='Future category', url='https://example.org/hospital')
+        with self.assertRaisesRegex(ValueError, 'Unclassified'):
+            list(review.worklist([fake], [], [], set(), 'all'))
+        private = dict(kind='Newsroom', url='https://linkedin.com/in/example-private-person/')
+        rows = list(review.worklist([private], [], [], set(), 'all'))
+        self.assertEqual(len(rows), 1)
+        self.assertNotIn('example-private-person', str(rows))
+        self.assertEqual(rows[0][4], 'Manual review')

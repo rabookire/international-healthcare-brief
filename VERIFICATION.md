@@ -1,6 +1,18 @@
+# IHB 2026-12-28.1 · research draft
+
+This is a bounded review. Dates of public reports, operational changes and source checks remain separate. Registration and operational counts are unchanged from 2026-12-27.4.
+
+- Checked 66 generated files, 44 Python tests, 61 JavaScript tests, formatting and the staged package. The private planning CSV represents all 994 indexed source links. The worklist was checked for completeness. It is not a log of completed source visits.
+- Examined CINICO Table 1 in both annual reports. The four quarterly counts sum to 42, 30 and 29 for 2023–25. The 2024 discrepancy in the separate U.S. referral series remains explicit. The Turks and Caicos FY2026/27 entries are original NHIB estimates across destinations. The November hearing does not turn those figures into actual expenditure.
+- Checked the Kazakhstan and Bahamas agreements, RedSalud council and training dates, and Mayo’s China referral and appointment directories. No service launch or delivered referral is inferred from a signing.
+- Tested the staged reader in Chromium at 1440, 390 and 320 CSS pixels under the GitHub Pages path. Followed links from the source index back to the cited activity. Checked the quarterly breakdown, period selection, PDF page anchors and demand CSV. See [design QA](design-qa.md).
+- Approval and deployment of this draft remain separate. Record the exact merged SHA and returned URL after approval.
+
+---
+
 # IHB 2026-12-27.4 verification
 
-This applies to the proposed reader in PR #5. The October release record below remains available for historical context.
+This release shipped in [PR #5](https://github.com/rabookire/international-healthcare-brief/pull/5).
 
 ## Validation
 
@@ -13,7 +25,7 @@ The reader contains 164 canonical records, including 157 operational relationshi
 
 ## Release
 
-The existing workflow validates pull requests and deploys only from main. Complete final editorial, physical-device and assistive-technology review before approval. Verify the merged SHA, successful Pages job and custom domain after publishing. The previous public reader is available for comparison with `?reader=classic`. Use a reviewed revert for a production rollback.
+[GitHub Pages run 52197682744](https://github.com/rabookire/international-healthcare-brief/actions/runs/52197682744) validated and deployed `70568c1b6faee9546102532ba76ec1b049e655ea` on December 28, 2026 UTC. The deploy job used artifact `18011376238` and returned [the project Pages URL](https://rabookire.github.io/international-healthcare-brief/). The merged tree matched the tested tree. A network restriction prevented an independent production page check. The previous reader remains available with `?reader=classic`. Use a reviewed revert for rollback.
 
 ---
 
