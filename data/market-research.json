@@ -1245,7 +1245,7 @@
       "language": "English",
       "use": "Overseas eligibility and hospital tiers for each public plan.",
       "limit": "The July 6, 2026 schedule lists a separate radiation benefit. Plan tiers apply.",
-      "checked": "2026-12-27"
+      "checked": "2026-12-28"
     },
     {
       "id": "bm-hip-2018",
@@ -1343,7 +1343,7 @@
       "language": "English",
       "use": "Prior review, local referrals and exceptions in the dated brochure.",
       "limit": "Confirm exceptions and current network tiers directly with the plan.",
-      "checked": "2026-12-27"
+      "checked": "2026-12-28"
     },
     {
       "id": "bm-grant-rules",
@@ -11801,7 +11801,7 @@
       "language": "English",
       "use": "Member roster and published international patient program initiatives.",
       "limit": "A roster entry alone establishes no activity abroad.",
-      "checked": "2026-12-27"
+      "checked": "2026-12-28"
     },
     {
       "id": "air1",
@@ -13565,7 +13565,7 @@
       "language": "English",
       "use": "Cleveland Clinic Abu Dhabi reported 49.4% growth in robotic surgery volume in the first nine months of 2026.",
       "limit": "The comparison is with January–September 2025 at this hospital. The measure covers procedures, with no breakdown by patient origin.",
-      "checked": "2026-12-27"
+      "checked": "2026-12-28"
     },
     {
       "id": "ihb-0046-ref-2",
@@ -13915,6 +13915,160 @@
       "language": "English",
       "use": "Page 7.88 explains travel, subsistence, referral location changes and the balancing item in the treatment budget.",
       "limit": "Budget assumptions do not establish actual case counts, spending or destinations.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "ae-ccad-nmc",
+      "market": "United Arab Emirates",
+      "area": "GCC",
+      "institution": "Cleveland Clinic",
+      "publisher": "Cleveland Clinic Abu Dhabi",
+      "kind": "Newsroom",
+      "title": "NMC Royal Hospital Khalifa City · telestroke pilot",
+      "url": "https://www.clevelandclinicabudhabi.ae/en/media-center/news/ccad-announces-first-telestroke-partnership",
+      "language": "English",
+      "use": "The December 14 report dates 24/7 virtual stroke support to July 2026.",
+      "limit": "Transfer protocols point to Abu Dhabi. The report gives no transfer count.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "ae-rush-dubai",
+      "market": "United Arab Emirates",
+      "area": "GCC",
+      "institution": "Rush University Medical Center",
+      "publisher": "Dubai Health",
+      "kind": "Newsroom",
+      "title": "Rush University System for Health · signed collaboration",
+      "url": "https://dubaihealth.ae/w/dubai-health-and-rush-university-system-for-health-announce-strategic-collaboration-to-advance-quality-of-care",
+      "language": "English",
+      "use": "The July 10, 2026 announcement confirms a signed agreement covering clinical care, safety, research and training.",
+      "limit": "Rush signed at the system level. Delivery and the execution date remain unverified.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "ae-rush-whx",
+      "market": "United Arab Emirates",
+      "area": "GCC",
+      "institution": "Rush University Medical Center",
+      "publisher": "Government of Dubai Media Office",
+      "kind": "Conference",
+      "title": "WHX Dubai · Rush meeting",
+      "url": "https://www.mediaoffice.ae/en/news/2026/february/11-02/mansoor-bin-mohammed-meets-rash-university-ceo",
+      "language": "English",
+      "use": "Dubai Health and Rush leaders met on February 11, 2026.",
+      "limit": "The meeting report does not document a signing.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "us-rush-system",
+      "market": "United States",
+      "area": "United States",
+      "institution": "Rush University Medical Center",
+      "publisher": "Rush University System for Health",
+      "kind": "Hospital",
+      "title": "Rush system and member hospitals",
+      "url": "https://www.rush.edu/about-us/about-our-system",
+      "language": "English",
+      "use": "Rush University Medical Center is part of Rush University System for Health.",
+      "limit": "The system and its individual hospitals have different roles.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "ae-ssmc-jv",
+      "market": "United Arab Emirates",
+      "area": "GCC",
+      "institution": "Mayo Clinic",
+      "publisher": "Mayo Clinic",
+      "kind": "Newsroom",
+      "title": "Sheikh Shakhbout Medical City · joint venture",
+      "url": "https://newsnetwork.mayoclinic.org/discussion/seha-mayo-clinic-enter-joint-venture-to-operate-sheikh-shakhbout-medical-city/",
+      "language": "English",
+      "use": "Mayo and SEHA announced their joint venture in November 2019.",
+      "limit": "Historical agreement. Mayo exited in 2024.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "ae-ssmc-exit",
+      "market": "United Arab Emirates",
+      "area": "GCC",
+      "institution": "Mayo Clinic",
+      "publisher": "Mayo Clinic",
+      "kind": "Financial report",
+      "title": "Sheikh Shakhbout Medical City · Mayo exit",
+      "url": "https://secure.nmdoj.gov/coros/Documents/41-6011702/IndependentAuditorsReport2024-FYE20241231.pdf#page=22",
+      "language": "English",
+      "use": "The 2024 audited statements confirm termination of the venture and related agreements in the first quarter. See PDF pages 21–22.",
+      "limit": "The exit applies to Mayo’s interest. The hospital continued operating.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "ae-ssmc-acquisition",
+      "market": "United Arab Emirates",
+      "area": "GCC",
+      "institution": "Mayo Clinic",
+      "publisher": "PureHealth",
+      "kind": "Financial report",
+      "title": "SEHA acquisition · effective date and provisional valuation",
+      "url": "https://purehealth.ae/wp-content/uploads/2025/02/2024-ac-31-Dec-Pure-Health-Holding-Consol-FS-English-Signed-10-Feb-2025.pdf#page=59",
+      "language": "English",
+      "use": "Note 5.1, PDF pages 59–60, dates SEHA’s acquisition to February 1, 2024.",
+      "limit": "The 2025 statements supersede the provisional consideration.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "ae-ssmc-valuation",
+      "market": "United Arab Emirates",
+      "area": "GCC",
+      "institution": "Mayo Clinic",
+      "publisher": "PureHealth",
+      "kind": "Financial report",
+      "title": "Sheikh Shakhbout Medical City · final consideration",
+      "url": "https://purehealth.ae/wp-content/uploads/2026/02/PHH-Consol-Financials-AR-Dec-2025.pdf#page=70",
+      "language": "Arabic",
+      "use": "2025 financial statements, PDF page 70, note 5.1, footnotes 1–2. The second footnote revises the shareholder contribution and total.",
+      "limit": "The 25% cash purchase and the 75% noncash contribution are distinct. Amounts are in thousands of dirhams.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "ae-ssmc-stake",
+      "market": "United Arab Emirates",
+      "area": "GCC",
+      "institution": "Mayo Clinic",
+      "publisher": "Jones Day",
+      "kind": "Contracts",
+      "title": "Mayo’s 25% interest in Sheikh Shakhbout Medical City",
+      "url": "https://www.jonesday.com/en/practices/experience/2024/03/mayo-clinic-sells-stake-in-sheikh-shakhbout-medical-city",
+      "language": "English",
+      "use": "Counsel identifies Mayo as the seller and SEHA as the buyer.",
+      "limit": "The announcement does not disclose net proceeds.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "bm-hid-contact",
+      "market": "Bermuda",
+      "area": "Bermuda",
+      "institution": "",
+      "publisher": "Bermuda Health Insurance Department",
+      "kind": "Payer",
+      "title": "HIP and FutureCare · first contact after referral",
+      "url": "https://www3.gov.bm/sites/default/files/2026-03/HIDInfo-Statement2025.pdf#page=6",
+      "language": "English",
+      "use": "Page 6 identifies GMMI as the first contact after a local physician refers a case overseas. Page 12 dates the update to March 27, 2026.",
+      "limit": "Care coordination alone does not establish authorization or a hospital’s tier.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "bm-lcca-directory",
+      "market": "Bermuda",
+      "area": "Bermuda",
+      "institution": "",
+      "publisher": "Lady Cubitt Compassionate Association",
+      "kind": "Referral rules",
+      "title": "LCCA financial aid · preferred providers by specialty",
+      "url": "https://lcca.bm/our-programmes/patient-overseas-financial-aid-programme/preferred-care-providers/",
+      "language": "English",
+      "use": "The aid program lists selected hospitals by specialty in the U.S. and Canada.",
+      "limit": "Partial, undated directory with legacy names. Confirm current participation directly. It cannot establish HIP or FutureCare tiers or completed referrals.",
       "checked": "2026-12-28"
     }
   ],
@@ -19233,7 +19387,8 @@
       "sources": [
         "bm-hip",
         "bm-gmmi",
-        "bm-rad"
+        "bm-rad",
+        "bm-hid-contact"
       ],
       "events": [
         {
@@ -22131,12 +22286,13 @@
       "payer": "HIP and FutureCare",
       "kind": "Public",
       "eligibility": "HIP and FutureCare members. The general rule requires unavailable local care. A separate cancer radiation benefit covers approved overseas care.",
-      "approval": "A local clinician refers the case for advance review through GMMI. Confirm the benefit and provider tier before scheduling.",
+      "approval": "After a local physician refers a case overseas, contact GMMI first to coordinate care and confirm prior approval.",
       "us": "The benefit table allows overseas care. U.S. sites require confirmation.",
-      "destinations": "Tier 1 pays 60% under HIP and 75% under FutureCare (2026). Tier 2 pays 40% and 55%, respectively. Unapproved facilities have no coverage.",
+      "destinations": "HIP covers 60% at approved hospitals and 40% at approved out-of-network hospitals. FutureCare covers 75% and 55%, respectively (2026). Neither plan covers unapproved out-of-network care.",
       "limits": "Check medical necessity and applicable payment limits. Travel emergencies follow different rules.",
       "sources": [
         "bm-hip",
+        "bm-hid-contact",
         "bm-gmmi"
       ]
     },
@@ -22160,12 +22316,13 @@
       "kind": "Assistance",
       "eligibility": "Patients in financial need sent overseas for treatment.",
       "approval": "Apply for interest-free support for eligible costs, including certain HIP or FutureCare copays.",
-      "us": "The assistance page does not specify U.S. eligibility.",
-      "destinations": "",
+      "us": "LCCA lists U.S. and Canadian hospitals by specialty. Confirm eligibility and current participation.",
+      "destinations": "The partial directory is undated. HIP and FutureCare use separate approval rules.",
       "limits": "This is a loan pathway. The government grant is a budget allocation.",
       "sources": [
         "bm-grant-rules",
-        "bm-lcca"
+        "bm-lcca",
+        "bm-lcca-directory"
       ]
     },
     {

@@ -2087,5 +2087,42 @@
     "institutions": [
       "Cleveland Clinic"
     ]
+  },
+  {
+    "id": "ae-rush-dubai-health",
+    "market": "United Arab Emirates",
+    "institution": "Rush University Medical Center",
+    "partner": "Dubai Health",
+    "city": "Dubai",
+    "activity": [
+      "T5",
+      "T8"
+    ],
+    "summary": "Rush University System for Health and Dubai Health signed an agreement covering care models, patient safety, research and training.",
+    "limit": "The February meeting at WHX Dubai preceded the July announcement. The signing date and delivery of services remain unconfirmed.",
+    "events": [
+      {
+        "date": "2026-07-10",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "Dubai Health reported the signed agreement with the parent system of Rush University Medical Center.",
+        "source": "https://dubaihealth.ae/w/dubai-health-and-rush-university-system-for-health-announce-strategic-collaboration-to-advance-quality-of-care",
+        "publisher": "Dubai Health"
+      },
+      {
+        "date": "2026-02-11",
+        "dateKind": "event",
+        "status": "Update",
+        "summary": "Leaders met at WHX Dubai to discuss cooperation.",
+        "source": "https://www.mediaoffice.ae/en/news/2026/february/11-02/mansoor-bin-mohammed-meets-rash-university-ceo",
+        "publisher": "Government of Dubai Media Office",
+        "corroboration": true
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-28",
+    "institutions": [
+      "Rush University Medical Center"
+    ]
   }
 ]

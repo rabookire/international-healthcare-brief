@@ -1,3 +1,14 @@
+# IHB 2026-12-28.2 · pre-merge review
+
+The December 25–28 check ended at 08:50:59 ET on December 28. It covered 19 priority institutions and included conference sources. Of 214 daily links, 27 were inconclusive and 15 inaccessible. Organization posts and some newsrooms remain incomplete. The additions below document earlier events. No new edition was issued.
+
+- The inventory contains 165 records. The same 157 operational IDs cover 57 markets and 24 institutions. Mayo’s exit is historical. The source index contains 1,005 entries, including different sections of shared reports. The review worklist contains all 1,005 source IDs.
+- Follow United Arab Emirates → Virtual care → What changed. IHB-0003 includes July telestroke delivery reported on December 14. The December 23 robotics report is visible without the virtual care filter. Both concern local capabilities.
+- Check Dubai Health under UAE activity. July 10 is the report date of the signed agreement with Rush University System for Health. The February WHX meeting appears as background only.
+- Follow Transactions → View past exits → Sheikh Shakhbout. Reconcile the cash and noncash amounts to the 2025 PureHealth filing on PDF page 70, footnotes 1–2. The 2024 valuation was provisional. Mayo's net proceeds remain unknown.
+- Follow Bermuda → Payers. HIP and FutureCare cite the government benefits table and Health Insurance Department statement. LCCA's partial directory remains separate from insurance approvals.
+- Checked the 66 generated files, 45 Python tests, 64 JavaScript tests, formatting and staged site. See [browser checks](design-qa.md).
+
 # IHB 2026-12-28.1 · research draft
 
 This is a bounded review. Dates of public reports, operational changes and source checks remain separate. Registration and operational counts are unchanged from 2026-12-27.4.

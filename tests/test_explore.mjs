@@ -310,3 +310,87 @@ test("NHIB transport estimates stay separate from actual spending and U.S. total
     assert.match(data.src.get(r.method).url, /#page=639$/);
   }
 });
+
+test("An Abu Dhabi virtual care filter isolates the telestroke pilot on the existing record", () => {
+  const market = "country=United+Arab+Emirates";
+  const ccad = (ev) => ev.rel.id === "IHB-0003";
+  for (const tactic of ["T7", "T12"]) {
+    const selection = slice(
+      data,
+      parseDesk(market + "&tactic=" + tactic, "updates"),
+    );
+    const events = selection.latest.filter(ccad);
+    assert.equal(events.length, 1);
+    assert.match(events[0].summary, /Since July 2026.*NMC Royal/);
+    assert.equal(events[0].dateKind, "report");
+    assert.equal(events[0].date, "2026-12-14");
+    assert.equal(selection.active.filter((r) => r.id === "IHB-0003").length, 1);
+  }
+  const all = slice(data, parseDesk(market, "updates")).latest.filter(ccad);
+  assert.deepEqual(
+    all.map((e) => e.date),
+    ["2026-12-23", "2026-12-14"],
+  );
+  const drawer = html(
+    detailPanel(data, parseDesk("record=IHB-0003", "sources")),
+  );
+  assert.match(drawer.textContent, /Reported Dec 14, 2026/);
+});
+
+test("Dubai Health signing and Mayo exit stay separate from active operations", () => {
+  const market = "country=United+Arab+Emirates";
+  const scope = slice(data, parseDesk(market, "updates"));
+  const rush = scope.latest.filter(
+    (ev) => ev.rel.id === "ae-rush-dubai-health",
+  );
+  assert.deepEqual(
+    rush.map((ev) => [ev.status, ev.date, ev.dateKind]),
+    [["Signed", "2026-07-10", "report"]],
+  );
+  assert.match(rush[0].rel.summary, /Rush University System for Health/);
+  assert.ok(
+    !scope.active.some(
+      (r) =>
+        r.id === "IHB-0262" ||
+        (r.partner === "Dubai Health" && /Rush/.test(r.institution)),
+    ),
+  );
+  const txn = page("activity", market + "&tactic=txn");
+  const exit = txn.querySelector('a[href*="kind=Closed"]');
+  assert.ok(exit);
+  const query = new URL(exit.getAttribute("href"), location.href).search;
+  assert.equal(
+    page("updates", query).querySelector(".heading .subtitle").textContent,
+    "1 dated update",
+  );
+  const history = slice(data, parseDesk(query, "updates"));
+  assert.deepEqual(
+    history.latest.map((ev) => ev.rel.id),
+    ["IHB-0262"],
+  );
+  assert.equal(history.latest[0].status, "Closed/exited");
+  const drawer = html(
+    detailPanel(data, parseDesk("record=IHB-0262", "sources")),
+  );
+  assert.match(drawer.textContent, /Excluded from the operational map/);
+  assert.match(drawer.textContent, /550.806.*1,642.207.*2,193.013/);
+  assert.ok(drawer.querySelector('a[href$="#page=70"]'));
+});
+
+test("Bermuda separates HIP and FutureCare benefits from LCCA financial aid", () => {
+  const payers = [
+    ...page("markets", "country=Bermuda&section=access").querySelectorAll(
+      ".payer",
+    ),
+  ];
+  const hip = payers.find(
+    (p) =>
+      p.textContent.includes("HIP and FutureCare") &&
+      p.textContent.includes("GMMI"),
+  );
+  assert.match(hip.textContent, /60%.*40%.*75%.*55%/);
+  assert.match(hip.innerHTML, /bm-hid-contact/);
+  const lcca = payers.find((p) => p.innerHTML.includes("bm-lcca-directory"));
+  assert.match(lcca.textContent, /partial directory is undated/);
+  assert.doesNotMatch(lcca.textContent, /GMMI|60%/);
+});

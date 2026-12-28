@@ -130,6 +130,18 @@ Change log: 2026-12-27: King Hamad American Mission Hospital gives its physician
 
 Source scope: The 2024 network agreement provides a channel for clinicians in Bahrain to request specialist input. No U.S. referral volumes are stated.
 
+### 2024-02-01 — Mayo sold its 25% interest in Sheikh Shakhbout Medical City to SEHA in 2024. The hospital remained open.
+
+IHB-0262 · United Arab Emirates · Closed/exited · T2 Joint venture
+
+Analysis: Assess current referral or advisory ties independently of the former ownership stake.
+
+[Source](https://secure.nmdoj.gov/coros/Documents/41-6011702/IndependentAuditorsReport2024-FYE20241231.pdf#page=22) (Primary; source date: Not displayed; verified 2026-12-28).
+
+Change log: 2026-12-28: Verified the 2024 exit and final purchase consideration against the audited statements.
+
+Source scope: SEHA paid AED 550.806 million for the 25% stake. PureHealth valued the other 75% at AED 1,642.207 million in noncash consideration, bringing the total to AED 2,193.013 million.
+
 ### Date not disclosed — Mayo helped Saudi German Hospital Cairo develop a research program through 12 virtual sessions.
 
 IHB-0116 · Egypt · Operational · T4 Consulting/advisory
@@ -452,7 +464,7 @@ Source scope: Pre-existing relationship listed by the linked primary source as c
 
 ## Coverage notes
 
-54 indexed sources for this institution. 29 registered relationships across all statuses. 9 supplemental histories.
+59 indexed sources for this institution. 30 registered relationships across all statuses. 9 supplemental histories.
 
 The historical review covers selected material developments. Verify individual record dates before comparing periods.
 

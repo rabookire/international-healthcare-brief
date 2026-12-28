@@ -270,6 +270,12 @@ def validate_records(csv_text, institutions, evidence=None, as_of='2026-10-20'):
                 if event['date_kind'] not in {'event', 'report'}:
                     raise DataError(f'{label}: invalid historical event date basis')
                 item['date_kind'] = event['date_kind']
+            if 'tactics' in event:
+                tags = event['tactics']
+                allowed = [r['tactic_primary'], *secondary]
+                if not isinstance(tags, list) or not tags or any(tag not in allowed for tag in tags) or len(set(tags)) != len(tags):
+                    raise DataError(f'{label}: event tactics must be a nonempty, unique subset of record tactics')
+                item['tactics'] = tags
             r['events'].append(item)
         dedup = (';'.join(sorted(x.casefold() for x in r['institutions'])),) + tuple(r[k].casefold() for k in ('partner','country','tactic_primary'))
         if dedup in deals: raise DataError(f'{label}: potential duplicate deal; update existing record or distinguish the facility/partner')

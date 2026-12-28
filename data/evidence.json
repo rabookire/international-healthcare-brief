@@ -52,7 +52,7 @@
     "seed_kind": "baseline",
     "latest_event_date": "2026-12-23",
     "verified_status": "Operational",
-    "scope_note": "The comparison is with January–September 2025 at this hospital. The measure covers procedures, with no breakdown by patient origin.",
+    "scope_note": "Robotic surgery growth compares January–September 2026 with the same months in 2025. The telestroke pilot connects two UAE hospitals. Neither report establishes U.S. patient flows.",
     "source_note": "Cleveland Clinic Abu Dhabi reported 49.4% growth in robotic surgery volume in the first nine months of 2026.",
     "sources": [
       {
@@ -64,9 +64,14 @@
         "url": "https://www.clevelandclinicabudhabi.ae/en/media-center/news/over-3000-robotic-surgeries-completed-at-ccad",
         "type": "Primary",
         "date": "2026-12-23"
+      },
+      {
+        "url": "https://www.clevelandclinicabudhabi.ae/en/media-center/news/ccad-announces-first-telestroke-partnership",
+        "type": "Primary",
+        "date": "2026-12-14"
       }
     ],
-    "status_note": "The comparison is with January–September 2025 at this hospital. The measure covers procedures, with no breakdown by patient origin.",
+    "status_note": "Robotic surgery growth compares January–September 2026 with the same months in 2025. The telestroke pilot connects two UAE hospitals. Neither report establishes U.S. patient flows.",
     "facility_status": "Open",
     "events": [
       {
@@ -74,7 +79,22 @@
         "date_kind": "report",
         "status": "Delivered",
         "summary": "Robotic surgery volume at Cleveland Clinic Abu Dhabi rose 49.4% year over year in January–September 2026.",
-        "source_url": "https://www.clevelandclinicabudhabi.ae/en/media-center/news/over-3000-robotic-surgeries-completed-at-ccad"
+        "source_url": "https://www.clevelandclinicabudhabi.ae/en/media-center/news/over-3000-robotic-surgeries-completed-at-ccad",
+        "tactics": [
+          "T1"
+        ]
+      },
+      {
+        "date": "2026-12-14",
+        "date_kind": "report",
+        "status": "Delivered",
+        "summary": "Since July 2026, Cleveland Clinic Abu Dhabi has provided 24/7 virtual stroke consultations to NMC Royal Hospital Khalifa City. The protocol allows transfer to Cleveland Clinic Abu Dhabi when needed.",
+        "source_url": "https://www.clevelandclinicabudhabi.ae/en/media-center/news/ccad-announces-first-telestroke-partnership",
+        "tactics": [
+          "T1",
+          "T12",
+          "T7"
+        ]
       }
     ]
   },
@@ -2670,6 +2690,50 @@
         "status": "Signed",
         "summary": "King Hamad American Mission Hospital joined the Mayo Clinic Care Network in Bahrain.",
         "source_url": "https://www.amh.org.bh/mayoclinic/"
+      }
+    ]
+  },
+  "IHB-0262": {
+    "seed_kind": "baseline",
+    "latest_event_date": "2024-02-01",
+    "verified_status": "Closed/exited",
+    "facility_status": "Open",
+    "transaction": true,
+    "scope_note": "SEHA paid AED 550.806 million for the 25% stake. PureHealth valued the other 75% at AED 1,642.207 million in noncash consideration, bringing the total to AED 2,193.013 million.",
+    "source_note": "PureHealth’s 2025 financial statements, PDF page 70, footnotes 1–2, revise the provisional 2024 valuation. The cash amount is the buyer’s payment. Mayo’s net proceeds are undisclosed.",
+    "sources": [
+      {
+        "url": "https://secure.nmdoj.gov/coros/Documents/41-6011702/IndependentAuditorsReport2024-FYE20241231.pdf#page=22",
+        "type": "Primary",
+        "date": ""
+      },
+      {
+        "url": "https://purehealth.ae/wp-content/uploads/2025/02/2024-ac-31-Dec-Pure-Health-Holding-Consol-FS-English-Signed-10-Feb-2025.pdf#page=59",
+        "type": "Primary",
+        "date": ""
+      },
+      {
+        "url": "https://purehealth.ae/wp-content/uploads/2026/02/PHH-Consol-Financials-AR-Dec-2025.pdf#page=70",
+        "type": "Primary",
+        "date": ""
+      },
+      {
+        "url": "https://www.jonesday.com/en/practices/experience/2024/03/mayo-clinic-sells-stake-in-sheikh-shakhbout-medical-city",
+        "type": "Primary",
+        "date": ""
+      },
+      {
+        "url": "https://newsnetwork.mayoclinic.org/discussion/seha-mayo-clinic-enter-joint-venture-to-operate-sheikh-shakhbout-medical-city/",
+        "type": "Primary",
+        "date": "2019-11-24"
+      }
+    ],
+    "events": [
+      {
+        "date": "2024-02-01",
+        "date_kind": "event",
+        "summary": "Abu Dhabi Health Services Company (SEHA) took full ownership of Sheikh Shakhbout Medical City. Mayo’s joint venture and related agreements ended in the first quarter.",
+        "source_url": "https://purehealth.ae/wp-content/uploads/2025/02/2024-ac-31-Dec-Pure-Health-Holding-Consol-FS-English-Signed-10-Feb-2025.pdf#page=59"
       }
     ]
   },

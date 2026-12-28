@@ -136,6 +136,15 @@ class EditorialBoundaries(unittest.TestCase):
             with self.subTest(invalid=invalid),self.assertRaises(g.DataError):
                 self.valid(evidence={'IHB-0001':{'seed_kind':'baseline','events':[invalid]}})
 
+    def test_milestones_can_narrow_but_not_extend_record_tactics(self):
+        def check(tags):
+            event = {'date':'2026-01-01','summary':'Training.','source_url':'https://official.example/news/training','tactics':tags}
+            return self.valid(evidence={'IHB-0001':{'seed_kind':'baseline','events':[event]}})[0]['events'][0]
+        self.assertEqual(check(['T8'])['tactics'], ['T8'])
+        for tags in ([], 'T8', ['T3','T3'], ['T7'], [None]):
+            with self.subTest(tags=tags),self.assertRaisesRegex(g.DataError,'event tactics'):
+                check(tags)
+
     def test_planned_baseline_remains_explicit(self):
         ev={'IHB-0001':{'seed_kind':'baseline','verified_status':'Announced','scope_note':'Planned project, no opening established.'}}
         r=self.valid([row(Status='Announced')],evidence=ev)[0]

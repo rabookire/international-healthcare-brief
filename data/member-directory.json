@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "source": "global-uscipp",
   "members": [
     {
@@ -147,7 +147,8 @@
         "cl-redsalud-council",
         "cl-redsalud-agreement",
         "cl-redsalud-concepcion",
-        "kz-umc-cleveland"
+        "kz-umc-cleveland",
+        "ae-ccad-nmc"
       ]
     },
     {
@@ -370,7 +371,12 @@
         "ihb-0121-ref-3",
         "ihb-0260-ref-0",
         "ihb-0292-ref-0",
-        "ihb-0292-ref-3"
+        "ihb-0292-ref-3",
+        "ae-ssmc-jv",
+        "ae-ssmc-exit",
+        "ae-ssmc-acquisition",
+        "ae-ssmc-valuation",
+        "ae-ssmc-stake"
       ]
     },
     {
@@ -533,7 +539,10 @@
         "src-8090ed955a",
         "src-ab83d4e21e",
         "src-32fccf5535",
-        "src-f4bdb37e4d"
+        "src-f4bdb37e4d",
+        "ae-rush-dubai",
+        "ae-rush-whx",
+        "us-rush-system"
       ]
     },
     {
