@@ -1,3 +1,4 @@
+import { accessFor } from "./source-access.mjs";
 import { escapeHTML as e, safeURL } from "./core.mjs";
 import {
   deskQuery,
@@ -86,8 +87,26 @@ export const memberLink = (name, html, css = "", params = {}) =>
     html || e(short(name)),
     css,
   );
-export const external = (url, label, css = "out") =>
+const anchor = (url, label, css) =>
   `<a class="${e(css)}" href="${e(safeURL(url))}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">${e(label)}${icon("external", 14)}</a>`;
+export function external(url, label, css = "out") {
+  const alt = accessFor(url);
+  if (!alt) return anchor(url, label, css);
+  // Keep compact source-index rows narrow. The title still opens the full card.
+  if (label === "Open")
+    return alt.href
+      ? anchor(alt.href, "Alternate", css)
+      : anchor(url, "Retry", css);
+  const original = anchor(url, "Retry original", "minor");
+  const name = label === "Open original" ? "" : label;
+  if (!alt.href)
+    return anchor(
+      url,
+      [name, "Original may be unavailable"].filter(Boolean).join(" · "),
+      "minor",
+    );
+  return `<span class="source-alternative">${name ? `<span>${e(name)}</span>` : ""}${anchor(alt.href, alt.label, css)}${original}</span>`;
+}
 export const publisher = (url) => {
   try {
     return new URL(url).hostname.replace(/^www\./, "");
@@ -241,7 +260,17 @@ export function timeline(
       const when = `<time class="when" datetime="${e(ev.date)}">${e(fmtDate(ev.date))}</time>`;
       const title = e(digest ? ev.headline || ev.summary : ev.summary);
       // Direct event links avoid sending different milestones to one generic record.
-      const article = `<a href="${e(safeURL(ev.source))}" target="_blank" rel="noopener noreferrer" class="story"><strong>${title}</strong> ${icon("external", 13)}</a>`;
+      const alt = accessFor(ev.source);
+      // Retain the publisher’s milestone date. Separately dated reporting
+      // belongs in the source card alongside the original citation.
+      const ref = alt?.source && d.src.get(alt.source);
+      const summary = `<strong>${title}</strong>&nbsp;${icon("book", 14)}<span class="sr-only"> Source details</span>`;
+      const article =
+        ref && ref.url === ev.source
+          ? go({ source: ref.id }, summary, "story")
+          : alt
+            ? detailLink(r, summary, "story")
+            : `<a href="${e(safeURL(ev.source))}" target="_blank" rel="noopener noreferrer" class="story"><strong>${title}</strong> ${icon("external", 13)}</a>`;
       if (digest)
         return `<div class="digest-item">${when}<span class="digest-market">${e(loc)}</span>${article}</div>`;
       return `<div class="news-row">${when}<span class="news-copy"><span class="row-label">${e(loc)} · ${e(names)}</span>${article}</span>${detailLink(r, `<span class="sr-only">History for ${title}</span>${icon("right", 16)}`, "story-history")}</div>`;

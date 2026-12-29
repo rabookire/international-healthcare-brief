@@ -177,7 +177,9 @@ test("Home links five specific stories and leaves the Dubai chart available outs
   const first = slice(data, parseDesk("")).latest.slice(0, 5);
   assert.equal(first.length, 5);
   assert.deepEqual(
-    [...home.querySelectorAll(".digest-item a")].map((a) => a.href),
+    [...home.querySelectorAll(".digest-item .story")].map(
+      (a) => a.href || data.src.get(JSON.parse(a.dataset.patch).source).url,
+    ),
     first.map((ev) => ev.source),
   );
   assert.deepEqual(
@@ -585,7 +587,7 @@ test("Clinical views retain original pathways, scope and sources", async () => {
   assert.equal(
     page("care", "limit=2000").querySelectorAll(".local-notes .clinical-row")
       .length,
-    17,
+    22,
   );
   const self = cases("filter=self-pay");
   assert.equal(self.length, Object.keys(discussions).length);
@@ -634,4 +636,66 @@ test("Market overviews offer supported tabs and preserve scope on service links"
     ca.querySelector(".overview-payers").textContent,
     /Ministry|Ministère|Ontario/,
   );
+});
+
+test("Source fallbacks preserve original chronology and stay specific to each milestone", async () => {
+  const { accessFor } = await import("../assets/source-access.mjs");
+  const [robotics, stroke] = ["ihb-0003-ref-2", "ae-ccad-nmc"];
+  for (const [id, originalDate, wireDate, slug] of [
+    [robotics, "Dec 23, 2026", "Dec 22, 2026", "c3vp09z"],
+    [stroke, "Dec 14, 2026", "Dec 14, 2026", "c3qxjd1"],
+  ]) {
+    const source = data.src.get(id);
+    const card = html(detailPanel(data, { source: id }));
+    assert.equal(data.sourceDate(source.url), originalDate);
+    assert.ok(card.textContent.includes(originalDate));
+    assert.ok(
+      card.querySelector("a[href*=wam]").textContent.includes(wireDate),
+    );
+    assert.ok(card.querySelector("a[href*=wam]").href.includes(slug));
+    assert.ok(
+      [...card.querySelectorAll("a")].some((a) => a.href === source.url),
+    );
+  }
+  for (const id of ["gt8", "sv2", "mc15", "src-c75e643707", "ag7"]) {
+    const c = data.src.get(id),
+      alt = accessFor(c.url);
+    assert.equal(alt.source, id);
+    const links = [
+      ...html(detailPanel(data, { source: id })).querySelectorAll("a"),
+    ].map((a) => a.href);
+    assert.ok(links.includes(c.url) && links.includes(alt.href));
+  }
+  assert.equal(accessFor(data.src.get("mc15").url + "0"), undefined);
+  assert.match(
+    html(detailPanel(data, { source: "mc5" })).textContent,
+    /may be unavailable/,
+  );
+  const stories = page("home", "country=United+Arab+Emirates&tactic=T7");
+  const ids = [...stories.querySelectorAll(".news-row button.story")].map(
+    (a) => JSON.parse(a.dataset.patch).source,
+  );
+  assert.ok(ids.includes(stroke) && !ids.includes(robotics));
+});
+
+test("Local treatment, signed outreach and general review rules do not establish funded referrals", async () => {
+  const { contextOnly, discussions } = await import("../assets/clinical.mjs");
+  for (const id of [
+    "sa-hemoglobin",
+    "ky-brain",
+    "bb-valve",
+    "pa-ortho",
+    "id-virtual",
+  ]) {
+    const p = data.research.pathways.find((p) => p.id === id);
+    assert.ok(contextOnly(p));
+  }
+  for (const id of ["on-proton", "bc-cart-l2"])
+    assert.ok(!contextOnly(data.research.pathways.find((p) => p.id === id)));
+  assert.match(discussions["sa-hemoglobin"].finding, /trial/);
+  assert.match(discussions["bc-cart-l2"].finding, /wait elsewhere in Canada/);
+  assert.match(discussions["on-proton"].finding, /prior approval/);
+  assert.match(discussions["bb-valve"].reference, /Expert review/);
+  assert.match(discussions["ky-brain"].finding, /One case/);
+  assert.match(discussions["pa-ortho"].finding, /does not confirm completed/);
 });

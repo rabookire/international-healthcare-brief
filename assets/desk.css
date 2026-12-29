@@ -4197,3 +4197,27 @@ input[type="checkbox"] {
   min-width: 0;
   overflow-wrap: anywhere;
 }
+
+button.story {
+  text-align: left;
+  font: inherit;
+  min-width: 0;
+}
+.source-alternative {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  align-items: baseline;
+  overflow-wrap: anywhere;
+}
+.source-alternative > span {
+  flex-basis: 100%;
+}
+.source-alternative > a {
+  white-space: normal;
+  text-align: left;
+}
+
+.source-alternative + .source-alternative {
+  margin-top: 14px;
+}

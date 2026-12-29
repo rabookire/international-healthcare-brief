@@ -42,8 +42,12 @@ export function linesFor(p) {
     ]),
   ];
 }
+// A general authorization rule cannot establish a service-specific funded route.
+// The PRUWell benefit covers a remote consultation, not travel for treatment.
 export const contextOnly = (p) =>
+  p.id === "id-virtual" ||
   [
+    "General rule",
     "Signed agreement",
     "Program ended",
     "Domestic benefit",
@@ -52,6 +56,7 @@ export const contextOnly = (p) =>
     "Conflicting guidance",
   ].includes(p.basis);
 export function destination(p) {
+  if (p.id === "id-virtual") return "Remote consultation";
   if (contextOnly(p)) return p.basis;
   if (/^Named /.test(p.channel)) return "Institution named";
   if (p.channel === "Center unassigned") return "Institution not specified";
@@ -66,20 +71,20 @@ export const discussions = {
     title: "Proton therapy and Ontario’s preferred providers",
     local: ["ca-ohip", "ca-proton"],
     finding:
-      "Ontario’s Ministry of Health lists six U.S. proton providers for residents with prior approval, including two pediatric-only providers and one adult-only provider. The list does not establish a local capacity gap for a particular patient.",
+      "Princess Margaret offers a proton plan comparison in Ontario. OHIP lists six U.S. proton providers for residents with prior approval. Two accept children only and one accepts adults only. Where a preferred provider arrangement applies, OHIP pays nothing for equivalent care abroad at a provider outside the arrangement.",
     reference: "Mayo Clinic · International cancer care",
     url: "https://www.mayoclinic.org/international/specialties/cancer-care",
     comparator:
-      "Mayo describes proton therapy as a treatment option. It is not among the six providers on this Ontario list. A service listing cannot establish coverage or self-pay demand.",
+      "Mayo lists proton therapy as a treatment option. It is absent from Ontario’s six-provider list.",
     question:
-      "Has the team confirmed the applicable provincial arrangement and checked local options before requesting a private estimate?",
+      "Has the referring team reviewed the local plan comparison and confirmed the applicable provider arrangement?",
   },
   "sa-hemoglobin": {
     line: "Hematology",
     title: "Casgevy for children aged 2–11",
     local: ["dl11", "dl12"],
     finding:
-      "The Saudi regulator lists ages 12 and up for recurrent sickle cell crises or transfusion-dependent beta thalassemia. King Faisal reported gene therapy for sickle cell disease in April 2026 without establishing this product or age group.",
+      "Saudi Arabia’s regulator lists Casgevy from age 12 for sickle cell disease with recurrent vaso-occlusive crises or transfusion-dependent beta thalassemia. King Faisal reported a gene therapy trial case in April 2026. Its report does not establish Casgevy access for younger children.",
     reference: "FDA approval letter · Jul 1, 2026",
     url: "https://www.fda.gov/media/193444/download?attachment=",
     comparator:
@@ -92,11 +97,11 @@ export const discussions = {
     title: "Second-line CAR T for large B-cell lymphoma",
     local: ["cp5", "cae3", "cae5"],
     finding:
-      "BC Cancer began local CAR T treatment in March 2024. Its second-line pathway has specific criteria and a separate capacity exception for U.S. review.",
+      "BC began local CAR T treatment in March 2024. Its second-line criteria include transplant eligibility and fitness. The referral form allows exploration of overseas options when BC lacks capacity and the wait elsewhere in Canada is clinically unacceptable.",
     reference: "FDA · Yescarta indication",
     url: "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/yescarta",
     comparator:
-      "The U.S. label includes adults with large B-cell lymphoma refractory to first-line chemoimmunotherapy or relapsing within 12 months of it.",
+      "The U.S. Yescarta indication includes adults with large B-cell lymphoma refractory to first-line chemoimmunotherapy or relapsing within 12 months of it.",
     question:
       "Can the referring team document the treatment window and current provincial capacity? Check product-specific intake and financial clearance separately.",
   },
@@ -106,10 +111,10 @@ export const discussions = {
     local: ["src-f5ab527929"],
     finding:
       "Queen Elizabeth Hospital reported local transcatheter aortic valve implantation on Jan 29, 2026. That report does not establish local explant capacity.",
-    reference: "Cleveland Clinic · Surgical case series",
+    reference: "Cleveland Clinic · Expert review, Jun 24, 2024",
     url: "https://consultqd.clevelandclinic.org/tavr-explantation-guidance-for-managing-a-growing-clinical-need",
     comparator:
-      "Cleveland Clinic describes complex valve removal after previous transcatheter treatment. Its surgical series does not compare outcomes with Barbados.",
+      "Cleveland Clinic describes the surgical challenges of removing a failed transcatheter valve. The review provides no comparison of outcomes with Barbados.",
     question:
       "Which redo cases can the local team manage, and when would it seek a multidisciplinary valve review?",
   },
@@ -118,7 +123,7 @@ export const discussions = {
     title: "Awake brain tumor surgery and functional mapping",
     local: ["src-f44b449727"],
     finding:
-      "The Health Services Authority reported an awake resection with speech monitoring in October 2024. One case does not establish routine availability.",
+      "In October 2024 the Cayman Islands Health Services Authority described one awake brain tumor resection with speech monitoring. One case does not establish routine availability.",
     reference: "Mayo Clinic · Procedure overview",
     url: "https://www.mayoclinic.org/tests-procedures/awake-brain-surgery/about/pac-20384913?p=1",
     comparator:
@@ -131,7 +136,7 @@ export const discussions = {
     title: "Pediatric limb reconstruction and rehabilitation",
     local: ["pa-clinic"],
     finding:
-      "Shriners and The Panama Clinic signed for quarterly orthopedic and burn outreach on Aug 12, 2026. The agreement does not confirm local limb reconstruction or completed clinics.",
+      "On Aug 12, 2026, Shriners and The Panama Clinic signed an agreement for four pediatric orthopedic and burn outreach clinics per year. The announcement does not confirm completed visits or local limb reconstruction.",
     reference: "Shriners Children’s · Surgical rehabilitation",
     url: "https://www.shrinerschildrens.org/en/pediatric-care/physical-therapy-with-an-external-fixator",
     comparator:

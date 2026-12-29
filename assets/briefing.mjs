@@ -221,7 +221,7 @@ export function clinicalRows(paths, s, { market = false } = {}) {
    .map((p) =>
      go(
        { pathway: p.id },
-       `${market ? "" : `<span class="cell-market">${e(p.market)}</span>`}<span class="cell-title"><b>${e(p.indication)}</b><small>${e(p.service)}</small></span><span class="cell-payer"><b>${e(p.payer)}</b>${["General rule", "Referral reported"].includes(p.basis) ? `<small>${e(p.basis)}</small>` : ""}</span><span class="cell-status">${e(destination(p))}</span>${icon("right", 15)}`,
+       `${market ? "" : `<span class="cell-market">${e(p.market)}</span>`}<span class="cell-title"><b>${e(p.indication)}</b><small>${e(p.service)}</small></span><span class="cell-payer"><b>${e(p.payer)}</b>${p.basis === "Referral reported" ? `<small>${e(p.basis)}</small>` : ""}</span><span class="cell-status">${e(destination(p))}</span>${icon("right", 15)}`,
        "clinical-row",
      ),
    )
@@ -289,13 +289,13 @@ export function carePage(d, s) {
           ? table(pathways)
           : '<p class="sub">No funded referral pathway is documented in this selection.</p>') +
         (context.length
-          ? `<details class="notes local-notes" ${pathways.length ? "" : "open"}><summary>Local services, agreements and restrictions (${context.length}) ${icon("down", 16)}</summary>${table(context)}</details>`
+          ? `<details class="notes local-notes" ${pathways.length ? "" : "open"}><summary>Local care, general rules and other context (${context.length}) ${icon("down", 16)}</summary>${table(context)}</details>`
           : "");
   return (
     heading("Clinical Opportunities", "", toolbar(share(), download())) +
     `
  <div class="tabs care-tabs" role="group" aria-label="Clinical view">${tabs}</div>
- <p class="sub">${topics ? "Questions for referring physicians. Confirm local availability, intake and costs before discussing travel." : "Check who approves care and where it can be arranged. Prior referrals do not establish current coverage."}</p>
+ <p class="sub">${topics ? "Discussion prompts for referring physicians. Confirm local options and costs before discussing travel." : "Check who approves care and where it can be arranged. Prior referrals do not establish current coverage."}</p>
  <div class="tools care-filters">${selector("Market", "country", options, s.country, "All markets")}${selector("Service line", "service", services, s.service, "All service lines")}${topics ? "" : selector("Destination", "channel", channels, s.channel, "All destinations")}</div>
  <div class="tools">${qForm(s, topics ? "Treatment or clinical program" : "Indication, payer or hospital")}${rows.length ? reset : ""}</div>
  ${s.kind ? `<p>Filtered to ${e(s.kind)} ${go({ kind: "" }, "Remove", "minor")}</p>` : ""}
@@ -632,7 +632,7 @@ export function marketPage(d, s, scope) {
           : "";
     const clinical = m.care.length
       ? `<section>${sectionTitle("Clinical services", more("clinical", "Details"))}
-    <div class="service-links">${services.map((service) => link("care", { country: m.name, service }, e(service) + icon("arrow", 13), "minor")).join("") || more("clinical", "Local care and agreements")}</div>
+    <div class="service-links">${services.map((service) => link("care", { country: m.name, service }, e(service) + icon("arrow", 13), "minor")).join("") || more("clinical", "Clinical context")}</div>
     ${topics ? link("care", { country: m.name, filter: "self-pay" }, "Self-pay discussions " + icon("arrow", 14), "minor topic-link") : ""}</section>`
       : "";
     const payers = m.payers.length
