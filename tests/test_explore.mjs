@@ -451,3 +451,58 @@ test("The public facet set excludes remote representatives without changing hist
     null,
   );
 });
+
+test("Both comparison cuts and their source panels keep the selected scope", async () => {
+  const { compareScope, comparisonRows, comparePanel } = await import(
+    "../assets/workspace.mjs"
+  );
+  const base =
+    "institution=Mayo+Clinic&institution=Cleveland+Clinic&institution=Baptist+Health+South+Florida";
+  const state = parseDesk(base, "compare");
+  const [mayo, clinic, baptist] = compareScope(data, state).cols;
+  assert.equal(comparisonRows(data, state, mayo, "m|Bermuda").length, 0);
+  assert.deepEqual(
+    comparisonRows(data, state, clinic, "m|Bermuda").map((r) => r.id),
+    ["IHB-0017", "IHB-0305"],
+  );
+  assert.equal(baptist.markets.length, 21);
+  assert.equal(
+    baptist.markets.filter((m) => data.areas(m) === "Caribbean").length,
+    13,
+  );
+  assert.equal(baptist.active.length, 11);
+  for (const query of [
+    "",
+    "&country=Bermuda",
+    "&region=Caribbean",
+    "&tactic=T9",
+    "&region=Latin+America&tactic=local",
+    "&country=Canada&tactic=T7",
+    "&tactic=txn",
+  ]) {
+    for (const mode of ["", "&filter=activity"]) {
+      const s = parseDesk(base + query + mode, "compare"),
+        dom = page("compare", base + query + mode);
+      for (const { dataset: x } of dom.querySelectorAll("[data-cell]")) {
+        const c = compareScope(data, s).cols[+x.col],
+          panel = html(comparePanel(data, s, x.cell, +x.col, x.title));
+        const ids = [...panel.querySelectorAll("[data-id]")].map(
+          (el) => el.dataset.id,
+        );
+        assert.ok(ids.length);
+        assert.equal(ids.length, new Set(ids).size);
+        assert.equal(
+          panel.querySelectorAll("article:has(a.source-link)").length,
+          ids.length,
+        );
+        for (const id of ids) assert.ok(c.active.some((r) => r.id === id));
+        if (s.country)
+          assert.ok(
+            ids.every((id) =>
+              data.markets.get(s.country).active.some((r) => r.id === id),
+            ),
+          );
+      }
+    }
+  }
+});

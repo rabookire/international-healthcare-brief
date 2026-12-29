@@ -137,7 +137,8 @@ function update(patch, opts) {
   if (
     Object.hasOwn(patch, "country") &&
     patch.country &&
-    !Object.hasOwn(patch, "region")
+    !Object.hasOwn(patch, "region") &&
+    !(s.page === "compare" && d.regionMatchesMarket(patch.country, s.region))
   )
     fresh.region = "";
   if (

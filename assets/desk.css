@@ -3806,3 +3806,170 @@ input[type="checkbox"] {
     grid-column: 1;
   }
 }
+/* Geography uses shares of the institution's distinct filtered markets. */
+.page-compare .compare-scope {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 16px 0;
+}
+.page-compare .peer-choose {
+  min-height: 48px;
+  padding: 12px;
+  min-width: 0;
+}
+.page-compare .peer-slot {
+  min-height: 48px;
+}
+.geo-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 32px;
+  border-block: 1px solid var(--border);
+  padding: 15px 0;
+  margin: 20px 0 8px;
+}
+.geo-summary > div > span {
+  display: block;
+  color: var(--sub);
+  font-size: 13px;
+  margin: 4px 0;
+}
+.region-share {
+  display: grid;
+  width: 100%;
+  grid-template-columns: minmax(95px, 1fr) 35% 24px;
+  gap: 8px;
+  align-items: center;
+  text-align: left;
+  font-size: 14px;
+  min-height: 30px;
+}
+.region-share b {
+  text-align: right;
+}
+.region-share:hover,
+.compare-value:hover {
+  color: var(--brand);
+  text-decoration: underline;
+}
+.compare-tabs {
+  margin: 0;
+}
+.activity-matrix {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+.activity-matrix th,
+.activity-matrix td {
+  font-size: 15px;
+  line-height: 1.45;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  padding: 5px 14px;
+  overflow-wrap: anywhere;
+}
+.activity-matrix th:first-child {
+  width: 21%;
+}
+.activity-matrix th {
+  font-weight: 600;
+}
+.activity-matrix thead th {
+  background: var(--soft);
+  padding-block: 14px;
+}
+.activity-matrix tbody tr:hover {
+  background: #fafbf8;
+}
+.compare-value {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  text-align: left;
+  padding: 10px 0;
+  min-height: 44px;
+  width: 100%;
+  font: inherit;
+}
+.compare-value svg {
+  color: var(--brand);
+  flex-shrink: 0;
+}
+.mobile-peer {
+  display: none;
+}
+.compare-proof {
+  padding-block: 18px;
+  border-bottom: 1px solid var(--border);
+}
+.compare-proof h3 {
+  margin: 0;
+}
+.compare-proof p {
+  margin: 8px 0;
+}
+.compare-proof .source-link {
+  padding-block: 9px;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 690px) {
+  .page-compare .compare-scope {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .page-compare .compare-scope label:last-child {
+    grid-column: 1/-1;
+  }
+  .geo-summary {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    font-size: 14px;
+  }
+  .geo-summary > div > span {
+    display: inline;
+    margin-left: 8px;
+  }
+  .geo-summary .region-share {
+    font-size: 13px;
+    min-height: 27px;
+  }
+  .activity-matrix,
+  .activity-matrix tbody,
+  .activity-matrix tr {
+    display: block;
+    width: 100%;
+  }
+  .activity-matrix thead {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .activity-matrix th:first-child {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background: var(--soft);
+  }
+  .activity-matrix td {
+    display: grid;
+    grid-template-columns: 35% minmax(0, 1fr);
+    gap: 10px;
+    align-items: center;
+    padding: 7px 3px;
+    font-size: 14px;
+    min-height: 44px;
+  }
+  .mobile-peer {
+    display: block;
+    font-size: 13px;
+    color: var(--sub);
+  }
+  .compare-value {
+    padding: 3px 0;
+  }
+}

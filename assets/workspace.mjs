@@ -756,10 +756,12 @@ export function compareScope(d, s) {
 }
 function comparePage(d, s) {
   const { peers, cols } = compareScope(d, s);
-  const filters = `<div class="compare-scope">${selector("Region", "region", regions, s.region, "Worldwide")}${selector("Market", "country", d.allMarkets, s.country, "All markets")}${selector("Activity", "tactic", Object.entries(facets), s.tactic, "All activities")}${evidenceSwitch(s)}</div>`;
+  const filters = `<div class="compare-scope">${selector("Region", "region", regions, s.region, "Worldwide")}${selector("Market", "country", d.allMarkets, s.country, "All markets")}${selector("Activity", "tactic", Object.entries(facets), s.tactic, "All activities")}</div>`;
   const head = heading(
     "Compare institutions",
-    "Choose two or three. Select a cell for its supporting records.",
+    peers.length < 2
+      ? "Choose two or three institutions."
+      : "Documented activity includes remote support. A dash means no matching documentation.",
     toolbar(
       share(),
       btn("print", icon("print", 16) + "Print", "bare"),
@@ -777,7 +779,7 @@ function comparePage(d, s) {
       head +
       choices +
       filters +
-      `<section class="topic">${sectionTitle("Compare documented reach")}<div class="presets">${[
+      `<section class="topic">${sectionTitle("Suggested comparisons")}<div class="presets">${[
         [
           "Mayo Clinic",
           "Cleveland Clinic",
@@ -800,124 +802,149 @@ function comparePage(d, s) {
         .join("")}</div></section>`
     );
   const markets = uniq(cols.flatMap((x) => x.markets)).sort(alpha);
-  const overlap = markets.filter((m) =>
-    cols.every((c) => c.markets.includes(m)),
-  );
-  const displayed = uniq(cols.flatMap((x) => x.active.map((r) => r.id)));
-  const regionsInScope = uniq(markets.map((m) => d.areas(m))).sort(alpha);
-  const typeList = Object.entries(facets).filter(([t]) =>
-    cols.some((c) => c.active.some((r) => hasActivity(d, r, t))),
-  );
-  const names = cols
-    .map((c) => `<th scope="col">${memberLink(c.name, e(short(c.name)))}</th>`)
+  const legacy = s.tactic && !Object.hasOwn(facets, s.tactic);
+  const lead = head + choices + filters + (legacy ? clearCriteria(s, d) : "");
+  if (!markets.length)
+    return (
+      lead +
+      empty(
+        "No matching activity",
+        "Try another market or activity. Patient origins are not measured.",
+        btn("reset", "Clear filters", "secondary"),
+      )
+    );
+  const byActivity = s.filter === "activity";
+  const controls = `<div class="tabs compare-tabs" role="group" aria-label="Compare by">${[
+    ["", "By market"],
+    ["activity", "By activity"],
+  ]
+    .map(([filter, text]) =>
+      go({ filter }, text, "tab", `aria-pressed="${byActivity === !!filter}"`),
+    )
+    .join("")}</div>`;
+  const keys = byActivity
+    ? Object.keys(facets)
+        .filter(
+          (k) =>
+            (!s.tactic || legacy || k === s.tactic) &&
+            cols.some((c) => c.active.some((r) => hasActivity(d, r, k))),
+        )
+        .map((k) => ["t|" + k, facets[k]])
+    : markets.map((m) => ["m|" + m, m]);
+  const rows = keys
+    .map(([key, label]) => {
+      const cells = cols.map((c, i) => {
+        const records = comparisonRows(d, s, c, key);
+        const items = byActivity
+          ? uniq(records.flatMap((r) => visibleMarkets(r, s, d))).sort(alpha)
+          : uniq(records.flatMap((r) => activityNames(d, r, s.tactic)));
+        const text = items.join(" · ");
+        const cell = text
+          ? btn(
+              "comparison-details",
+              e(text) + icon("right", 14),
+              "compare-value",
+              short(c.name) + ", " + label + ": " + text + ". View sources",
+              `data-col="${i}" data-cell="${e(key)}" data-title="${e(label)}"`,
+            )
+          : '<span class="dash" aria-label="No matching documentation">—</span>';
+        return `<td><span class="mobile-peer" aria-hidden="true">${e(short(c.name))}</span>${cell}</td>`;
+      });
+      return `<tr><th scope="row">${e(label)}</th>${cells.join("")}</tr>`;
+    })
     .join("");
-  const cells = (key, label, fn, desc) => {
-    const values = cols.map((c) => fn(c)),
-      max = Math.max(...values.map((x) => x.length));
-    return `<tr><th scope="row">${e(label)}</th>${values
-      .map((items, i) => {
-        if (!items.length)
-          return '<td><span class="dash" aria-label="No matching record">—</span></td>';
-        return `<td>${btn("comparison-details", `<strong>${items.length}</strong>${gridBar(items.length, max)}`, "matrix-btn", `${short(cols[i].name)}, ${label}, ${items.length} ${desc}`, `data-col="${i}" data-cell="${e(key)}" data-title="${e(label)}"`)}</td>`;
-      })
-      .join("")}</tr>`;
-  };
-  const section = (label, rows) =>
-    rows.length
-      ? `<tbody><tr class="matrix-group"><th colspan="${cols.length + 1}" scope="rowgroup">${e(label)}</th></tr>${rows.join("")}</tbody>`
+  const geo =
+    !s.country && markets.length > 1
+      ? `<div class="geo-summary">${cols
+          .map((c, i) => {
+            const groups = new Map();
+            for (const m of c.markets) {
+              const region = d.areas(m);
+              groups.set(region, (groups.get(region) || 0) + 1);
+            }
+            const ranked = [...groups].sort(
+              ([a, n], [b, m]) => m - n || alpha(a, b),
+            );
+            return `<div><b>${e(short(c.name))}</b>${ranked.length ? `<span>${c.markets.length} documented market${c.markets.length === 1 ? "" : "s"}${ranked.length > 2 ? " · Top two regions" : ""}</span>` : "<span>No matches</span>"}${ranked
+              .slice(0, 2)
+              .map(([r, n]) =>
+                btn(
+                  "comparison-details",
+                  `<span>${e(r)}</span>${gridBar(n, c.markets.length)}<b>${n}</b>`,
+                  "region-share",
+                  short(c.name) +
+                    ", " +
+                    r +
+                    ", " +
+                    n +
+                    " of " +
+                    c.markets.length +
+                    " markets",
+                  `data-col="${i}" data-cell="r|${e(r)}" data-title="${e(r)}"`,
+                ),
+              )
+              .join("")}</div>`;
+          })
+          .join("")}</div>`
       : "";
   return (
-    head +
-    choices +
-    filters +
-    `<div class="facts-line summary-line"><span><b>${displayed.length}</b> unique operational records</span><span><b>${markets.length}</b> markets</span><span><b>${overlap.length}</b> shared by all</span></div>
- ${!markets.length ? empty("No matching operations", "Change the scope or review dated work below.", go({ country: "", region: "", tactic: "", lens: "", q: "", year: "", from: "", to: "" }, "Clear scope", "secondary")) : ""}
- <div class="matrix-shell" tabindex="0" role="region" aria-label="Comparison table"><table class="matrix"><caption class="sr-only">Selected institution evidence</caption><thead><tr><th scope="col">Coverage</th>${names}</tr></thead>
- <tbody>${cells("markets", "Markets served", (c) => c.markets, "markets")}${cells("all", "Operational records", (c) => c.active, "records")}${cells("touch", "Related histories", (c) => c.context, "histories")}${s.evidence ? cells("other", "Other evidence", (c) => c.evidence, "records") : ""}</tbody>
- ${section(
-   "Regions · markets served",
-   regionsInScope.map((r) =>
-     cells(
-       "r|" + r,
-       r,
-       (c) => c.markets.filter((m) => d.areas(m) === r),
-       "markets",
-     ),
-   ),
- )}
- ${section(
-   "Activities · operational records",
-   typeList.map(([id, label]) =>
-     cells(
-       "t|" + id,
-       label,
-       (c) => c.active.filter((r) => hasActivity(d, r, id)),
-       "records",
-     ),
-   ),
- )}
- ${section(
-   "Markets · operational records",
-   markets.map((m) =>
-     cells(
-       "m|" + m,
-       m,
-       (c) => c.active.filter((r) => marketsOf(r).includes(m)),
-       "records",
-     ),
-   ),
- )}
- </table></div><p class="sub matrix-note">Bars compare each row. A dash means no matching record. Shared agreements appear in each partner’s column and count once in the total. Activities may overlap.</p>`
+    lead +
+    geo +
+    controls +
+    `<table class="activity-matrix"><caption class="sr-only">Documented activity by ${byActivity ? "activity" : "market"}</caption><thead><tr><th scope="col">${byActivity ? "Activity" : "Market"}</th>${cols.map((c) => `<th scope="col">${e(short(c.name))}</th>`).join("")}</tr></thead><tbody>${rows}</tbody></table>` +
+    (byActivity
+      ? `<p class="sub">Activities can overlap. ${go({ filter: "" }, "By market", "minor")} includes facilities and local services outside these categories.</p>`
+      : "")
   );
 }
 
+export function activityNames(d, r, selected = "") {
+  const model = d.offices.get(r.id)?.model;
+  const labels = selected
+    ? [selected]
+    : [...tagsOf(r), ...(r.transaction ? ["txn"] : [])];
+  return labels
+    .filter((k) => !(k === "T9" && !selected && tagsOf(r).includes("T6")))
+    .map((k) => {
+      if (k === "T6" || k === "local")
+        return model === "Office"
+          ? "Representative office"
+          : model || activities.T6;
+      if (k === "T1" && r.facility_status && r.facility_status !== "Open")
+        return "Facility · " + r.facility_status;
+      return activities[k] || k;
+    });
+}
+export function comparisonRows(d, s, c, key) {
+  const [dim, v] = key.split("|");
+  return c.active.filter((r) => {
+    const markets = visibleMarkets(r, s, d);
+    if (dim === "m") return markets.includes(v);
+    if (dim === "r") return markets.some((m) => d.areas(m) === v);
+    return dim === "t" && hasActivity(d, r, v);
+  });
+}
 export function comparePanel(d, s, key, i, title) {
-  const { cols } = compareScope(d, s);
-  const c = cols[i];
+  const c = compareScope(d, s).cols[i];
   if (!c) return "";
-  const label = `${kicker(short(c.name))}<h2 id="dialog-title">${e(title)}</h2>`;
-  if (key === "touch")
-    return (
-      label +
-      c.context
-        .map((r) =>
-          detailLink(
-            r,
-            `<strong>${e(r.partner)}</strong><small>${e(r.summary)}</small>${icon("right", 15)}`,
-            "history-detail",
-          ),
-        )
-        .join("")
-    );
-  const [dim, val] = key.split("|");
-  if (dim === "r" || key === "markets")
-    return (
-      label +
-      c.markets
-        .filter((m) => dim !== "r" || d.areas(m) === val)
-        .sort(alpha)
-        .map((m) =>
-          marketLink(m, e(m) + icon("arrow", 16), "side-link", {
-            institution: [c.name],
-            tactic: s.tactic,
-            section: "presence",
-          }),
-        )
-        .join("")
-    );
-  const rows =
-    key === "other"
-      ? c.evidence
-      : c.active.filter((r) =>
-          dim === "t"
-            ? hasActivity(d, r, val)
-            : dim === "m"
-              ? marketsOf(r).includes(val)
-              : true,
-        );
+  const [dim, v] = key.split("|");
+  const rows = comparisonRows(d, s, c, key);
   return (
-    label +
-    recordList(rows, d, { ...s, institution: [c.name] }, { simple: true })
+    kicker(short(c.name)) +
+    `<h2 id="dialog-title">${e(title)}</h2>` +
+    rows
+      .map((r) => {
+        const names = visibleMarkets(r, s, d).filter((m) =>
+          dim === "r" ? d.areas(m) === v : dim !== "m" || m === v,
+        );
+        const sources = uniq([
+          d.offices.get(r.id)?.url,
+          r.source_url,
+          ...r.sources.map((x) => x.url),
+        ]);
+        return `<article class="compare-proof" data-id="${e(r.id)}"><h3>${e(dim === "m" ? activityNames(d, r, s.tactic).join(" · ") : names.join(" · "))}</h3><p>${e(textOf(r, d))}</p>${detailLink(r, "View history", "minor")}<div>${sources.map((url, j) => external(url, publisher(url) + (d.sourceDate(url) ? " · " + d.sourceDate(url) : sources.length > 1 ? " · " + (j + 1) : ""), "source-link")).join("")}</div></article>`;
+      })
+      .join("")
   );
 }
 const detailHead = (r, d) =>
@@ -1149,13 +1176,21 @@ export function dataCSV(d, s, scope) {
       );
   }
   const context =
-    s.page === "compare" ? slice(d, { ...s, institution: s.peer }) : scope;
+    s.page === "compare"
+      ? slice(d, { ...s, institution: s.peer, evidence: false })
+      : scope;
   const rows = sortedRecords(context, s);
   return rows.length || (s.evidence && context.evidence.length)
-    ? csvExport([...rows, ...(s.evidence ? context.evidence : [])], {
-        ...d.tracker,
-        inventory_as_of: d.tracker.generated_as_of,
-        filters: s.page === "compare" ? { ...s, institution: s.peer } : s,
-      })
+    ? csvExport(
+        [
+          ...rows,
+          ...(s.evidence && s.page !== "compare" ? context.evidence : []),
+        ],
+        {
+          ...d.tracker,
+          inventory_as_of: d.tracker.generated_as_of,
+          filters: s.page === "compare" ? { ...s, institution: s.peer } : s,
+        },
+      )
     : "";
 }
