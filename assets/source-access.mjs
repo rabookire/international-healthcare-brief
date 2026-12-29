@@ -2,6 +2,15 @@
 // never event dates, coverage evidence, or replacements in canonical exports.
 // Remove a flag after confirming the original article or document works again.
 const reviewed = new Map([
+  // An HTTP 200 from the ministry displayed an access notice in Chrome.
+  [
+    "https://www.gov.kz/org/maidd/press/news/details/1351197?lang=en",
+    {
+      href: "https://qazinform.com/news/kazakhstan-and-cleveland-clinic-partner-on-digital-healthcare-and-ai-11794b",
+      label: "Qazinform · Dec 17, 2026",
+      source: "kz-umc-cleveland",
+    },
+  ],
   [
     "https://www.clevelandclinicabudhabi.ae/en/media-center/news/over-3000-robotic-surgeries-completed-at-ccad",
     {

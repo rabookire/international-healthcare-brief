@@ -22,9 +22,10 @@ News uses the milestone date at its recorded precision. Each headline links to t
 
 ## Dec 29 citation review
 
-If an original fails repeatedly, keep its exact address and chronology. The reader matches the full address including its page fragment in `assets/source-access.mjs`. An alternate has its own label. The two affected headlines open their event-specific source cards, with separately dated reporting and the original URL available. Remove each exception when the cited original is usable again. Exported source facts and dates are unchanged.
+If an original fails repeatedly, keep its exact address and chronology. The reader matches the full address including its page fragment in `assets/source-access.mjs`. An alternate has its own label. The three affected homepage headlines open their event-specific source cards, with separately dated reporting and the original URL available. Remove each exception when the cited original is usable again. Exported source facts and dates are unchanged.
 
 - Cleveland Clinic Abu Dhabi reported robotics volume on Dec 23. Emirates News Agency reported the same comparison on Dec 22. The Dec 14 telestroke reports describe July operations. WAM also covers the DAWI announcement. The Cleveland location page confirms location only. The Abu Dhabi Media Office describes the Ohio collaboration.
+- The Kazakhstan ministry URL returned HTTP 200 with an access notice. Qazinform corroborates the Dec 17 report and the exploratory scope. The signing date remains unknown.
 - The Guatemala agreement, El Salvador work plan and Colombia study have official copies at new URLs. The FNR procedure page corroborates the previous overseas route and July 2025 domestic transition. Do not infer that exceptions are unavailable.
 - The Chiapas 2024 report and the UNIBE bulletin have no confirmed replacements. Do not substitute other years or the original education agreement for subsequent participation.
 

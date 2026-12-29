@@ -640,6 +640,12 @@ test("Market overviews offer supported tabs and preserve scope on service links"
 
 test("Source fallbacks preserve original chronology and stay specific to each milestone", async () => {
   const { accessFor } = await import("../assets/source-access.mjs");
+  const kazakhCard = html(detailPanel(data, { source: "kz-umc-cleveland" }));
+  assert.match(
+    kazakhCard.querySelector("a[href*=qazinform]").textContent,
+    /Dec 17, 2026/,
+  );
+  assert.match(kazakhCard.textContent, /No service launch/);
   const [robotics, stroke] = ["ihb-0003-ref-2", "ae-ccad-nmc"];
   for (const [id, originalDate, wireDate, slug] of [
     [robotics, "Dec 23, 2026", "Dec 22, 2026", "c3vp09z"],
@@ -657,7 +663,14 @@ test("Source fallbacks preserve original chronology and stay specific to each mi
       [...card.querySelectorAll("a")].some((a) => a.href === source.url),
     );
   }
-  for (const id of ["gt8", "sv2", "mc15", "src-c75e643707", "ag7"]) {
+  for (const id of [
+    "gt8",
+    "sv2",
+    "mc15",
+    "src-c75e643707",
+    "ag7",
+    "kz-umc-cleveland",
+  ]) {
     const c = data.src.get(id),
       alt = accessFor(c.url);
     assert.equal(alt.source, id);
