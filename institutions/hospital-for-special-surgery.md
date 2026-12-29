@@ -1,6 +1,6 @@
 # Hospital for Special Surgery
 
-Last verified: 2026-12-27. Inventory as of 2026-12-27.
+Last verified: 2026-12-27. Inventory as of 2026-12-28.
 
 [Interactive profile](./index.html?institution=Hospital%20for%20Special%20Surgery) · [Map slice](../map/?institution=Hospital%20for%20Special%20Surgery) · [All institutions](../institutions/)
 

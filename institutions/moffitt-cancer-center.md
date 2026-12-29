@@ -1,6 +1,6 @@
 # Moffitt Cancer Center
 
-Last verified: Not yet verified. Inventory as of 2026-12-27.
+Last verified: Not yet verified. Inventory as of 2026-12-28.
 
 [Interactive profile](./index.html?institution=Moffitt%20Cancer%20Center) · [Map slice](../map/?institution=Moffitt%20Cancer%20Center) · [All institutions](../institutions/)
 

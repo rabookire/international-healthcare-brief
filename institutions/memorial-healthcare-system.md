@@ -1,6 +1,6 @@
 # Memorial Healthcare System
 
-Last verified: Not yet verified. Inventory as of 2026-12-27.
+Last verified: Not yet verified. Inventory as of 2026-12-28.
 
 [Interactive profile](./index.html?institution=Memorial%20Healthcare%20System) · [Map slice](../map/?institution=Memorial%20Healthcare%20System) · [All institutions](../institutions/)
 

@@ -1,6 +1,6 @@
 # Cedars-Sinai
 
-Last verified: 2026-12-27. Inventory as of 2026-12-27.
+Last verified: 2026-12-27. Inventory as of 2026-12-28.
 
 [Interactive profile](./index.html?institution=Cedars-Sinai) · [Map slice](../map/?institution=Cedars-Sinai) · [All institutions](../institutions/)
 

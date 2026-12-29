@@ -1,6 +1,29 @@
+# IHB 2026-12-28.2 · pre-merge review
+
+The December 25–28 check ended at 08:50:59 ET on December 28. It covered 19 priority institutions and included conference sources. Of 214 daily links, 27 were inconclusive and 15 inaccessible. Organization posts and some newsrooms remain incomplete. The additions below document earlier events. No new edition was issued.
+
+- The inventory contains 165 records. The same 157 operational IDs cover 57 markets and 24 institutions. Mayo’s exit is historical. The source index contains 1,005 entries, including different sections of shared reports. The review worklist contains all 1,005 source IDs.
+- Follow United Arab Emirates → Virtual care → What changed. IHB-0003 includes July telestroke delivery reported on December 14. The December 23 robotics report is visible without the virtual care filter. Both concern local capabilities.
+- Check Dubai Health under UAE activity. July 10 is the report date of the signed agreement with Rush University System for Health. The February WHX meeting appears as background only.
+- Follow Transactions → View past exits → Sheikh Shakhbout. Reconcile the cash and noncash amounts to the 2025 PureHealth filing on PDF page 70, footnotes 1–2. The 2024 valuation was provisional. Mayo's net proceeds remain unknown.
+- Follow Bermuda → Payers. HIP and FutureCare cite the government benefits table and Health Insurance Department statement. LCCA's partial directory remains separate from insurance approvals.
+- Checked the 66 generated files, 45 Python tests, 64 JavaScript tests, formatting and staged site. See [browser checks](design-qa.md).
+
+# IHB 2026-12-28.1 · research draft
+
+This is a bounded review. Dates of public reports, operational changes and source checks remain separate. Registration and operational counts are unchanged from 2026-12-27.4.
+
+- Checked 66 generated files, 44 Python tests, 61 JavaScript tests, formatting and the staged package. The private planning CSV represents all 994 indexed source links. The worklist was checked for completeness. It is not a log of completed source visits.
+- Examined CINICO Table 1 in both annual reports. The four quarterly counts sum to 42, 30 and 29 for 2023–25. The 2024 discrepancy in the separate U.S. referral series remains explicit. The Turks and Caicos FY2026/27 entries are original NHIB estimates across destinations. The November hearing does not turn those figures into actual expenditure.
+- Checked the Kazakhstan and Bahamas agreements, RedSalud council and training dates, and Mayo’s China referral and appointment directories. No service launch or delivered referral is inferred from a signing.
+- Tested the staged reader in Chromium at 1440, 390 and 320 CSS pixels under the GitHub Pages path. Followed links from the source index back to the cited activity. Checked the quarterly breakdown, period selection, PDF page anchors and demand CSV. See [design QA](design-qa.md).
+- Approval and deployment of this draft remain separate. Record the exact merged SHA and returned URL after approval.
+
+---
+
 # IHB 2026-12-27.4 verification
 
-This applies to the proposed reader in PR #5. The October release record below remains available for historical context.
+This release shipped in [PR #5](https://github.com/rabookire/international-healthcare-brief/pull/5).
 
 ## Validation
 
@@ -13,7 +36,7 @@ The reader contains 164 canonical records, including 157 operational relationshi
 
 ## Release
 
-The existing workflow validates pull requests and deploys only from main. Complete final editorial, physical-device and assistive-technology review before approval. Verify the merged SHA, successful Pages job and custom domain after publishing. The previous public reader is available for comparison with `?reader=classic`. Use a reviewed revert for a production rollback.
+[GitHub Pages run 52197682744](https://github.com/rabookire/international-healthcare-brief/actions/runs/52197682744) validated and deployed `70568c1b6faee9546102532ba76ec1b049e655ea` on December 28, 2026 UTC. The deploy job used artifact `18011376238` and returned [the project Pages URL](https://rabookire.github.io/international-healthcare-brief/). The merged tree matched the tested tree. A network restriction prevented an independent production page check. The previous reader remains available with `?reader=classic`. Use a reviewed revert for rollback.
 
 ---
 

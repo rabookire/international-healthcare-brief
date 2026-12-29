@@ -2,6 +2,7 @@ import {
   alpha,
   number,
   fmtDate,
+  inPeriod,
   uniq,
   activities,
   short,
@@ -735,6 +736,13 @@ function explorer(d, s, scope) {
   const context = scope.latest.filter(
     (ev) => ev.rel.markets || ev.rel.status === "Operational",
   );
+  const pastExits =
+    s.tactic === "txn" &&
+    scope.evidence.some(
+      (r) =>
+        r.status === "Closed/exited" &&
+        r.events.some((ev) => inPeriod(ev.date, s)),
+    );
   const hasMap =
     scope.active.length ||
     (!s.tactic && !profile && !s.q && !scope.context.length);
@@ -742,7 +750,8 @@ function explorer(d, s, scope) {
   const primary = `${hasMap ? atlasBox(scope.markets) : ""}
  ${s.country ? marketLink(s.country, "Open " + e(s.country) + " brief " + icon("arrow", 15), "side-link") : ""}
 
- ${!hasMap && !profile && !context.length && !s.evidence ? empty("No matching activity", "Try a different market or institution.") : ""}
+ ${pastExits ? link("updates", { ...filteredView(s), evidence: true, kind: "Closed/exited" }, "View past exits " + icon("arrow", 15), "side-link") : ""}
+ ${!hasMap && !profile && !context.length && !pastExits && !s.evidence ? empty("No matching activity", "Try a different market or institution.") : ""}
  ${
    scope.active.length && s.tactic === "T6" && profile
      ? `<section class="topic">${sectionTitle("Representative coverage", download(), "Markets served, including remote and shared representation.")}
@@ -756,7 +765,7 @@ function explorer(d, s, scope) {
  )}${more(s, scope.active.length, "listings")}</section>`
      : ""
  }
- ${!scope.active.length && profile ? empty("No matching activity", "Search the member’s international program and newsroom for other evidence.", link("sources", { institution: [institution] }, "Institution sources " + icon("arrow", 14), "minor")) : ""}
+ ${!scope.active.length && !context.length && !pastExits && profile ? empty("No matching activity", "Search the member’s international program and newsroom for other evidence.", link("sources", { institution: [institution] }, "Institution sources " + icon("arrow", 14), "minor")) : ""}
  ${!home && (!profile || s.tactic !== "T6") && scope.active.length ? summaryStrip(d, s, scope) : ""}
   ${context.length || home ? `<div class="after-map ${home ? "has-insight" : ""}"><section>${sectionTitle("What changed", link("updates", filteredView(s), "All updates " + icon("arrow", 15), "minor"))}${timeline(context, d, { limit: home ? 4 : 6, brief: true, digest: home })}</section>${home ? marketInsight(d) : ""}</div>` : ""}
  `;
@@ -767,7 +776,7 @@ export function updatesPage(d, s, scope) {
   return (
     heading(
       "What changed",
-      `${events.length} dated updates · Event and reporting dates are identified separately.`,
+      `${events.length} dated ${events.length === 1 ? "update" : "updates"}`,
       toolbar(share(), download()),
     ) +
     `<div class="list-controls">${qForm(s, "Search updates")}${selector(
@@ -995,9 +1004,9 @@ export function recordPanel(r, d, s) {
  <div class="flags">${pill(r.status, status ? "confirmed" : "note")}${tags(r, d, true)}</div>
  ${status ? "" : '<p class="caveat">Excluded from the operational map and counts.</p>'}
  <p class="lead">${e(textOf(r, d))}</p>
- <dl class="fields">${field("Markets served", marketsOf(r).join(", "))}${field(office ? "Contact location" : "Location", office?.location || r.city)}${field("Announced", r.announcement_date && fmtDate(r.announcement_date))}${field("Operational since", r.operational_date && fmtDate(r.operational_date))}${field("Last checked", fmtDate(r.last_verified))}${field("Evidence", r.source_type + " · " + r.id)}</dl>
+ <dl class="fields">${field("Markets served", marketsOf(r).join(", "))}${field(office ? "Contact location" : "Location", office?.location || r.city)}${field(r.status === "Closed/exited" ? "Original agreement announced" : "Announced", r.announcement_date && fmtDate(r.announcement_date))}${field("Operational since", r.operational_date && fmtDate(r.operational_date))}${field("Last checked", fmtDate(r.last_verified))}${field("Evidence", r.source_type + " · " + r.id)}</dl>
  ${caveat.length ? `<p class="caveat">${e(caveat.join(" "))}</p>` : ""}
- ${r.events.length ? `<h3>Dated activity</h3>${r.events.map((x) => `<p>${external(x.source_url, fmtDate(x.date))} ${e(x.summary)}</p>`).join("")}` : ""}
+ ${r.events.length ? `<h3>Dated activity</h3>${r.events.map((x) => `<p>${external(x.source_url, (x.date_kind === "report" ? "Reported " : "") + fmtDate(x.date))} ${e(x.summary)}</p>`).join("")}` : ""}
  ${related.length ? `<h3>Related work</h3>${related.map((x) => detailLink(x, e(x.summary) + " " + icon("right", 15), "side-link")).join("")}` : ""}
  ${!caveat.includes(r.analysis.replace(/^Analysis:\s*/, "")) ? `<h3>Analysis</h3><p>${e(r.analysis.replace(/^Analysis:\s*/, ""))}</p>` : ""}
  <h3>Sources</h3>

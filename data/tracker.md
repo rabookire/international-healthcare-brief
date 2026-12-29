@@ -2,7 +2,7 @@
 
 [Sortable, filterable tracker](./index.html) · [Interactive map](../map/) · [Canonical CSV](./tracker.csv)
 
-164 sourced records. Generated from tracker.csv; inventory as of 2026-12-27. Unknown is not an absence of activity.
+165 sourced records. Generated from tracker.csv; inventory as of 2026-12-28. Unknown is not an absence of activity.
 
 | Record | Institution | Country | Region | Activity | Lifecycle | Source |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -122,6 +122,7 @@
 | IHB-0179 | Memorial Sloan Kettering | United Arab Emirates | GCC | T5 Strategic affiliation/partnership | Operational | [Source](https://www.mskcc.org/research-areas/research-teams/translational-oncology-partnership/national-and-international-collaborations-for-precision-oncology) |
 | IHB-0256 | Cleveland Clinic | Saudi Arabia | GCC | T4 Consulting/advisory | Operational | [Source](https://qiddiya.com/media-centre/media-centre-listing/qic-launches-qsm/) |
 | IHB-0260 | Mayo Clinic | Bahrain | GCC | T5 Strategic affiliation/partnership | Operational | [Source](https://www.amh.org.bh/mayoclinic/) |
+| IHB-0262 | Mayo Clinic | United Arab Emirates | GCC | T2 Joint venture | Closed/exited | [Source](https://secure.nmdoj.gov/coros/Documents/41-6011702/IndependentAuditorsReport2024-FYE20241231.pdf#page=22) |
 | IHB-0263 | UCLA Health | Hong Kong | Asia Pacific | T8 Education/training | Operational | [Source](https://www.uclahealth.org/news/article/nursings-partnership-with-hong-kong-sanatorium-hospital) |
 | IHB-0292 | Mayo Clinic | Australia | Asia Pacific | T4 Consulting/advisory | Operational | [Source](https://www.tlchealthcare.com.au/location/hallam/day-surgery/) |
 | IHB-0305 | Cleveland Clinic | Bermuda | Americas | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/bermuda) |

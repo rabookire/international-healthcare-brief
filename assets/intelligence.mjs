@@ -316,6 +316,7 @@ export function model({
         key: r.id + "." + i,
         date: ev.date,
         dateKind: ev.date_kind || "report",
+        tactics: ev.tactics,
         status: ev.status || (r.status === "Operational" ? "Update" : r.status),
         summary: ev.summary.replace(/^\d{4}-\d\d-\d\d:\s*/, ""),
         source: ev.source_url,
@@ -485,6 +486,19 @@ export function slice(d, s) {
   );
   const latest = d.latest.filter((ev) => {
     if (!inPeriod(ev.date, s)) return false;
+    if (
+      ev.tactics &&
+      s.tactic &&
+      s.tactic !== "txn" &&
+      !ev.tactics.includes(s.tactic)
+    )
+      return false;
+    if (
+      ev.tactics &&
+      s.lens &&
+      !LENSES[s.lens]?.tactics.some((t) => ev.tactics.includes(t))
+    )
+      return false;
     if (!isDocumented(ev) && !s.evidence) return false;
     if (s.kind && s.page === "updates" && ev.status !== s.kind) return false;
     return ev.rel.markets ? context.includes(ev.rel) : rows.includes(ev.rel);

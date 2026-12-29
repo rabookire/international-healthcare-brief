@@ -1,6 +1,6 @@
 # CommonSpirit Health International
 
-Last verified: Not yet verified. Inventory as of 2026-12-27.
+Last verified: Not yet verified. Inventory as of 2026-12-28.
 
 [Interactive profile](./index.html?institution=CommonSpirit%20Health%20International) · [Map slice](../map/?institution=CommonSpirit%20Health%20International) · [All institutions](../institutions/)
 

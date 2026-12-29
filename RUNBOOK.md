@@ -1,5 +1,36 @@
 # Production runbook
 
+## Weekly research review
+
+Start from the latest `main`. Check for an existing draft for the same week. Keep a single branch for the week and update that draft as evidence changes. Record review dates in UTC and coverage windows in America/New_York with explicit offsets. If the previous pass was incomplete, carry its gaps forward. Never declare uninterrupted coverage from a publication date.
+
+The manual command creates a private CSV outside the repository. Supply an unused filename. It reads the source register, groups links to the same document within each cadence and retains all source IDs. The oldest check is a planning cue. No source is fetched, marked reviewed or published.
+
+```sh
+python3 scripts/research_review.py --cadence all --output ../ihb-worklist.csv
+```
+
+Replace `all` with one of the following values for a shorter list. Each review starts with primary-cohort sources, then the other member, counterparty and authority pages. Check for new releases at the publisher as well as revisions to earlier evidence.
+
+| Cadence | Review |
+| --- | --- |
+| `daily` | Hospital and partner announcements, conference news and public organization posts. Start with [USCIPP](https://www.linkedin.com/company/us-cooperative-for-international-patient-programs-uscipp-/home/) and the member newsrooms. Apply [LinkedIn review](#linkedin-review) manually. |
+| `weekly` | International programs, representative directories, hospital services, payer and referral rules, clinical capacity, research and contracts. Include the wider hospital cohort and check both sides of a collaboration. |
+| `monthly` | Government statistics, financial reports, travel data and market conclusions. Check new periods, revisions and comparability before updating charts. |
+
+For every page actually checked, record the outcome, date and direct evidence link privately. Distinguish changed, unchanged, inconclusive and inaccessible. For a signed agreement or new clinical capability, state separately what has been delivered and whether a payer names a destination. Use [the comparison command](#private-comparison) for lead files. A matching partner, source or older milestone calls for review of the original relationship.
+
+### Draft for review
+
+On Friday, or for a requested interim review, open one draft only if facts, coverage or a material correction changed. Follow [the update checklist](#before-updating-the-reader) and include the following in the PR.
+
+- State the window, scope and material blind spots. Separate new events, older evidence and corrections. Omit private leads.
+- Link each public claim to the exact source, date or period and affected market or record. Name the limit on the claim. Show operational count changes separately.
+- Report the validation result, checks on phone and desktop, and any unresolved discrepancy. Give a short review path for each material change.
+- Wait for editorial approval. Merging to main triggers the existing Pages workflow. Verify the deployment SHA and returned URL separately from any custom address.
+
+A partial review can improve the underlying records without creating an edition. Keep an unchanged or incomplete pass in the private log. The worklist and editorial process are on demand. This repository does not schedule collection, create recurring pull requests or approve its own changes.
+
 ## Refresh the research
 
 Keep incoming files and the review queue outside the checkout. Start with a public source and one factual claim. Record a direct link, the organization and market, the date or period it describes, the date checked and the limit on the claim. Use a distinct source for each change in status. A recheck alone never creates a news event.
@@ -34,7 +65,7 @@ python3 scripts/research_review.py --compare ../candidates.csv --output ../revie
 python3 scripts/research_review.py --recheck-days 30 --output ../rechecks.csv
 ```
 
-The comparison checks IDs, parties, markets and links. It flags conflicts and possible matches for manual review. Open both sources. Same domain, brand or meeting does not prove a shared relationship. One shared initiative can cover multiple sites or markets. Document geographic scope without multiplying agreements. Preserve existing IDs, source history and dated corrections. Keep unpublished candidates and personal posts out of the repository. No network requests, collection or publication occur in either command.
+The comparison checks IDs, parties, markets, service directories, tracker events and supplemental histories. It flags conflicts and possible matches for manual review. Open both sources. Same domain, brand or meeting does not prove a shared relationship. One shared initiative can cover multiple sites or markets. Document geographic scope without multiplying agreements. Preserve existing IDs, source history and dated corrections. Keep unpublished candidates and personal posts out of the repository. No network requests, collection or publication occur in either command.
 
 ### Before updating the reader
 

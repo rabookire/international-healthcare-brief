@@ -2,11 +2,13 @@
 
 All scripts use Python 3’s standard library. No network request or package installation is required to generate or structurally validate the publication. Source-link and factual checks remain editorial work.
 
+For the private worklist, duplicate checks and draft PR process, see [weekly research review](../RUNBOOK.md#weekly-research-review). The source, activity, clinical and market tables have distinct roles.
+
 ## Canonical inputs and generated outputs
 
 `data/tracker.csv` is the single source of truth for deal facts. `data/institutions.json` is the 19-name Tier 1 registry. Optional `data/tier2-institutions.json` explicitly registers additional US tracked institutions; counterparties are never silently promoted into the tracked universe.
 
-`data/evidence.json` is an object keyed by Record ID. It adds `seed_kind` (`baseline`, `backfill`, `new`), `latest_event_date` for substantive updates to older deals, `source_note`, `scope_note`, and optional `verified_status`. The canonical Status is a lifecycle field and never accepts Baseline. Initial inventory is the independent `seed_kind: baseline` label. Use Unknown when current lifecycle is not established; do not infer it from a date. `facility_status` distinguishes a planned associated hospital from an active advisory engagement; `status_note` explains that scope. Generated records retain the additional `sources` array. Major secondary-sourced events require a `sources` array with two independent reputable reports; structural domain checks cannot establish editorial independence. Official LinkedIn items need `linkedin_archive: {post_date, full_text, official_verified: true}`.
+`data/evidence.json` is an object keyed by Record ID. It adds `seed_kind` (`baseline`, `backfill`, `new`), `latest_event_date` for substantive updates to older deals, `source_note`, `scope_note`, and optional `verified_status`. The canonical Status is a lifecycle field and never accepts Baseline. Initial inventory is the independent `seed_kind: baseline` label. Use Unknown when current lifecycle is not established; do not infer it from a date. `facility_status` distinguishes a planned associated hospital from an active advisory engagement; `status_note` explains that scope. Generated records retain the additional `sources` array. Major secondary-sourced events require a `sources` array with two independent reputable reports; structural domain checks cannot establish editorial independence. An official organization post can support an attributed announcement only. Use the [structured review fields](../RUNBOOK.md#linkedin-review) in `linkedin_review`. Keep copies of posts and personal leads out of the repository and the site.
 
 Historical backfill uses the fixed **2025-10-20 through 2026-10-19 inclusive** window: 12 months before launch on 2026-10-20. `BACKFILL_START` and `LAUNCH_DATE` enforce this window against the original announcement date or evidenced `latest_event_date`; baseline dates are not forced into the historical window. Source standards remain identical. `data/tracker.json` exposes `launch_date`, `backfill_start` and `backfill_end` for readers and interface labels.
 
@@ -25,7 +27,7 @@ python3 -m unittest discover -s tests -v
 python3 scripts/package_site.py
 ```
 
-The generator deterministically writes `data/tracker.json`, `data/tracker.md`, `data/briefs.json`, `briefs/INDEX.md`, all 19 institution Markdown profiles and `SEED-REPORT.md`. Repeating it without changing the inputs produces identical bytes. `--check` writes nothing and exits nonzero when a projection is stale. It does not overwrite the CSV or evidence.
+The generator deterministically writes `data/tracker.json`, `data/tracker.md`, `data/briefs.json`, `briefs/INDEX.md`, all registered institution Markdown profiles and `SEED-REPORT.md`. Repeating it without changing the inputs produces identical bytes. `--check` writes nothing and exits nonzero when a projection is stale. It does not overwrite the CSV or evidence.
 
 ## Exact CSV schema
 

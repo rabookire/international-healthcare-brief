@@ -1,6 +1,6 @@
 # Penn Medicine
 
-Last verified: 2026-10-22. Inventory as of 2026-12-27.
+Last verified: 2026-10-22. Inventory as of 2026-12-28.
 
 [Interactive profile](./index.html?institution=Penn%20Medicine) · [Map slice](../map/?institution=Penn%20Medicine) · [All institutions](../institutions/)
 

@@ -37,7 +37,9 @@ import {
   detailLink,
 } from "./elements.mjs";
 const compareDates = (a, b) =>
-  numericPeriod(b.period) - numericPeriod(a.period) || alpha(a.label, b.label);
+  numericPeriod(b.period) - numericPeriod(a.period) ||
+  Number(b.us != null) - Number(a.us != null) ||
+  alpha(a.label, b.label);
 export const numericPeriod = (str) => {
   const yr = str.match(/(?:19|20)\d{2}/g)?.at(-1) || "0000";
   const mon = "jan feb mar apr may jun jul aug sep oct nov dec"
@@ -64,11 +66,14 @@ const shareBar = (us, all) => {
     : `<span class="share-bar">${gridBar(share, 100)}<b>${number(Number(share.toFixed(1)))}%</b></span>`;
 };
 function detailBreakdown(p) {
+  const quarters = p.parts.every((item) => /^Q[1-4]$/.test(item.label));
   const max = Math.max(1, ...p.parts.flatMap((a) => [a.all || 0, a.us || 0]));
   return `<div class="breakdown"><div class="break-row break-head"><span>Reported category</span><span>All</span><span>U.S.</span><span>Scale</span></div>${[
     ...p.parts,
   ]
-    .sort((a, b) => (b.us ?? b.all) - (a.us ?? a.all))
+    .sort((a, b) =>
+      quarters ? alpha(a.label, b.label) : (b.us ?? b.all) - (a.us ?? a.all),
+    )
     .map(
       (a) =>
         `<div class="break-row"><span>${e(a.label)}</span><b>${e(number(a.all))}</b><b>${e(number(a.us))}</b><span class="pair" aria-hidden="true">${gridBar(a.all, max)}${gridBar(a.us, max)}</span></div>`,
@@ -305,6 +310,40 @@ export function sourcePage(d, s) {
  }`
   );
 }
+// Use exact citations. A shared publisher or market is insufficient.
+function sourceActivities(c, d) {
+  const ids = new Set(c.record_ids || []);
+  for (const r of d.records) {
+    if (
+      r.source_url === c.url ||
+      r.sources.some((ref) => ref.url === c.url) ||
+      r.events.some((ev) => ev.source_url === c.url) ||
+      d.offices.get(r.id)?.urls.includes(c.url)
+    )
+      ids.add(r.id);
+  }
+  for (const r of d.relationships) {
+    if (r.events.some((ev) => ev.source === c.url)) ids.add(r.id);
+  }
+  const activities = [...ids]
+    .map((id) => d.links.get(id) || d.history.get(id))
+    .filter(Boolean);
+  const links = activities
+    .map((r) =>
+      detailLink(
+        r,
+        e((r.country || r.market) + " · " + r.partner) +
+          " " +
+          icon("arrow", 15),
+        "side-link",
+      ),
+    )
+    .join("");
+  return activities.length > 3
+    ? `<details class="notes"><summary>${activities.length} linked records ${icon("down", 15)}</summary>${links}</details>`
+    : links;
+}
+
 export function sourcePanel(c, d) {
   const paths = d.research.pathways.filter(
     (p) =>
@@ -326,17 +365,7 @@ export function sourcePanel(c, d) {
  <div class="used-in">${uniq([c.institution, ...(c.institutions || [])])
    .map((n) => memberLink(n, e(n) + " " + icon("arrow", 15), "side-link"))
    .join("")}
- ${(c.record_ids || [])
-   .map((id) => d.links.get(id) || d.history.get(id))
-   .filter(Boolean)
-   .map((r) =>
-     detailLink(
-       r,
-       e((r.country || r.market) + " · " + r.partner) + " " + icon("arrow", 15),
-       "side-link",
-     ),
-   )
-   .join("")}
+ ${sourceActivities(c, d)}
  ${facts.map((m) => marketLink(m.market, e(m.market) + " brief " + icon("arrow", 15), "side-link")).join("")}
  ${uniq(payers.map((p) => p.market))
    .map((m) =>
@@ -420,13 +449,15 @@ function presence(m, d, s, slice) {
    .map((r) => {
      const v = [...r.events]
        .filter(
-         (x) => s.evidence || !["Announced", "Unknown"].includes(x.status),
+         (x) =>
+           !x.corroboration &&
+           (s.evidence || !["Announced", "Unknown"].includes(x.status)),
        )
        .sort((a, b) => b.date.localeCompare(a.date))[0];
      return v
        ? detailLink(
            r,
-           `<span class="pres-status">${pill(v.status)}<small>${e(fmtDate(v.date))}</small></span><span class="pres-text"><b>${e(r.partner)}</b><span>${e(r.summary)}</span>${r.referral ? pill("Verified referral link", "confirmed") : ""}</span>${icon("right", 15)}`,
+           `<span class="pres-status">${pill(v.status)}<small>${v.dateKind === "report" ? "Reported " : ""}${e(fmtDate(v.date))}</small></span><span class="pres-text"><b>${e(r.partner)}</b><span>${e(r.summary)}</span>${r.referral ? pill("Verified referral link", "confirmed") : ""}</span>${icon("right", 15)}`,
            "pres-row",
          )
        : "";
@@ -451,7 +482,15 @@ export function marketPage(d, s, scope) {
   const b = m.brief,
     hasResearch = !!(b || m.numbers.length || m.care.length || m.payers.length);
   const section = hasResearch ? s.section : "presence";
-  const stats = `<span><b>${scope.names.length}</b> institutions</span> <span><b>${m.payers.length}</b> payer routes</span>`;
+  const active = scope.names.length;
+  const stats = [
+    active
+      ? `<span><b>${active}</b> ${active === 1 ? "institution" : "institutions"} with active records</span>`
+      : "<span>No matching operational records</span>",
+    m.payers.length
+      ? `<span><b>${m.payers.length}</b> payer ${m.payers.length === 1 ? "route" : "routes"}</span>`
+      : "",
+  ].join("");
   const tabs = [
     ["overview", "Overview"],
     ["presence", "Activity"],
@@ -490,7 +529,7 @@ export function marketPage(d, s, scope) {
       .map((n) => memberLink(n, e(short(n)), "inst-label", { country: m.name }))
       .join("");
     body = `${b ? `<article class="market-lede">${kicker("Market brief")}<h2>${e(b.headline)}${cites(d, b.headlineSources || sourceRefs.slice(0, 3))}</h2></article>` : ""}
- ${institutionStrip ? `<section class="topic compact-topic">${sectionTitle("Operational presence", go({ section: "presence" }, "All activity " + icon("arrow", 15), "minor"))}<div class="inst-strip">${institutionStrip}</div></section>` : `<div class="topic compact-topic">${sectionTitle("No matching operations", go({ section: "presence" }, "Other evidence " + icon("arrow", 15), "minor"))}</div>`}
+ ${institutionStrip ? `<section class="topic compact-topic">${sectionTitle("Operational presence", go({ section: "presence" }, "All activity " + icon("arrow", 15), "minor"))}<div class="inst-strip">${institutionStrip}</div></section>` : ""}
  ${focus.length ? `<section class="topic">${sectionTitle("Recent activity", go({ section: "presence" }, "View activity " + icon("arrow", 15), "minor"))}${timeline(focus, d, { brief: true })}</section>` : ""}
  ${
    facts.length

@@ -1,6 +1,6 @@
 # Cook Children’s Health Care System
 
-Last verified: Not yet verified. Inventory as of 2026-12-27.
+Last verified: Not yet verified. Inventory as of 2026-12-28.
 
 [Interactive profile](./index.html?institution=Cook%20Children%E2%80%99s%20Health%20Care%20System) · [Map slice](../map/?institution=Cook%20Children%E2%80%99s%20Health%20Care%20System) · [All institutions](../institutions/)
 

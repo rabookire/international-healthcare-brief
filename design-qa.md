@@ -1,5 +1,18 @@
 # International Healthcare Brief · map and market research
 
+## December 28, 2026 · reader 2026-12-28.2
+
+- Tested the staged GitHub Pages subdirectory in Chromium at 1440, 390 and 320 CSS pixels. Retested the homepage filters, keyboard and touch navigation, comparison, clinical research, updates, source links and demand downloads.
+- Opened the Rush agreement from UAE activity. Checked that the virtual care timeline isolates the NMC pilot and that the source index leads back to its dated evidence. Followed the opt-in exit link from Transactions and the audited filing from the source index to the same Mayo record. Checked both Bermuda payer drawers and source links.
+- Fixed singular update counts and clarified the original agreement date on an exited venture. Repeated the affected journeys at all three widths. No page errors, local resource failures, page overflow or axe WCAG 2.0/2.1 A/AA violations appeared in the sampled states. Mobile tests used emulation. Physical devices, screen readers and production rendering remain unverified.
+
+## December 28, 2026 · reader 2026-12-28.1
+
+- The first Kazakhstan rendering showed zero institutions above a signed agreement. The header now identifies the absence of matching operational records. Reported dates appear beside an agreement without assuming its signing day. Markets with one payer route or one institution use singular labels.
+- The source drawer links to activities that cite the same URL. Large directories collapse behind a single count. The China directory returns to the existing Mayo record. No records or controls were added to the homepage.
+- Rechecked the packaged build under the project subdirectory at 1440, 390 and 320 CSS pixels in Chromium. Tested touch emulation, keyboard dismissal and focus restoration, source drawers, multiple periods and downloaded figures. Checked the Kazakhstan, Bahamas, Chile, China, Cayman and Turks and Caicos paths, plus all three map filters and existing reader destinations.
+- No uncaught page errors, failed local resources, horizontal page overflow or axe WCAG 2.0/2.1 A/AA findings were observed in the sampled states. These are automated and emulated checks. Physical devices, screen-reader behavior and production rendering remain unverified.
+
 ## December 27, 2026 · reader 2026-12-27.4
 
 ![Browser-rendered desktop homepage](docs/verification/research-reader/explore.png)

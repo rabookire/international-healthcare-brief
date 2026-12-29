@@ -1,15 +1,15 @@
 # Seed report
 
-Inventory date: 2026-12-27. Historical backfill window: 2025-10-20 through 2026-10-19 inclusive (12 months before launch).
+Inventory date: 2026-12-28. Historical backfill window: 2025-10-20 through 2026-10-19 inclusive (12 months before launch).
 
-**140 baseline records · 16 backfill records · 164 total records · 57 countries · 19 Tier 1 institutions.**
+**141 baseline records · 16 backfill records · 165 total records · 57 countries · 19 Tier 1 institutions.**
 
 This is an initial verified public-source inventory. Coverage gaps below remain open; missing records are not evidence that an institution has no international footprint. A research pass is not a certification that every historical deal or every event in the backfill window has been found.
 
 | Institution | Baseline | Backfill | Other/new | Coverage and open gaps |
 | --- | ---: | ---: | ---: | --- |
-| [Cleveland Clinic](institutions/cleveland-clinic.md) | 17 | 5 | 1 | 30 indexed sources for this institution. 23 registered relationships across all statuses. 11 supplemental histories. The historical review covers selected material developments. Verify individual record dates before comparing periods. Coverage of private contracts, patient volumes and local staffing is incomplete. |
-| [Mayo Clinic](institutions/mayo-clinic.md) | 21 | 3 | 5 | 54 indexed sources for this institution. 29 registered relationships across all statuses. 9 supplemental histories. The historical review covers selected material developments. Verify individual record dates before comparing periods. Coverage of private contracts, patient volumes and local staffing is incomplete. |
+| [Cleveland Clinic](institutions/cleveland-clinic.md) | 17 | 5 | 1 | 35 indexed sources for this institution. 23 registered relationships across all statuses. 13 supplemental histories. The historical review covers selected material developments. Verify individual record dates before comparing periods. Coverage of private contracts, patient volumes and local staffing is incomplete. |
+| [Mayo Clinic](institutions/mayo-clinic.md) | 22 | 3 | 5 | 59 indexed sources for this institution. 30 registered relationships across all statuses. 9 supplemental histories. The historical review covers selected material developments. Verify individual record dates before comparing periods. Coverage of private contracts, patient volumes and local staffing is incomplete. |
 | [Johns Hopkins Medicine International](institutions/johns-hopkins-medicine-international.md) | 13 | 0 | 0 | 14 indexed sources for this institution. 13 registered relationships across all statuses. 5 supplemental histories. The historical review covers selected material developments. Verify individual record dates before comparing periods. Coverage of private contracts, patient volumes and local staffing is incomplete. |
 | [MD Anderson Cancer Center](institutions/md-anderson-cancer-center.md) | 2 | 0 | 0 | 4 indexed sources for this institution. 2 registered relationships across all statuses. 0 supplemental histories. The historical review covers selected material developments. Verify individual record dates before comparing periods. Coverage of private contracts, patient volumes and local staffing is incomplete. |
 | [Memorial Sloan Kettering](institutions/memorial-sloan-kettering.md) | 3 | 1 | 1 | 5 indexed sources for this institution. 5 registered relationships across all statuses. 0 supplemental histories. The historical review covers selected material developments. Verify individual record dates before comparing periods. Coverage of private contracts, patient volumes and local staffing is incomplete. |

@@ -1,3 +1,9 @@
+# Build status
+
+See [verification and deployment evidence](VERIFICATION.md) and the [current build runs](https://github.com/rabookire/international-healthcare-brief/actions/workflows/pages.yml). The October draft notes below are historical.
+
+---
+
 # Reader 2026-10-22.2 — draft candidate
 
 Base: `564d5880151228c0a145d74d99bde95d4c90a362`.

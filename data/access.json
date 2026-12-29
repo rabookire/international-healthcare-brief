@@ -56,15 +56,15 @@
     "location": "Shanghai",
     "model": "Authorized appointment service",
     "partner": "Authorized appointment service and referral network",
-    "summary": "Mayo lists appointment support in Shanghai and a separate directory of authorized referral organizations in China.",
-    "limit": "Both resources serve one market. The referral directory does not establish Mayo ownership of the listed organizations.",
+    "summary": "Mayo lists an appointment service in Shanghai and four referral organizations. Beijing Saint Lucia and Huimei Healthcare are in Beijing, Health Hub in Shanghai and Guangzhou Concord Cancer Center in Guangzhou.",
+    "limit": "The four organizations assist with referrals. Mayo gives no patient volumes, exclusive terms or ownership claim.",
     "url": "https://www.mayoclinic.org/international/support/representative-offices/shanghai-china",
     "urls": [
       "https://www.mayoclinic.org/international/support/representative-offices/shanghai-china",
       "https://www.mayoclinic.org/international/support/china-authorized-representative-offices",
       "https://www.mayoclinic.org/international/support/representative-offices"
     ],
-    "checked": "2026-12-27",
+    "checked": "2026-12-28",
     "related": "IHB-0102",
     "tactics": [
       "T6",

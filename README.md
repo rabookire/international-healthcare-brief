@@ -4,15 +4,11 @@ Public-source intelligence for U.S. hospital international-program leaders: disc
 
 [Live main release](https://rabookire.github.io/international-healthcare-brief/) · [Methodology](METHODOLOGY.md) · [Verification](VERIFICATION.md)
 
-## Prepared reader 2026-10-22.2
+## Reader
 
-This candidate brings the map and activity list directly beneath compact filters. Neutral anchored clusters keep country boundaries readable; the legend stays visible. Markets groups concrete activities by institution, Compare provides two searchable institution slots with an optional third, and profiles retain a dominant map and recent developments.
+Filter the map by market, institution and activity. Open Market to browse all markets. Compare uses the same operational records as the map. Latest shows dated developments, including signed agreements and documented work. A source link opens the supporting evidence. The detailed record list lives under Sources.
 
-Explore, Institutions, Markets, Compare and the table use the same current-view rule: canonical `status === "Operational"`. Status and inventory-history controls are removed from these workflows. All other relationships and their evidence remain in canonical data; direct links explain when a record is outside the current view. There is no new inactive browsing section.
-
-The reconciled inventory contains **110 unique records**, including **74 Operational**, 29 Unknown, six Announced and one In development. All 98 original IDs and original announcement/operational dates survive; 12 new relationships were admitted and 41 previously Unknown relationships received explicit current-status evidence. The source inventory date is October 22, 2026; individual checked dates are preserved. This bounded review is documented in [the reconciliation log](docs/research/reconciliation-2026-10-22.md), including holds and source limitations. It is not an exhaustive scan, ranking, market-share measure or claim of no activity where evidence is missing.
-
-**This is a draft candidate.** Automated checks and independent source review have run. Browser-rendered desktop/mobile screenshots and visual QA are outstanding; see [design-qa.md](design-qa.md). Prior release screenshots do not establish this candidate's behavior. No merge or deployment is requested.
+[Weekly research review](RUNBOOK.md#weekly-research-review) describes the source worklist, verification, changes to existing relationships and review of a single draft PR. No recurring collection is enabled. The [release metadata](data/release.json) identifies the checked inventory. Individual claims retain their own dates.
 
 ## Build and verify
 
@@ -34,8 +30,8 @@ npm run format:check
 python3 scripts/package_site.py
 ```
 
-Core modules: `assets/core.mjs` (filters, current eligibility, covered markets, URLs and CSV); `assets/map-camera.mjs` (camera and anchored clusters); `assets/presentation.mjs` (shared activity summaries); `assets/pages.mjs` (Markets/Compare); `assets/profile.mjs` (institution profiles); `assets/record-view.mjs` (evidence); `assets/app.mjs` (orchestration).
+`assets/entry.mjs` starts the reader. `assets/desk.mjs` handles navigation, `assets/intelligence.mjs` builds the shared model and `assets/workspace.mjs` and `assets/briefing.mjs` render the views. The previous reader remains available via `?reader=classic`.
 
-Primary sources, the existing 19-institution cohort and editorial needle test remain the inclusion standard. Representatives, insurer access, advisory work and care-delivery facilities retain distinct meanings. Served-market locators do not prove staffed offices, and active advisory work does not make its associated planned hospital open. Read [the editorial runbook](RUNBOOK.md) and [data contract](scripts/README.md) before editing facts. Unknown status does not mean inactive.
+Read [the editorial runbook](RUNBOOK.md) and [data contract](scripts/README.md) before editing facts. An institution’s source profile says nothing about its level of activity. A served market may have remote support. A signed agreement alone cannot establish delivery. An active advisory mandate may concern a planned facility.
 
 GitHub Actions validates pull requests. Publication runs only from main or an explicitly triggered main workflow. Confirm the exact deployed commit and returned Pages URL before reporting a release live.

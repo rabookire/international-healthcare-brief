@@ -1,6 +1,6 @@
 # Johns Hopkins Medicine International
 
-Last verified: 2026-12-27. Inventory as of 2026-12-27.
+Last verified: 2026-12-27. Inventory as of 2026-12-28.
 
 [Interactive profile](./index.html?institution=Johns%20Hopkins%20Medicine%20International) · [Map slice](../map/?institution=Johns%20Hopkins%20Medicine%20International) · [All institutions](../institutions/)
 

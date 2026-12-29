@@ -1,6 +1,6 @@
 # Ochsner Health System
 
-Last verified: Not yet verified. Inventory as of 2026-12-27.
+Last verified: Not yet verified. Inventory as of 2026-12-28.
 
 [Interactive profile](./index.html?institution=Ochsner%20Health%20System) · [Map slice](../map/?institution=Ochsner%20Health%20System) · [All institutions](../institutions/)
 

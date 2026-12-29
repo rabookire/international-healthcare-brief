@@ -201,3 +201,196 @@ test("A reviewed comparison can replace the homepage spotlight without editing t
     );
   }
 });
+
+test("Signed frameworks and completed teaching stay in dated history without adding operations", () => {
+  const panel = page("markets", "country=Kazakhstan");
+  assert.match(
+    panel.querySelector(".facts-line").textContent,
+    /No matching operational records/,
+  );
+  assert.doesNotMatch(panel.textContent, /0 institutions/);
+  assert.match(
+    panel.querySelector(".pres-status").textContent,
+    /SignedReported Dec 17, 2026/,
+  );
+  const history = slice(
+    data,
+    parseDesk("country=Chile", "updates"),
+  ).latest.filter((e) => e.rel.id === "cl-cleveland-redsalud");
+  assert.deepEqual(
+    history.map((e) => e.date),
+    ["2026-06-02", "2023-10-10"],
+  );
+  const bahamas = slice(data, parseDesk("country=Bahamas", "markets"));
+  assert.ok(bahamas.active.some((r) => r.id === "IHB-0314"));
+  assert.equal(
+    bahamas.context.filter((r) => r.id === "bs-baptist-wellness").length,
+    1,
+  );
+  assert.ok(
+    !bahamas.active.some((r) => r.partner.includes("Bahamas Wellness")),
+  );
+});
+
+test("The source drawer links only exact citations, with large directories collapsed", () => {
+  const source = (id) =>
+    html(detailPanel(data, parseDesk("source=" + id, "sources")));
+  const kz = source("kz-umc-cleveland");
+  const items = (dom) =>
+    [...dom.querySelectorAll(".used-in button[data-patch]")]
+      .map((b) => JSON.parse(b.dataset.patch))
+      .filter((p) => p.item || p.record);
+  assert.deepEqual(items(kz), [{ item: "kz-cleveland-umc" }]);
+  const china = source("src-9b5897d077");
+  assert.deepEqual(items(china), [{ record: "IHB-0102" }]);
+  assert.equal(
+    source("src-f6bf796729").querySelector(".used-in details").open,
+    false,
+  );
+});
+
+test("Off-island air ambulance coordination does not inflate U.S. referrals", () => {
+  const m = data.markets.get("Cayman Islands");
+  const air = m.numbers
+    .filter((r) => r.id.startsWith("ky-air-"))
+    .sort((a, b) => a.period.localeCompare(b.period));
+  assert.deepEqual(
+    air.map((r) => [r.period, r.all, r.us]),
+    [
+      ["2023", 42, null],
+      ["2024", 30, null],
+      ["2025", 29, null],
+    ],
+  );
+  for (const entry of air) {
+    assert.equal(
+      entry.parts.reduce((sum, x) => sum + x.all, 0),
+      entry.all,
+    );
+    assert.ok(entry.parts.every((x) => x.us === null));
+  }
+  const referrals = m.numbers.find((r) => r.id === "ky-usa-2025");
+  assert.equal(referrals.us, 3352);
+  assert.equal(referrals.all, null);
+  const demand = page("markets", "country=Cayman+Islands&section=demand");
+  const row = [...demand.querySelectorAll(".metric")].find((r) =>
+    r.textContent.includes("air ambulances"),
+  );
+  assert.match(
+    demand.querySelector(".metric strong").textContent,
+    /U.S. medical referrals/,
+  );
+  assert.deepEqual(
+    [
+      ...row.querySelectorAll(".break-row:not(.break-head) > span:first-child"),
+    ].map((el) => el.textContent),
+    ["Q1", "Q2", "Q3", "Q4"],
+  );
+  assert.equal(row.querySelector(".share-bar"), null);
+  assert.doesNotMatch(row.textContent, /3,352/);
+  assert.match(row.textContent, /\(2025\)/);
+});
+
+test("NHIB transport estimates stay separate from actual spending and U.S. totals", () => {
+  const m = data.markets.get("Turks and Caicos Islands");
+  for (const [type, value] of [
+    ["travel", 11078994],
+    ["subsistence", 2274323],
+  ]) {
+    const r = m.numbers.find((x) => x.id === "tc-nhib-" + type + "-26");
+    assert.deepEqual(
+      [r.group, r.period, r.unit, r.all, r.us],
+      ["Budget", "FY2026/27", "USD", value, null],
+    );
+    assert.match(
+      r.scope,
+      /National Health Insurance Board · original estimate/,
+    );
+    assert.match(data.src.get(r.source).url, /#page=643$/);
+    assert.match(data.src.get(r.method).url, /#page=639$/);
+  }
+});
+
+test("An Abu Dhabi virtual care filter isolates the telestroke pilot on the existing record", () => {
+  const market = "country=United+Arab+Emirates";
+  const ccad = (ev) => ev.rel.id === "IHB-0003";
+  for (const tactic of ["T7", "T12"]) {
+    const selection = slice(
+      data,
+      parseDesk(market + "&tactic=" + tactic, "updates"),
+    );
+    const events = selection.latest.filter(ccad);
+    assert.equal(events.length, 1);
+    assert.match(events[0].summary, /Since July 2026.*NMC Royal/);
+    assert.equal(events[0].dateKind, "report");
+    assert.equal(events[0].date, "2026-12-14");
+    assert.equal(selection.active.filter((r) => r.id === "IHB-0003").length, 1);
+  }
+  const all = slice(data, parseDesk(market, "updates")).latest.filter(ccad);
+  assert.deepEqual(
+    all.map((e) => e.date),
+    ["2026-12-23", "2026-12-14"],
+  );
+  const drawer = html(
+    detailPanel(data, parseDesk("record=IHB-0003", "sources")),
+  );
+  assert.match(drawer.textContent, /Reported Dec 14, 2026/);
+});
+
+test("Dubai Health signing and Mayo exit stay separate from active operations", () => {
+  const market = "country=United+Arab+Emirates";
+  const scope = slice(data, parseDesk(market, "updates"));
+  const rush = scope.latest.filter(
+    (ev) => ev.rel.id === "ae-rush-dubai-health",
+  );
+  assert.deepEqual(
+    rush.map((ev) => [ev.status, ev.date, ev.dateKind]),
+    [["Signed", "2026-07-10", "report"]],
+  );
+  assert.match(rush[0].rel.summary, /Rush University System for Health/);
+  assert.ok(
+    !scope.active.some(
+      (r) =>
+        r.id === "IHB-0262" ||
+        (r.partner === "Dubai Health" && /Rush/.test(r.institution)),
+    ),
+  );
+  const txn = page("activity", market + "&tactic=txn");
+  const exit = txn.querySelector('a[href*="kind=Closed"]');
+  assert.ok(exit);
+  const query = new URL(exit.getAttribute("href"), location.href).search;
+  assert.equal(
+    page("updates", query).querySelector(".heading .subtitle").textContent,
+    "1 dated update",
+  );
+  const history = slice(data, parseDesk(query, "updates"));
+  assert.deepEqual(
+    history.latest.map((ev) => ev.rel.id),
+    ["IHB-0262"],
+  );
+  assert.equal(history.latest[0].status, "Closed/exited");
+  const drawer = html(
+    detailPanel(data, parseDesk("record=IHB-0262", "sources")),
+  );
+  assert.match(drawer.textContent, /Excluded from the operational map/);
+  assert.match(drawer.textContent, /550.806.*1,642.207.*2,193.013/);
+  assert.ok(drawer.querySelector('a[href$="#page=70"]'));
+});
+
+test("Bermuda separates HIP and FutureCare benefits from LCCA financial aid", () => {
+  const payers = [
+    ...page("markets", "country=Bermuda&section=access").querySelectorAll(
+      ".payer",
+    ),
+  ];
+  const hip = payers.find(
+    (p) =>
+      p.textContent.includes("HIP and FutureCare") &&
+      p.textContent.includes("GMMI"),
+  );
+  assert.match(hip.textContent, /60%.*40%.*75%.*55%/);
+  assert.match(hip.innerHTML, /bm-hid-contact/);
+  const lcca = payers.find((p) => p.innerHTML.includes("bm-lcca-directory"));
+  assert.match(lcca.textContent, /partial directory is undated/);
+  assert.doesNotMatch(lcca.textContent, /GMMI|60%/);
+});

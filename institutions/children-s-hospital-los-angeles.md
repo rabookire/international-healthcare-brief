@@ -1,6 +1,6 @@
 # Children’s Hospital Los Angeles
 
-Last verified: Not yet verified. Inventory as of 2026-12-27.
+Last verified: Not yet verified. Inventory as of 2026-12-28.
 
 [Interactive profile](./index.html?institution=Children%E2%80%99s%20Hospital%20Los%20Angeles) · [Map slice](../map/?institution=Children%E2%80%99s%20Hospital%20Los%20Angeles) · [All institutions](../institutions/)
 

@@ -1,6 +1,6 @@
 # Mayo Clinic
 
-Last verified: 2026-12-27. Inventory as of 2026-12-27.
+Last verified: 2026-12-28. Inventory as of 2026-12-28.
 
 [Interactive profile](./index.html?institution=Mayo%20Clinic) · [Map slice](../map/?institution=Mayo%20Clinic) · [All institutions](../institutions/)
 
@@ -130,6 +130,18 @@ Change log: 2026-12-27: King Hamad American Mission Hospital gives its physician
 
 Source scope: The 2024 network agreement provides a channel for clinicians in Bahrain to request specialist input. No U.S. referral volumes are stated.
 
+### 2024-02-01 — Mayo sold its 25% interest in Sheikh Shakhbout Medical City to SEHA in 2024. The hospital remained open.
+
+IHB-0262 · United Arab Emirates · Closed/exited · T2 Joint venture
+
+Analysis: Assess current referral or advisory ties independently of the former ownership stake.
+
+[Source](https://secure.nmdoj.gov/coros/Documents/41-6011702/IndependentAuditorsReport2024-FYE20241231.pdf#page=22) (Primary; source date: Not displayed; verified 2026-12-28).
+
+Change log: 2026-12-28: Verified the 2024 exit and final purchase consideration against the audited statements.
+
+Source scope: SEHA paid AED 550.806 million for the 25% stake. PureHealth valued the other 75% at AED 1,642.207 million in noncash consideration, bringing the total to AED 2,193.013 million.
+
 ### Date not disclosed — Mayo helped Saudi German Hospital Cairo develop a research program through 12 virtual sessions.
 
 IHB-0116 · Egypt · Operational · T4 Consulting/advisory
@@ -168,18 +180,19 @@ Change log: 2026-10-22: Added verified current footprint from opened public prim
 
 Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
 
-### Date not disclosed — Mayo lists appointment support in Shanghai and a separate directory of authorized referral organizations in China.
+### Date not disclosed — Mayo lists an appointment service in Shanghai and four referral organizations. Beijing Saint Lucia and Huimei Healthcare are in Beijing, Health Hub in Shanghai and Guangzhou Concord Cancer Center in Guangzhou.
 
 IHB-0102 · China · Operational · T6 Representative service
 
-Analysis: Both resources serve one market. The referral directory does not establish Mayo ownership of the listed organizations.
+Analysis: The four organizations assist with referrals. Mayo gives no patient volumes, exclusive terms or ownership claim.
 
-[Source](https://www.mayoclinic.org/international/support/representative-offices/shanghai-china) (Primary; source date: Not displayed; verified 2026-12-27).
+[Source](https://www.mayoclinic.org/international/support/representative-offices/shanghai-china) (Primary; source date: Not displayed; verified 2026-12-28).
 
 Change log: 2026-10-22: Added verified current footprint from opened public primary evidence; original date left blank unless explicitly established. (https://www.mayoclinic.org/international/support/china-authorized-representative-offices).
 2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
+2026-12-28: Identified the four authorized referral organizations separately from Shanghai appointment support. Kept one market and the original relationship ID.
 
-Source scope: Both resources serve one market. The referral directory does not establish Mayo ownership of the listed organizations.
+Source scope: The four organizations assist with referrals. Mayo gives no patient volumes, exclusive terms or ownership claim.
 
 ### Date not disclosed — The Montevideo office assists people seeking appointments at Mayo in the U.S.
 
@@ -451,7 +464,7 @@ Source scope: Pre-existing relationship listed by the linked primary source as c
 
 ## Coverage notes
 
-54 indexed sources for this institution. 29 registered relationships across all statuses. 9 supplemental histories.
+59 indexed sources for this institution. 30 registered relationships across all statuses. 9 supplemental histories.
 
 The historical review covers selected material developments. Verify individual record dates before comparing periods.
 
