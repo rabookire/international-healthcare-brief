@@ -126,13 +126,13 @@ const marker = (name, sym) =>
   );
 export function atlasBox(groups) {
   return `<div class="atlas" id="atlas">
- <div class="mapstage" tabindex="0" role="region" aria-label="Map of markets served" aria-describedby="atlas-help">
+ <div class="mapstage" tabindex="0" role="region" aria-label="Map of documented activity" aria-describedby="atlas-help">
  <svg class="earth" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"></svg>
  <div class="pins"></div>
  </div>
  <div class="cam">${marker("up", "plus")}${marker("down", "minus")}${marker("home", "reset")}${marker("expand", "expand")}</div>
  <div class="map-hover" hidden></div><div class="cluster-panel" hidden></div>
- <div class="legend"><span>Institutions per market</span><div class="steps">${["1", "2–3", "4–5", "6+"].map((label, i) => `<span><i class="tone${i + 1}"></i>${label}</span>`).join("")}</div><span class="group-key"><b>2</b> Grouped markets</span>${help("How to read this map", "Shading shows institutions serving each market, including remotely. Numbers group nearby markets. Unshaded areas have no matching activity in this dataset.")}</div>
+ <div class="legend"><span>Institutions per market</span><div class="steps">${["1", "2–3", "4–5", "6+"].map((label, i) => `<span><i class="tone${i + 1}"></i>${label}</span>`).join("")}</div><span class="group-key"><b>2</b> Grouped markets</span>${help("How to read this map", "Shading shows institutions with documented activity, including remote support. Numbers group nearby markets. Unshaded areas have no matching activity in this dataset.")}</div>
  <span class="sr-only" id="atlas-help">Use arrow keys to pan, plus and minus to zoom, and Home to reset. Use Tab for markets. Open a group to select any of its markets. For a list, open Market and choose Browse all markets.</span>
  ${groups.length ? "" : `<div class="map-zero"><strong>No matching operations</strong>${btn("reset", "Clear filters", "secondary")}</div>`}
  </div>`;

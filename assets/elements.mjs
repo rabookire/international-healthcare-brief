@@ -219,7 +219,7 @@ export function recordList(
               : markets.join(" · ");
       return detailLink(
         r,
-        `<span class="row-id"><strong>${e(line)}</strong>${supporting ? `<span>${e(supporting)}</span>` : ""}</span><span class="row-summary"><b>${e(activityTitle(r, d))}</b>${simple ? "" : `<span>${e(textOf(r, d))}</span>`}<span class="flags">${tags(r, d, true)}${secondary ? pill("Secondary match", "note") : ""}${office?.remote ? pill("Served remotely") : ""}</span></span><span class="row-meta">${r.status === "Operational" ? e(fmtDate(r.last_verified)) : pill(statusLabel(r), "note")}</span>${icon("right", 16)}`,
+        `<span class="row-id"><strong>${e(line)}</strong>${supporting ? `<span>${e(supporting)}</span>` : ""}</span><span class="row-summary"><b>${e(activityTitle(r, d))}</b>${simple ? "" : `<span>${e(textOf(r, d))}</span>`}<span class="flags">${tags(r, d, true)}${secondary ? pill("Secondary match", "note") : ""}${office?.remote ? pill("Served remotely") : ""}</span></span><span class="row-meta">${r.status === "Operational" ? e(d.sourceDate(r.source_url)) : pill(statusLabel(r), "note")}</span>${icon("right", 16)}`,
         "record",
       );
     })
@@ -238,17 +238,13 @@ export function timeline(
       const r = ev.rel;
       const names = namesOf(r).map(short).join(" + ");
       const loc = marketsOf(r).map(short).join(" · ");
+      const when = `<time class="when" datetime="${e(ev.date)}">${e(fmtDate(ev.date))}</time>`;
+      const title = e(digest ? ev.headline || ev.summary : ev.summary);
+      // Direct event links avoid sending different milestones to one generic record.
+      const article = `<a href="${e(safeURL(ev.source))}" target="_blank" rel="noopener noreferrer" class="story"><strong>${title}</strong> ${icon("external", 13)}</a>`;
       if (digest)
-        return detailLink(
-          r,
-          `<time class="when" datetime="${e(ev.date)}">${e(fmtDate(ev.date))}</time><span class="digest-market">${e(loc)}</span><strong>${e(ev.headline || ev.summary)}</strong>`,
-          "digest-item",
-        );
-      return detailLink(
-        r,
-        `<span class="when"><time datetime="${e(ev.date)}">${e(fmtDate(ev.date))}</time>${!brief && ev.dateKind === "report" ? "<small>Reported</small>" : ""}</span><span class="news-copy"><span class="row-label">${e(loc)} <i>·</i> ${e(names)}</span><strong>${e(ev.summary)}</strong>${!brief ? `<span class="flags">${tags(r, d, true)}</span>` : ""}</span>${pill(ev.status, ev.status === "Delivered" ? "confirmed" : "")}${icon("right", 16)}`,
-        "news-row",
-      );
+        return `<div class="digest-item">${when}<span class="digest-market">${e(loc)}</span>${article}</div>`;
+      return `<div class="news-row">${when}<span class="news-copy"><span class="row-label">${e(loc)} · ${e(names)}</span>${article}</span>${detailLink(r, `<span class="sr-only">History for ${title}</span>${icon("right", 16)}`, "story-history")}</div>`;
     })
     .join("")}</div>`;
 }

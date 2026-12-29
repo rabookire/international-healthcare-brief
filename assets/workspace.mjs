@@ -5,6 +5,8 @@ import {
   inPeriod,
   uniq,
   activities,
+  facets,
+  hasActivity,
   short,
   regions,
   keyText,
@@ -58,7 +60,6 @@ import {
   base,
 } from "./elements.mjs";
 import {
-  marketInsight,
   marketPage,
   carePage,
   sourcePage,
@@ -81,7 +82,7 @@ const sections = [
   ["home", "Explore"],
   ["compare", "Compare"],
   ["care", "Clinical access"],
-  ["updates", "Latest"],
+  ["updates", "News"],
 ];
 const rowsByReach = (d, rows, ctx = []) => profileRank(d.members, rows, ctx);
 const mainPage = (s) =>
@@ -197,41 +198,10 @@ const evidenceSwitch = (s) =>
   `<label class="evidence-switch"><input type="checkbox" data-switch="evidence" ${s.evidence ? "checked" : ""}><span class="toggle"></span><span>Include other evidence</span></label>`;
 const groupActive = (s, key, value) =>
   key === "institution" ? s.institution.includes(value) : s[key] === value;
-function quickRank(d, s, scope) {
-  const selected = { ...s, institution: [] };
-  const ranking = rowsByReach(d, narrow(d, d.official, selected))
-    .map((r) => ({
-      ...r,
-      reach: uniq(r.rows.flatMap((a) => visibleMarkets(a, selected, d))).length,
-    }))
-    .sort((a, b) => b.reach - a.reach || b.rows.length - a.rows.length);
-  const top = ranking.filter((x) => x.reach).slice(0, 5),
-    max = top[0]?.reach;
-  const unit = s.country ? "records" : "markets";
-  return `<section class="rail-rank"><div class="rail-subhead"><h2>${s.country ? "Institutions" : "Markets served"}</h2>${help("How institutions are ordered", "Ordered by distinct markets with an operational record in this selection. Within one market the bars show operational records. These counts reflect public coverage and cannot establish patient volume.")}</div>
- ${top
-   .map((r) => {
-     const val = s.country ? r.rows.length : r.reach;
-     return go(
-       {
-         institution: s.institution.includes(r.name) ? [] : [r.name],
-         page: "home",
-         section: "overview",
-         view: "map",
-       },
-       `<span>${e(short(r.name))}</span><b>${val}</b>${gridBar(val, s.country ? top[0].rows.length : max)}`,
-       "rank-line",
-       `aria-pressed="${s.institution.includes(r.name)}" aria-label="${e(r.name)}, ${val} ${unit}"`,
-     );
-   })
-   .join("")}
- ${link("institutions", {}, "View all " + d.members.length + " institutions " + icon("arrow", 14), "minor")}</section>`;
-}
 export function rail(d, s, scope, mobile = false) {
   const market = s.country || s.region,
     inst = s.institution.map(short).join(", ");
   const deeper =
-    s.page === "updates" ||
     s.page === "tracker" ||
     (s.page === "markets" && s.country && s.section === "presence");
   return `<div class="filter-stack">
@@ -248,7 +218,7 @@ export function rail(d, s, scope, mobile = false) {
  }
  ${s.q || s.from || s.to || s.year ? clearCriteria(s, d, true) : ""}
  </div>
- ${mobile ? btn("apply-filters", "Show results " + icon("arrow", 15), "primary full") : quickRank(d, s, scope)}
+ ${mobile ? btn("apply-filters", "Show results " + icon("arrow", 15), "primary full") : ""}
 `;
 }
 export function advanced(s, d) {
@@ -377,7 +347,7 @@ export function pickerContent(d, s, key, q = "", peers = []) {
         key === "peer" ? "peer" : "institution",
         m.name,
         m.name,
-        m.reach ? m.reach + " markets" : "Sources",
+        "",
         key === "peer"
           ? peers.includes(m.name)
           : s.institution.includes(m.name),
@@ -389,7 +359,7 @@ export function pickerContent(d, s, key, q = "", peers = []) {
   if (universe || key === "tactic") {
     group(
       "Activities",
-      Object.entries(activities)
+      Object.entries(facets)
         .filter(([t, l]) => search(t, l))
         .map(([t, l]) => choiceRow("tactic", t, l, "", s.tactic === t)),
       universe ? 4 : 150,
@@ -506,7 +476,7 @@ function recordsPage(d, s, scope) {
      ["recent", "Event date"],
      ["market", "Market"],
      ["institution", "Institution"],
-     ["verified", "Last checked"],
+
      ["activity", "Activity"],
    ],
    s.sort || "recent",
@@ -596,10 +566,10 @@ function groupTable(d, s, scope, all = false) {
 function summaryStrip(d, s, scope) {
   const focus = s.institution[0];
   const viewScope = scope.active;
-  const t6 = viewScope.filter((r) => tagsOf(r).includes("T6"));
+  const t6 = viewScope.filter((r) => hasActivity(d, r, "local"));
   const coverage = uniq(t6.flatMap((r) => visibleMarkets(r, s, d)));
   const headline =
-    s.tactic === "T6"
+    s.tactic === "local"
       ? "Representative coverage"
       : s.tactic
         ? "Institutions by reach"
@@ -609,10 +579,10 @@ function summaryStrip(d, s, scope) {
   if (!headline) return "";
   const entries =
     focus && !s.tactic
-      ? Object.entries(activities)
+      ? Object.entries(facets)
           .map(([t, v]) => [
             v,
-            viewScope.filter((r) => tagsOf(r).includes(t)).length,
+            viewScope.filter((r) => hasActivity(d, r, t)).length,
             { tactic: t },
           ])
           .filter((x) => x[1])
@@ -624,7 +594,7 @@ function summaryStrip(d, s, scope) {
             uniq(r.rows.flatMap((a) => visibleMarkets(a, s, d))).length,
             { institution: [r.name] },
           ]);
-  return `<div class="strat-panel">${sectionTitle(headline, "", s.tactic === "T6" ? `${coverage.length} markets · ${t6.length} listings. Offices and remotely served markets are labeled separately.` : focus && !s.tactic ? "Operational records by activity. A record can support multiple strategies." : "Markets with operational records.")}<div class="strat-bars">${entries
+  return `<div class="strat-panel">${sectionTitle(headline, "", s.tactic === "local" ? `${coverage.length} markets · ${t6.length} listings. Includes offices and local liaisons.` : focus && !s.tactic ? "Operational records by activity. A record can support multiple strategies." : "Markets with operational records.")}<div class="strat-bars">${entries
     .slice(0, 8)
     .map(([name, count, patch]) =>
       go(
@@ -640,11 +610,11 @@ function institutionDirectory(d, s, scope) {
     (x) => !s.q || searchFor(keyText(x.name), s.q),
   );
   if (s.sort === "az") rank.sort((a, b) => alpha(a.name, b.name));
-  const max = Math.max(...rank.map((x) => x.reach));
+
   return (
     heading(
       "Institutions",
-      `${d.members.length} institutions in scope · Ranked by documented operational reach.`,
+      `${d.members.length} institutions in scope`,
       link("compare", {}, "Compare " + icon("compare", 16), "secondary"),
     ) +
     `<div class="list-controls">${qForm(s, "Search institutions")}${selector(
@@ -658,7 +628,7 @@ function institutionDirectory(d, s, scope) {
       null,
       "inline-select",
     )}</div>
- <div class="group-head"><span>Institution</span><span>Selected markets</span><span>Markets</span><span></span></div>
+ <div class="group-head"><span>Institution</span><span>Selected markets</span><span></span><span></span></div>
  ${rank
    .slice(0, s.limit)
    .map((r) =>
@@ -669,7 +639,7 @@ function institutionDirectory(d, s, scope) {
            .slice(0, 4)
            .join(", ") ||
            (r.context ? "Dated work documented" : "Source directory"),
-       )}</span><span class="group-value">${gridBar(r.reach, max)}<b>${r.reach || "—"}</b></span>${icon("right", 15)}`,
+       )}</span><span></span>${icon("right", 15)}`,
        "group-row",
        { ...filteredView(s), q: "", institution: [r.name] },
      ),
@@ -685,14 +655,10 @@ function activityDirectory(d, s, scope) {
       "Activity types",
       "Primary and secondary activities count once per record in each row.",
     ) +
-    `<div class="activity-types">${Object.entries(activities)
+    `<div class="activity-types">${Object.entries(facets)
       .map(([id, title]) => {
-        const current = scope.active.filter(
-          (r) => tagsOf(r).includes(id) || (id === "txn" && r.transaction),
-        );
-        const events = scope.context.filter(
-          (r) => tagsOf(r).includes(id) || (id === "txn" && r.transaction),
-        );
+        const current = scope.active.filter((r) => hasActivity(d, r, id));
+        const events = scope.context.filter((r) => hasActivity(d, r, id));
         return link(
           "activity",
           { ...filteredView(s), tactic: id },
@@ -720,22 +686,20 @@ function explorer(d, s, scope) {
     "Global footprint";
   const representatives =
     profile && !s.tactic
-      ? scope.active.filter((r) => tagsOf(r).includes("T6"))
+      ? scope.active.filter((r) => hasActivity(d, r, "local"))
       : [];
   const otherLinks = profile
-    ? `<div class="profile-tools">${representatives.length ? go({ tactic: "T6", view: "map" }, `Representatives · ${uniq(representatives.flatMap((r) => visibleMarkets(r, s, d))).length} markets` + icon("arrow", 14), "minor") : ""}${link("compare", { peer: uniq([institution, ...s.peer]).slice(0, 3), country: s.country, region: s.region, tactic: s.tactic }, icon("compare", 15) + "Compare", "minor")}${link("sources", { institution: [institution] }, "Official sources " + icon("external", 14), "bare")}${share()}</div>`
+    ? `<div class="profile-tools">${representatives.length ? go({ tactic: "local", view: "map" }, "In-country representatives" + icon("arrow", 14), "minor") : ""}${link("compare", { peer: uniq([institution, ...s.peer]).slice(0, 3), country: s.country, region: s.region, tactic: s.tactic }, icon("compare", 15) + "Compare", "minor")}${link("sources", { institution: [institution] }, "Official sources " + icon("external", 14), "bare")}${share()}</div>`
     : "";
   const head = heading(
     title,
-    countLine(s, scope),
+    profile ? "" : countLine(s, scope),
     "",
     s.page === "institutions"
       ? link("institutions", {}, icon("prev", 14) + "Institutions", "back")
       : "",
   );
-  const context = scope.latest.filter(
-    (ev) => ev.rel.markets || ev.rel.status === "Operational",
-  );
+  const context = scope.latest.filter((ev) => ev.date && ev.source);
   const pastExits =
     s.tactic === "txn" &&
     scope.evidence.some(
@@ -753,8 +717,8 @@ function explorer(d, s, scope) {
  ${pastExits ? link("updates", { ...filteredView(s), evidence: true, kind: "Closed/exited" }, "View past exits " + icon("arrow", 15), "side-link") : ""}
  ${!hasMap && !profile && !context.length && !pastExits && !s.evidence ? empty("No matching activity", "Try a different market or institution.") : ""}
  ${
-   scope.active.length && s.tactic === "T6" && profile
-     ? `<section class="topic">${sectionTitle("Representative coverage", download(), "Markets served, including remote and shared representation.")}
+   scope.active.length && s.tactic === "local" && profile
+     ? `<section class="topic">${sectionTitle("Representative coverage", download(), "Offices and local liaisons only.")}
  ${recordList(
    scope.active
      .slice()
@@ -766,33 +730,16 @@ function explorer(d, s, scope) {
      : ""
  }
  ${!scope.active.length && !context.length && !pastExits && profile ? empty("No matching activity", "Search the member’s international program and newsroom for other evidence.", link("sources", { institution: [institution] }, "Institution sources " + icon("arrow", 14), "minor")) : ""}
- ${!home && (!profile || s.tactic !== "T6") && scope.active.length ? summaryStrip(d, s, scope) : ""}
-  ${context.length || home ? `<div class="after-map ${home ? "has-insight" : ""}"><section>${sectionTitle("What changed", link("updates", filteredView(s), "All updates " + icon("arrow", 15), "minor"))}${timeline(context, d, { limit: home ? 4 : 6, brief: true, digest: home })}</section>${home ? marketInsight(d) : ""}</div>` : ""}
+ ${!home && (!profile || s.tactic !== "local") && scope.active.length ? summaryStrip(d, s, scope) : ""}
+  ${context.length || home ? `<div class="after-map ${home ? "has-insight" : ""}"><section>${sectionTitle(home ? "Latest Industry News" : "News", link("updates", filteredView(s), "All news " + icon("arrow", 15), "minor"))}${timeline(context, d, { limit: home ? 5 : 6, brief: true, digest: home })}</section></div>` : ""}
  `;
   return head + otherLinks + primary;
 }
 export function updatesPage(d, s, scope) {
   const events = scope.latest;
   return (
-    heading(
-      "What changed",
-      `${events.length} dated ${events.length === 1 ? "update" : "updates"}`,
-      toolbar(share(), download()),
-    ) +
-    `<div class="list-controls">${qForm(s, "Search updates")}${selector(
-      "Evidence",
-      "kind",
-      uniq(d.latest.map((ev) => ev.status))
-        .filter(
-          (x) =>
-            s.evidence ||
-            ["Delivered", "Signed", "Update", "Listed", "Referral"].includes(x),
-        )
-        .sort(alpha),
-      s.kind,
-      "All updates",
-      "inline-select",
-    )}</div>
+    heading("News", "", toolbar(share(), download())) +
+    `<div class="list-controls">${qForm(s, "Search news")}</div>
  ${events.length ? timeline(events, d, { limit: s.limit }) + more(s, events.length, "updates") : empty("No dated activity matches", "Directory review dates are excluded from the timeline.")}`
   );
 }
@@ -809,7 +756,7 @@ export function compareScope(d, s) {
 }
 function comparePage(d, s) {
   const { peers, cols } = compareScope(d, s);
-  const filters = `<div class="compare-scope">${selector("Region", "region", regions, s.region, "Worldwide")}${selector("Market", "country", d.allMarkets, s.country, "All markets")}${selector("Activity", "tactic", Object.entries(activities), s.tactic, "All activities")}${evidenceSwitch(s)}</div>`;
+  const filters = `<div class="compare-scope">${selector("Region", "region", regions, s.region, "Worldwide")}${selector("Market", "country", d.allMarkets, s.country, "All markets")}${selector("Activity", "tactic", Object.entries(facets), s.tactic, "All activities")}${evidenceSwitch(s)}</div>`;
   const head = heading(
     "Compare institutions",
     "Choose two or three. Select a cell for its supporting records.",
@@ -858,8 +805,8 @@ function comparePage(d, s) {
   );
   const displayed = uniq(cols.flatMap((x) => x.active.map((r) => r.id)));
   const regionsInScope = uniq(markets.map((m) => d.areas(m))).sort(alpha);
-  const typeList = Object.entries(activities).filter(([t]) =>
-    cols.some((c) => c.active.some((r) => tagsOf(r).includes(t))),
+  const typeList = Object.entries(facets).filter(([t]) =>
+    cols.some((c) => c.active.some((r) => hasActivity(d, r, t))),
   );
   const names = cols
     .map((c) => `<th scope="col">${memberLink(c.name, e(short(c.name)))}</th>`)
@@ -904,7 +851,7 @@ function comparePage(d, s) {
      cells(
        "t|" + id,
        label,
-       (c) => c.active.filter((r) => tagsOf(r).includes(id)),
+       (c) => c.active.filter((r) => hasActivity(d, r, id)),
        "records",
      ),
    ),
@@ -963,7 +910,7 @@ export function comparePanel(d, s, key, i, title) {
       ? c.evidence
       : c.active.filter((r) =>
           dim === "t"
-            ? tagsOf(r).includes(val)
+            ? hasActivity(d, r, val)
             : dim === "m"
               ? marketsOf(r).includes(val)
               : true,
@@ -1004,7 +951,7 @@ export function recordPanel(r, d, s) {
  <div class="flags">${pill(r.status, status ? "confirmed" : "note")}${tags(r, d, true)}</div>
  ${status ? "" : '<p class="caveat">Excluded from the operational map and counts.</p>'}
  <p class="lead">${e(textOf(r, d))}</p>
- <dl class="fields">${field("Markets served", marketsOf(r).join(", "))}${field(office ? "Contact location" : "Location", office?.location || r.city)}${field(r.status === "Closed/exited" ? "Original agreement announced" : "Announced", r.announcement_date && fmtDate(r.announcement_date))}${field("Operational since", r.operational_date && fmtDate(r.operational_date))}${field("Last checked", fmtDate(r.last_verified))}${field("Evidence", r.source_type + " · " + r.id)}</dl>
+ <dl class="fields">${field("Documented markets", marketsOf(r).join(", "))}${field(office ? "Contact location" : "Location", office?.location || r.city)}${field(r.status === "Closed/exited" ? "Original agreement announced" : "Announced", r.announcement_date && fmtDate(r.announcement_date))}${field("Operational since", r.operational_date && fmtDate(r.operational_date))}${field("Evidence", r.source_type + " · " + r.id)}</dl>
  ${caveat.length ? `<p class="caveat">${e(caveat.join(" "))}</p>` : ""}
  ${r.events.length ? `<h3>Dated activity</h3>${r.events.map((x) => `<p>${external(x.source_url, (x.date_kind === "report" ? "Reported " : "") + fmtDate(x.date))} ${e(x.summary)}</p>`).join("")}` : ""}
  ${related.length ? `<h3>Related work</h3>${related.map((x) => detailLink(x, e(x.summary) + " " + icon("right", 15), "side-link")).join("")}` : ""}
@@ -1042,7 +989,7 @@ export function detailPanel(d, s) {
       .map((id) => d.src.get(id))
       .filter(Boolean);
     if (refs.length)
-      return `<h2 id="dialog-title">Sources</h2>${refs.map((c) => `<article class="reference"><h3>${e(c.publisher)}</h3><p>${e(c.title)}</p><p class="sub">Checked ${e(fmtDate(c.checked))}</p>${external(c.url, "Open original", "minor")}</article>`).join("")}`;
+      return `<h2 id="dialog-title">Sources</h2>${refs.map((c) => `<article class="reference"><h3>${e(c.publisher)}</h3><p>${e(c.title)}</p>${d.sourceDate(c.url) ? `<p class="sub">${e(d.sourceDate(c.url))}</p>` : ""}${external(c.url, "Open original", "minor")}</article>`).join("")}`;
   }
   if (s.source && d.src.has(s.source))
     return sourcePanel(d.src.get(s.source), d);

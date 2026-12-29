@@ -9,15 +9,16 @@ import {
 } from "./core.mjs";
 import { activityTags, LENSES, regionMatches } from "./research.mjs";
 export const activities = {
+  local: "In-country representatives",
   T6: "Representatives",
-  T9: "Patient access",
+  T9: "International patient services",
   T11: "Payer agreements",
   T7: "Virtual care",
   T4: "Advisory",
   T3: "Management",
   T5: "Clinical partnerships",
   T12: "Local clinical services",
-  T8: "Education & training",
+  T8: "Education and training",
   T10: "Research",
   T1: "Facilities",
   T2: "Joint ventures",
@@ -26,6 +27,22 @@ export const activities = {
   hire: "Hiring & appointments",
   txn: "Transactions",
 };
+// Preserve historical codes in records and bookmarked queries. Only these
+// dimensions are choices. A T6 listing alone does not establish location.
+export const facets = Object.fromEntries(
+  ["local", "T9", "T11", "T7", "T4", "T3", "T5", "T8", "T10", "T2", "txn"].map(
+    (k) => [k, activities[k]],
+  ),
+);
+export function hasActivity(d, r, key) {
+  const tags = tagsOf(r);
+  if (key === "local")
+    return (
+      tags.includes("T6") &&
+      ["Office", "Local liaison"].includes(d.offices.get(r.id)?.model)
+    );
+  return tags.includes(key) || (key === "txn" && !!r.transaction);
+}
 export const regions = [
   "GCC",
   "Caribbean",
@@ -258,7 +275,11 @@ export function model({
     markets = new Map(),
     geo = new Map();
   for (const c of research.channels)
-    if (c.market !== "Global" && c.market !== "United States")
+    if (
+      c.market !== "Global" &&
+      c.market !== "United States" &&
+      (c.area !== "Americas" || !geo.has(c.market))
+    )
       geo.set(c.market, c.area);
   for (const r of records)
     for (const m of countriesOf(r)) if (!geo.has(m)) geo.set(m, r.region);
@@ -269,6 +290,25 @@ export function model({
   const src = index(research.channels, (c) => c.id),
     history = index(relationships, (r) => r.id);
   const timeline = [];
+  // Exact URL only. Do not borrow a date from another page by the publisher.
+  const dated = new Map();
+  for (const r of records)
+    for (const source of r.sources || []) {
+      if (!source.date) continue;
+      if (!dated.has(source.url)) dated.set(source.url, new Set());
+      dated.get(source.url).add(source.date);
+    }
+  function sourceDate(url) {
+    const dates = dated.get(url);
+    if (dates?.size === 1) return fmtDate([...dates][0]);
+    if (dates?.size) return "";
+    const reports = uniq(
+      timeline
+        .filter((ev) => ev.source === url && ev.dateKind === "report")
+        .map((ev) => ev.date),
+    );
+    return reports.length === 1 ? "Reported " + fmtDate(reports[0]) : "";
+  }
   const decorate = (r) => {
     const office = offices.get(r.id);
     const search = [
@@ -370,6 +410,7 @@ export function model({
   const byChannel = index(roster.members, (x) => x.name);
   return {
     tracker,
+    sourceDate,
     records,
     official,
     members,
@@ -435,12 +476,7 @@ export function narrow(d, rows, state) {
       !s.institution.some((n) => namesOf(r).includes(n))
     )
       return false;
-    if (
-      s.tactic &&
-      !tags.includes(s.tactic) &&
-      !(s.tactic === "txn" && r.transaction)
-    )
-      return false;
+    if (s.tactic && !hasActivity(d, r, s.tactic)) return false;
     if (s.lens && !LENSES[s.lens]?.tactics.some((t) => tags.includes(t)))
       return false;
     if (!visibleMarkets(r, s, d).length || !searchFor(r.search, s.q))
@@ -490,7 +526,7 @@ export function slice(d, s) {
       ev.tactics &&
       s.tactic &&
       s.tactic !== "txn" &&
-      !ev.tactics.includes(s.tactic)
+      !ev.tactics.includes(s.tactic === "local" ? "T6" : s.tactic)
     )
       return false;
     if (

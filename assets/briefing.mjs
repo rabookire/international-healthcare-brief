@@ -360,7 +360,7 @@ export function sourcePanel(c, d) {
   );
   const payers = d.research.routes.filter((r) => r.sources.includes(c.id));
   return `${kicker(c.kind + " · " + c.market)}<h2 id="dialog-title">${e(c.title)}</h2><p class="lead">${e(c.publisher)}</p>
- <div class="flags">${pill(c.language)}${pill("Checked " + fmtDate(c.checked))}</div><p>${e(c.use)}</p>
+ <div class="flags">${pill(c.language)}${e(d.sourceDate(c.url))}</div><p>${e(c.use)}</p>
  ${c.limit ? `<p class="caveat">${e(c.limit)}</p>` : ""}${external(c.url, "Open original", "primary")}
  <div class="used-in">${uniq([c.institution, ...(c.institutions || [])])
    .map((n) => memberLink(n, e(n) + " " + icon("arrow", 15), "side-link"))

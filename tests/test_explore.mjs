@@ -1,3 +1,4 @@
+import { marketInsight } from "../assets/briefing.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -170,7 +171,25 @@ test("The timeline preserves each milestone's date, precision and evidence statu
   assert.ok(!all.some((e) => e.rel.id === "IHB-0179"));
 });
 
-test("A reviewed comparison can replace the homepage spotlight without editing the UI", () => {
+test("Home links five specific stories and leaves the Dubai chart available outside the digest", () => {
+  const home = page("home");
+  assert.equal(home.querySelector(".insight,.rail-rank"), null);
+  const first = slice(data, parseDesk("")).latest.slice(0, 5);
+  assert.equal(first.length, 5);
+  assert.deepEqual(
+    [...home.querySelectorAll(".digest-item a")].map((a) => a.href),
+    first.map((ev) => ev.source),
+  );
+  assert.deepEqual(
+    [...home.querySelectorAll(".digest-item time")].map((e) => e.dateTime),
+    first.map((ev) => ev.date),
+  );
+  assert.ok(
+    page(
+      "markets",
+      "country=United+Arab+Emirates&section=demand&period=2022",
+    ).querySelector(".metric"),
+  );
   const spotlight = {
     title: "Program comparison",
     headline: "Patient and spending shares",
@@ -178,7 +197,7 @@ test("A reviewed comparison can replace the homepage spotlight without editing t
   };
   const changed = { ...data, research: { ...data.research, spotlight } };
   const s = parseDesk("", "home");
-  const dom = html(canvas(changed, s, slice(changed, s)));
+  const dom = html(marketInsight(changed));
   assert.equal(
     dom.querySelector(".insight h3").textContent,
     spotlight.headline,
@@ -359,10 +378,7 @@ test("Dubai Health signing and Mayo exit stay separate from active operations", 
   const exit = txn.querySelector('a[href*="kind=Closed"]');
   assert.ok(exit);
   const query = new URL(exit.getAttribute("href"), location.href).search;
-  assert.equal(
-    page("updates", query).querySelector(".heading .subtitle").textContent,
-    "1 dated update",
-  );
+  assert.equal(page("updates", query).querySelectorAll(".news-row").length, 1);
   const history = slice(data, parseDesk(query, "updates"));
   assert.deepEqual(
     history.latest.map((ev) => ev.rel.id),
@@ -393,4 +409,45 @@ test("Bermuda separates HIP and FutureCare benefits from LCCA financial aid", ()
   const lcca = payers.find((p) => p.innerHTML.includes("bm-lcca-directory"));
   assert.match(lcca.textContent, /partial directory is undated/);
   assert.doesNotMatch(lcca.textContent, /GMMI|60%/);
+});
+
+test("The public facet set excludes remote representatives without changing historical T6 queries", () => {
+  const s = parseDesk("");
+  const opts = html(pickerContent(data, s, "tactic"));
+  assert.deepEqual(
+    [...opts.querySelectorAll("button")].map((x) => x.dataset.value),
+    ["local", "T9", "T11", "T7", "T4", "T3", "T5", "T8", "T10", "T2", "txn"],
+  );
+  assert.equal(data.areas("Cayman Islands"), "Caribbean");
+  for (const view of [
+    "home",
+    "updates",
+    "tracker",
+    "markets",
+    "institutions",
+    "activity",
+  ]) {
+    const pick = (t) =>
+      slice(
+        data,
+        parseDesk(
+          "country=Bermuda&institution=Cleveland+Clinic&tactic=" + t,
+          view,
+        ),
+      ).active.map((x) => x.id);
+    assert.deepEqual(pick("local"), []);
+    assert.ok(pick("T9").includes("IHB-0305"));
+    assert.deepEqual(pick("T6"), ["IHB-0305"]);
+  }
+  assert.equal(data.sourceDate(data.src.get("mayo-dir-68").url), "");
+  assert.equal(
+    data.sourceDate(data.src.get("ihb-0003-ref-2").url),
+    "Dec 23, 2026",
+  );
+  assert.equal(
+    page("updates").querySelector(
+      ".news-row .pill,.rail-evidence,select[data-change=kind]",
+    ),
+    null,
+  );
 });
