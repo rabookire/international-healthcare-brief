@@ -506,3 +506,132 @@ test("Both comparison cuts and their source panels keep the selected scope", asy
     }
   }
 });
+test("Directories, signed frameworks and provincial funding keep different meanings", async () => {
+  const { compareScope } = await import("../assets/workspace.mjs");
+  const peru = parseDesk("country=Peru&institution=Mayo+Clinic&tactic=local");
+  const office = slice(data, peru);
+  assert.deepEqual(
+    office.active.map((x) => x.id),
+    ["IHB-0032"],
+  );
+  assert.equal(office.latest.length, 0);
+  assert.equal(data.sourceDate(data.src.get("mayo-dir-84").url), "");
+  assert.doesNotMatch(
+    detailPanel(data, { ...peru, source: "mayo-dir-84" }),
+    /Dec 27, 2026|Last checked/,
+  );
+  const q =
+    "institution=Baptist+Health+South+Florida&institution=Mayo+Clinic&country=Bahamas";
+  const baptist = compareScope(data, parseDesk(q, "compare")).cols[0];
+  assert.deepEqual(baptist.markets, ["Bahamas"]);
+  assert.deepEqual(
+    baptist.active.map((r) => r.id),
+    ["IHB-0314"],
+  );
+  const brief = page("markets", "country=Bahamas");
+  assert.match(brief.textContent, /signed memorandum/);
+  assert.match(
+    page("compare", q).querySelector(".agreement-link").textContent,
+    /reported Mar 19, 2026/,
+  );
+  const drawer = html(detailPanel(data, { item: "bs-baptist-wellness" }));
+  assert.match(drawer.textContent, /No completed referral/);
+  assert.ok(drawer.querySelector("a[href*=formalize-collaboration]"));
+  const on = html(detailPanel(data, { pathway: "on-proton" }));
+  assert.match(on.textContent, /Ontario Ministry of Health/);
+  assert.match(on.textContent, /before treatment/);
+  assert.match(on.textContent, /Cincinnati/);
+  assert.doesNotMatch(on.textContent, /Mayo/);
+  assert.ok(on.querySelector('a[href*="ontario.ca/page/out-country"]'));
+});
+test("Clinical views retain original pathways, scope and sources", async () => {
+  const { routeList } = await import("../assets/intelligence.mjs");
+  const { linesFor, discussions } = await import("../assets/clinical.mjs");
+  const { dataCSV } = await import("../assets/workspace.mjs");
+  const state = (q) => parseDesk(q, "care");
+  const cases = (q) => routeList(data, state(q));
+  const oncology = cases("service=Oncology");
+  assert.ok(
+    oncology.some((p) => p.id === "on-cell") &&
+      oncology.some((p) => p.id === "on-proton"),
+  );
+  for (const service of [
+    "Orthopedics",
+    "Cardiac",
+    "Neurosciences",
+    "Transplant",
+    "Oncology",
+  ])
+    assert.ok(cases("service=" + service).length);
+  assert.equal(cases("").length, 91);
+  for (const p of cases(""))
+    for (const line of linesFor(p))
+      assert.equal(
+        cases("service=" + encodeURIComponent(line)).filter(
+          (r) => r.id === p.id,
+        ).length,
+        1,
+      );
+  const list = page("care", "country=Canada&service=Oncology");
+  assert.equal(list.querySelector(".cell-market,[data-change=kind]"), null);
+  assert.equal(
+    list.querySelectorAll(".clinical-row").length,
+    cases("country=Canada&service=Oncology").length,
+  );
+  assert.equal(
+    page("care", "limit=2000").querySelectorAll(".clinical-row").length,
+    91,
+  );
+  assert.equal(
+    page("care", "limit=2000").querySelectorAll(".local-notes .clinical-row")
+      .length,
+    17,
+  );
+  const self = cases("filter=self-pay");
+  assert.equal(self.length, Object.keys(discussions).length);
+  for (const p of self) {
+    const x = discussions[p.id];
+    assert.ok(x.local.every((id) => data.src.has(id)));
+    assert.ok(x.url.startsWith("https://"));
+  }
+  const selfCanada = state("filter=self-pay&country=Canada&service=Oncology");
+  const csv = dataCSV(data, selfCanada);
+  assert.match(csv, /Mayo Clinic/);
+  assert.doesNotMatch(csv, /Barbados/);
+  assert.equal(
+    page("care", deskQuery(selfCanada)).querySelectorAll(".discussion").length,
+    2,
+  );
+  assert.equal(
+    cases("filter=self-pay&service=Rehabilitation")[0].id,
+    "pa-ortho",
+  );
+});
+test("Market overviews offer supported tabs and preserve scope on service links", () => {
+  for (const name of data.allMarkets) {
+    const query = "country=" + encodeURIComponent(name);
+    const view = page("markets", query);
+    assert.equal(view.querySelector("h1").textContent, name);
+    const m = data.markets.get(name);
+    if (!m.care.length)
+      assert.ok(
+        ![...view.querySelectorAll(".tab")].some(
+          (x) => x.textContent === "Clinical",
+        ),
+      );
+    if (!m.numbers.length)
+      assert.equal(view.querySelector(".overview-demand"), null);
+    for (const a of view.querySelectorAll(".service-links a"))
+      assert.equal(
+        new URL(a.href, location.href).searchParams.get("country"),
+        name,
+      );
+  }
+  const ca = page("markets", "country=Canada");
+  assert.match(ca.textContent, /Jan 1–Sep 16, 2026/);
+  assert.equal(ca.querySelector(".metric").querySelector(".share-bar"), null);
+  assert.match(
+    ca.querySelector(".overview-payers").textContent,
+    /Ministry|Ministère|Ontario/,
+  );
+});

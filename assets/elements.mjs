@@ -251,3 +251,21 @@ export function timeline(
 export function displayFact(d, f) {
   return `<div class="finding"><h3>${e(f.label)}</h3><div><p>${e(f.text)}${cites(d, f.sources)}</p></div></div>`;
 }
+
+export function activityNames(d, r, selected = "") {
+  const model = d.offices.get(r.id)?.model;
+  const labels = selected
+    ? [selected]
+    : [...tagsOf(r), ...(r.transaction ? ["txn"] : [])];
+  return labels
+    .filter((k) => !(k === "T9" && !selected && tagsOf(r).includes("T6")))
+    .map((k) => {
+      if (k === "T6" || k === "local")
+        return model === "Office"
+          ? "Representative office"
+          : model || activities.T6;
+      if (k === "T1" && r.facility_status && r.facility_status !== "Open")
+        return "Facility · " + r.facility_status;
+      return activities[k] || k;
+    });
+}

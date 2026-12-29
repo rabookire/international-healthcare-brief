@@ -1,3 +1,4 @@
+import { discussions, isDiscussion } from "./clinical.mjs";
 import {
   alpha,
   number,
@@ -55,6 +56,7 @@ import {
   help,
   tags,
   activityTitle,
+  activityNames,
   textOf,
   chips,
   base,
@@ -81,7 +83,7 @@ export const widePages = [
 const sections = [
   ["home", "Explore"],
   ["compare", "Compare"],
-  ["care", "Clinical access"],
+  ["care", "Clinical Opportunities"],
   ["updates", "News"],
 ];
 const rowsByReach = (d, rows, ctx = []) => profileRank(d.members, rows, ctx);
@@ -484,7 +486,7 @@ function recordsPage(d, s, scope) {
    "inline-select",
  )}${s.page === "tracker" ? "" : download()}</div>
  ${evidenceTable(d, s, scope)}
- ${rows.length ? `<div class="record-head"><span>Institution &amp; market</span><span>Operational relationship</span><span>Checked</span><span></span></div>${recordList(rows.slice(0, s.limit), d, s)}${more(s, rows.length, "records")}` : empty("No operational records match", "A market may still have clinical, payer or historical evidence.")}
+ ${rows.length ? `<div class="record-head"><span>Institution &amp; market</span><span>Operational relationship</span><span>Source date</span><span></span></div>${recordList(rows.slice(0, s.limit), d, s)}${more(s, rows.length, "records")}` : empty("No operational records match", "A market may still have clinical, payer or historical evidence.")}
  ${
    scope.context.length
      ? `<section class="topic">${sectionTitle("Other documented activity", link("updates", filteredView(s), "View timeline " + icon("arrow", 15), "minor"))}${timeline(
@@ -838,6 +840,8 @@ function comparePage(d, s) {
         const items = byActivity
           ? uniq(records.flatMap((r) => visibleMarkets(r, s, d))).sort(alpha)
           : uniq(records.flatMap((r) => activityNames(d, r, s.tactic)));
+        const agreements =
+          byActivity || !records.length ? [] : signedContext(c, label);
         const text = items.join(" · ");
         const cell = text
           ? btn(
@@ -848,7 +852,7 @@ function comparePage(d, s) {
               `data-col="${i}" data-cell="${e(key)}" data-title="${e(label)}"`,
             )
           : '<span class="dash" aria-label="No matching documentation">—</span>';
-        return `<td><span class="mobile-peer" aria-hidden="true">${e(short(c.name))}</span>${cell}</td>`;
+        return `<td><span class="mobile-peer" aria-hidden="true">${e(short(c.name))}</span>${cell}${agreements.map((ev) => detailLink(ev.rel, `Agreement with ${e(ev.rel.partner)} · ${ev.dateKind === "report" ? "reported " : ""}${e(fmtDate(ev.date))}`, "agreement-link")).join("")}</td>`;
       });
       return `<tr><th scope="row">${e(label)}</th>${cells.join("")}</tr>`;
     })
@@ -898,22 +902,15 @@ function comparePage(d, s) {
   );
 }
 
-export function activityNames(d, r, selected = "") {
-  const model = d.offices.get(r.id)?.model;
-  const labels = selected
-    ? [selected]
-    : [...tagsOf(r), ...(r.transaction ? ["txn"] : [])];
-  return labels
-    .filter((k) => !(k === "T9" && !selected && tagsOf(r).includes("T6")))
-    .map((k) => {
-      if (k === "T6" || k === "local")
-        return model === "Office"
-          ? "Representative office"
-          : model || activities.T6;
-      if (k === "T1" && r.facility_status && r.facility_status !== "Open")
-        return "Facility · " + r.facility_status;
-      return activities[k] || k;
-    });
+// Independent signed frameworks are linked separately. They never enter
+// current operations, regional denominators, or activity counts.
+function signedContext(c, market) {
+  return c.latest.filter(
+    (ev) =>
+      ev.rel.markets?.includes(market) &&
+      !ev.rel.related &&
+      ev.status === "Signed",
+  );
 }
 export function comparisonRows(d, s, c, key) {
   const [dim, v] = key.split("|");
@@ -1033,7 +1030,7 @@ function methodology(d, s) {
     return (
       heading(
         "Coverage",
-        `Research through ${fmtDate(d.research.checked)}. Each record carries its own review date.`,
+        `Research through ${fmtDate(d.research.checked)}. Source review dates remain in the export.`,
       ) +
       `<div class="method">
  <h2>Institutions</h2><p>${d.members.length} U.S. institutions have source profiles. A profile can exist without documented overseas operations. This selection does not include every organization on the USCIPP membership page.</p>${cites(d, [d.roster.source])}
@@ -1045,7 +1042,7 @@ function methodology(d, s) {
   if (s.page === "briefs")
     return (
       heading("Brief archive") +
-      `<div class="method">${d.editions?.length ? d.editions.map((ed) => `<article><h2>${e(ed.title || ed.date)}</h2><p>${e(ed.summary || "")}</p></article>`).join("") : empty("No published editions", "Browse the dated evidence in Latest.", link("updates", {}, "What changed " + icon("arrow", 15), "primary"))}</div>`
+      `<div class="method">${d.editions?.length ? d.editions.map((ed) => `<article><h2>${e(ed.title || ed.date)}</h2><p>${e(ed.summary || "")}</p></article>`).join("") : empty("No published editions", "Browse dated developments in News.", link("updates", {}, "News " + icon("arrow", 15), "primary"))}</div>`
     );
   return (
     heading("Methodology", "How to interpret the evidence.") +
@@ -1124,6 +1121,23 @@ export function canvas(d, s, scope) {
 export function dataCSV(d, s, scope) {
   const urls = (ids) => uniq(ids.map((id) => d.src.get(id)?.url)).join(" | ");
   if (s.page === "sources") return makeCSV(sourceList(d, s));
+  if (isDiscussion(s))
+    return makeCSV(
+      routeList(d, s).map((p) => {
+        const x = discussions[p.id];
+        return {
+          market: p.market,
+          service: x.line,
+          title: x.title,
+          local: x.finding,
+          sources: urls(x.local),
+          comparator: x.comparator,
+          publication: x.reference,
+          reference: x.url,
+          question: x.question,
+        };
+      }),
+    );
   if (s.page === "care")
     return makeCSV(
       routeList(d, s).map((x) => ({

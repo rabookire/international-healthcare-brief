@@ -1,3 +1,10 @@
+import {
+  linesFor,
+  discussions,
+  discussionLines,
+  isDiscussion,
+  destination,
+} from "./clinical.mjs";
 // All counts on the reader pass through this module. Event history, market research,
 // directory reach and registered operating relationships remain separate universes.
 import {
@@ -299,6 +306,12 @@ export function model({
       dated.get(source.url).add(source.date);
     }
   function sourceDate(url) {
+    // The ministry explicitly distinguishes publication from subsequent edits.
+    if (
+      url ===
+      "https://www.ontario.ca/page/out-country-ohip-covered-services-physicians"
+    )
+      return "Published Jan 31, 2024 · Updated Nov 30, 2026";
     const dates = dated.get(url);
     if (dates?.size === 1) return fmtDate([...dates][0]);
     if (dates?.size) return "";
@@ -570,17 +583,41 @@ export function marketGroups(rows, s, d) {
   );
 }
 export function routeList(d, s) {
+  if (isDiscussion(s))
+    return d.research.pathways.filter((p) => {
+      const x = discussions[p.id];
+      return (
+        x &&
+        (!s.country || s.country === p.market) &&
+        (!s.service || discussionLines(x).includes(s.service)) &&
+        searchFor(
+          [
+            p.market,
+            ...discussionLines(x),
+            x.title,
+            x.finding,
+            x.comparator,
+            x.question,
+            x.reference,
+          ].join(" "),
+          s.q,
+        )
+      );
+    });
   return d.research.pathways.filter(
     (p) =>
       (!s.country || p.market === s.country) &&
       d.regionMatchesMarket(p.market, s.region) &&
-      (!s.service || s.service === p.service) &&
-      (!s.channel || s.channel === p.channel) &&
+      (!s.service ||
+        s.service === p.service ||
+        linesFor(p).includes(s.service)) &&
+      (!s.channel || s.channel === p.channel || s.channel === destination(p)) &&
       (!s.kind || s.kind === p.basis) &&
       searchFor(
         [
           keyText(p.market),
           p.service,
+          ...linesFor(p),
           p.indication,
           p.payer,
           p.basis,
