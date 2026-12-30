@@ -1,3 +1,7 @@
+# News filters · December 30, 2026 · pre-merge review
+
+Tested PR #12 at `28a5083f8dac6ee93c4139edf3309b125ae71cab`. Generation checks, 68 Python tests, 105 JavaScript tests and formatting passed. The homepage still shows five stories. Upcoming events showed three conferences and nine listed roles. The Dana-Farber search isolated Tabletop 22 and exported the exhibitor source. The AD36 search excluded AD37 until back navigation. Combined date, institution, evidence and activity filters, market and institution links, comparison and empty-state recovery passed in Chromium. See [design QA](design-qa.md). These checks cover the staged reader.
+
 # IHB 2026-12-30.2 · weekly draft
 
 This backfill covers selected historical developments. It establishes a minimum inventory, with no claim of archive completeness or continuous monitoring.

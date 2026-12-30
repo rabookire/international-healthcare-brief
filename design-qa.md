@@ -1,5 +1,9 @@
 # International Healthcare Brief · map and market research
 
+## December 30, 2026 · News filters · PR #12
+
+Reviewed staged Chromium screenshots at 1440, 390 and 320 CSS pixels for revision `28a5083`. Dates stay aligned across filters. Conference roles stack on narrow screens and source links remain separate. Checked all five News views under a subdirectory at 1440×900, 1440×1024, 390×844, 320×800 and 720×450 with reduced motion. Escape restored focus to the history control. No horizontal overflow, page errors or HTTP failures appeared in those checks. Mobile widths and touch were emulated. Physical devices and screen readers were outside this pass.
+
 ## December 28, 2026 · reader 2026-12-28.2
 
 - Tested the staged GitHub Pages subdirectory in Chromium at 1440, 390 and 320 CSS pixels. Retested the homepage filters, keyboard and touch navigation, comparison, clinical research, updates, source links and demand downloads.
