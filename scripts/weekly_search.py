@@ -10,10 +10,10 @@ import re
 from urllib.parse import parse_qs, urlsplit
 
 if __package__:
-    from . import newsrooms, discovery_plan
+    from . import newsrooms, discovery_plan, search_budget
     from .research_review import private_path, cell
 else:
-    import newsrooms, discovery_plan
+    import newsrooms, discovery_plan, search_budget
     from research_review import private_path, cell
 
 
@@ -81,7 +81,7 @@ def reconcile(sources, receipts, previous=(), watch=(), changes=(), reviewed=())
             raise ValueError('Inconsistent search result')
         attempts[query] += 1
         host = query.split()[0][5:]
-        if query in watch:
+        if query in watch and not query.startswith('site:'):
             usable = [u for u in links if on_site(u, None)]
         else:
             usable = [url for url in links if on_site(url, host)]
@@ -118,7 +118,8 @@ def main():
     p.add_argument('--lookback', type=int, default=10)
     p.add_argument('--receipts', type=Path, help='Private JSON lines from this week’s searches')
     p.add_argument('--record', type=json.loads, help='Append one batch of search receipts to --receipts')
-    p.add_argument('--audit', choices=('rotation', 'full'), help='Add the market rotation or catch up every pair')
+    p.add_argument('--leads', type=Path, help='Private JSON array of up to five public lead searches')
+    p.add_argument('--audit', choices=('rotation', 'full', '450'), help='Add the market rotation or catch up every pair')
     p.add_argument('--snapshot', type=Path, help='Flag changed links from this scan when writing a report')
     p.add_argument('--reviewed', type=Path, help='Prior private decisions file for unchanged repeats')
     p.add_argument('--previous', type=Path, help='Flag returning URLs from a previous private report')
@@ -129,7 +130,17 @@ def main():
     with private_path(args.worklist).open(encoding='utf-8-sig', newline='') as f:
         sources = plan(newsrooms.registry(), csv.DictReader(f), args.as_of, args.lookback)
     audit = discovery_plan.watch(discovery_plan.stories(), args.as_of, args.lookback,
-                                 args.audit == 'full') if args.audit else []
+                                 args.audit == 'full') if args.audit in ('rotation','full') else []
+    if args.leads and args.audit != '450':
+        p.error('--leads requires --audit 450')
+    if args.audit == '450':
+        leads = json.loads(private_path(args.leads).read_text(encoding='utf-8')) if args.leads else []
+        # Keep the publisher control fixed even when an archive was manually checked.
+        for source in sources:
+            if not source['query']:
+                source['query'] = newsrooms.queries(source, args.as_of, args.lookback)
+        groups = search_budget.allocate(sources, discovery_plan.stories(), args.as_of, args.lookback, leads)
+        audit = [q for q in groups if groups[q] != 'publisher']
     receipts = []
     dest = private_path(args.receipts) if args.receipts else None
     if dest and (dest.exists() or args.record is None):
@@ -170,10 +181,13 @@ def main():
     if not args.report:
         print(json.dumps(result['pending'], ensure_ascii=False))
         return
+    if args.audit == '450':
+        search_budget.annotate(result, groups, receipts)
     dest = private_path(args.report)
     with os.fdopen(os.open(dest, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600), 'w', encoding='utf-8') as f:
         json.dump(result, f, ensure_ascii=False, indent=2)
-    detail = {'pending', 'unverified', 'ledger', 'seen_before', 'priority', 'market_audit', 'carry'}
+    detail = {'pending', 'unverified', 'ledger', 'seen_before', 'priority', 'market_audit', 'carry',
+              'groups', 'extra_only_urls', 'compare_links'}
     print(json.dumps({k: v for k, v in result.items() if k not in detail}))
     if result['gaps'] or result['audit_gaps']:
         raise SystemExit(1)

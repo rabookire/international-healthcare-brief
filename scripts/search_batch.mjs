@@ -10,7 +10,8 @@ export async function searchBatch(queries, search, checkpoint) {
         try {
           const response = await search({
             system2_search_query: [{ q, domains: domain ? [domain] : null }],
-            n_tokens: 3200,
+            n_tokens: 12000,
+            n_results: 30,
           });
           if (response.isError) return error;
           const raw = response.content.map((part) => part.text).join("\n");
