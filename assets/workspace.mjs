@@ -7,6 +7,8 @@ import {
   uniq,
   activities,
   facets,
+  newsTypes,
+  listings,
   hasActivity,
   matchesEventActivity,
   short,
@@ -51,6 +53,7 @@ import {
   external,
   publisher,
   timeline,
+  newsDate,
   recordList,
   detailLink,
   brand,
@@ -691,8 +694,20 @@ function explorer(d, s, scope) {
     profile && !s.tactic
       ? scope.active.filter((r) => hasActivity(d, r, "local"))
       : [];
+  const eventType =
+    profile &&
+    !scope.latest.length &&
+    ["upcoming", "past"].find((news) => listings(d, { ...s, news }).length);
+  const eventLink = eventType
+    ? link(
+        "updates",
+        { ...filteredView(s), news: eventType },
+        newsTypes[eventType],
+        "minor",
+      )
+    : "";
   const otherLinks = profile
-    ? `<div class="profile-tools">${representatives.length ? go({ tactic: "local", view: "map" }, "In-country representatives" + icon("arrow", 14), "minor") : ""}${link("compare", { peer: uniq([institution, ...s.peer]).slice(0, 3), country: s.country, region: s.region, tactic: s.tactic }, icon("compare", 15) + "Compare", "minor")}${link("sources", { institution: [institution] }, "Official sources " + icon("external", 14), "bare")}${share()}</div>`
+    ? `<div class="profile-tools">${eventLink}${representatives.length ? go({ tactic: "local", view: "map" }, "In-country representatives" + icon("arrow", 14), "minor") : ""}${link("compare", { peer: uniq([institution, ...s.peer]).slice(0, 3), country: s.country, region: s.region, tactic: s.tactic }, icon("compare", 15) + "Compare", "minor")}${link("sources", { institution: [institution] }, "Official sources " + icon("external", 14), "bare")}${share()}</div>`
     : "";
   const head = heading(
     title,
@@ -754,8 +769,8 @@ export function updatesPage(d, s, scope) {
         : "",
       toolbar(share(), download()),
     ) +
-    `<div class="list-controls">${qForm(s, "Search news")}</div>
- ${events.length ? timeline(events, d, { limit: s.limit }) + more(s, events.length, "updates") : empty("No dated activity matches", "Directory review dates are excluded from the timeline.")}`
+    `<div class="list-controls">${qForm(s, "Search news")}${selector("News type", "news", Object.entries(newsTypes), s.news, "All news")}</div>
+ ${events.length ? timeline(events, d, { limit: s.limit }) + more(s, events.length, "updates") : s.news === "upcoming" ? empty("No verified upcoming events match", "Only dated organizer listings appear here. Past listings do not confirm attendance.", go({ news: "past" }, "See past events", "secondary")) : empty("No dated activity matches", "Directory review dates are excluded from the timeline.")}`
   );
 }
 
@@ -1014,7 +1029,7 @@ export function recordPanel(r, d, s) {
  <p class="lead">${e(textOf(r, d))}</p>
  <dl class="fields">${field("Documented markets", marketsOf(r).join(", "))}${field(office ? "Contact location" : "Location", office?.location || r.city)}${field(r.status === "Closed/exited" ? "Original agreement announced" : "Announced", r.announcement_date && fmtDate(r.announcement_date))}${field("Operational since", r.operational_date && fmtDate(r.operational_date))}${field("Evidence", r.source_type + " · " + r.id)}</dl>
  ${caveat.length ? `<p class="caveat">${e(caveat.join(" "))}</p>` : ""}
- ${r.events.length ? `<h3>Dated activity</h3>${r.events.map((x) => `<p>${external(x.source_url, (x.date_kind === "report" ? "Reported " : "") + fmtDate(x.date))} ${e(x.summary)}</p>`).join("")}` : ""}
+ ${r.events.length ? `<h3>Dated activity</h3><div class="care-dates">${r.events.map(milestone).join("")}</div>` : ""}
  ${related.length ? `<h3>Related work</h3>${related.map((x) => detailLink(x, e(x.summary) + " " + icon("right", 15), "side-link")).join("")}` : ""}
  ${!caveat.includes(r.analysis.replace(/^Analysis:\s*/, "")) ? `<h3>Analysis</h3><p>${e(r.analysis.replace(/^Analysis:\s*/, ""))}</p>` : ""}
  <h3>Sources</h3>
@@ -1024,16 +1039,20 @@ export function recordPanel(r, d, s) {
    .map((m) => marketLink(m, e(m) + " " + icon("arrow", 15), "minor"))
    .join("")}${share()}</div>`;
 }
+function milestone(ev) {
+  const dateKind = ev.dateKind || ev.date_kind || "report";
+  const basis = dateKind === "report" ? "Report date" : "Event date";
+  const source = ev.source || ev.source_url;
+  const status = ev.corroboration ? "Supporting source" : ev.status;
+  return `<article class="milestone"><div>${newsDate({ date: ev.date, dateKind })}<span class="date-basis">${basis}</span>${status ? pill(status) : ""}</div><p>${e(ev.summary)}</p>${external(source, ev.publisher || publisher(source))}</article>`;
+}
 function historyPanel(r, d) {
   return `${detailHead(r, d)}<div class="flags">${tags(r, d, true)}</div><p class="lead">${e(r.summary)}</p><p class="caveat">${e(r.limit)}</p>
  ${r.access_note ? `<p class="sub">${e(r.access_note)}</p>` : ""}<div class="care-dates">${[
    ...r.events,
  ]
    .sort((a, b) => b.date.localeCompare(a.date))
-   .map(
-     (ev) =>
-       `<article><div><time>${ev.dateKind === "report" ? "Reported " : ""}${e(fmtDate(ev.date))}</time>${pill(ev.corroboration ? "Supporting source" : ev.status)}</div><p>${e(ev.summary)}</p>${external(ev.source, ev.publisher)}</article>`,
-   )
+   .map(milestone)
    .join("")}</div>
  ${r.related && d.links.has(r.related) ? detailLink(d.links.get(r.related), e("Related record " + r.related) + " " + icon("arrow", 15), "side-link") : ""}
  <div class="detail-footer">${marketsOf(r)
@@ -1086,6 +1105,7 @@ function methodology(d, s) {
     `<div class="method">
  <h2>Operational reach</h2><p>The map counts distinct U.S. institutions per market with at least one supported operating relationship or listed current patient service. Remote service counts as market reach. A physical office requires separate evidence.</p>
  <h2>Milestones</h2><p>One agreement retains one ID across signings and later developments. Shared agreements appear in each partner’s profile. A delivered service proves work at that time. It does not establish a continuing contract. Agreements, announced projects and unknown status do not add operating locations.</p>
+ <h2>News filters</h2><p>Business moves include agreements and selected operational changes. People moves cover international leadership and representation. Event listings show scheduled roles through the last local day. A stand or sponsorship alone establishes neither attendance nor a local operation. Coverage is selective.</p>
  <h2>Referral evidence</h2><p>A verified referral link requires an explicit documented pathway. A payer directory, training program, flight or hospital partnership alone cannot establish a referral, funded case or patient volume. A new local capability does not close a route without payer evidence.</p>
  <h2>Demand</h2><p>Applications, referrals, patients and completed treatments differ. Spending, allocations and medical travel are separate series. U.S. shares use matched measures, periods and coverage. A dash marks an unavailable figure. Scenarios use only the reader’s inputs and are omitted from links and exports.</p>
  <h2>Sources and dates</h2><p>Each fact links to its publisher. Checked dates record editorial review. A report date marks when the source described the activity. Primary documents take precedence over search results or social posts. Official organization posts can establish announcements after review. Posts by individuals require independent corroboration and stay out of the index.</p>
@@ -1194,10 +1214,20 @@ export function dataCSV(d, s, scope) {
         markets: marketsOf(rel).join(" | "),
         partner: rel.partner,
         date: ev.date,
+        ...(s.news === "past" || s.news === "upcoming"
+          ? {
+              end: ev.end || "",
+              dates_source: ev.dates || "",
+              participation:
+                ev.reports?.map((r) => r.summary).join(" | ") || "",
+              participation_sources:
+                ev.reports?.map((r) => r.source).join(" | ") || "",
+            }
+          : {}),
         precision: ev.dateKind,
         status: ev.status,
         summary: ev.summary,
-        source: ev.source,
+        source: ev.citations?.map((c) => c.url).join(" | ") || ev.source,
         scope: rel.limit || rel.scope_note,
       })),
     );

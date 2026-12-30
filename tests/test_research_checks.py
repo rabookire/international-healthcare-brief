@@ -173,3 +173,27 @@ class ReviewQueue(unittest.TestCase):
         self.assertEqual(len(rows), 1)
         self.assertNotIn('example-private-person', str(rows))
         self.assertEqual(rows[0][4], 'Manual review')
+
+class NewsEvidence(unittest.TestCase):
+    def test_only_reviewed_editions_and_resolvable_milestones(self):
+        original = data('market-research')
+        tracker = data('tracker')
+        read = generate.read_json
+        for field, value in [
+            ('end', '2026-10-19'), ('zone', 'unknown'), ('source', 'missing'),
+            ('roles', [{'institution': 'Mayo Clinic', 'role': 'Sponsor', 'citation': 'missing'}]),
+            ('roles', [{'institution': 'Mayo Clinic', 'role': 'Sponsor', 'citation': 'itic-americas-27'}]),
+            ('roles', original['newsEvents'][0]['roles'] * 2),
+            ('roles', [{'institution': 'Unknown', 'role': 'Sponsor'}]),
+            ('move', {'IHB-0001': {'2026-04-02': 'people'}}),
+        ]:
+            with self.subTest(field=field):
+                changed = copy.deepcopy(original)
+                if field == 'move':
+                    changed['newsMoves'] = value
+                else:
+                    changed['newsEvents'][0][field] = value
+                def load(path, default):
+                    return changed if path.name == 'market-research.json' else read(path, default)
+                with patch.object(generate, 'read_json', load), self.assertRaises(generate.DataError):
+                    research_checks.validate(ROOT, tracker, generate)
