@@ -1,6 +1,6 @@
 # The Shirley Ryan AbilityLab
 
-Last verified: Not yet verified. Inventory as of 2026-12-28.
+Last verified: Not yet verified. Inventory as of 2026-12-30.
 
 [Interactive profile](./index.html?institution=The%20Shirley%20Ryan%20AbilityLab) · [Map slice](../map/?institution=The%20Shirley%20Ryan%20AbilityLab) · [All institutions](../institutions/)
 

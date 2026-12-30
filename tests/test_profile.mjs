@@ -82,13 +82,13 @@ test("profile updates use sourced dates, honor filters, and never date an undate
   );
   assert.deepEqual(
     recentDevelopments(clinic).map((r) => r.id),
-    ["IHB-0003", "IHB-0256", "IHB-0017"],
+    ["IHB-0003", "IHB-0256", "IHB-0002"],
   );
   assert.deepEqual(
     recentDevelopments(filterRecords(clinic, state({ tactic: "T6" }))).map(
       (r) => r.id,
     ),
-    ["IHB-0008"],
+    ["IHB-0008", "IHB-0012"],
   );
   assert.equal(
     recentDevelopments(

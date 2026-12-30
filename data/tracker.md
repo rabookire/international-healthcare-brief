@@ -2,7 +2,7 @@
 
 [Sortable, filterable tracker](./index.html) · [Interactive map](../map/) · [Canonical CSV](./tracker.csv)
 
-165 sourced records. Generated from tracker.csv; inventory as of 2026-12-28. Unknown is not an absence of activity.
+165 sourced records. Generated from tracker.csv; inventory as of 2026-12-30. Unknown is not an absence of activity.
 
 | Record | Institution | Country | Region | Activity | Lifecycle | Source |
 | --- | --- | --- | --- | --- | --- | --- |

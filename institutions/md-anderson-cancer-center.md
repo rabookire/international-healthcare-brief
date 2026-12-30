@@ -1,6 +1,6 @@
 # MD Anderson Cancer Center
 
-Last verified: 2026-12-27. Inventory as of 2026-12-28.
+Last verified: 2026-12-27. Inventory as of 2026-12-30.
 
 [Interactive profile](./index.html?institution=MD%20Anderson%20Cancer%20Center) · [Map slice](../map/?institution=MD%20Anderson%20Cancer%20Center) · [All institutions](../institutions/)
 
@@ -45,9 +45,9 @@ Source scope: Hospiten describes ongoing collaboration in Madrid. The affiliatio
 
 ## Coverage notes
 
-4 indexed sources for this institution. 2 registered relationships across all statuses. 0 supplemental histories.
+6 indexed sources for this institution. 2 registered relationships across all statuses. 2 supplemental histories.
 
-The historical review covers selected material developments. Verify individual record dates before comparing periods.
+Selected 2024–2026 milestones reviewed. Earlier coverage and research partnerships remain incomplete.
 
 Open sourcing gaps:
 

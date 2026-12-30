@@ -565,3 +565,40 @@ test("Compare uses dedicated selectors without redundant institution chips", asy
   );
   assert.equal(r.all('[data-remove-key="institution"]').length, 0);
 });
+
+test("Classic opt-in survives map boot and tracker navigation without changing asset URLs", async (t) => {
+  const r = await reader(t, "?reader=classic");
+  assert.ok(r.$("#world-map"));
+  assert.equal(
+    new URL(r.w.location.href).searchParams.get("reader"),
+    "classic",
+  );
+  const tracker = await reader(t, "data/?reader=classic");
+  const map = new URL(tracker.$(".result-tools a").href);
+  assert.equal(map.searchParams.get("reader"), "classic");
+  assert.ok(map.pathname.endsWith("/map/"));
+  assert.ok(tracker.requests.every((path) => !path.includes("reader=")));
+  assert.ok(
+    tracker
+      .all(".app-nav a")
+      .every((a) => new URL(a.href).searchParams.get("reader") === "classic"),
+  );
+});
+
+test("Classic methodology keeps the reader on coverage links only", async (t) => {
+  const r = await reader(t, "methodology/?reader=classic");
+  const links = r.all("main .prose a");
+  assert.ok(links.length);
+  const coverage = links.filter((a) => a.pathname.endsWith("/coverage/"));
+  assert.ok(coverage.length);
+  assert.ok(
+    coverage.every(
+      (a) => new URL(a.href).searchParams.get("reader") === "classic",
+    ),
+  );
+  assert.ok(
+    links
+      .filter((a) => a.origin !== r.w.location.origin)
+      .every((a) => !a.href.includes("reader=classic")),
+  );
+});

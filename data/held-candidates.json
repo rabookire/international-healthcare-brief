@@ -133,7 +133,8 @@
     "source_url": "https://pnu.edu.sa/en/MediaCenter/News/Pages/NewsDetails.aspx?RequestID=867",
     "source_type": "Primary",
     "evidence": "The university says the parties signed an MOU in Riyadh on January 25, 2026. The framework includes improving healthcare delivery at the university and providing specialized consulting services, alongside training and research.",
-    "reason": "Opened source establishes a signed general framework and says it aims to improve healthcare delivery and provide consulting, but does not establish an executed service contract, committed work program, implementation date or named hospital operational deliverable. Held pending a specific operational work-program commitment."
+    "reason": "Opened source establishes a signed general framework and says it aims to improve healthcare delivery and provide consulting, but does not establish an executed service contract, committed work program, implementation date or named hospital operational deliverable. Held pending a specific operational work-program commitment.",
+    "resolution": "2026-12-30: Saudi Press Agency reported a specific women’s health research program in November. See sa-pnu-mgb. The original January framework alone remains outside News."
   },
   {
     "institution": "Boston Children's Hospital",
@@ -161,7 +162,8 @@
     "candidate": "Abu Dhabi gene editing capabilities agreement,June 2026",
     "source_url": "https://www.chop.edu/news/department-health-abu-dhabi-and-childrens-hospital-philadelphia-launch-strategic-collaboration",
     "source_date": "2026-06-24",
-    "reason": "Available description is specialized training/research; no verified operational facility/care delivery commitment. Primary article 403."
+    "reason": "Available description is specialized training/research; no verified operational facility/care delivery commitment. Primary article 403.",
+    "resolution": "2026-12-30: Verified training commitment in the CHOP release and the Abu Dhabi announcement. See ae-chop-genetics. No care delivery inferred."
   },
   {
     "institution": "Cedars-Sinai",

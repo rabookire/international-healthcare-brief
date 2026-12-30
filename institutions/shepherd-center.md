@@ -1,6 +1,6 @@
 # Shepherd Center
 
-Last verified: Not yet verified. Inventory as of 2026-12-28.
+Last verified: Not yet verified. Inventory as of 2026-12-30.
 
 [Interactive profile](./index.html?institution=Shepherd%20Center) · [Map slice](../map/?institution=Shepherd%20Center) · [All institutions](../institutions/)
 

@@ -56,7 +56,24 @@ const ROOT = new URL(document.body.dataset.root, location.href),
   page = document.body.dataset.page,
   main = document.querySelector("#main"),
   dialog = document.querySelector("#record-dialog");
-const url = (p = "") => new URL(p, ROOT).href;
+const classic =
+  new URLSearchParams(location.search).get("reader") === "classic";
+const url = (p = "") => {
+  const target = new URL(p, ROOT);
+  if (
+    classic &&
+    target.origin === ROOT.origin &&
+    target.pathname.startsWith(ROOT.pathname) &&
+    target.pathname.endsWith("/")
+  )
+    target.searchParams.set("reader", "classic");
+  return target.href;
+};
+function currentURL() {
+  const query = new URLSearchParams(stateQuery(state));
+  if (classic) query.set("reader", "classic");
+  return location.pathname + (query.size ? "?" + query : "");
+}
 const stateOptions = { defaultView: page === "institutions" ? "map" : "list" };
 const currentReader = [
   "home",
@@ -160,12 +177,7 @@ function change(patch, replace = false) {
   state = { ...state, ...patch };
   if (page === "markets" && ("country" in patch || "region" in patch))
     marketSelected = [];
-  const q = stateQuery(state);
-  history[replace ? "replaceState" : "pushState"](
-    null,
-    "",
-    location.pathname + (q ? "?" + q : ""),
-  );
+  history[replace ? "replaceState" : "pushState"](null, "", currentURL());
   selectedMarket = "";
   render();
   const target = focus
@@ -314,11 +326,7 @@ function legend() {
 function countryPanel() {}
 
 function replaceRecordURL() {
-  history.replaceState(
-    null,
-    "",
-    location.pathname + (stateQuery(state) ? "?" + stateQuery(state) : ""),
-  );
+  history.replaceState(null, "", currentURL());
 }
 function selectMapRecord(id, { focus = false, market = "" } = {}) {
   const r = visible.find((r) => r.id === id);
@@ -1023,7 +1031,7 @@ async function renderBriefs() {
     try {
       const response = await fetch(url("briefs/" + edition + ".md"));
       if (!response.ok) throw Error("edition");
-      main.innerHTML = `<article class="prose"><a href="${url("briefs/")}">← Brief archive</a>${parseMarkdown(await response.text(), url("briefs/" + edition + ".md"))}</article>`;
+      main.innerHTML = `<article class="prose"><a href="${url("briefs/")}">← Brief archive</a>${parseMarkdown(await response.text(), url("briefs/" + edition + ".md"), url)}</article>`;
     } catch {
       main.innerHTML =
         '<p class="notice">The edition could not load. <a href="' +
@@ -1047,7 +1055,7 @@ async function renderMethodology() {
   try {
     const r = await fetch(url("METHODOLOGY.md"));
     if (!r.ok) throw Error("methodology");
-    main.innerHTML = `<article class="prose">${parseMarkdown(await r.text(), url("METHODOLOGY.md"))}</article>`;
+    main.innerHTML = `<article class="prose">${parseMarkdown(await r.text(), url("METHODOLOGY.md"), url)}</article>`;
   } catch {
     main.innerHTML =
       '<p class="notice">The methodology could not load. <a href="' +
@@ -1089,11 +1097,7 @@ dialog.addEventListener("close", () => {
         window.matchMedia?.("(max-width: 760px)").matches))
   ) {
     state.record = "";
-    history.replaceState(
-      null,
-      "",
-      location.pathname + (stateQuery(state) ? "?" + stateQuery(state) : ""),
-    );
+    history.replaceState(null, "", currentURL());
   }
 });
 dialog.addEventListener("click", (ev) => {

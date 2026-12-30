@@ -1,3 +1,25 @@
+# IHB 2026-12-30.2 · weekly draft
+
+This backfill covers selected historical developments. It establishes a minimum inventory, with no claim of archive completeness or continuous monitoring.
+
+| News period | Before PR | First review | Fallback additions | Draft |
+| --- | ---: | ---: | ---: | ---: |
+| 2024 | 12 | 18 | 7 | 37 |
+| 2025 | 24 | 17 | 17 | 58 |
+| 2026 | 62 | 9 | 10 | 81 |
+| Total | 98 | 44 | 34 | 176 |
+
+- Reviewed 44 initial leads and added 34 distinct milestones from follow-up searches under [the editorial criteria](METHODOLOGY.md). The March 26, 2025 UPMC release refines the previously month-only Croatia opening. Count it once. The tracker retains 165 records including 157 operational records. The source index now contains 1,094 entries.
+- The initial scan read 181 of 341 registry pages directly. Matched the remaining 160 rows to publisher and counterparty searches covering 22 U.S. pages, 61 partner pages, 67 payer or authority pages, four health ministries and six U.S. embassies. Embassy scans encountered access denials. Search indexes can omit releases and return older material. No claim of full coverage follows from a completed search.
+- Opened all four previously intermittent Mount Sinai releases in Chrome and checked the text. Ramaiah signed for specialty development and joint reviews (Jul 12, 2024). Guyana’s five-year extension was signed (Mar 25, 2025). Grenada signed for hospital development advice (May 15, 2025). Guyana launched its digital health training institute (Dec 15, 2025).
+- Check Qatar’s planned cardiac referrals to Los Angeles separately from the nursing partnership and transplant program. Use the Apr 30, 2025 release date for the cardiac agreement. Sidra’s internal dateline conflicts with its header. Bahrain’s heart and lung transplant memorandum names Abu Dhabi. Neither announcement verifies completed patient transfers.
+- Quebec RAMQ’s U.S. rows cover distinct individuals and authorized amounts by service year. The top-ten table supplies no all-country denominator. Both years are provisional because of billing lag, so omit the trend. Ecuador’s allocation, Sint Maarten’s provider contract and China’s assistance program have different scopes. None establishes U.S. volume.
+- Review the Adani plans in India as one announcement covering two hospitals with Mayo advising. The new ISMETT 2 design approval is separate from expansion of the existing Palermo hospital.
+- Review the plans for Brody, Limerick and London under News. The Brody opening stays separate from the plan. Shalamar reported opening its women’s health center and construction started in Tashkent. These changes concern facility stage. The U.S. roles remain advisory.
+- The Singapore ECG study has month precision. Use the Grenada project authority’s date for the groundbreaking.
+- Oman correction, Dec 30, 2026. The 2024 annual report, table 9-40, shows 1,682 cases including 1,113 inside Oman. The corrected overseas total is 569. The 2025 destination table gives 398 overseas approvals, including one U.S. orthopedic referral. These measures do not establish completed travel.
+- Bermuda’s FY2021/22 claims show 9,030 people and $95.71 million in overseas reimbursement. The reported U.S. share of care cannot be applied to either figure. See the Health Council brief, pp. 3–5.
+
 # IHB 2026-12-28.2 · pre-merge review
 
 The December 25–28 check ended at 08:50:59 ET on December 28. It covered 19 priority institutions and included conference sources. Of 214 daily links, 27 were inconclusive and 15 inaccessible. Organization posts and some newsrooms remain incomplete. The additions below document earlier events. No new edition was issued.

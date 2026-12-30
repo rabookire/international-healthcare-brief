@@ -149,11 +149,23 @@ def validate(root, tracker, g):
         if key:
             require(matches(key, rel.get('market')) and set(names).intersection(records[key]['institutions']),
                     'history record mismatch')
+        if 'localAppointment' in rel:
+            require(rel['localAppointment'] is True and key and 'T6' in rel['activity']
+                    and len(rel.get('markets', [rel['market']])) == 1,
+                    'a local appointment must identify a single market and associated service')
         require(isinstance(rel.get('events'), list) and rel['events'], 'empty history')
         for event in rel['events']:
             required(event, 'publisher summary source', 'historical event')
             require(event.get('dateKind') in ('event', 'report'), 'invalid event date basis')
             require(event.get('status') in ('Announced', 'Signed', 'Delivered', 'Listed',
                     'Referral', 'Rule', 'Statistics', 'Update'), 'unknown event status')
+            if 'facilityPlan' in event:
+                require(event['facilityPlan'] is True and event['status'] == 'Announced'
+                        and not event.get('corroboration') and 'plans to build' in event['summary'].lower(),
+                        'facility plans must explicitly describe a planned build')
+            if 'tactics' in event:
+                tags = event['tactics']
+                require(isinstance(tags, list) and tags and all(t in rel['activity'] for t in tags),
+                        'event tactics must belong to the relationship')
             dated(event.get('date'), rel['checked'])
             url(event['source'], 'historical event')

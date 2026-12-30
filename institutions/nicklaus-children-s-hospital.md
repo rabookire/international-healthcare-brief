@@ -1,6 +1,6 @@
 # Nicklaus Children’s Hospital
 
-Last verified: 2026-12-27. Inventory as of 2026-12-28.
+Last verified: 2026-12-27. Inventory as of 2026-12-30.
 
 [Interactive profile](./index.html?institution=Nicklaus%20Children%E2%80%99s%20Hospital) · [Map slice](../map/?institution=Nicklaus%20Children%E2%80%99s%20Hospital) · [All institutions](../institutions/)
 

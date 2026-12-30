@@ -1,3 +1,4 @@
+import { contextOnly, discussions, isDiscussion } from "./clinical.mjs";
 import {
   alpha,
   number,
@@ -5,6 +6,9 @@ import {
   inPeriod,
   uniq,
   activities,
+  facets,
+  hasActivity,
+  matchesEventActivity,
   short,
   regions,
   keyText,
@@ -53,12 +57,12 @@ import {
   help,
   tags,
   activityTitle,
+  activityNames,
   textOf,
   chips,
   base,
 } from "./elements.mjs";
 import {
-  marketInsight,
   marketPage,
   carePage,
   sourcePage,
@@ -80,8 +84,8 @@ export const widePages = [
 const sections = [
   ["home", "Explore"],
   ["compare", "Compare"],
-  ["care", "Clinical access"],
-  ["updates", "Latest"],
+  ["care", "Clinical Opportunities"],
+  ["updates", "News"],
 ];
 const rowsByReach = (d, rows, ctx = []) => profileRank(d.members, rows, ctx);
 const mainPage = (s) =>
@@ -122,7 +126,6 @@ const sectionLinks = (s, menu = false) =>
                 country: s.country,
                 tactic: s.tactic,
                 region: s.region,
-                evidence: s.evidence,
               }
             : p === "care" || p === "sources"
               ? { country: s.country }
@@ -197,41 +200,10 @@ const evidenceSwitch = (s) =>
   `<label class="evidence-switch"><input type="checkbox" data-switch="evidence" ${s.evidence ? "checked" : ""}><span class="toggle"></span><span>Include other evidence</span></label>`;
 const groupActive = (s, key, value) =>
   key === "institution" ? s.institution.includes(value) : s[key] === value;
-function quickRank(d, s, scope) {
-  const selected = { ...s, institution: [] };
-  const ranking = rowsByReach(d, narrow(d, d.official, selected))
-    .map((r) => ({
-      ...r,
-      reach: uniq(r.rows.flatMap((a) => visibleMarkets(a, selected, d))).length,
-    }))
-    .sort((a, b) => b.reach - a.reach || b.rows.length - a.rows.length);
-  const top = ranking.filter((x) => x.reach).slice(0, 5),
-    max = top[0]?.reach;
-  const unit = s.country ? "records" : "markets";
-  return `<section class="rail-rank"><div class="rail-subhead"><h2>${s.country ? "Institutions" : "Markets served"}</h2>${help("How institutions are ordered", "Ordered by distinct markets with an operational record in this selection. Within one market the bars show operational records. These counts reflect public coverage and cannot establish patient volume.")}</div>
- ${top
-   .map((r) => {
-     const val = s.country ? r.rows.length : r.reach;
-     return go(
-       {
-         institution: s.institution.includes(r.name) ? [] : [r.name],
-         page: "home",
-         section: "overview",
-         view: "map",
-       },
-       `<span>${e(short(r.name))}</span><b>${val}</b>${gridBar(val, s.country ? top[0].rows.length : max)}`,
-       "rank-line",
-       `aria-pressed="${s.institution.includes(r.name)}" aria-label="${e(r.name)}, ${val} ${unit}"`,
-     );
-   })
-   .join("")}
- ${link("institutions", {}, "View all " + d.members.length + " institutions " + icon("arrow", 14), "minor")}</section>`;
-}
 export function rail(d, s, scope, mobile = false) {
   const market = s.country || s.region,
     inst = s.institution.map(short).join(", ");
   const deeper =
-    s.page === "updates" ||
     s.page === "tracker" ||
     (s.page === "markets" && s.country && s.section === "presence");
   return `<div class="filter-stack">
@@ -248,7 +220,7 @@ export function rail(d, s, scope, mobile = false) {
  }
  ${s.q || s.from || s.to || s.year ? clearCriteria(s, d, true) : ""}
  </div>
- ${mobile ? btn("apply-filters", "Show results " + icon("arrow", 15), "primary full") : quickRank(d, s, scope)}
+ ${mobile ? btn("apply-filters", "Show results " + icon("arrow", 15), "primary full") : ""}
 `;
 }
 export function advanced(s, d) {
@@ -377,7 +349,7 @@ export function pickerContent(d, s, key, q = "", peers = []) {
         key === "peer" ? "peer" : "institution",
         m.name,
         m.name,
-        m.reach ? m.reach + " markets" : "Sources",
+        "",
         key === "peer"
           ? peers.includes(m.name)
           : s.institution.includes(m.name),
@@ -389,7 +361,7 @@ export function pickerContent(d, s, key, q = "", peers = []) {
   if (universe || key === "tactic") {
     group(
       "Activities",
-      Object.entries(activities)
+      Object.entries(facets)
         .filter(([t, l]) => search(t, l))
         .map(([t, l]) => choiceRow("tactic", t, l, "", s.tactic === t)),
       universe ? 4 : 150,
@@ -420,16 +392,17 @@ export function pickerContent(d, s, key, q = "", peers = []) {
         ),
       5,
     );
+    const sourceLimit = 4;
     group(
       "Sources",
-      sourceList(d, { q }).map((c) =>
+      sourceList(d, { q }, sourceLimit).map((c) =>
         go(
           { source: c.id },
           `<span>${e(c.title)}</span><small>${e(c.market)}</small>${icon("right", 14)}`,
           "choice-row",
         ),
       ),
-      4,
+      sourceLimit,
     );
   }
   return (
@@ -506,7 +479,7 @@ function recordsPage(d, s, scope) {
      ["recent", "Event date"],
      ["market", "Market"],
      ["institution", "Institution"],
-     ["verified", "Last checked"],
+
      ["activity", "Activity"],
    ],
    s.sort || "recent",
@@ -514,7 +487,7 @@ function recordsPage(d, s, scope) {
    "inline-select",
  )}${s.page === "tracker" ? "" : download()}</div>
  ${evidenceTable(d, s, scope)}
- ${rows.length ? `<div class="record-head"><span>Institution &amp; market</span><span>Operational relationship</span><span>Checked</span><span></span></div>${recordList(rows.slice(0, s.limit), d, s)}${more(s, rows.length, "records")}` : empty("No operational records match", "A market may still have clinical, payer or historical evidence.")}
+ ${rows.length ? `<div class="record-head"><span>Institution &amp; market</span><span>Operational relationship</span><span>Source date</span><span></span></div>${recordList(rows.slice(0, s.limit), d, s)}${more(s, rows.length, "records")}` : empty("No operational records match", "A market may still have clinical, payer or historical evidence.")}
  ${
    scope.context.length
      ? `<section class="topic">${sectionTitle("Other documented activity", link("updates", filteredView(s), "View timeline " + icon("arrow", 15), "minor"))}${timeline(
@@ -596,10 +569,10 @@ function groupTable(d, s, scope, all = false) {
 function summaryStrip(d, s, scope) {
   const focus = s.institution[0];
   const viewScope = scope.active;
-  const t6 = viewScope.filter((r) => tagsOf(r).includes("T6"));
+  const t6 = viewScope.filter((r) => hasActivity(d, r, "local"));
   const coverage = uniq(t6.flatMap((r) => visibleMarkets(r, s, d)));
   const headline =
-    s.tactic === "T6"
+    s.tactic === "local"
       ? "Representative coverage"
       : s.tactic
         ? "Institutions by reach"
@@ -609,10 +582,10 @@ function summaryStrip(d, s, scope) {
   if (!headline) return "";
   const entries =
     focus && !s.tactic
-      ? Object.entries(activities)
+      ? Object.entries(facets)
           .map(([t, v]) => [
             v,
-            viewScope.filter((r) => tagsOf(r).includes(t)).length,
+            viewScope.filter((r) => hasActivity(d, r, t)).length,
             { tactic: t },
           ])
           .filter((x) => x[1])
@@ -624,7 +597,7 @@ function summaryStrip(d, s, scope) {
             uniq(r.rows.flatMap((a) => visibleMarkets(a, s, d))).length,
             { institution: [r.name] },
           ]);
-  return `<div class="strat-panel">${sectionTitle(headline, "", s.tactic === "T6" ? `${coverage.length} markets · ${t6.length} listings. Offices and remotely served markets are labeled separately.` : focus && !s.tactic ? "Operational records by activity. A record can support multiple strategies." : "Markets with operational records.")}<div class="strat-bars">${entries
+  return `<div class="strat-panel">${sectionTitle(headline, "", s.tactic === "local" ? `${coverage.length} markets · ${t6.length} listings. Includes offices and local liaisons.` : focus && !s.tactic ? "Operational records by activity. A record can support multiple strategies." : "Markets with operational records.")}<div class="strat-bars">${entries
     .slice(0, 8)
     .map(([name, count, patch]) =>
       go(
@@ -640,11 +613,11 @@ function institutionDirectory(d, s, scope) {
     (x) => !s.q || searchFor(keyText(x.name), s.q),
   );
   if (s.sort === "az") rank.sort((a, b) => alpha(a.name, b.name));
-  const max = Math.max(...rank.map((x) => x.reach));
+
   return (
     heading(
       "Institutions",
-      `${d.members.length} institutions in scope · Ranked by documented operational reach.`,
+      `${d.members.length} institutions in scope`,
       link("compare", {}, "Compare " + icon("compare", 16), "secondary"),
     ) +
     `<div class="list-controls">${qForm(s, "Search institutions")}${selector(
@@ -658,7 +631,7 @@ function institutionDirectory(d, s, scope) {
       null,
       "inline-select",
     )}</div>
- <div class="group-head"><span>Institution</span><span>Selected markets</span><span>Markets</span><span></span></div>
+ <div class="group-head"><span>Institution</span><span>Selected markets</span><span></span><span></span></div>
  ${rank
    .slice(0, s.limit)
    .map((r) =>
@@ -669,7 +642,7 @@ function institutionDirectory(d, s, scope) {
            .slice(0, 4)
            .join(", ") ||
            (r.context ? "Dated work documented" : "Source directory"),
-       )}</span><span class="group-value">${gridBar(r.reach, max)}<b>${r.reach || "—"}</b></span>${icon("right", 15)}`,
+       )}</span><span></span>${icon("right", 15)}`,
        "group-row",
        { ...filteredView(s), q: "", institution: [r.name] },
      ),
@@ -685,14 +658,10 @@ function activityDirectory(d, s, scope) {
       "Activity types",
       "Primary and secondary activities count once per record in each row.",
     ) +
-    `<div class="activity-types">${Object.entries(activities)
+    `<div class="activity-types">${Object.entries(facets)
       .map(([id, title]) => {
-        const current = scope.active.filter(
-          (r) => tagsOf(r).includes(id) || (id === "txn" && r.transaction),
-        );
-        const events = scope.context.filter(
-          (r) => tagsOf(r).includes(id) || (id === "txn" && r.transaction),
-        );
+        const current = scope.active.filter((r) => hasActivity(d, r, id));
+        const events = scope.context.filter((r) => hasActivity(d, r, id));
         return link(
           "activity",
           { ...filteredView(s), tactic: id },
@@ -720,22 +689,20 @@ function explorer(d, s, scope) {
     "Global footprint";
   const representatives =
     profile && !s.tactic
-      ? scope.active.filter((r) => tagsOf(r).includes("T6"))
+      ? scope.active.filter((r) => hasActivity(d, r, "local"))
       : [];
   const otherLinks = profile
-    ? `<div class="profile-tools">${representatives.length ? go({ tactic: "T6", view: "map" }, `Representatives · ${uniq(representatives.flatMap((r) => visibleMarkets(r, s, d))).length} markets` + icon("arrow", 14), "minor") : ""}${link("compare", { peer: uniq([institution, ...s.peer]).slice(0, 3), country: s.country, region: s.region, tactic: s.tactic }, icon("compare", 15) + "Compare", "minor")}${link("sources", { institution: [institution] }, "Official sources " + icon("external", 14), "bare")}${share()}</div>`
+    ? `<div class="profile-tools">${representatives.length ? go({ tactic: "local", view: "map" }, "In-country representatives" + icon("arrow", 14), "minor") : ""}${link("compare", { peer: uniq([institution, ...s.peer]).slice(0, 3), country: s.country, region: s.region, tactic: s.tactic }, icon("compare", 15) + "Compare", "minor")}${link("sources", { institution: [institution] }, "Official sources " + icon("external", 14), "bare")}${share()}</div>`
     : "";
   const head = heading(
     title,
-    countLine(s, scope),
+    profile ? "" : countLine(s, scope),
     "",
     s.page === "institutions"
       ? link("institutions", {}, icon("prev", 14) + "Institutions", "back")
       : "",
   );
-  const context = scope.latest.filter(
-    (ev) => ev.rel.markets || ev.rel.status === "Operational",
-  );
+  const context = scope.latest.filter((ev) => ev.date && ev.source);
   const pastExits =
     s.tactic === "txn" &&
     scope.evidence.some(
@@ -753,8 +720,8 @@ function explorer(d, s, scope) {
  ${pastExits ? link("updates", { ...filteredView(s), evidence: true, kind: "Closed/exited" }, "View past exits " + icon("arrow", 15), "side-link") : ""}
  ${!hasMap && !profile && !context.length && !pastExits && !s.evidence ? empty("No matching activity", "Try a different market or institution.") : ""}
  ${
-   scope.active.length && s.tactic === "T6" && profile
-     ? `<section class="topic">${sectionTitle("Representative coverage", download(), "Markets served, including remote and shared representation.")}
+   scope.active.length && s.tactic === "local" && profile
+     ? `<section class="topic">${sectionTitle("Representative coverage", download(), "Offices and local liaisons only.")}
  ${recordList(
    scope.active
      .slice()
@@ -766,8 +733,8 @@ function explorer(d, s, scope) {
      : ""
  }
  ${!scope.active.length && !context.length && !pastExits && profile ? empty("No matching activity", "Search the member’s international program and newsroom for other evidence.", link("sources", { institution: [institution] }, "Institution sources " + icon("arrow", 14), "minor")) : ""}
- ${!home && (!profile || s.tactic !== "T6") && scope.active.length ? summaryStrip(d, s, scope) : ""}
-  ${context.length || home ? `<div class="after-map ${home ? "has-insight" : ""}"><section>${sectionTitle("What changed", link("updates", filteredView(s), "All updates " + icon("arrow", 15), "minor"))}${timeline(context, d, { limit: home ? 4 : 6, brief: true, digest: home })}</section>${home ? marketInsight(d) : ""}</div>` : ""}
+ ${!home && (!profile || s.tactic !== "local") && scope.active.length ? summaryStrip(d, s, scope) : ""}
+  ${context.length || home ? `<div class="after-map ${home ? "has-insight" : ""}"><section>${sectionTitle(home ? "Latest Industry News" : "News", link("updates", filteredView(s), "All news " + icon("arrow", 15), "minor"))}${timeline(context, d, { limit: home ? 5 : 6, brief: true, digest: home })}</section></div>` : ""}
  `;
   return head + otherLinks + primary;
 }
@@ -775,24 +742,19 @@ export function updatesPage(d, s, scope) {
   const events = scope.latest;
   return (
     heading(
-      "What changed",
-      `${events.length} dated ${events.length === 1 ? "update" : "updates"}`,
+      "News",
+      s.evidence
+        ? go(
+            { evidence: false, kind: "", status: "" },
+            (s.kind === "Closed/exited"
+              ? "Past exits"
+              : "Including other evidence") + " · Show standard news",
+            "minor",
+          )
+        : "",
       toolbar(share(), download()),
     ) +
-    `<div class="list-controls">${qForm(s, "Search updates")}${selector(
-      "Evidence",
-      "kind",
-      uniq(d.latest.map((ev) => ev.status))
-        .filter(
-          (x) =>
-            s.evidence ||
-            ["Delivered", "Signed", "Update", "Listed", "Referral"].includes(x),
-        )
-        .sort(alpha),
-      s.kind,
-      "All updates",
-      "inline-select",
-    )}</div>
+    `<div class="list-controls">${qForm(s, "Search news")}</div>
  ${events.length ? timeline(events, d, { limit: s.limit }) + more(s, events.length, "updates") : empty("No dated activity matches", "Directory review dates are excluded from the timeline.")}`
   );
 }
@@ -809,10 +771,12 @@ export function compareScope(d, s) {
 }
 function comparePage(d, s) {
   const { peers, cols } = compareScope(d, s);
-  const filters = `<div class="compare-scope">${selector("Region", "region", regions, s.region, "Worldwide")}${selector("Market", "country", d.allMarkets, s.country, "All markets")}${selector("Activity", "tactic", Object.entries(activities), s.tactic, "All activities")}${evidenceSwitch(s)}</div>`;
+  const filters = `<div class="compare-scope">${selector("Region", "region", regions, s.region, "Worldwide")}${selector("Market", "country", d.allMarkets, s.country, "All markets")}${selector("Activity", "tactic", Object.entries(facets), s.tactic, "All activities")}</div>`;
   const head = heading(
     "Compare institutions",
-    "Choose two or three. Select a cell for its supporting records.",
+    peers.length < 2
+      ? "Choose two or three institutions."
+      : "Documented activity includes remote support. A dash means no matching documentation.",
     toolbar(
       share(),
       btn("print", icon("print", 16) + "Print", "bare"),
@@ -830,7 +794,7 @@ function comparePage(d, s) {
       head +
       choices +
       filters +
-      `<section class="topic">${sectionTitle("Compare documented reach")}<div class="presets">${[
+      `<section class="topic">${sectionTitle("Suggested comparisons")}<div class="presets">${[
         [
           "Mayo Clinic",
           "Cleveland Clinic",
@@ -853,124 +817,168 @@ function comparePage(d, s) {
         .join("")}</div></section>`
     );
   const markets = uniq(cols.flatMap((x) => x.markets)).sort(alpha);
-  const overlap = markets.filter((m) =>
-    cols.every((c) => c.markets.includes(m)),
-  );
-  const displayed = uniq(cols.flatMap((x) => x.active.map((r) => r.id)));
-  const regionsInScope = uniq(markets.map((m) => d.areas(m))).sort(alpha);
-  const typeList = Object.entries(activities).filter(([t]) =>
-    cols.some((c) => c.active.some((r) => tagsOf(r).includes(t))),
-  );
-  const names = cols
-    .map((c) => `<th scope="col">${memberLink(c.name, e(short(c.name)))}</th>`)
+  const legacy = s.tactic && !Object.hasOwn(facets, s.tactic);
+  const lead = head + choices + filters + (legacy ? clearCriteria(s, d) : "");
+  if (!markets.length)
+    return (
+      lead +
+      empty(
+        "No matching activity",
+        "Try another market or activity. Patient origins are not measured.",
+        btn("reset", "Clear filters", "secondary"),
+      )
+    );
+  const byActivity = s.filter === "activity";
+  const controls = `<div class="tabs compare-tabs" role="group" aria-label="Compare by">${[
+    ["", "By market"],
+    ["activity", "By activity"],
+  ]
+    .map(([filter, text]) =>
+      go({ filter }, text, "tab", `aria-pressed="${byActivity === !!filter}"`),
+    )
+    .join("")}</div>`;
+  const keys = byActivity
+    ? Object.keys(facets)
+        .filter(
+          (k) =>
+            (!s.tactic || legacy || k === s.tactic) &&
+            cols.some((c) => c.active.some((r) => hasActivity(d, r, k))),
+        )
+        .map((k) => ["t|" + k, facets[k]])
+    : markets.map((m) => ["m|" + m, m]);
+  const rows = keys
+    .map(([key, label]) => {
+      const cells = cols.map((c, i) => {
+        const records = comparisonRows(d, s, c, key);
+        const items = byActivity
+          ? uniq(records.flatMap((r) => visibleMarkets(r, s, d))).sort(alpha)
+          : uniq(records.flatMap((r) => activityNames(d, r, s.tactic)));
+        const agreements =
+          byActivity || !records.length ? [] : signedContext(c, label);
+        const text = items.join(" · ");
+        const cell = text
+          ? btn(
+              "comparison-details",
+              e(text) + icon("right", 14),
+              "compare-value",
+              short(c.name) + ", " + label + ": " + text + ". View sources",
+              `data-col="${i}" data-cell="${e(key)}" data-title="${e(label)}"`,
+            )
+          : '<span class="dash" aria-label="No matching documentation">—</span>';
+        return `<td><span class="mobile-peer" aria-hidden="true">${e(short(c.name))}</span>${cell}${agreements.map((ev) => detailLink(ev.rel, `Agreement with ${e(ev.rel.partner)} · ${ev.dateKind === "report" ? "reported " : ""}${e(fmtDate(ev.date))}`, "agreement-link")).join("")}</td>`;
+      });
+      return `<tr><th scope="row">${e(label)}</th>${cells.join("")}</tr>`;
+    })
     .join("");
-  const cells = (key, label, fn, desc) => {
-    const values = cols.map((c) => fn(c)),
-      max = Math.max(...values.map((x) => x.length));
-    return `<tr><th scope="row">${e(label)}</th>${values
-      .map((items, i) => {
-        if (!items.length)
-          return '<td><span class="dash" aria-label="No matching record">—</span></td>';
-        return `<td>${btn("comparison-details", `<strong>${items.length}</strong>${gridBar(items.length, max)}`, "matrix-btn", `${short(cols[i].name)}, ${label}, ${items.length} ${desc}`, `data-col="${i}" data-cell="${e(key)}" data-title="${e(label)}"`)}</td>`;
-      })
-      .join("")}</tr>`;
-  };
-  const section = (label, rows) =>
-    rows.length
-      ? `<tbody><tr class="matrix-group"><th colspan="${cols.length + 1}" scope="rowgroup">${e(label)}</th></tr>${rows.join("")}</tbody>`
+  const geo =
+    !s.country && markets.length > 1
+      ? `<div class="geo-summary">${cols
+          .map((c, i) => {
+            const groups = new Map();
+            for (const m of c.markets) {
+              const region = d.areas(m);
+              groups.set(region, (groups.get(region) || 0) + 1);
+            }
+            const ranked = [...groups].sort(
+              ([a, n], [b, m]) => m - n || alpha(a, b),
+            );
+            return `<div><b>${e(short(c.name))}</b>${ranked.length ? `<span>${c.markets.length} documented market${c.markets.length === 1 ? "" : "s"}${ranked.length > 2 ? " · Top two regions" : ""}</span>` : "<span>No matches</span>"}${ranked
+              .slice(0, 2)
+              .map(([r, n]) =>
+                btn(
+                  "comparison-details",
+                  `<span>${e(r)}</span>${gridBar(n, c.markets.length)}<b>${n}</b>`,
+                  "region-share",
+                  short(c.name) +
+                    ", " +
+                    r +
+                    ", " +
+                    n +
+                    " of " +
+                    c.markets.length +
+                    " markets",
+                  `data-col="${i}" data-cell="r|${e(r)}" data-title="${e(r)}"`,
+                ),
+              )
+              .join("")}</div>`;
+          })
+          .join("")}</div>`
       : "";
   return (
-    head +
-    choices +
-    filters +
-    `<div class="facts-line summary-line"><span><b>${displayed.length}</b> unique operational records</span><span><b>${markets.length}</b> markets</span><span><b>${overlap.length}</b> shared by all</span></div>
- ${!markets.length ? empty("No matching operations", "Change the scope or review dated work below.", go({ country: "", region: "", tactic: "", lens: "", q: "", year: "", from: "", to: "" }, "Clear scope", "secondary")) : ""}
- <div class="matrix-shell" tabindex="0" role="region" aria-label="Comparison table"><table class="matrix"><caption class="sr-only">Selected institution evidence</caption><thead><tr><th scope="col">Coverage</th>${names}</tr></thead>
- <tbody>${cells("markets", "Markets served", (c) => c.markets, "markets")}${cells("all", "Operational records", (c) => c.active, "records")}${cells("touch", "Related histories", (c) => c.context, "histories")}${s.evidence ? cells("other", "Other evidence", (c) => c.evidence, "records") : ""}</tbody>
- ${section(
-   "Regions · markets served",
-   regionsInScope.map((r) =>
-     cells(
-       "r|" + r,
-       r,
-       (c) => c.markets.filter((m) => d.areas(m) === r),
-       "markets",
-     ),
-   ),
- )}
- ${section(
-   "Activities · operational records",
-   typeList.map(([id, label]) =>
-     cells(
-       "t|" + id,
-       label,
-       (c) => c.active.filter((r) => tagsOf(r).includes(id)),
-       "records",
-     ),
-   ),
- )}
- ${section(
-   "Markets · operational records",
-   markets.map((m) =>
-     cells(
-       "m|" + m,
-       m,
-       (c) => c.active.filter((r) => marketsOf(r).includes(m)),
-       "records",
-     ),
-   ),
- )}
- </table></div><p class="sub matrix-note">Bars compare each row. A dash means no matching record. Shared agreements appear in each partner’s column and count once in the total. Activities may overlap.</p>`
+    lead +
+    geo +
+    controls +
+    `<table class="activity-matrix"><caption class="sr-only">Documented activity by ${byActivity ? "activity" : "market"}</caption><thead><tr><th scope="col">${byActivity ? "Activity" : "Market"}</th>${cols.map((c) => `<th scope="col">${e(short(c.name))}</th>`).join("")}</tr></thead><tbody>${rows}</tbody></table>` +
+    (byActivity
+      ? `<p class="sub">Activities can overlap. ${go({ filter: "" }, "By market", "minor")} includes facilities and local services outside these categories.</p>`
+      : "")
   );
 }
 
+// Independent signed frameworks are linked separately. They never enter
+// current operations, regional denominators, or activity counts.
+function signedContext(c, market) {
+  return c.latest.filter(
+    (ev) =>
+      ev.rel.markets?.includes(market) &&
+      !ev.rel.related &&
+      ev.status === "Signed",
+  );
+}
+export function comparisonRows(d, s, c, key) {
+  const [dim, v] = key.split("|");
+  return c.active.filter((r) => {
+    const markets = visibleMarkets(r, s, d);
+    if (dim === "m") return markets.includes(v);
+    if (dim === "r") return markets.some((m) => d.areas(m) === v);
+    return dim === "t" && hasActivity(d, r, v);
+  });
+}
+function comparisonEvidence(d, r, tactic) {
+  const matching = r.events.filter((ev) => matchesEventActivity(ev, tactic));
+  // Narrow a mixed headline only when milestone tags identify a specific
+  // subset. A record can document a secondary activity without tagging any
+  // milestone for it (e.g. Zagreb training). Keep all its citations then.
+  if (
+    matching.length &&
+    matching.length < r.events.length &&
+    matching.every((ev) => ev.tactics)
+  ) {
+    return {
+      summary: matching.map((ev) => ev.summary).join(" "),
+      sources: uniq(matching.map((ev) => ev.source_url)),
+    };
+  }
+  return {
+    summary: textOf(r, d),
+    sources: uniq([
+      d.offices.get(r.id)?.url,
+      r.source_url,
+      ...r.sources.map((x) => x.url),
+    ]),
+  };
+}
 export function comparePanel(d, s, key, i, title) {
-  const { cols } = compareScope(d, s);
-  const c = cols[i];
+  const c = compareScope(d, s).cols[i];
   if (!c) return "";
-  const label = `${kicker(short(c.name))}<h2 id="dialog-title">${e(title)}</h2>`;
-  if (key === "touch")
-    return (
-      label +
-      c.context
-        .map((r) =>
-          detailLink(
-            r,
-            `<strong>${e(r.partner)}</strong><small>${e(r.summary)}</small>${icon("right", 15)}`,
-            "history-detail",
-          ),
-        )
-        .join("")
-    );
-  const [dim, val] = key.split("|");
-  if (dim === "r" || key === "markets")
-    return (
-      label +
-      c.markets
-        .filter((m) => dim !== "r" || d.areas(m) === val)
-        .sort(alpha)
-        .map((m) =>
-          marketLink(m, e(m) + icon("arrow", 16), "side-link", {
-            institution: [c.name],
-            tactic: s.tactic,
-            section: "presence",
-          }),
-        )
-        .join("")
-    );
-  const rows =
-    key === "other"
-      ? c.evidence
-      : c.active.filter((r) =>
-          dim === "t"
-            ? tagsOf(r).includes(val)
-            : dim === "m"
-              ? marketsOf(r).includes(val)
-              : true,
-        );
+  const [dim, v] = key.split("|");
+  const rows = comparisonRows(d, s, c, key);
   return (
-    label +
-    recordList(rows, d, { ...s, institution: [c.name] }, { simple: true })
+    kicker(short(c.name)) +
+    `<h2 id="dialog-title">${e(title)}</h2>` +
+    rows
+      .map((r) => {
+        const names = visibleMarkets(r, s, d).filter((m) =>
+          dim === "r" ? d.areas(m) === v : dim !== "m" || m === v,
+        );
+        const { summary, sources } = comparisonEvidence(
+          d,
+          r,
+          dim === "t" ? v : s.tactic,
+        );
+        return `<article class="compare-proof" data-id="${e(r.id)}"><h3>${e(dim === "m" ? activityNames(d, r, s.tactic).join(" · ") : names.join(" · "))}</h3><p>${e(summary)}</p>${detailLink(r, "View history", "minor")}<div>${sources.map((url, j) => external(url, publisher(url) + (d.sourceDate(url) ? " · " + d.sourceDate(url) : sources.length > 1 ? " · " + (j + 1) : ""), "source-link")).join("")}</div></article>`;
+      })
+      .join("")
   );
 }
 const detailHead = (r, d) =>
@@ -1004,7 +1012,7 @@ export function recordPanel(r, d, s) {
  <div class="flags">${pill(r.status, status ? "confirmed" : "note")}${tags(r, d, true)}</div>
  ${status ? "" : '<p class="caveat">Excluded from the operational map and counts.</p>'}
  <p class="lead">${e(textOf(r, d))}</p>
- <dl class="fields">${field("Markets served", marketsOf(r).join(", "))}${field(office ? "Contact location" : "Location", office?.location || r.city)}${field(r.status === "Closed/exited" ? "Original agreement announced" : "Announced", r.announcement_date && fmtDate(r.announcement_date))}${field("Operational since", r.operational_date && fmtDate(r.operational_date))}${field("Last checked", fmtDate(r.last_verified))}${field("Evidence", r.source_type + " · " + r.id)}</dl>
+ <dl class="fields">${field("Documented markets", marketsOf(r).join(", "))}${field(office ? "Contact location" : "Location", office?.location || r.city)}${field(r.status === "Closed/exited" ? "Original agreement announced" : "Announced", r.announcement_date && fmtDate(r.announcement_date))}${field("Operational since", r.operational_date && fmtDate(r.operational_date))}${field("Evidence", r.source_type + " · " + r.id)}</dl>
  ${caveat.length ? `<p class="caveat">${e(caveat.join(" "))}</p>` : ""}
  ${r.events.length ? `<h3>Dated activity</h3>${r.events.map((x) => `<p>${external(x.source_url, (x.date_kind === "report" ? "Reported " : "") + fmtDate(x.date))} ${e(x.summary)}</p>`).join("")}` : ""}
  ${related.length ? `<h3>Related work</h3>${related.map((x) => detailLink(x, e(x.summary) + " " + icon("right", 15), "side-link")).join("")}` : ""}
@@ -1042,7 +1050,7 @@ export function detailPanel(d, s) {
       .map((id) => d.src.get(id))
       .filter(Boolean);
     if (refs.length)
-      return `<h2 id="dialog-title">Sources</h2>${refs.map((c) => `<article class="reference"><h3>${e(c.publisher)}</h3><p>${e(c.title)}</p><p class="sub">Checked ${e(fmtDate(c.checked))}</p>${external(c.url, "Open original", "minor")}</article>`).join("")}`;
+      return `<h2 id="dialog-title">Sources</h2>${refs.map((c) => `<article class="reference"><h3>${e(c.publisher)}</h3><p>${e(c.title)}</p>${d.sourceDate(c.url) ? `<p class="sub">${e(d.sourceDate(c.url))}</p>` : ""}${external(c.url, "Open original", "minor")}</article>`).join("")}`;
   }
   if (s.source && d.src.has(s.source))
     return sourcePanel(d.src.get(s.source), d);
@@ -1059,7 +1067,7 @@ function methodology(d, s) {
     return (
       heading(
         "Coverage",
-        `Research through ${fmtDate(d.research.checked)}. Each record carries its own review date.`,
+        `Research through ${fmtDate(d.research.checked)}. Source review dates remain in the export.`,
       ) +
       `<div class="method">
  <h2>Institutions</h2><p>${d.members.length} U.S. institutions have source profiles. A profile can exist without documented overseas operations. This selection does not include every organization on the USCIPP membership page.</p>${cites(d, [d.roster.source])}
@@ -1071,7 +1079,7 @@ function methodology(d, s) {
   if (s.page === "briefs")
     return (
       heading("Brief archive") +
-      `<div class="method">${d.editions?.length ? d.editions.map((ed) => `<article><h2>${e(ed.title || ed.date)}</h2><p>${e(ed.summary || "")}</p></article>`).join("") : empty("No published editions", "Browse the dated evidence in Latest.", link("updates", {}, "What changed " + icon("arrow", 15), "primary"))}</div>`
+      `<div class="method">${d.editions?.length ? d.editions.map((ed) => `<article><h2>${e(ed.title || ed.date)}</h2><p>${e(ed.summary || "")}</p></article>`).join("") : empty("No published editions", "Browse dated developments in News.", link("updates", {}, "News " + icon("arrow", 15), "primary"))}</div>`
     );
   return (
     heading("Methodology", "How to interpret the evidence.") +
@@ -1150,6 +1158,23 @@ export function canvas(d, s, scope) {
 export function dataCSV(d, s, scope) {
   const urls = (ids) => uniq(ids.map((id) => d.src.get(id)?.url)).join(" | ");
   if (s.page === "sources") return makeCSV(sourceList(d, s));
+  if (isDiscussion(s))
+    return makeCSV(
+      routeList(d, s).map((p) => {
+        const x = discussions[p.id];
+        return {
+          market: p.market,
+          service: x.line,
+          title: x.title,
+          local: x.finding,
+          sources: urls(x.local),
+          comparator: x.comparator,
+          publication: x.reference,
+          reference: x.url,
+          question: x.question,
+        };
+      }),
+    );
   if (s.page === "care")
     return makeCSV(
       routeList(d, s).map((x) => ({
@@ -1158,6 +1183,7 @@ export function dataCSV(d, s, scope) {
         events: JSON.stringify(
           x.events.map((v) => ({ ...v, sources: urls(v.sources) })),
         ),
+        context_only: contextOnly(x),
       })),
     );
   if (s.page === "updates")
@@ -1201,14 +1227,18 @@ export function dataCSV(d, s, scope) {
           .map((p) => ({ ...p, sources: urls(p.sources) })),
       );
   }
-  const context =
-    s.page === "compare" ? slice(d, { ...s, institution: s.peer }) : scope;
-  const rows = sortedRecords(context, s);
-  return rows.length || (s.evidence && context.evidence.length)
-    ? csvExport([...rows, ...(s.evidence ? context.evidence : [])], {
+  const filters =
+    s.page === "compare"
+      ? { ...s, institution: s.peer, evidence: false, status: "" }
+      : s;
+  const context = filters === s ? scope : slice(d, filters);
+  const rows = sortedRecords(context, filters);
+  if (filters.evidence) rows.push(...context.evidence);
+  return rows.length
+    ? csvExport(rows, {
         ...d.tracker,
         inventory_as_of: d.tracker.generated_as_of,
-        filters: s.page === "compare" ? { ...s, institution: s.peer } : s,
+        filters,
       })
     : "";
 }

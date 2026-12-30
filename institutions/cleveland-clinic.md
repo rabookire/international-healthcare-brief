@@ -1,6 +1,6 @@
 # Cleveland Clinic
 
-Last verified: 2026-12-28. Inventory as of 2026-12-28.
+Last verified: 2026-12-30. Inventory as of 2026-12-30.
 
 [Interactive profile](./index.html?institution=Cleveland%20Clinic) · [Map slice](../map/?institution=Cleveland%20Clinic) · [All institutions](../institutions/)
 
@@ -44,12 +44,13 @@ IHB-0003 · United Arab Emirates · Operational · T1 Owned/operated facility
 
 Analysis: Local robotic surgery capacity matters when assessing the case mix for cross-border referrals.
 
-[Source](https://www.clevelandclinicabudhabi.ae/en/media-center/news/over-3000-robotic-surgeries-completed-at-ccad) (Primary; source date: 2026-12-23; verified 2026-12-28).
+[Source](https://www.clevelandclinicabudhabi.ae/en/media-center/news/over-3000-robotic-surgeries-completed-at-ccad) (Primary; source date: 2026-12-23; verified 2026-12-30).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Active/operational is supported by the existing verification note; no new source review is claimed.
 2026-12-27: Cleveland Clinic Abu Dhabi reported 49.4% growth in robotic surgery volume in the first nine months of 2026.
 2026-12-28: Added the local telestroke pilot reported December 14. Service began in July 2026.
+2026-12-30: Added historical evidence. Abu Dhabi reported that its oncology program with Cleveland Clinic Abu Dhabi and G42 had offered tailored treatment plans to 256 Emirati patients since 2022. (https://www.doh.gov.ae/en/news/ad-precision-medicine-programme-supports-256-emirati-cancer-patients).
 
 Source scope: Robotic surgery growth compares January–September 2026 with the same months in 2025. The telestroke pilot connects two UAE hospitals. Neither report establishes U.S. patient flows.
 
@@ -65,15 +66,45 @@ Change log: 2026-12-27: Cleveland Clinic advises Qiddiya Sports Medicine on desi
 
 Source scope: The first site at Almather Hospital in Riyadh is planned for 2027. The brand launch does not establish a facility opening.
 
+### 2026-11-03 — Cleveland Clinic Canada provides in-person care at Toronto clinics.
+
+IHB-0002 · Canada · Operational · T1 Owned/operated facility
+
+Analysis: Canadian delivery combines a local service footprint with access to broader clinical expertise. Track local services alongside outbound referral channels.
+
+[Source](https://my.clevelandclinic.org/canada/about) (Primary; source date: Not displayed; verified 2026-12-30).
+
+Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
+2026-10-21: Separated lifecycle from initial-inventory history. Active/operational is supported by the existing verification note; no new source review is claimed.
+2026-12-30: Added historical evidence. Cleveland Clinic Canada opened its larger downtown Toronto clinic at 105 Adelaide Street West. (https://newsroom.clevelandclinic.org/2026/11/09/cleveland-clinic-canada-moves-to-new-downtown-toronto-location).
+
+Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+
 ### 2026-09-16 — Allshores expands overseas-care access to Cleveland Clinic for eligible Bermuda members.
 
 IHB-0017 · Bermuda · Operational · T11 Insurer Partnership
 
 Analysis: Payer network access may influence destination choice and referrals. Separate this channel from the hospital’s physical footprint.
 
-[Source](https://newsroom.clevelandclinic.org/2026/09/16/cleveland-clinics-world-class-care-now-available-to-more-bermuda-residents) (Primary; source date: 2026-09-16; verified 2026-10-20).
+[Source](https://newsroom.clevelandclinic.org/2026/09/16/cleveland-clinics-world-class-care-now-available-to-more-bermuda-residents) (Primary; source date: 2026-09-16; verified 2026-12-30).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank. | 2026-10-22: Taxonomy update — reclassified from T5 to T11 Insurer Partnership; consulting retained as T4 secondary where applicable. Source facts and verification date unchanged.
+2026-12-30: Added historical evidence. Allshores added Cleveland Clinic to its provider network for Bermuda members. (https://newsroom.clevelandclinic.org/2026/09/16/cleveland-clinics-world-class-care-now-available-to-more-bermuda-residents).
+
+### 2026-07-28 — Cleveland Clinic changed the presidency of its London operation in June 2026.
+
+IHB-0001 · United Kingdom · Operational · T1 Owned/operated facility
+
+Analysis: The senior leadership transition affects accountability for Cleveland Clinic’s established London operation and its next phase of development.
+
+[Source](https://newsroom.clevelandclinic.org/2026/04/01/cleveland-clinic-appoints-beri-ridgeway-md-as-president-of-cleveland-clinic-london) (Primary; source date: 2026-04-01; verified 2026-12-30).
+
+Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
+2026-10-20: Expanded to the same-standard 12-month historical window. Existing relationship has a verified material event inside October 20, 2025–October 19, 2026; preserve this ID instead of adding a duplicate.
+2026-04-01: Announced a new executive as London president effective June 1, 2026; exact hospital opening date also verified as March 29, 2022. (https://newsroom.clevelandclinic.org/2026/04/01/cleveland-clinic-appoints-beri-ridgeway-md-as-president-of-cleveland-clinic-london).
+2026-12-30: Added historical evidence. Cleveland Clinic London launched a service coordinating device therapies for Parkinson’s disease, dystonia and tremor. (https://newsroom.clevelandclinic.org/2026/07/28/cleveland-clinic-london-expands-advanced-treatment-options-for-people-living-with-complex-neurological-conditions).
+
+Source scope: Original current London footprint source retained. April 1 is the appointment announcement; June 1 is the stated effective date. March 29, 2022 is the hospital opening date, not the date of every outpatient site in the aggregated footprint. Original facility announcement date remains unknown. A subsequent September 29 official release identifies the executive as London president, corroborating her serving in the role by then.
 
 ### 2026-07-23 — Cleveland Clinic London and Bupa launch a value-based cardiac-care pilot.
 
@@ -81,9 +112,10 @@ IHB-0093 · United Kingdom · Operational · T11 Insurer Partnership
 
 Analysis: The payer-provider pilot links reimbursement to measurable improvements and could shape access and contracting for private cardiac care.
 
-[Source](https://newsroom.clevelandclinic.org/2026/07/23/cleveland-clinic-london-and-bupa-launch-valuebased-cardiac-care-pilot) (Primary; source date: 2026-07-23; verified 2026-10-20).
+[Source](https://newsroom.clevelandclinic.org/2026/07/23/cleveland-clinic-london-and-bupa-launch-valuebased-cardiac-care-pilot) (Primary; source date: 2026-07-23; verified 2026-12-30).
 
 Change log: 2026-10-20: Added verified twelve-month history. 2026-07-23: Announced launch of a value-based cardiac-care pilot within the existing Bupa relationship. | 2026-10-22: Taxonomy update — reclassified from T5 to T11 Insurer Partnership; consulting retained as T4 secondary where applicable. Source facts and verification date unchanged.
+2026-12-30: Added historical evidence. Cleveland Clinic London and Bupa signed a multiyear contract with a value-based care pilot. (https://newsroom.clevelandclinic.org/2025/06/19/cleveland-clinic-london-and-bupa-uk-insurance-sign-value-based-care-pilot).
 
 ### 2026-06-15 — Cleveland Clinic lists a representative for El Salvador to help patients arrange care.
 
@@ -100,20 +132,6 @@ Change log: 2026-10-20: Seeded from linked public primary source; original dates
 
 Source scope: The hospital identifies a representative. It does not establish a physical office or a patient count.
 
-### 2026-04-01 — Cleveland Clinic changed the presidency of its London operation in June 2026.
-
-IHB-0001 · United Kingdom · Operational · T1 Owned/operated facility
-
-Analysis: The senior leadership transition affects accountability for Cleveland Clinic’s established London operation and its next phase of development.
-
-[Source](https://newsroom.clevelandclinic.org/2026/04/01/cleveland-clinic-appoints-beri-ridgeway-md-as-president-of-cleveland-clinic-london) (Primary; source date: 2026-04-01; verified 2026-10-20).
-
-Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
-2026-10-20: Expanded to the same-standard 12-month historical window. Existing relationship has a verified material event inside October 20, 2025–October 19, 2026; preserve this ID instead of adding a duplicate.
-2026-04-01: Announced a new executive as London president effective June 1, 2026; exact hospital opening date also verified as March 29, 2022. (https://newsroom.clevelandclinic.org/2026/04/01/cleveland-clinic-appoints-beri-ridgeway-md-as-president-of-cleveland-clinic-london).
-
-Source scope: Original current London footprint source retained. April 1 is the appointment announcement; June 1 is the stated effective date. March 29, 2022 is the hospital opening date, not the date of every outpatient site in the aggregated footprint. Original facility announcement date remains unknown. A subsequent September 29 official release identifies the executive as London president, corroborating her serving in the role by then.
-
 ### 2026-01-15 — DAWI lists Cleveland Clinic Abu Dhabi executive health packages for Kuwait customers.
 
 IHB-0094 · Kuwait · Operational · T5 Strategic affiliation/partnership
@@ -127,17 +145,19 @@ Change log: 2026-10-20: Added verified twelve-month history. 2026-01-15: Public 
 
 Source scope: The listed destination is Abu Dhabi. Package availability establishes neither a U.S. referral channel nor completed travel.
 
-### 2025-08-27 — Cleveland Clinic advises Central Asian University on its planned Tashkent hospital.
+### 2025-09-18 — Cleveland Clinic advises Central Asian University on its hospital under construction in Tashkent.
 
 IHB-0110 · Uzbekistan · Operational · T4 Consulting/advisory
 
 Analysis: Active development advice should be distinguished from an open foreign hospital.
 
-[Source](https://newsroom.clevelandclinic.org/2025/08/27/cleveland-clinic-and-central-asian-university-sign-strategic-agreement-to-collaborate-on-central-asian-university-hospital-in-uzbekistan) (Primary; source date: 2025-08-27; verified 2026-10-22).
+[Source](https://newsroom.clevelandclinic.org/2025/08/27/cleveland-clinic-and-central-asian-university-sign-strategic-agreement-to-collaborate-on-central-asian-university-hospital-in-uzbekistan) (Primary; source date: 2025-08-27; verified 2026-12-30).
 
 Change log: 2026-10-22: Added verified current footprint from opened public primary evidence; original date left blank unless explicitly established. (https://newsroom.clevelandclinic.org/2025/08/27/cleveland-clinic-and-central-asian-university-sign-strategic-agreement-to-collaborate-on-central-asian-university-hospital-in-uzbekistan).
+2026-12-30: Added historical evidence. Cleveland Clinic signed an agreement to advise Central Asian University on hospital design, clinical programs and workforce training in Tashkent. (https://newsroom.clevelandclinic.org/2025/08/27/cleveland-clinic-and-central-asian-university-sign-strategic-agreement-to-collaborate-on-central-asian-university-hospital-in-uzbekistan).
+2026-12-30: Added historical evidence. Central Asian University and AKFA launched construction of the Tashkent hospital that Cleveland Clinic advises. (https://centralasian.uz/tpost/zd8nm0tbi1-akfa-group-and-central-asian-university).
 
-Source scope: Active advisory work only; associated hospital remains Planned. Provisional Connected membership is not full membership, an ownership interest or proof of patient-care operations.
+Source scope: The construction launch establishes a project milestone. No hospital opening was confirmed.
 
 ### 2025-08-11 — Cleveland Clinic provides clinical-quality advisory access through its Radiochirurgia Zagreb affiliation.
 
@@ -145,11 +165,29 @@ IHB-0109 · Croatia · Operational · T4 Consulting/advisory
 
 Analysis: Clinical consultation and quality advisory access extend expertise without ownership or management control.
 
-[Source](https://newsroom.clevelandclinic.org/2025/08/11/radiochirurgia-zagreb-becomes-a-cleveland-clinic-connected-member) (Primary; source date: 2025-08-11; verified 2026-10-22).
+[Source](https://newsroom.clevelandclinic.org/2025/08/11/radiochirurgia-zagreb-becomes-a-cleveland-clinic-connected-member) (Primary; source date: 2025-08-11; verified 2026-12-30).
 
 Change log: 2026-10-22: Added verified current footprint from opened public primary evidence; original date left blank unless explicitly established. (https://newsroom.clevelandclinic.org/2025/08/11/radiochirurgia-zagreb-becomes-a-cleveland-clinic-connected-member).
+2026-12-30: Added historical evidence. Radiochirurgia Zagreb gained access to clinical case consultations and quality improvement advice through Cleveland Clinic Connected. (https://newsroom.clevelandclinic.org/2025/08/11/radiochirurgia-zagreb-becomes-a-cleveland-clinic-connected-member).
 
 Source scope: Qualifies through specified advisory and consultation services rather than membership alone. Cleveland Clinic does not manage or own the member hospital.
+
+### 2024-04-22 — Cleveland Clinic lists a representative for Nigeria to help patients arrange care.
+
+IHB-0012 · Nigeria · Operational · T6 Representative service
+
+Analysis: The hospital identifies a representative. It does not establish a physical office or a patient count.
+
+[Source](https://my.clevelandclinic.org/patients/international/locations/nigeria) (Primary; source date: Not displayed; verified 2026-12-30).
+
+Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
+2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+2026-10-21: Replaced the Other regional grouping with Africa; location and source facts unchanged. | 2026-10-22: Taxonomy update — Other split into Africa and Middle East (non-GCC); assigned Africa. Source facts and verification date unchanged.
+2026-10-22: Reopened official country page and verified current representative assistance; no opening date inferred. (https://my.clevelandclinic.org/patients/international/locations/nigeria).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
+2026-12-30: Added historical evidence. Cleveland Clinic appointed a Lagos-based representative to help Nigerian patients arrange care abroad. (https://newsroom.clevelandclinic.org/2024/04/22/cleveland-clinic-appoints-lagos-based-representative-to-facilitate-access-to-care-for-nigerian-patients).
+
+Source scope: The hospital identifies a representative. It does not establish a physical office or a patient count.
 
 ### Date not disclosed — Cleveland Clinic explicitly serves Bermuda through a U.S.-based representative.
 
@@ -223,22 +261,6 @@ Change log: 2026-10-20: Seeded from linked public primary source; original dates
 2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
 Source scope: The directory does not establish a separate office or permanent staff in each country.
-
-### Date not disclosed — Cleveland Clinic lists a representative for Nigeria to help patients arrange care.
-
-IHB-0012 · Nigeria · Operational · T6 Representative service
-
-Analysis: The hospital identifies a representative. It does not establish a physical office or a patient count.
-
-[Source](https://my.clevelandclinic.org/patients/international/locations/nigeria) (Primary; source date: Not displayed; verified 2026-12-27).
-
-Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
-2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
-2026-10-21: Replaced the Other regional grouping with Africa; location and source facts unchanged. | 2026-10-22: Taxonomy update — Other split into Africa and Middle East (non-GCC); assigned Africa. Source facts and verification date unchanged.
-2026-10-22: Reopened official country page and verified current representative assistance; no opening date inferred. (https://my.clevelandclinic.org/patients/international/locations/nigeria).
-2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
-
-Source scope: The hospital identifies a representative. It does not establish a physical office or a patient count.
 
 ### Date not disclosed — Cleveland Clinic lists a representative for Mexico to help patients arrange care.
 
@@ -347,24 +369,11 @@ Change log: 2026-10-20: Seeded from linked public primary source; original dates
 
 Source scope: The directory does not establish a separate office or permanent staff in each country.
 
-### Date not disclosed — Cleveland Clinic Canada provides in-person care at Toronto clinics.
-
-IHB-0002 · Canada · Operational · T1 Owned/operated facility
-
-Analysis: Canadian delivery combines a local service footprint with access to broader clinical expertise. Track local services alongside outbound referral channels.
-
-[Source](https://my.clevelandclinic.org/canada/about) (Primary; source date: Not displayed; verified 2026-10-20).
-
-Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
-2026-10-21: Separated lifecycle from initial-inventory history. Active/operational is supported by the existing verification note; no new source review is claimed.
-
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
-
 ## Coverage notes
 
-35 indexed sources for this institution. 23 registered relationships across all statuses. 13 supplemental histories.
+55 indexed sources for this institution. 23 registered relationships across all statuses. 24 supplemental histories.
 
-The historical review covers selected material developments. Verify individual record dates before comparing periods.
+Selected 2024–2026 milestones reviewed. Earlier coverage and research partnerships remain incomplete.
 
 Open sourcing gaps:
 

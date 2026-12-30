@@ -1,6 +1,6 @@
 # Nemours Children’s Health
 
-Last verified: Not yet verified. Inventory as of 2026-12-28.
+Last verified: Not yet verified. Inventory as of 2026-12-30.
 
 [Interactive profile](./index.html?institution=Nemours%20Children%E2%80%99s%20Health) · [Map slice](../map/?institution=Nemours%20Children%E2%80%99s%20Health) · [All institutions](../institutions/)
 

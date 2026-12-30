@@ -1,6 +1,6 @@
 # Northwell Health
 
-Last verified: 2026-12-27. Inventory as of 2026-12-28.
+Last verified: 2026-12-27. Inventory as of 2026-12-30.
 
 [Interactive profile](./index.html?institution=Northwell%20Health) · [Map slice](../map/?institution=Northwell%20Health) · [All institutions](../institutions/)
 

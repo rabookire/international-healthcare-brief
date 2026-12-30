@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "source": "global-uscipp",
   "members": [
     {
@@ -51,7 +51,11 @@
       "sources": [
         "src-4c2749138b",
         "src-1c8c3c977e",
-        "ihb-0089-ref-0"
+        "ihb-0089-ref-0",
+        "src-0d86892cba",
+        "src-645f9c4ec9",
+        "src-dd83f27084",
+        "src-6c677a4896"
       ]
     },
     {
@@ -70,7 +74,9 @@
         "src-cda82f82fb",
         "src-4968160b6a",
         "src-10d53bcc3a",
-        "src-694a03fc87"
+        "src-694a03fc87",
+        "src-9ad01e4fc2",
+        "src-932e729ec4"
       ]
     },
     {
@@ -78,7 +84,13 @@
       "listed": "Children’s Hospital of Philadelphia",
       "sources": [
         "src-47622af7d7",
-        "src-d04d4d7159"
+        "src-d04d4d7159",
+        "src-72a04e1099",
+        "src-fbbd155afb",
+        "src-9b73f83b82",
+        "src-44e211e507",
+        "src-35c669a9e8",
+        "src-fb5ef5d3a1"
       ]
     },
     {
@@ -98,7 +110,8 @@
         "emb10",
         "emb11",
         "emb12",
-        "emb14"
+        "emb14",
+        "src-204d5fe25a"
       ]
     },
     {
@@ -148,7 +161,27 @@
         "cl-redsalud-agreement",
         "cl-redsalud-concepcion",
         "kz-umc-cleveland",
-        "ae-ccad-nmc"
+        "ae-ccad-nmc",
+        "src-df1e063f4e",
+        "src-3c3b64cd45",
+        "src-4de6650bd1",
+        "src-3cadd8a355",
+        "src-60fe50611f",
+        "src-03431f9a1b",
+        "src-efa2093313",
+        "src-ac9d96262e",
+        "src-6b6b61d9a9",
+        "src-0cf4d27760",
+        "src-8a5ab4b4bd",
+        "src-006e50f887",
+        "src-78c9c32b05",
+        "src-0ed5a43d70",
+        "src-1c945b44c7",
+        "src-62b3504f9c",
+        "src-d73f43c364",
+        "src-a2fe2647ef",
+        "src-8a5f71b83b",
+        "cn-cigna-cc"
       ]
     },
     {
@@ -272,7 +305,14 @@
         "ag3",
         "emb4",
         "bm-hopkins-stroke",
-        "ihb-0046-ref-2"
+        "ihb-0046-ref-2",
+        "src-b18dfcd1c6",
+        "src-e2a35c668b",
+        "src-c55441e2c2",
+        "src-d89b7f24f0",
+        "src-d72139c35c",
+        "src-6a1b257910",
+        "src-ed4f252f89"
       ]
     },
     {
@@ -295,7 +335,8 @@
         "src-cce5c4a7f4",
         "cn-mgh",
         "dl13",
-        "ihb-0081-ref-0"
+        "ihb-0081-ref-0",
+        "src-ff0751c936"
       ]
     },
     {
@@ -376,7 +417,16 @@
         "ae-ssmc-exit",
         "ae-ssmc-acquisition",
         "ae-ssmc-valuation",
-        "ae-ssmc-stake"
+        "ae-ssmc-stake",
+        "src-133f1ab65d",
+        "src-94ab1e4fe6",
+        "src-d4fb459af9",
+        "src-0c0ade40f6",
+        "src-8d1afbf716",
+        "src-364d3fa4f7",
+        "src-03285859cf",
+        "src-0fd2229e10",
+        "src-212887a9e1"
       ]
     },
     {
@@ -386,7 +436,9 @@
         "src-6eeb251297",
         "src-23c67ef0a2",
         "src-e4f80a5c2f",
-        "ihb-0049-ref-0"
+        "ihb-0049-ref-0",
+        "src-3a83f26071",
+        "src-bccd56457a"
       ]
     },
     {
@@ -424,7 +476,8 @@
         "src-0d5b16310a",
         "src-6465a838dd",
         "src-6b874890b9",
-        "ihb-0179-ref-0"
+        "ihb-0179-ref-0",
+        "src-f0d95325a3"
       ]
     },
     {
@@ -432,7 +485,8 @@
       "listed": "Moffitt Cancer Center",
       "sources": [
         "src-1f6d799ff9",
-        "src-3153addec2"
+        "src-3153addec2",
+        "src-fd4914044f"
       ]
     },
     {
@@ -442,7 +496,16 @@
         "src-a41f92a6c3",
         "src-a888902500",
         "src-852498dff1",
-        "src-86346e396f"
+        "src-86346e396f",
+        "src-7b6e620795",
+        "src-d181c137af",
+        "src-7a9a155866",
+        "src-a0c51829cb",
+        "src-a906b19b12",
+        "src-3038b8906f",
+        "src-769b8743f8",
+        "src-2e1ebabe0e",
+        "src-9ac1845a93"
       ]
     },
     {
@@ -499,7 +562,11 @@
         "src-509f2a0381",
         "src-3b697d08f8",
         "src-c800a3847b",
-        "src-3341e64a65"
+        "src-3341e64a65",
+        "src-cbb1f8dc7b",
+        "src-4f10447124",
+        "src-fabdcf901b",
+        "src-0fe3a51a00"
       ]
     },
     {
@@ -510,7 +577,8 @@
         "src-8a611a2cd6",
         "src-1cb3fb9fc5",
         "src-d3b3518d67",
-        "src-cbf6e7f81e"
+        "src-cbf6e7f81e",
+        "src-66c7cb9784"
       ]
     },
     {
@@ -584,7 +652,13 @@
         "cp20",
         "id5",
         "ld2",
-        "ld6"
+        "ld6",
+        "src-22e20c0ae3",
+        "src-10c9890e33",
+        "src-db0ff6b86f",
+        "src-18a2cb5206",
+        "src-b182571856",
+        "src-64b24b099f"
       ]
     },
     {
@@ -650,7 +724,8 @@
         "src-0b98299d11",
         "src-6509ee5336",
         "src-3e3924429f",
-        "src-316b282edd"
+        "src-316b282edd",
+        "src-f81a758ea1"
       ]
     },
     {
@@ -707,7 +782,15 @@
         "src-badd47c96d",
         "src-1bc8740a4a",
         "src-4050c46386",
-        "ihb-0098-ref-0"
+        "ihb-0098-ref-0",
+        "src-b3ca47963f",
+        "src-31abf9cd33",
+        "src-48e5813865",
+        "src-ab39e661ae",
+        "src-1538feae31",
+        "src-9fd477aa31",
+        "src-732ec042a7",
+        "src-2e536e5497"
       ]
     },
     {
