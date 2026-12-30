@@ -53,6 +53,7 @@ import {
   external,
   publisher,
   timeline,
+  newsDate,
   recordList,
   detailLink,
   brand,
@@ -769,7 +770,7 @@ export function updatesPage(d, s, scope) {
       toolbar(share(), download()),
     ) +
     `<div class="list-controls">${qForm(s, "Search news")}${selector("News type", "news", Object.entries(newsTypes), s.news, "All news")}</div>
- ${events.length ? timeline(events, d, { limit: s.limit, showBasis: !!s.news }) + more(s, events.length, "updates") : s.news === "upcoming" ? empty("No verified upcoming events match", "Only dated organizer listings appear here. Past listings do not confirm attendance.", go({ news: "past" }, "See past events", "secondary")) : empty("No dated activity matches", "Directory review dates are excluded from the timeline.")}`
+ ${events.length ? timeline(events, d, { limit: s.limit }) + more(s, events.length, "updates") : s.news === "upcoming" ? empty("No verified upcoming events match", "Only dated organizer listings appear here. Past listings do not confirm attendance.", go({ news: "past" }, "See past events", "secondary")) : empty("No dated activity matches", "Directory review dates are excluded from the timeline.")}`
   );
 }
 
@@ -1028,7 +1029,7 @@ export function recordPanel(r, d, s) {
  <p class="lead">${e(textOf(r, d))}</p>
  <dl class="fields">${field("Documented markets", marketsOf(r).join(", "))}${field(office ? "Contact location" : "Location", office?.location || r.city)}${field(r.status === "Closed/exited" ? "Original agreement announced" : "Announced", r.announcement_date && fmtDate(r.announcement_date))}${field("Operational since", r.operational_date && fmtDate(r.operational_date))}${field("Evidence", r.source_type + " · " + r.id)}</dl>
  ${caveat.length ? `<p class="caveat">${e(caveat.join(" "))}</p>` : ""}
- ${r.events.length ? `<h3>Dated activity</h3>${r.events.map((x) => `<p>${external(x.source_url, (x.date_kind === "report" ? "Reported " : "") + fmtDate(x.date))} ${e(x.summary)}</p>`).join("")}` : ""}
+ ${r.events.length ? `<h3>Dated activity</h3><div class="care-dates">${r.events.map(milestone).join("")}</div>` : ""}
  ${related.length ? `<h3>Related work</h3>${related.map((x) => detailLink(x, e(x.summary) + " " + icon("right", 15), "side-link")).join("")}` : ""}
  ${!caveat.includes(r.analysis.replace(/^Analysis:\s*/, "")) ? `<h3>Analysis</h3><p>${e(r.analysis.replace(/^Analysis:\s*/, ""))}</p>` : ""}
  <h3>Sources</h3>
@@ -1038,16 +1039,20 @@ export function recordPanel(r, d, s) {
    .map((m) => marketLink(m, e(m) + " " + icon("arrow", 15), "minor"))
    .join("")}${share()}</div>`;
 }
+function milestone(ev) {
+  const dateKind = ev.dateKind || ev.date_kind || "report";
+  const basis = dateKind === "report" ? "Report date" : "Event date";
+  const source = ev.source || ev.source_url;
+  const status = ev.corroboration ? "Supporting source" : ev.status;
+  return `<article class="milestone"><div>${newsDate({ date: ev.date, dateKind })}<span class="date-basis">${basis}</span>${status ? pill(status) : ""}</div><p>${e(ev.summary)}</p>${external(source, ev.publisher || publisher(source))}</article>`;
+}
 function historyPanel(r, d) {
   return `${detailHead(r, d)}<div class="flags">${tags(r, d, true)}</div><p class="lead">${e(r.summary)}</p><p class="caveat">${e(r.limit)}</p>
  ${r.access_note ? `<p class="sub">${e(r.access_note)}</p>` : ""}<div class="care-dates">${[
    ...r.events,
  ]
    .sort((a, b) => b.date.localeCompare(a.date))
-   .map(
-     (ev) =>
-       `<article><div><time>${ev.dateKind === "report" ? "Reported " : ""}${e(fmtDate(ev.date))}</time>${pill(ev.corroboration ? "Supporting source" : ev.status)}</div><p>${e(ev.summary)}</p>${external(ev.source, ev.publisher)}</article>`,
-   )
+   .map(milestone)
    .join("")}</div>
  ${r.related && d.links.has(r.related) ? detailLink(d.links.get(r.related), e("Related record " + r.related) + " " + icon("arrow", 15), "side-link") : ""}
  <div class="detail-footer">${marketsOf(r)

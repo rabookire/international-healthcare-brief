@@ -246,27 +246,54 @@ export function recordList(
 }
 export const heading = (title, description = "", actions = "", eyebrow = "") =>
   `<div class="heading"><div>${eyebrow}<h1>${e(title)}</h1>${description ? `<div class="subtitle">${description}</div>` : ""}</div>${actions}</div>`;
+// Never add a day to month-only evidence. Only organizer listings span dates.
+export function newsDate({ date, end, dateKind }) {
+  let label = fmtDate(date);
+  if (end && end !== date) {
+    if (date.slice(0, 7) === end.slice(0, 7)) {
+      label =
+        fmtDate(date, false) +
+        "–" +
+        Number(end.slice(-2)) +
+        ", " +
+        end.slice(0, 4);
+    } else {
+      label =
+        fmtDate(date, date.slice(0, 4) !== end.slice(0, 4)) +
+        " – " +
+        fmtDate(end);
+    }
+  }
+  const basis =
+    dateKind === "report"
+      ? "Report date"
+      : end && end !== date
+        ? "Event dates"
+        : "Event date";
+  return `<time class="when" datetime="${e(date)}" title="${basis}" aria-label="${basis}, ${e(label)}">${e(label)}</time>`;
+}
+
 function listingRow(ev) {
-  const when =
-    ev.date === ev.end
-      ? fmtDate(ev.date)
-      : fmtDate(ev.date, false) + " – " + fmtDate(ev.end);
-  return `<div class="news-row listing"><time class="when" datetime="${e(ev.date)}">${e(when)}</time><div class="news-copy"><span class="row-label">${e(short(ev.rel.markets[0]))} · Listed roles</span><strong>${e(ev.rel.partner)}</strong>
+  const sources = ev.citations.map((c) =>
+    external(
+      c.url,
+      c.linkLabel ||
+        c.publisher + (c.url === ev.dates ? " agenda" : " directory"),
+      "story",
+    ),
+  );
+  if (ev.source !== ev.dates)
+    sources.push(external(ev.dates, "Event dates", "story"));
+  return `<div class="news-row listing">${newsDate(ev)}<div class="news-copy"><span class="row-label">${e(short(ev.rel.markets[0]))} · Listed roles</span><strong>${e(ev.rel.partner)}</strong>
  <ul class="event-roles">${ev.roles.map((r) => `<li><span>${e(r.institution)}</span><b>${e(r.role)}</b></li>`).join("")}</ul>
  ${ev.reports.map((report) => `<p>${external(report.source, report.summary, "story")}</p>`).join("")}
- ${ev.citations.map((c) => external(c.url, c.linkLabel || c.publisher + (c.url === ev.dates ? " agenda" : " directory"), "story")).join(" · ")}${ev.source !== ev.dates ? " · " + external(ev.dates, "Event dates", "story") : ""}</div></div>`;
+ <div class="event-sources">${sources.join("")}</div></div></div>`;
 }
 
 export function timeline(
   events,
   d,
-  {
-    limit = 20,
-    brief = false,
-    small = false,
-    digest = false,
-    showBasis = false,
-  } = {},
+  { limit = 20, brief = false, small = false, digest = false } = {},
 ) {
   return `<div class="timeline ${brief ? "news-brief" : ""} ${small ? "small" : ""}">${events
     .slice(0, limit)
@@ -275,7 +302,7 @@ export function timeline(
       const r = ev.rel;
       const names = namesOf(r).map(short).join(" + ");
       const loc = marketsOf(r).map(short).join(" · ");
-      const when = `<time class="when" datetime="${e(ev.date)}">${showBasis && ev.dateKind === "report" ? "<small>Reported</small> " : ""}${e(fmtDate(ev.date))}</time>`;
+      const when = newsDate(ev);
       const title = e(digest ? ev.headline || ev.summary : ev.summary);
       // Direct event links avoid sending different milestones to one generic record.
       const alt = accessFor(ev.source);
@@ -288,7 +315,7 @@ export function timeline(
           ? go({ source: ref.id }, summary, "story")
           : alt
             ? detailLink(r, summary, "story")
-            : `<a href="${e(safeURL(ev.source))}" target="_blank" rel="noopener noreferrer" class="story"><strong>${title}</strong> ${icon("external", 13)}</a>`;
+            : `<a href="${e(safeURL(ev.source))}" target="_blank" rel="noopener noreferrer" class="story"><strong>${title}</strong>&nbsp;${icon("external", 13)}</a>`;
       if (digest)
         return `<div class="digest-item">${when}<span class="digest-market">${e(loc)}</span>${article}</div>`;
       return `<div class="news-row">${when}<span class="news-copy"><span class="row-label">${e(loc)} · ${e(names)}</span>${article}</span>${detailLink(r, `<span class="sr-only">History for ${title}</span>${icon("right", 16)}`, "story-history")}</div>`;

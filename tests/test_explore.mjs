@@ -509,7 +509,9 @@ test("An Abu Dhabi virtual care filter isolates the telestroke pilot on the exis
   const drawer = html(
     detailPanel(data, parseDesk("record=IHB-0003", "sources")),
   );
-  assert.match(drawer.textContent, /Reported Dec 14, 2026/);
+  const date = drawer.querySelector('.milestone time[datetime="2026-12-14"]');
+  assert.equal(date.textContent, "Dec 14, 2026");
+  assert.equal(date.nextElementSibling.textContent, "Report date");
 });
 
 test("Dubai Health signing and Mayo exit stay separate from active operations", () => {

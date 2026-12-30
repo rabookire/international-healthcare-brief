@@ -170,3 +170,36 @@ test("ITIC exports the organizer links for exactly the selected roles", () => {
   assert.match(sponsor, /americas\/sponsors\//);
   assert.doesNotMatch(sponsor, /exhibitors\//);
 });
+
+test("News dates use the same typography and preserve the evidence basis", async () => {
+  const { timeline } = await import("../assets/elements.mjs");
+  const { JSDOM } = await import("jsdom");
+  const sample = news("news=people")[0];
+  const times = JSDOM.fragment(
+    timeline(
+      [
+        { ...sample, date: "2026-11-06", dateKind: "report" },
+        { ...sample, date: "2026-11-06", dateKind: "event" },
+        { ...sample, date: "2026-11", dateKind: "report" },
+        { ...sample, date: "2026", dateKind: "event" },
+        ...news("news=upcoming"),
+      ],
+      d,
+    ),
+  ).querySelectorAll("time.when");
+  assert.deepEqual(
+    [...times].map((t) => t.textContent),
+    [
+      "Nov 6, 2026",
+      "Nov 6, 2026",
+      "Nov 2026",
+      "2026",
+      "Jan 15–17, 2027",
+      "Jan 25–28, 2027",
+      "Feb 28 – Mar 2, 2027",
+    ],
+  );
+  assert.match(times[0].getAttribute("aria-label"), /Report date/);
+  assert.match(times[1].getAttribute("aria-label"), /Event date/);
+  assert.equal(times[2].dateTime, "2026-11");
+});
