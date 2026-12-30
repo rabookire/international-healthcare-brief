@@ -103,6 +103,7 @@ export function stateQuery(s) {
     "lens",
   ])
     if (s[k]) p.set(k, s[k]);
+  if (s.evidence) p.set("evidence", "1");
   if (s.footprint && s.footprint !== "all") p.set("footprint", s.footprint);
   if (["list", "map"].includes(s.view)) p.set("view", s.view);
   return p.toString();
@@ -237,7 +238,7 @@ export function csvExport(rows, metadata = {}) {
 export function project(lon, lat) {
   return [((lon + 180) * 1000) / 360, ((85 - lat) * 1000) / 360];
 }
-export function parseMarkdown(md, baseURL) {
+export function parseMarkdown(md, baseURL, linkURL = (href) => href) {
   const inline = (t) =>
     escapeHTML(t)
       .replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, label, url) => {
@@ -250,7 +251,7 @@ export function parseMarkdown(md, baseURL) {
         let href = decoded;
         if (ok && baseURL) {
           try {
-            href = new URL(decoded, baseURL).href;
+            href = linkURL(new URL(decoded, baseURL).href);
           } catch {
             return label;
           }

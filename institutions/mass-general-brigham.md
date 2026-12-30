@@ -1,6 +1,6 @@
 # Mass General Brigham
 
-Last verified: 2026-12-27. Inventory as of 2026-12-28.
+Last verified: 2026-12-27. Inventory as of 2026-12-30.
 
 [Interactive profile](./index.html?institution=Mass%20General%20Brigham) · [Map slice](../map/?institution=Mass%20General%20Brigham) · [All institutions](../institutions/)
 
@@ -75,9 +75,9 @@ Source scope: The Shanghai program documents local care with U.S. specialist inp
 
 ## Coverage notes
 
-8 indexed sources for this institution. 4 registered relationships across all statuses. 10 supplemental histories.
+9 indexed sources for this institution. 4 registered relationships across all statuses. 11 supplemental histories.
 
-The historical review covers selected material developments. Verify individual record dates before comparing periods.
+Selected 2024–2026 milestones reviewed. Earlier coverage and research partnerships remain incomplete.
 
 Open sourcing gaps:
 

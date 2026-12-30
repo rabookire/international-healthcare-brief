@@ -1,6 +1,6 @@
 # The James Cancer Hospital at The Ohio State University
 
-Last verified: Not yet verified. Inventory as of 2026-12-28.
+Last verified: Not yet verified. Inventory as of 2026-12-30.
 
 [Interactive profile](./index.html?institution=The%20James%20Cancer%20Hospital%20at%20The%20Ohio%20State%20University) · [Map slice](../map/?institution=The%20James%20Cancer%20Hospital%20at%20The%20Ohio%20State%20University) · [All institutions](../institutions/)
 

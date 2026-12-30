@@ -1,6 +1,6 @@
 # Editorial generators
 
-All scripts use Python 3’s standard library. No network request or package installation is required to generate or structurally validate the publication. Source-link and factual checks remain editorial work.
+Generation and structural checks use Python 3’s standard library. No network request or package installation is required to generate or structurally validate the publication. Source-link and factual checks remain editorial work.
 
 For the private worklist, duplicate checks and draft PR process, see [weekly research review](../RUNBOOK.md#weekly-research-review). The source, activity, clinical and market tables have distinct roles.
 
@@ -90,6 +90,19 @@ Official deployment reference: [Using custom workflows with GitHub Pages](https:
 ## Reader behavior checks
 
 Run `node --test tests/test_reader.mjs` (Node 22 or newer). These checks use the actual seed for combined filters and shared-deal membership, plus bounded fixtures for post-launch and Market Signal cases. They do not replace desktop/mobile browser QA. The Pages workflow runs these alongside the Python suite.
+
+### Optional local Chromium check
+
+From the checkout root, install Python Playwright in a virtual environment if needed (`python3 -m pip install playwright` and `python3 -m playwright install chromium`). To reuse a compatible local Chromium, skip the browser download and pass `--chromium /path/to/chromium` to the check.
+
+```sh
+python3 scripts/package_site.py
+python3 -m scripts.check_browser
+```
+
+One browser runs fresh contexts at 1440, 390 and 320 CSS pixels. Use `--width 390` for a focused rerun or `--screenshots ../ihb-review` for viewport PNGs in a new directory outside the checkout. The check follows Explore → Market → Bermuda, reloads the brief, checks its headline source links against the staged research, and verifies that Escape restores focus. Missing or stale package files, page overflow, browser errors and unexpected requests fail the command.
+
+Playwright supplies local `_site` bytes at a simulated Pages path. No preview server or external source visits are needed. Check real hosting, source contents and the other [reader journeys](../VERIFICATION.md) separately.
 
 ## Reader version 2026-10-21.1
 

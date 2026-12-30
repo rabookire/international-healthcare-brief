@@ -1,3 +1,4 @@
+import { accessFor } from "./source-access.mjs";
 import { escapeHTML as e, safeURL } from "./core.mjs";
 import {
   deskQuery,
@@ -86,8 +87,26 @@ export const memberLink = (name, html, css = "", params = {}) =>
     html || e(short(name)),
     css,
   );
-export const external = (url, label, css = "out") =>
+const anchor = (url, label, css) =>
   `<a class="${e(css)}" href="${e(safeURL(url))}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">${e(label)}${icon("external", 14)}</a>`;
+export function external(url, label, css = "out") {
+  const alt = accessFor(url);
+  if (!alt) return anchor(url, label, css);
+  // Keep compact source-index rows narrow. The title still opens the full card.
+  if (label === "Open")
+    return alt.href
+      ? anchor(alt.href, "Alternate", css)
+      : anchor(url, "Retry", css);
+  const original = anchor(url, "Retry original", "minor");
+  const name = label === "Open original" ? "" : label;
+  if (!alt.href)
+    return anchor(
+      url,
+      [name, "Original may be unavailable"].filter(Boolean).join(" · "),
+      "minor",
+    );
+  return `<span class="source-alternative">${name ? `<span>${e(name)}</span>` : ""}${anchor(alt.href, alt.label, css)}${original}</span>`;
+}
 export const publisher = (url) => {
   try {
     return new URL(url).hostname.replace(/^www\./, "");
@@ -219,7 +238,7 @@ export function recordList(
               : markets.join(" · ");
       return detailLink(
         r,
-        `<span class="row-id"><strong>${e(line)}</strong>${supporting ? `<span>${e(supporting)}</span>` : ""}</span><span class="row-summary"><b>${e(activityTitle(r, d))}</b>${simple ? "" : `<span>${e(textOf(r, d))}</span>`}<span class="flags">${tags(r, d, true)}${secondary ? pill("Secondary match", "note") : ""}${office?.remote ? pill("Served remotely") : ""}</span></span><span class="row-meta">${r.status === "Operational" ? e(fmtDate(r.last_verified)) : pill(statusLabel(r), "note")}</span>${icon("right", 16)}`,
+        `<span class="row-id"><strong>${e(line)}</strong>${supporting ? `<span>${e(supporting)}</span>` : ""}</span><span class="row-summary"><b>${e(activityTitle(r, d))}</b>${simple ? "" : `<span>${e(textOf(r, d))}</span>`}<span class="flags">${tags(r, d, true)}${secondary ? pill("Secondary match", "note") : ""}${office?.remote ? pill("Served remotely") : ""}</span></span><span class="row-meta">${r.status === "Operational" ? e(d.sourceDate(r.source_url)) : pill(statusLabel(r), "note")}</span>${icon("right", 16)}`,
         "record",
       );
     })
@@ -238,20 +257,44 @@ export function timeline(
       const r = ev.rel;
       const names = namesOf(r).map(short).join(" + ");
       const loc = marketsOf(r).map(short).join(" · ");
+      const when = `<time class="when" datetime="${e(ev.date)}">${e(fmtDate(ev.date))}</time>`;
+      const title = e(digest ? ev.headline || ev.summary : ev.summary);
+      // Direct event links avoid sending different milestones to one generic record.
+      const alt = accessFor(ev.source);
+      // Retain the publisher’s milestone date. Separately dated reporting
+      // belongs in the source card alongside the original citation.
+      const ref = alt?.source && d.src.get(alt.source);
+      const summary = `<strong>${title}</strong>&nbsp;${icon("book", 14)}<span class="sr-only"> Source details</span>`;
+      const article =
+        ref && ref.url === ev.source
+          ? go({ source: ref.id }, summary, "story")
+          : alt
+            ? detailLink(r, summary, "story")
+            : `<a href="${e(safeURL(ev.source))}" target="_blank" rel="noopener noreferrer" class="story"><strong>${title}</strong> ${icon("external", 13)}</a>`;
       if (digest)
-        return detailLink(
-          r,
-          `<time class="when" datetime="${e(ev.date)}">${e(fmtDate(ev.date))}</time><span class="digest-market">${e(loc)}</span><strong>${e(ev.headline || ev.summary)}</strong>`,
-          "digest-item",
-        );
-      return detailLink(
-        r,
-        `<span class="when"><time datetime="${e(ev.date)}">${e(fmtDate(ev.date))}</time>${!brief && ev.dateKind === "report" ? "<small>Reported</small>" : ""}</span><span class="news-copy"><span class="row-label">${e(loc)} <i>·</i> ${e(names)}</span><strong>${e(ev.summary)}</strong>${!brief ? `<span class="flags">${tags(r, d, true)}</span>` : ""}</span>${pill(ev.status, ev.status === "Delivered" ? "confirmed" : "")}${icon("right", 16)}`,
-        "news-row",
-      );
+        return `<div class="digest-item">${when}<span class="digest-market">${e(loc)}</span>${article}</div>`;
+      return `<div class="news-row">${when}<span class="news-copy"><span class="row-label">${e(loc)} · ${e(names)}</span>${article}</span>${detailLink(r, `<span class="sr-only">History for ${title}</span>${icon("right", 16)}`, "story-history")}</div>`;
     })
     .join("")}</div>`;
 }
 export function displayFact(d, f) {
   return `<div class="finding"><h3>${e(f.label)}</h3><div><p>${e(f.text)}${cites(d, f.sources)}</p></div></div>`;
+}
+
+export function activityNames(d, r, selected = "") {
+  const model = d.offices.get(r.id)?.model;
+  const labels = selected
+    ? [selected]
+    : [...tagsOf(r), ...(r.transaction ? ["txn"] : [])];
+  return labels
+    .filter((k) => !(k === "T9" && !selected && tagsOf(r).includes("T6")))
+    .map((k) => {
+      if (k === "T6" || k === "local")
+        return model === "Office"
+          ? "Representative office"
+          : model || activities.T6;
+      if (k === "T1" && r.facility_status && r.facility_status !== "Open")
+        return "Facility · " + r.facility_status;
+      return activities[k] || k;
+    });
 }

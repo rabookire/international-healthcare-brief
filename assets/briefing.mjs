@@ -1,4 +1,12 @@
 import {
+  linesFor,
+  discussions,
+  discussionLines,
+  isDiscussion,
+  destination,
+  contextOnly,
+} from "./clinical.mjs";
+import {
   alpha,
   number,
   figure,
@@ -35,6 +43,7 @@ import {
   external,
   timeline,
   detailLink,
+  activityNames,
 } from "./elements.mjs";
 const compareDates = (a, b) =>
   numericPeriod(b.period) - numericPeriod(a.period) ||
@@ -154,6 +163,7 @@ function timeSeries(m, d) {
   const groups = new Map();
   for (const p of m.numbers) {
     if (
+      p.provisional ||
       p.id.startsWith("ky-usa") ||
       p.id.startsWith("sa-ref-") ||
       /to date/i.test(p.label)
@@ -206,67 +216,105 @@ export function clinicalRows(paths, s, { market = false } = {}) {
         ? link("care", {}, "All clinical pathways", "minor")
         : btn("reset", "Clear filters", "secondary"),
     );
-  return `<div class="clinical-table ${market ? "single" : ""}"><div class="clinical-head">${market ? "" : "<span>Market</span>"}<span>Clinical service</span><span>Payer &amp; evidence</span><span>Destination</span><span></span></div>
+  return `<div class="clinical-table ${market ? "single" : ""}"><div class="clinical-head">${market ? "" : "<span>Market</span>"}<span>Clinical service</span><span>Payer or program</span><span>Destination</span><span></span></div>
  ${paths
    .slice(0, s.limit)
    .map((p) =>
      go(
        { pathway: p.id },
-       `${market ? "" : `<span class="cell-market">${e(p.market)}</span>`}<span class="cell-title"><b>${e(p.indication)}</b><small>${e(p.service)}</small></span><span class="cell-payer"><b>${e(p.payer)}</b><small>${e(p.basis)}</small></span><span class="cell-status">${e(p.channel)}${p.destinations && /^Named U\.S\./.test(p.channel) ? `<small>${e(p.destinations)}</small>` : ""}</span>${icon("right", 15)}`,
+       `${market ? "" : `<span class="cell-market">${e(p.market)}</span>`}<span class="cell-title"><b>${e(p.indication)}</b><small>${e(p.service)}</small></span><span class="cell-payer"><b>${e(p.payer)}</b>${p.basis === "Referral reported" ? `<small>${e(p.basis)}</small>` : ""}</span><span class="cell-status">${e(destination(p))}</span>${icon("right", 15)}`,
        "clinical-row",
      ),
    )
    .join("")}</div>${more(s, paths.length, "pathways")}`;
 }
+function discussionList(rows, d, s) {
+  return `<div class="clinical-topics">${rows
+    .map((p) => {
+      const x = discussions[p.id];
+      return `<details class="discussion"><summary><span>${e(p.market)} · ${e(discussionLines(x).join(" / "))}</span><strong>${e(x.title)}</strong>${icon("down", 16)}</summary>
+ <div><p>${e(x.finding)}${cites(d, x.local)}</p><p>${e(x.comparator)} ${external(x.url, x.reference, "minor")}</p>
+ <p class="discussion-question"><b>Ask the referring team</b>${e(x.question)}</p>${go({ pathway: p.id }, "Local context " + icon("arrow", 14), "minor")}</div></details>`;
+    })
+    .join("")}</div>`;
+}
 export function carePage(d, s) {
-  const all = d.research.pathways,
-    rows = routeList(d, s);
-  const priority = [
-    "Cell and gene therapy",
-    "Proton therapy",
-    "Transplant",
-    "Pediatric specialties",
-  ];
-  const services = uniq([...priority, ...all.map((p) => p.service)]);
-  const scope = routeList(d, { ...s, service: "" });
-  const sorted = [...rows].sort(
-    (a, b) =>
-      alpha(a.market, b.market) ||
-      alpha(a.service, b.service) ||
-      alpha(a.indication, b.indication),
+  const topics = isDiscussion(s);
+  const rows = routeList(d, s).sort(
+    (a, b) => alpha(a.market, b.market) || alpha(a.indication, b.indication),
   );
-  const title = s.service || "Clinical access";
+  const all = routeList(d, { page: "care", filter: s.filter });
+  const services = uniq([
+    ...all.flatMap((p) =>
+      topics ? discussionLines(discussions[p.id]) : linesFor(p),
+    ),
+    s.service,
+  ]).sort(alpha);
+  const options = uniq([...all.map((p) => p.market), s.country]).sort(alpha);
+  const channels = uniq([
+    ...all.filter((p) => !contextOnly(p)).map(destination),
+    s.channel,
+  ]).sort(alpha);
+  const tabs = [
+    ["", "Funded referrals abroad"],
+    ["self-pay", "Self-pay discussions"],
+  ]
+    .map(([filter, name]) =>
+      go(
+        { filter, service: "", kind: "", channel: "", q: "" },
+        name,
+        "tab",
+        `aria-pressed="${topics === !!filter}"`,
+      ),
+    )
+    .join("");
+  const context = rows.filter(contextOnly),
+    pathways = rows.filter((p) => !contextOnly(p));
+  const clear = go(
+    { country: "", service: "", channel: "", kind: "", q: "", region: "" },
+    "Clear filters",
+    "secondary",
+  );
+  const reset =
+    s.country || s.service || s.channel || s.kind || s.q ? clear : "";
+  const table = (list) => clinicalRows(list, s, { market: !!s.country });
+  const content = !rows.length
+    ? empty(
+        topics ? "No matching discussion topics" : "No clinical pathways match",
+        "This selection does not establish eligibility or availability.",
+        clear,
+      )
+    : topics
+      ? discussionList(rows, d, s)
+      : (pathways.length
+          ? table(pathways)
+          : '<p class="sub">No funded referral pathway is documented in this selection.</p>') +
+        (context.length
+          ? `<details class="notes local-notes" ${pathways.length ? "" : "open"}><summary>Local care, general rules and other context (${context.length}) ${icon("down", 16)}</summary>${table(context)}</details>`
+          : "");
   return (
-    heading(
-      title,
-      `${rows.length} pathways across ${uniq(rows.map((p) => p.market)).length} markets · Select a service to see who decides, local capability and destinations.`,
-      toolbar(share(), download()),
-    ) +
-    `<div class="service-focus">${priority
-      .map((name) => {
-        const matches = scope.filter((x) => x.service === name),
-          num = uniq(matches.map((x) => x.market)).length;
-        return go(
-          { service: s.service === name ? "" : name },
-          `<b>${e(name)}</b><span>${num} ${num === 1 ? "market" : "markets"}${icon("arrow", 16)}</span>`,
-          "focus-option",
-          `aria-pressed="${name === s.service}"`,
-        );
-      })
-      .join("")}</div>
- <div class="tools">${qForm(s, "Indication, payer or hospital")}</div>
- <div class="tools">${selector("Market", "country", uniq(all.map((p) => p.market)).sort(alpha), s.country, "All markets")}${selector("Service", "service", services, s.service, "All services")}${selector("Evidence", "kind", uniq(all.map((p) => p.basis)).sort(alpha), s.kind, "All evidence")}${selector("Destination", "channel", uniq(all.map((p) => p.channel)).sort(alpha), s.channel, "All destinations")}</div>
- ${clinicalRows(sorted, s)}`
+    heading("Clinical Opportunities", "", toolbar(share(), download())) +
+    `
+ <div class="tabs care-tabs" role="group" aria-label="Clinical view">${tabs}</div>
+ <p class="sub">${topics ? "Discussion prompts for referring physicians. Confirm local options and costs before discussing travel." : "Check who approves care and where it can be arranged. Prior referrals do not establish current coverage."}</p>
+ <div class="tools care-filters">${selector("Market", "country", options, s.country, "All markets")}${selector("Service line", "service", services, s.service, "All service lines")}${topics ? "" : selector("Destination", "channel", channels, s.channel, "All destinations")}</div>
+ <div class="tools">${qForm(s, topics ? "Treatment or clinical program" : "Indication, payer or hospital")}${rows.length ? reset : ""}</div>
+ ${s.kind ? `<p>Filtered to ${e(s.kind)} ${go({ kind: "" }, "Remove", "minor")}</p>` : ""}
+ ${content}`
   );
 }
 export function carePanel(p, d) {
   const dates = [...p.events].sort((a, b) => b.date.localeCompare(a.date));
   return `<div class="detail-path">${kicker(p.market + " · " + p.service)}
- <h2 id="dialog-title">${e(p.indication)}</h2><div class="flags">${pill(p.basis)}${pill(p.channel, "note")}</div>
+ <h2 id="dialog-title">${e(p.indication)}</h2><p class="sub">${e(p.basis)} · ${e(p.channel)}</p>
  <h3>${e(p.payer)}</h3><p class="lead">${e(p.rule)}</p>
  <dl class="fields">${field("Decision authority", p.authority)}${field("Referral process", p.process)}${field("Where care can go", p.destinations || p.channel)}</dl>
  <p class="caveat">${e(p.limit)}</p>
- ${cites(d, p.sources)}
+ <div class="clinical-sources">${p.sources
+   .map((id) => d.src.get(id))
+   .filter(Boolean)
+   .map((c) => external(c.url, c.title, "source-link"))
+   .join("")}</div>
  ${dates.length ? `<h3>What changed</h3><div class="care-dates">${dates.map((x) => `<article><div><time>${e(fmtDate(x.date))}</time>${pill(x.kind, x.kind === "Local care" ? "warm" : "")}</div><p>${e(x.text)}</p>${cites(d, x.sources)}</article>`).join("")}</div>` : ""}
  <div class="detail-footer">${marketLink(p.market, "Market brief " + icon("arrow", 15), "minor")}${link("care", { service: p.service }, "Compare markets " + icon("arrow", 15), "minor")}</div></div>`;
 }
@@ -360,7 +408,7 @@ export function sourcePanel(c, d) {
   );
   const payers = d.research.routes.filter((r) => r.sources.includes(c.id));
   return `${kicker(c.kind + " · " + c.market)}<h2 id="dialog-title">${e(c.title)}</h2><p class="lead">${e(c.publisher)}</p>
- <div class="flags">${pill(c.language)}${pill("Checked " + fmtDate(c.checked))}</div><p>${e(c.use)}</p>
+ <div class="flags">${pill(c.language)}${e(d.sourceDate(c.url))}</div><p>${e(c.use)}</p>
  ${c.limit ? `<p class="caveat">${e(c.limit)}</p>` : ""}${external(c.url, "Open original", "primary")}
  <div class="used-in">${uniq([c.institution, ...(c.institutions || [])])
    .map((n) => memberLink(n, e(n) + " " + icon("arrow", 15), "side-link"))
@@ -419,9 +467,18 @@ function accessSummary(m, d) {
     : "";
 }
 function presence(m, d, s, slice) {
+  // Use the same filtered, newest-first milestones as News. Facility
+  // announcements stay News-only unless other evidence was requested.
+  const latest = new Map();
+  for (const event of slice.latest) {
+    if (!s.evidence && event.status === "Announced") continue;
+    if (!latest.has(event.rel)) latest.set(event.rel, event);
+  }
+  const context = slice.context.filter((r) => latest.has(r));
+  const scoped = s.from || s.to || s.tactic || s.lens;
   const named = uniq([
     ...slice.names,
-    ...slice.context.flatMap(namesOf),
+    ...context.flatMap(namesOf),
     ...(s.evidence ? slice.evidence.flatMap(namesOf) : []),
   ]);
   const compatible = s.peer.filter((n) => named.includes(n));
@@ -429,7 +486,7 @@ function presence(m, d, s, slice) {
     .map((n) => {
       const op = slice.active.filter((r) => namesOf(r).includes(n)),
         ev = slice.evidence.filter((r) => namesOf(r).includes(n));
-      const touch = slice.context.filter((r) => namesOf(r).includes(n));
+      const touch = context.filter((r) => namesOf(r).includes(n));
       return { n, op, ev, touch };
     })
     .sort(
@@ -444,23 +501,15 @@ function presence(m, d, s, slice) {
    .map(({ n, op, ev, touch }) => {
      const checked = compatible.includes(n);
      return `<article class="presence"><div class="presence-header"><h3>${memberLink(n, e(n) + icon("arrow", 15))}</h3>${named.length > 1 ? `<label class="pick-peer"><input type="checkbox" data-local-peer="${e(n)}" ${checked ? "checked" : ""} ${!checked && compatible.length >= 3 ? "disabled" : ""}>Compare</label>` : ""}</div>
- ${op.map((r) => detailLink(r, `<span class="pres-status">${pill("Operational", "confirmed")}</span><span class="pres-text"><b>${e(r.tactic_primary === "T6" ? d.offices.get(r.id)?.model || "Patient liaison" : r.partner)}</b><span>${e(d.offices.get(r.id)?.summary || r.headline)}</span></span>${icon("right", 15)}`, "pres-row")).join("")}
+ ${op.map((r) => detailLink(r, `<span class="pres-status">${pill("Operational", "confirmed")}</span><span class="pres-text"><b>${e(r.tactic_primary === "T6" ? d.offices.get(r.id)?.model || "Patient liaison" : r.partner)}</b><span>${e(((s.from || s.to) && latest.get(r)?.summary) || d.offices.get(r.id)?.summary || r.headline)}</span></span>${icon("right", 15)}`, "pres-row")).join("")}
  ${touch
    .map((r) => {
-     const v = [...r.events]
-       .filter(
-         (x) =>
-           !x.corroboration &&
-           (s.evidence || !["Announced", "Unknown"].includes(x.status)),
-       )
-       .sort((a, b) => b.date.localeCompare(a.date))[0];
-     return v
-       ? detailLink(
-           r,
-           `<span class="pres-status">${pill(v.status)}<small>${v.dateKind === "report" ? "Reported " : ""}${e(fmtDate(v.date))}</small></span><span class="pres-text"><b>${e(r.partner)}</b><span>${e(r.summary)}</span>${r.referral ? pill("Verified referral link", "confirmed") : ""}</span>${icon("right", 15)}`,
-           "pres-row",
-         )
-       : "";
+     const v = latest.get(r);
+     return detailLink(
+       r,
+       `<span class="pres-status">${pill(v.status)}<small>${v.dateKind === "report" ? "Reported " : ""}${e(fmtDate(v.date))}</small></span><span class="pres-text"><b>${e(r.partner)}</b><span>${e(scoped ? v.summary : r.summary)}</span>${!scoped && r.referral ? pill("Verified referral link", "confirmed") : ""}</span>${icon("right", 15)}`,
+       "pres-row",
+     );
    })
    .join("")}
  ${s.evidence ? ev.map((r) => detailLink(r, `<span class="pres-status">${pill(r.status, "note")}</span><span class="pres-text"><b>${e(r.partner)}</b><span>${e(r.headline)}</span></span>${icon("right", 15)}`, "pres-row")).join("") : ""}</article>`;
@@ -481,87 +530,133 @@ export function marketPage(d, s, scope) {
     );
   const b = m.brief,
     hasResearch = !!(b || m.numbers.length || m.care.length || m.payers.length);
-  const section = hasResearch ? s.section : "presence";
-  const active = scope.names.length;
-  const stats = [
-    active
-      ? `<span><b>${active}</b> ${active === 1 ? "institution" : "institutions"} with active records</span>`
-      : "<span>No matching operational records</span>",
-    m.payers.length
-      ? `<span><b>${m.payers.length}</b> payer ${m.payers.length === 1 ? "route" : "routes"}</span>`
-      : "",
-  ].join("");
+  const hasActivity = !!(
+    m.active.length ||
+    scope.context.length ||
+    scope.evidence.length
+  );
   const tabs = [
-    ["overview", "Overview"],
-    ["presence", "Activity"],
-    ["access", "Payers"],
-    ["clinical", "Clinical"],
-    ["demand", "Demand"],
-  ];
+    ["overview", "Overview", true],
+    [
+      "presence",
+      "Activity",
+      hasActivity || !!s.tactic || !!s.institution.length,
+    ],
+    [
+      "access",
+      "Payers",
+      m.payers.length ||
+        b?.facts.some(
+          (f) => prefFilter.test(f.label) || accessFilter.test(f.label),
+        ),
+    ],
+    ["clinical", "Clinical", m.care.length],
+    ["demand", "Demand", m.numbers.length],
+  ].filter(([, , show]) => show);
+  const section = !hasResearch
+    ? "presence"
+    : tabs.some(([key]) => key === s.section)
+      ? s.section
+      : "overview";
   const head = heading(
     m.name,
-    `<div class="facts-line">${stats}</div>`,
+    !scope.active.length && scope.context.length
+      ? '<div class="facts-line">No matching operational records</div>'
+      : "",
     toolbar(share()),
     link("home", {}, icon("prev", 14) + "Explore", "back"),
   );
   const nav = hasResearch
-    ? `<div class="tabs" role="group" aria-label="Market brief">${tabs.map(([key, label]) => go({ section: key, kind: "", period: "", service: "" }, label, "tab", `aria-pressed="${section === key}"`)).join("")}</div>`
+    ? `<div class="tabs" role="group" aria-label="Market brief">${tabs.map(([key, label]) => go({ section: key, kind: "", period: "", service: "", channel: "" }, label, "tab", `aria-pressed="${section === key}"`)).join("")}</div>`
     : "";
   let body = "";
   if (section === "presence") body = presence(m, d, s, scope);
   else if (section === "access")
-    body = payerRows(m, d, s) + accessSummary(m, d) + approach(m, d);
+    body =
+      (m.payers.length ? payerRows(m, d, s) : "") +
+      accessSummary(m, d) +
+      approach(m, d);
   else if (section === "clinical")
-    body = `<section class="topic">${sectionTitle("Clinical services", link("care", {}, "Compare across markets " + icon("arrow", 14), "minor"))}${clinicalRows(m.care, s, { market: true })}</section>`;
+    body = `<section class="topic">${sectionTitle("Clinical services", link("care", { country: m.name }, "Clinical Opportunities " + icon("arrow", 14), "minor"))}${clinicalRows(m.care, s, { market: true })}</section>`;
   else if (section === "demand") body = demandPage(m, d, s);
   else {
     const facts = (b?.facts || []).filter(
       (f) => !prefFilter.test(f.label) && !accessFilter.test(f.label),
     );
-    const signals = facts.slice(0, 3);
-    const metrics = currentSeries(m.numbers).slice(0, 3);
-    const sourceRefs = uniq([
-      ...signals.slice(0, 2).flatMap((f) => f.sources),
-      ...metrics.map((x) => x.source),
-    ]);
-    const focus = scope.latest.filter((ev) => ev.rel.markets).slice(0, 3);
-    const institutionStrip = scope.names
-      .map((n) => memberLink(n, e(short(n)), "inst-label", { country: m.name }))
-      .join("");
-    body = `${b ? `<article class="market-lede">${kicker("Market brief")}<h2>${e(b.headline)}${cites(d, b.headlineSources || sourceRefs.slice(0, 3))}</h2></article>` : ""}
- ${institutionStrip ? `<section class="topic compact-topic">${sectionTitle("Operational presence", go({ section: "presence" }, "All activity " + icon("arrow", 15), "minor"))}<div class="inst-strip">${institutionStrip}</div></section>` : ""}
- ${focus.length ? `<section class="topic">${sectionTitle("Recent activity", go({ section: "presence" }, "View activity " + icon("arrow", 15), "minor"))}${timeline(focus, d, { brief: true })}</section>` : ""}
- ${
-   facts.length
-     ? `<section class="topic">${sectionTitle("Market signals")}${signals.map((f) => displayFact(d, f)).join("")}
- ${
-   facts.length > 3
-     ? `<details class="notes"><summary>${facts.length - 3} more findings ${icon("down", 15)}</summary>${facts
-         .slice(3)
-         .map((f) => displayFact(d, f))
-         .join("")}</details>`
-     : ""
- }</section>`
-     : ""
- }
- ${metrics.length ? `<section class="topic">${sectionTitle("Outbound care", go({ section: "demand" }, "View demand " + icon("arrow", 15), "minor"))}${seriesTable(metrics, d)}<p class="sub">A dash means no figure was reported. Select a row for scope and sources.</p></section>` : ""}
- ${
-   m.payers.length
-     ? `<section class="topic">${sectionTitle("How care is funded", go({ section: "access" }, "All payers " + icon("arrow", 15), "minor"))}<div class="payer-peek">${m.payers
-         .slice(0, 3)
-         .map((p) =>
-           go(
-             { section: "access", kind: p.kind },
-             `<b>${e(p.payer)}</b><span>${e(p.us)}</span>${icon("right", 15)}`,
-             "payer-preview",
-           ),
-         )
-         .join("")}</div></section>`
-     : ""
- }
- ${accessSummary(m, d)}
- ${m.care.length ? `<section class="topic">${sectionTitle("Clinical services", go({ section: "clinical" }, "View all " + icon("arrow", 15), "minor"))}${clinicalRows(m.care.slice(0, 3), s, { market: true })}</section>` : ""}
- ${approach(m, d)}`;
+    const series = currentSeries(m.numbers);
+    const metrics = [
+      ...series.filter((p) => p.group === "Volume"),
+      ...series.filter((p) => p.group !== "Volume"),
+    ].slice(0, 3);
+    const more = (section, label) =>
+      go(
+        { section, kind: "", period: "" },
+        label + " " + icon("arrow", 14),
+        "minor",
+      );
+    const local = scope.names.map((n) => {
+      const records = scope.active.filter((r) => namesOf(r).includes(n));
+      const names = uniq(records.flatMap((r) => activityNames(d, r, s.tactic)));
+      return go(
+        { section: "presence", institution: [n] },
+        `<b>${e(short(n))}</b><span>${e(names.join(" · "))}</span>${icon("right", 14)}`,
+        "local-row",
+      );
+    });
+    const services = uniq(
+      m.care.filter((p) => !contextOnly(p)).map((p) => p.service),
+    ).sort(alpha);
+    const agreements = scope.latest.filter(
+      (x) => x.rel.markets && !x.rel.related && x.status === "Signed",
+    );
+    const history = agreements.length
+      ? `<div class="local-history">${agreements
+          .slice(0, 2)
+          .map((ev) =>
+            detailLink(
+              ev.rel,
+              `<span>${e(ev.dateKind === "report" ? "Reported " : "")}${e(fmtDate(ev.date))}</span>${e(ev.summary)}`,
+              "agreement-link",
+            ),
+          )
+          .join("")}</div>`
+      : "";
+    const topics = m.care.some((p) => discussions[p.id]);
+    const overview = b
+      ? `<article class="market-lede"><h2>${e(b.headline)}${cites(d, b.headlineSources)}</h2></article>`
+      : "";
+    const activity = local.length
+      ? `<section>${sectionTitle("In-market activity", more("presence", "All activity"))}${local.slice(0, 5).join("")}${history}</section>`
+      : scope.context.length
+        ? `<section>${sectionTitle("Dated activity", more("presence", "History"))}${timeline(scope.latest, d, { brief: true, limit: 2 })}</section>`
+        : s.tactic || s.institution.length
+          ? `<section>${empty("No matching activity", "The payer and clinical sections cover the whole market.", go({ tactic: "", institution: [], q: "", lens: "", region: "" }, "Clear activity filters", "minor"))}</section>`
+          : "";
+    const clinical = m.care.length
+      ? `<section>${sectionTitle("Clinical services", more("clinical", "Details"))}
+    <div class="service-links">${services.map((service) => link("care", { country: m.name, service }, e(service) + icon("arrow", 13), "minor")).join("") || more("clinical", "Clinical context")}</div>
+    ${topics ? link("care", { country: m.name, filter: "self-pay" }, "Self-pay discussions " + icon("arrow", 14), "minor topic-link") : ""}</section>`
+      : "";
+    const payers = m.payers.length
+      ? `<section class="overview-payers">${sectionTitle("Payers and approvals", more("access", "All payers"))}${m.payers
+          .slice(0, 3)
+          .map(
+            (p) =>
+              `<details><summary><b>${e(p.payer)}</b>${icon("down", 14)}</summary><p>${e(p.approval)}${cites(d, p.sources)}</p></details>`,
+          )
+          .join("")}</section>`
+      : "";
+    const demand = metrics.length
+      ? `<section class="overview-demand">${sectionTitle("Outbound care", more("demand", "All figures"))}${seriesTable(metrics, d)}<p class="sub">Each row covers the named program. A dash means no figure was reported.</p></section>`
+      : "";
+    const findings = facts.length
+      ? `<details class="notes"><summary>Market findings ${icon("down", 16)}</summary>${facts.map((f) => displayFact(d, f)).join("")}</details>`
+      : "";
+    body =
+      overview +
+      `<div class="market-glance">${activity}<div>${clinical}${payers}</div></div>` +
+      demand +
+      findings;
   }
   return head + nav + body;
 }

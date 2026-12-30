@@ -137,7 +137,8 @@ function update(patch, opts) {
   if (
     Object.hasOwn(patch, "country") &&
     patch.country &&
-    !Object.hasOwn(patch, "region")
+    !Object.hasOwn(patch, "region") &&
+    !(s.page === "compare" && d.regionMatchesMarket(patch.country, s.region))
   )
     fresh.region = "";
   if (
@@ -479,7 +480,7 @@ function events() {
         if (keep) {
           const nextCandidate = [
             ...document.querySelectorAll(
-              "main .record, main .news-row, main .source-row button, main .clinical-row, main .group-row, main .pres-row",
+              "main .record, main .news-row .story, main .source-row button, main .clinical-row, main .group-row, main .pres-row",
             ),
           ].find((r) => r.getBoundingClientRect().top > ev.clientY - 5);
           window.scrollTo({ top: previousY, behavior: "instant" });

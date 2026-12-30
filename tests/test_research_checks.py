@@ -1,10 +1,12 @@
 """Exercise the real country tables, the staged reader and private candidate comparison."""
 import copy
 from datetime import date
+from functools import lru_cache
 import json
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 
 from scripts import generate, package_site, research_checks
 from scripts import research_review as review
@@ -33,35 +35,38 @@ class Sources(unittest.TestCase):
             (root / 'index.html').write_bytes((ROOT / 'index.html').read_bytes())
             packaged = package_site.package(root)
             file = packaged / 'data' / 'market-research.json'
-            original = data('market-research')
-            for table, key, value in (
-                ('channels', 'checked', '2099-01-01'),
-                ('channels', 'url', 'javascript:example'),
-                ('metrics', 'scope', ''),
-                ('metrics', 'period', ''),
-                ('metrics', 'method', 'unresolved-method'),
-                ('metrics', 'us', 999999999999),
-                ('routes', 'approval', ''),
-                ('pathways', 'sources', ['missing']),
-                ('briefs', 'headlineSources', []),
-                ('briefs', 'records', ['IHB-9999999']),
-            ):
-                with self.subTest(table=table, key=key):
-                    edited = copy.deepcopy(original)
-                    edited[table][0][key] = value
-                    file.write_text(json.dumps(edited), encoding='utf-8')
-                    with self.assertRaises(generate.DataError):
-                        package_site.validate_package(packaged)
+            original = json.loads(file.read_text(encoding='utf-8'))
+            # Keep all builds and byte comparisons live. Reuse only successful
+            # public-text checks for identical inputs during these mutations.
+            check = lru_cache(maxsize=128)(generate.check_public_text)
 
-            # A new edition cannot silently mix years or reuse a row twice.
-            for ids in (['ae-patient-2022', 'ae-medical-2021'],
-                        ['ae-patient-2022', 'ae-patient-2022'],
-                        ['ae-patient-2022', 'ky-usa-2025']):
-                edited = copy.deepcopy(original)
-                edited['spotlight']['metrics'] = ids
-                file.write_text(json.dumps(edited), encoding='utf-8')
-                with self.assertRaises(generate.DataError):
-                    package_site.validate_package(packaged)
+            def check_text(text, label, approved_links=()):
+                return check(text, label, frozenset(approved_links))
+
+            with patch.object(generate, 'check_public_text', check_text):
+                for table, key, value, reason in (
+                    ('channels', 'checked', '2099-01-01', 'check after release date'),
+                    ('channels', 'url', 'javascript:example', 'invalid source URL'),
+                    ('metrics', 'scope', '', 'measure needs scope'),
+                    ('metrics', 'period', '', 'measure needs period'),
+                    ('metrics', 'method', 'unresolved-method', 'empty or unresolved source citation'),
+                    ('metrics', 'us', 999999999999, 'value exceeds all destinations'),
+                    ('routes', 'approval', '', 'payer rule needs approval'),
+                    ('pathways', 'sources', ['missing'], 'empty or unresolved source citation'),
+                    ('briefs', 'headlineSources', [], 'empty or unresolved source citation'),
+                    ('briefs', 'records', ['IHB-9999999'], 'brief record does not serve this market'),
+                    ('spotlight', 'metrics', ['ae-patient-2022', 'ae-medical-2021'], 'crosses periods'),
+                    ('spotlight', 'metrics', ['ae-patient-2022', 'ae-patient-2022'], 'distinct measures'),
+                    ('spotlight', 'metrics', ['ae-patient-2022', 'ky-usa-2025'], 'calculable U.S. shares'),
+                ):
+                    with self.subTest(table=table, key=key, value=value):
+                        edited = copy.deepcopy(original)
+                        row = edited[table] if table == 'spotlight' else edited[table][0]
+                        row[key] = value
+                        file.write_text(json.dumps(edited), encoding='utf-8')
+                        with self.assertRaises(generate.DataError) as error:
+                            package_site.validate_package(packaged)
+                        self.assertIn(reason, str(error.exception))
 
     def test_directory_and_history_links(self):
         with tempfile.TemporaryDirectory() as directory:

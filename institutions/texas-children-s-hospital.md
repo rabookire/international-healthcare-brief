@@ -1,6 +1,6 @@
 # Texas Children's Hospital
 
-Last verified: Not yet verified. Inventory as of 2026-12-28.
+Last verified: Not yet verified. Inventory as of 2026-12-30.
 
 [Interactive profile](./index.html?institution=Texas%20Children%27s%20Hospital) · [Map slice](../map/?institution=Texas%20Children%27s%20Hospital) · [All institutions](../institutions/)
 

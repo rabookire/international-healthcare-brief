@@ -1,6 +1,6 @@
 # The Paley Institute at St. Mary’s Medical Center
 
-Last verified: 2026-12-27. Inventory as of 2026-12-28.
+Last verified: 2026-12-27. Inventory as of 2026-12-30.
 
 [Interactive profile](./index.html?institution=The%20Paley%20Institute%20at%20St.%20Mary%E2%80%99s%20Medical%20Center) · [Map slice](../map/?institution=The%20Paley%20Institute%20at%20St.%20Mary%E2%80%99s%20Medical%20Center) · [All institutions](../institutions/)
 
