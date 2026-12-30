@@ -28,6 +28,25 @@ Initial-inventory history is separate from lifecycle. Unknown means current stat
 
 ## Chronological timeline
 
+### 2026-08-03 — Johns Hopkins and Saudi Aramco maintain an integrated healthcare joint venture.
+
+IHB-0048 · Saudi Arabia · Operational · T2 Joint venture
+
+Analysis: Operational expertise can extend market presence through local partners. Assess the scope of the engagement before treating it as ownership or direct hospital management.
+
+[Source](https://www.hopkinsmedicine.org/international/health-care-consulting/emea/johns-hopkins-aramco-healthcare) (Primary; source date: Not displayed; verified 2026-12-30).
+
+Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
+2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+2026-10-22: Reverified under the official Active Projects section; completed projects remain excluded. (https://www.hopkinsmedicine.org/international/health-care-consulting/emea).
+2026-12-30: Added historical evidence. Johns Hopkins Aramco Healthcare opened a new eye center in Dhahran, reporting an 83% increase in clinical capacity. (https://www.jhah.com/en/news-events/news-articles/jhah-launches-care-forward-plan-with-eye-care-center/).
+2026-12-30: Added historical evidence. Johns Hopkins Aramco Healthcare opened a Dhahran rehabilitation center in June, expanding from 25 treatment rooms to more than 40. (https://www.jhah.com/en/news-events/news-articles/jhah-new-rehabilitation-center-advanced-therapies/).
+2026-12-30: Added historical evidence. Johns Hopkins Aramco Healthcare expanded Al-Hasa Health Center with 18 dedicated specialty clinics. (https://www.jhah.com/en/news-events/news-articles/al-hasa-health-center-opens-a-new-chapter-in-specialty-care/).
+2026-12-30: Added historical evidence. Johns Hopkins Aramco Healthcare announced plans to extend access beyond the Saudi Aramco community to the wider public. (https://www.jhah.com/en/news-events/news-articles/jhah-opens-to-public-vision-2030/).
+2026-12-30: Added historical evidence. Johns Hopkins Aramco Healthcare expanded its Dhahran emergency department, increasing emergency bed capacity by 70%. (https://www.jhah.com/en/news-events/news-articles/jhah-renewed-emergency-services-department-dhahran/).
+
+Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
+
 ### 2025-03-17 — Shalamar Hospital reported opening its Women’s Health Center in Lahore. Johns Hopkins advised on the design.
 
 IHB-0043 · Pakistan · Operational · T4 Consulting/advisory
@@ -54,20 +73,6 @@ Analysis: An institutional clinical and research program provides a presence dis
 Change log: 2026-10-22: Added verified current footprint from opened public primary evidence; original date left blank unless explicitly established. (https://www.hopkinsmedicine.org/neurology-neurosurgery/specialty-areas/khalifa-stroke-institute).
 
 Source scope: Substantive institute work qualifies independently of its philanthropic origin. No UAE street address, hospital ownership or exact opening date is inferred.
-
-### Date not disclosed — Johns Hopkins and Saudi Aramco maintain an integrated healthcare joint venture.
-
-IHB-0048 · Saudi Arabia · Operational · T2 Joint venture
-
-Analysis: Operational expertise can extend market presence through local partners. Assess the scope of the engagement before treating it as ownership or direct hospital management.
-
-[Source](https://www.hopkinsmedicine.org/international/health-care-consulting/emea/johns-hopkins-aramco-healthcare) (Primary; source date: Not displayed; verified 2026-10-22).
-
-Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
-2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
-2026-10-22: Reverified under the official Active Projects section; completed projects remain excluded. (https://www.hopkinsmedicine.org/international/health-care-consulting/emea).
-
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
 
 ### Date not disclosed — Johns Hopkins supports development and oversight for Clemenceau’s Riyadh facility.
 
@@ -214,7 +219,7 @@ Source scope: BHB records a telestroke term through March 31, 2026. Its July rep
 
 ## Coverage notes
 
-16 indexed sources for this institution. 13 registered relationships across all statuses. 5 supplemental histories.
+21 indexed sources for this institution. 13 registered relationships across all statuses. 5 supplemental histories.
 
 Selected 2024–2026 milestones reviewed. Earlier coverage and research partnerships remain incomplete.
 

@@ -1,6 +1,6 @@
 # UPMC
 
-Last verified: 2026-12-27. Inventory as of 2026-12-30.
+Last verified: 2026-12-30. Inventory as of 2026-12-30.
 
 [Interactive profile](./index.html?institution=UPMC) · [Map slice](../map/?institution=UPMC) · [All institutions](../institutions/)
 
@@ -26,6 +26,21 @@ Initial-inventory history is separate from lifecycle. Unknown means current stat
 | IHB-0106 | UPMC | Ireland | Europe | T10 Research partnership | Operational | [Source](https://www.ucc.ie/en/med-health/news/leading-immunotherapy-expert-anna-olsson-brown-appointed-to-oncology-professorship.html) |
 
 ## Chronological timeline
+
+### 2026-11-09 — UPMC and Sicily maintain the ISMETT hospital partnership.
+
+IHB-0061 · Italy · Operational · T1 Owned/operated facility
+
+Analysis: The hospital anchors a sustained local care platform.
+
+[Source](https://upmc.it/en/locations/ismett) (Primary; source date: Not displayed; verified 2026-12-30).
+
+Change log: 2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.
+2026-10-21: Separated lifecycle from initial-inventory history. Active/operational is supported by the existing verification note; no new source review is claimed.
+2026-12-30: Added historical evidence. ISMETT approved the feasibility design for its planned transplant and advanced therapies hospital in Carini, Sicily. (https://www.ismett.edu/en/gare-e-contratti/determinazione-conclusiva-conferenza-dei-servizi-ismett2/).
+2026-12-30: Added historical evidence. ISMETT opened a sixth operating room at its Palermo transplant hospital. (https://upmc.it/it/notizie/2026/07102026-ismett-inaugura-la-sesta-sala-operatoria).
+
+Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
 
 ### 2026-10-12 — UPMC lists outpatient medical and radiation oncology at its Limerick centre with Bon Secours.
 
@@ -68,11 +83,13 @@ IHB-0070 · Croatia · Operational · T1 Owned/operated facility
 
 Analysis: Local oncology capacity may retain complex care.
 
-[Source](https://www.upmc.com/media/news/010926-upmc-hillman-croatia) (Primary; source date: 2026-01-09; verified 2026-10-22).
+[Source](https://www.upmc.com/media/news/010926-upmc-hillman-croatia) (Primary; source date: 2026-01-09; verified 2026-12-30).
 
 Change log: 2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Active/operational is supported by the existing verification note; no new source review is claimed.
 2026-10-22: Added HZZO insurer pathway and sourced month-only opening milestone on this existing ID; backfill classification reflects the January 2026 access milestone. (https://www.upmc.com/media/news/010926-upmc-hillman-croatia).
+2026-12-30: Refined the opening report date and retained prior supporting evidence. UPMC reported the opening of its Hillman Cancer Center in Zabok, offering medical oncology, radiation therapy and PET-CT. (https://www.upmc.com/media/news/032625-hillman-croatia).
+2026-12-30: Added historical evidence. UPMC Hillman Cancer Center in Zabok introduced stereotactic body radiation therapy. (https://www.upmc.com/media/news/082725-upmc-hillman-croatia-srbt).
 
 Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status. The insurer pathway is retained as a milestone of this existing facility relationship, not a second cancer center.
 
@@ -167,22 +184,9 @@ Change log: 2026-10-20: Added to the initial public-source inventory; source che
 
 Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
 
-### Date not disclosed — UPMC and Sicily maintain the ISMETT hospital partnership.
-
-IHB-0061 · Italy · Operational · T1 Owned/operated facility
-
-Analysis: The hospital anchors a sustained local care platform.
-
-[Source](https://upmc.it/en/locations/ismett) (Primary; source date: Not displayed; verified 2026-10-20).
-
-Change log: 2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.
-2026-10-21: Separated lifecycle from initial-inventory history. Active/operational is supported by the existing verification note; no new source review is claimed.
-
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
-
 ## Coverage notes
 
-10 indexed sources for this institution. 12 registered relationships across all statuses. 3 supplemental histories.
+16 indexed sources for this institution. 12 registered relationships across all statuses. 3 supplemental histories.
 
 Selected 2024–2026 milestones reviewed. Earlier coverage and research partnerships remain incomplete.
 

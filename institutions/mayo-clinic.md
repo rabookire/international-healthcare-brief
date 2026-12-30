@@ -1,6 +1,6 @@
 # Mayo Clinic
 
-Last verified: 2026-12-28. Inventory as of 2026-12-30.
+Last verified: 2026-12-30. Inventory as of 2026-12-30.
 
 [Interactive profile](./index.html?institution=Mayo%20Clinic) · [Map slice](../map/?institution=Mayo%20Clinic) · [All institutions](../institutions/)
 
@@ -100,11 +100,76 @@ IHB-0121 · Saudi Arabia · Operational · T4 Consulting/advisory
 
 Analysis: Assess network reach and the scope of a particular service-line project separately.
 
-[Source](https://www.mayoclinic.org/about-mayo-clinic/care-network/increase-competitive-edge/saudi-german-health) (Primary; source date: Not displayed; verified 2026-12-27).
+[Source](https://www.mayoclinic.org/about-mayo-clinic/care-network/increase-competitive-edge/saudi-german-health) (Primary; source date: Not displayed; verified 2026-12-30).
 
 Change log: 2026-12-27: Mayo lists Saudi German hospitals in Riyadh, Jeddah and Dammam and describes coaching on cardiovascular care.
+2026-12-30: Added historical evidence. Mayo and Saudi German Health announced plans for annual clinical evaluations at designated hub hospitals. (https://newsnetwork.mayoclinic.org/discussion/saudi-german-health-strengthens-relationship-with-mayo-clinic-becoming-largest-group-of-mayo-clinic-care-network-members-in-the-region/).
 
 Source scope: One system relationship covers three listed Saudi hospitals. The group offers eConsults. The cardiovascular project is not attributed to all three sites.
+
+### 2025-05-22 — The Guayaquil office assists people seeking appointments at Mayo in the U.S.
+
+IHB-0023 · Ecuador · Operational · T6 Representative service
+
+Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
+
+[Source](https://www.mayoclinic.org/international/support/representative-offices/guayaquil-ecuador) (Primary; source date: Not displayed; verified 2026-12-30).
+
+Change log: 2026-10-20: Seeded from current official office directory; detail-page source replaced after retrieval timeout. Original dates not established.
+2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
+2026-12-30: Added historical evidence. Mayo announced a second Ecuador patient information office in Guayaquil to support travel for care. (https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-opens-second-patient-information-office-in-ecuador/).
+
+Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
+
+### 2025-05-15 — The Guatemala City office assists people seeking appointments at Mayo in the U.S.
+
+IHB-0025 · Guatemala · Operational · T6 Representative service
+
+Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
+
+[Source](https://www.mayoclinic.org/international/support/representative-offices/guatemala-city-guatemala) (Primary; source date: Not displayed; verified 2026-12-30).
+
+Change log: 2026-10-20: Seeded from current official office directory; detail-page source replaced after retrieval timeout. Original dates not established.
+2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
+2026-12-30: Added historical evidence. Mayo announced a second representative at its Guatemala City office to help patients, physicians and insurers arrange care. (https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-expands-patient-information-office-in-guatemala/).
+
+Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
+
+### 2025-04-16 — The Port of Spain office assists people seeking appointments at Mayo in the U.S.
+
+IHB-0034 · Trinidad and Tobago · Operational · T6 Representative service
+
+Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
+
+[Source](https://www.mayoclinic.org/international/support/representative-offices/port-of-spain-trinidad) (Primary; source date: Not displayed; verified 2026-12-30).
+
+Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
+2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
+2026-12-30: Added historical evidence. Mayo opened a patient information office in Port of Spain to assist patients, referring physicians and insurers. (https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-opens-patient-information-office-in-trinidad-and-tobago/).
+
+Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
+
+### 2025-04-08 — The Monterrey office assists people seeking appointments at Mayo in the U.S.
+
+IHB-0029 · Mexico · Operational · T6 Representative service
+
+Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
+
+[Source](https://www.mayoclinic.org/international/support/representative-offices/monterrey-mexico) (Primary; source date: Not displayed; verified 2026-12-30).
+
+Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
+2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices/monterrey-mexico).
+2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
+2026-12-30: Added historical evidence. Mayo opened a patient information office in Monterrey, its second in Mexico, to help arrange U.S. care. (https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-opens-patient-information-office-in-monterrey-its-second-in-mexico/).
+
+Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
 
 ### 2025-04 (day not disclosed) — Mayo assessed gastroenterology at American Hospital Dubai. Its physicians can request specialist eConsults.
 
@@ -224,21 +289,6 @@ Change log: 2026-10-20: Seeded from current official office directory; detail-pa
 
 Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
 
-### Date not disclosed — The Port of Spain office assists people seeking appointments at Mayo in the U.S.
-
-IHB-0034 · Trinidad and Tobago · Operational · T6 Representative service
-
-Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
-
-[Source](https://www.mayoclinic.org/international/support/representative-offices/port-of-spain-trinidad) (Primary; source date: Not displayed; verified 2026-12-27).
-
-Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
-2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
-2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices).
-2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
-
-Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
-
 ### Date not disclosed — The Riyadh office assists people seeking appointments at Mayo in the U.S.
 
 IHB-0033 · Saudi Arabia · Operational · T6 Representative service
@@ -299,21 +349,6 @@ Change log: 2026-10-20: Seeded from current official office directory; detail-pa
 
 Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
 
-### Date not disclosed — The Monterrey office assists people seeking appointments at Mayo in the U.S.
-
-IHB-0029 · Mexico · Operational · T6 Representative service
-
-Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
-
-[Source](https://www.mayoclinic.org/international/support/representative-offices/monterrey-mexico) (Primary; source date: Not displayed; verified 2026-12-27).
-
-Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
-2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
-2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices/monterrey-mexico).
-2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
-
-Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
-
 ### Date not disclosed — The Jakarta office assists people seeking appointments at Mayo in the U.S.
 
 IHB-0028 · Indonesia · Operational · T6 Representative service
@@ -359,21 +394,6 @@ Change log: 2026-10-20: Seeded from current official office directory; detail-pa
 
 Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
 
-### Date not disclosed — The Guatemala City office assists people seeking appointments at Mayo in the U.S.
-
-IHB-0025 · Guatemala · Operational · T6 Representative service
-
-Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
-
-[Source](https://www.mayoclinic.org/international/support/representative-offices/guatemala-city-guatemala) (Primary; source date: Not displayed; verified 2026-12-27).
-
-Change log: 2026-10-20: Seeded from current official office directory; detail-page source replaced after retrieval timeout. Original dates not established.
-2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
-2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices).
-2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
-
-Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
-
 ### Date not disclosed — The San Salvador office assists people seeking appointments at Mayo in the U.S.
 
 IHB-0024 · El Salvador · Operational · T6 Representative service
@@ -381,21 +401,6 @@ IHB-0024 · El Salvador · Operational · T6 Representative service
 Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
 
 [Source](https://www.mayoclinic.org/international/support/representative-offices/san-salvador-el-salvador) (Primary; source date: Not displayed; verified 2026-12-27).
-
-Change log: 2026-10-20: Seeded from current official office directory; detail-page source replaced after retrieval timeout. Original dates not established.
-2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
-2026-10-22: Verified currently offered representative support; original dates retained. (https://www.mayoclinic.org/international/support/representative-offices).
-2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
-
-Source scope: The directory documents coordination. It gives no patient volume or payer agreement.
-
-### Date not disclosed — The Guayaquil office assists people seeking appointments at Mayo in the U.S.
-
-IHB-0023 · Ecuador · Operational · T6 Representative service
-
-Analysis: The directory documents coordination. It gives no patient volume or payer agreement.
-
-[Source](https://www.mayoclinic.org/international/support/representative-offices/guayaquil-ecuador) (Primary; source date: Not displayed; verified 2026-12-27).
 
 Change log: 2026-10-20: Seeded from current official office directory; detail-page source replaced after retrieval timeout. Original dates not established.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
@@ -464,7 +469,7 @@ Source scope: Pre-existing relationship listed by the linked primary source as c
 
 ## Coverage notes
 
-60 indexed sources for this institution. 30 registered relationships across all statuses. 11 supplemental histories.
+68 indexed sources for this institution. 30 registered relationships across all statuses. 15 supplemental histories.
 
 Selected 2024–2026 milestones reviewed. Earlier coverage and research partnerships remain incomplete.
 

@@ -1,7 +1,7 @@
 [
   {
     "institution": "Cleveland Clinic",
-    "scope_checked": "49 indexed sources for this institution. 23 registered relationships across all statuses. 21 supplemental histories.",
+    "scope_checked": "55 indexed sources for this institution. 23 registered relationships across all statuses. 24 supplemental histories.",
     "unresolved": "Coverage of private contracts, patient volumes and local staffing is incomplete.",
     "backfill_status": "Selected 2024–2026 milestones reviewed. Earlier coverage and research partnerships remain incomplete.",
     "research_coverage": "Not systematically reviewed under the research inclusion policy introduced on 2026-10-21.",
@@ -9,7 +9,7 @@
   },
   {
     "institution": "Mayo Clinic",
-    "scope_checked": "60 indexed sources for this institution. 30 registered relationships across all statuses. 11 supplemental histories.",
+    "scope_checked": "68 indexed sources for this institution. 30 registered relationships across all statuses. 15 supplemental histories.",
     "unresolved": "Coverage of private contracts, patient volumes and local staffing is incomplete.",
     "backfill_status": "Selected 2024–2026 milestones reviewed. Earlier coverage and research partnerships remain incomplete.",
     "research_coverage": "Not systematically reviewed under the research inclusion policy introduced on 2026-10-21.",
@@ -17,7 +17,7 @@
   },
   {
     "institution": "Johns Hopkins Medicine International",
-    "scope_checked": "16 indexed sources for this institution. 13 registered relationships across all statuses. 5 supplemental histories.",
+    "scope_checked": "21 indexed sources for this institution. 13 registered relationships across all statuses. 5 supplemental histories.",
     "unresolved": "Coverage of private contracts, patient volumes and local staffing is incomplete.",
     "backfill_status": "Selected 2024–2026 milestones reviewed. Earlier coverage and research partnerships remain incomplete.",
     "research_coverage": "Partially reviewed in the October 22, 2026 bounded reconciliation; systematic research coverage remains incomplete.",
@@ -40,9 +40,9 @@
   },
   {
     "institution": "Mass General Brigham",
-    "scope_checked": "8 indexed sources for this institution. 4 registered relationships across all statuses. 10 supplemental histories.",
+    "scope_checked": "9 indexed sources for this institution. 4 registered relationships across all statuses. 11 supplemental histories.",
     "unresolved": "Coverage of private contracts, patient volumes and local staffing is incomplete.",
-    "backfill_status": "The historical review covers selected material developments. Verify individual record dates before comparing periods.",
+    "backfill_status": "Selected 2024–2026 milestones reviewed. Earlier coverage and research partnerships remain incomplete.",
     "research_coverage": "Not systematically reviewed under the research inclusion policy introduced on 2026-10-21."
   },
   {
@@ -54,7 +54,7 @@
   },
   {
     "institution": "UPMC",
-    "scope_checked": "10 indexed sources for this institution. 12 registered relationships across all statuses. 3 supplemental histories.",
+    "scope_checked": "16 indexed sources for this institution. 12 registered relationships across all statuses. 3 supplemental histories.",
     "unresolved": "Coverage of private contracts, patient volumes and local staffing is incomplete.",
     "backfill_status": "Selected 2024–2026 milestones reviewed. Earlier coverage and research partnerships remain incomplete.",
     "research_coverage": "Partially reviewed in the October 22, 2026 bounded reconciliation; systematic research coverage remains incomplete.",

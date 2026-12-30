@@ -44,12 +44,13 @@ IHB-0003 · United Arab Emirates · Operational · T1 Owned/operated facility
 
 Analysis: Local robotic surgery capacity matters when assessing the case mix for cross-border referrals.
 
-[Source](https://www.clevelandclinicabudhabi.ae/en/media-center/news/over-3000-robotic-surgeries-completed-at-ccad) (Primary; source date: 2026-12-23; verified 2026-12-28).
+[Source](https://www.clevelandclinicabudhabi.ae/en/media-center/news/over-3000-robotic-surgeries-completed-at-ccad) (Primary; source date: 2026-12-23; verified 2026-12-30).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Active/operational is supported by the existing verification note; no new source review is claimed.
 2026-12-27: Cleveland Clinic Abu Dhabi reported 49.4% growth in robotic surgery volume in the first nine months of 2026.
 2026-12-28: Added the local telestroke pilot reported December 14. Service began in July 2026.
+2026-12-30: Added historical evidence. Abu Dhabi reported that its oncology program with Cleveland Clinic Abu Dhabi and G42 had offered tailored treatment plans to 256 Emirati patients since 2022. (https://www.doh.gov.ae/en/news/ad-precision-medicine-programme-supports-256-emirati-cancer-patients).
 
 Source scope: Robotic surgery growth compares January–September 2026 with the same months in 2025. The telestroke pilot connects two UAE hospitals. Neither report establishes U.S. patient flows.
 
@@ -90,6 +91,21 @@ Analysis: Payer network access may influence destination choice and referrals. S
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank. | 2026-10-22: Taxonomy update — reclassified from T5 to T11 Insurer Partnership; consulting retained as T4 secondary where applicable. Source facts and verification date unchanged.
 2026-12-30: Added historical evidence. Allshores added Cleveland Clinic to its provider network for Bermuda members. (https://newsroom.clevelandclinic.org/2026/09/16/cleveland-clinics-world-class-care-now-available-to-more-bermuda-residents).
 
+### 2026-07-28 — Cleveland Clinic changed the presidency of its London operation in June 2026.
+
+IHB-0001 · United Kingdom · Operational · T1 Owned/operated facility
+
+Analysis: The senior leadership transition affects accountability for Cleveland Clinic’s established London operation and its next phase of development.
+
+[Source](https://newsroom.clevelandclinic.org/2026/04/01/cleveland-clinic-appoints-beri-ridgeway-md-as-president-of-cleveland-clinic-london) (Primary; source date: 2026-04-01; verified 2026-12-30).
+
+Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
+2026-10-20: Expanded to the same-standard 12-month historical window. Existing relationship has a verified material event inside October 20, 2025–October 19, 2026; preserve this ID instead of adding a duplicate.
+2026-04-01: Announced a new executive as London president effective June 1, 2026; exact hospital opening date also verified as March 29, 2022. (https://newsroom.clevelandclinic.org/2026/04/01/cleveland-clinic-appoints-beri-ridgeway-md-as-president-of-cleveland-clinic-london).
+2026-12-30: Added historical evidence. Cleveland Clinic London launched a service coordinating device therapies for Parkinson’s disease, dystonia and tremor. (https://newsroom.clevelandclinic.org/2026/07/28/cleveland-clinic-london-expands-advanced-treatment-options-for-people-living-with-complex-neurological-conditions).
+
+Source scope: Original current London footprint source retained. April 1 is the appointment announcement; June 1 is the stated effective date. March 29, 2022 is the hospital opening date, not the date of every outpatient site in the aggregated footprint. Original facility announcement date remains unknown. A subsequent September 29 official release identifies the executive as London president, corroborating her serving in the role by then.
+
 ### 2026-07-23 — Cleveland Clinic London and Bupa launch a value-based cardiac-care pilot.
 
 IHB-0093 · United Kingdom · Operational · T11 Insurer Partnership
@@ -115,20 +131,6 @@ Change log: 2026-10-20: Seeded from linked public primary source; original dates
 2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.
 
 Source scope: The hospital identifies a representative. It does not establish a physical office or a patient count.
-
-### 2026-04-01 — Cleveland Clinic changed the presidency of its London operation in June 2026.
-
-IHB-0001 · United Kingdom · Operational · T1 Owned/operated facility
-
-Analysis: The senior leadership transition affects accountability for Cleveland Clinic’s established London operation and its next phase of development.
-
-[Source](https://newsroom.clevelandclinic.org/2026/04/01/cleveland-clinic-appoints-beri-ridgeway-md-as-president-of-cleveland-clinic-london) (Primary; source date: 2026-04-01; verified 2026-10-20).
-
-Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
-2026-10-20: Expanded to the same-standard 12-month historical window. Existing relationship has a verified material event inside October 20, 2025–October 19, 2026; preserve this ID instead of adding a duplicate.
-2026-04-01: Announced a new executive as London president effective June 1, 2026; exact hospital opening date also verified as March 29, 2022. (https://newsroom.clevelandclinic.org/2026/04/01/cleveland-clinic-appoints-beri-ridgeway-md-as-president-of-cleveland-clinic-london).
-
-Source scope: Original current London footprint source retained. April 1 is the appointment announcement; June 1 is the stated effective date. March 29, 2022 is the hospital opening date, not the date of every outpatient site in the aggregated footprint. Original facility announcement date remains unknown. A subsequent September 29 official release identifies the executive as London president, corroborating her serving in the role by then.
 
 ### 2026-01-15 — DAWI lists Cleveland Clinic Abu Dhabi executive health packages for Kuwait customers.
 
@@ -369,7 +371,7 @@ Source scope: The directory does not establish a separate office or permanent st
 
 ## Coverage notes
 
-49 indexed sources for this institution. 23 registered relationships across all statuses. 21 supplemental histories.
+55 indexed sources for this institution. 23 registered relationships across all statuses. 24 supplemental histories.
 
 Selected 2024–2026 milestones reviewed. Earlier coverage and research partnerships remain incomplete.
 

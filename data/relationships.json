@@ -2154,8 +2154,8 @@
       {
         "date": "2025-03-25",
         "dateKind": "report",
-        "status": "Update",
-        "summary": "Guyana, Mount Sinai and Hess announced a five-year extension of their national health partnership.",
+        "status": "Signed",
+        "summary": "Guyana, Mount Sinai and Hess signed a five-year extension of their national health partnership, including plans for a cancer center.",
         "source": "https://www.mountsinai.org/about/newsroom/2025/government-of-guyana-mount-sinai-health-system-and-hess-corporation-announce-five-year-extension-of-national-healthcare-initiative",
         "publisher": "Mount Sinai International",
         "tactics": [
@@ -2180,8 +2180,7 @@
     "checked": "2026-12-30",
     "institutions": [
       "Mount Sinai International"
-    ],
-    "access_note": "The indexed text of the official release was available. Direct access was intermittent."
+    ]
   },
   {
     "id": "cn-blue-cross",
@@ -2491,8 +2490,7 @@
     "checked": "2026-12-30",
     "institutions": [
       "Mount Sinai International"
-    ],
-    "access_note": "The indexed text of the official release was available. Direct access was intermittent."
+    ]
   },
   {
     "id": "zm-mdanderson",
@@ -2870,8 +2868,7 @@
     "checked": "2026-12-30",
     "institutions": [
       "Mount Sinai International"
-    ],
-    "access_note": "The indexed text of the official release was available. Direct access was intermittent."
+    ]
   },
   {
     "id": "ie-limerick",
@@ -3057,8 +3054,7 @@
     "checked": "2026-12-30",
     "institutions": [
       "Mount Sinai International"
-    ],
-    "access_note": "The indexed text of the official release was available. Direct access was intermittent."
+    ]
   },
   {
     "id": "il-ibd",
@@ -3115,6 +3111,610 @@
         "tactics": [
           "T5",
           "T8"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Cleveland Clinic"
+    ]
+  },
+  {
+    "id": "qa-chla-sidra",
+    "market": "Qatar",
+    "institution": "Children’s Hospital Los Angeles",
+    "partner": "Sidra Medicine",
+    "city": "",
+    "activity": [
+      "T5",
+      "T9",
+      "T8",
+      "T10"
+    ],
+    "summary": "Sidra Medicine and Children’s Hospital Los Angeles agreed to coordinate referrals for complex pediatric heart surgery unavailable in Qatar.",
+    "limit": "Both releases carry April 30, 2025 publication dates. Sidra’s text says 2024. The signing date, coverage and completed transfers remain unconfirmed.",
+    "events": [
+      {
+        "date": "2025-04-30",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "Sidra Medicine and Children’s Hospital Los Angeles agreed to coordinate referrals for complex pediatric heart surgery unavailable in Qatar.",
+        "source": "https://www.chla.org/newsroom/press-release/childrens-hospital-los-angeles-and-leading-middle-east-hospital-establish",
+        "publisher": "Children’s Hospital Los Angeles",
+        "tactics": [
+          "T5",
+          "T9",
+          "T8",
+          "T10"
+        ]
+      },
+      {
+        "date": "2025-04-30",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "Sidra confirms a cardiac collaboration. Its page header and dateline disagree on the year.",
+        "source": "https://www.sidra.org/media/news/2025/sidra-medicine-and-childrens-hospital-los-angeles-sign-memorandum-of-understanding/",
+        "publisher": "Sidra Medicine",
+        "corroboration": true
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Children’s Hospital Los Angeles"
+    ]
+  },
+  {
+    "id": "jp-moffitt-cmic",
+    "market": "Japan",
+    "institution": "Moffitt Cancer Center",
+    "partner": "CMIC Group",
+    "city": "",
+    "activity": [
+      "T10"
+    ],
+    "summary": "Moffitt and CMIC announced a partnership to run cancer trials in Japan and other Asian markets, with Moffitt as a U.S. trial site.",
+    "limit": "The agreement covers trial management and sites. Enrollment totals remain unknown.",
+    "events": [
+      {
+        "date": "2024-09-17",
+        "dateKind": "report",
+        "status": "Update",
+        "summary": "Moffitt and CMIC announced a partnership to run cancer trials in Japan and other Asian markets, with Moffitt as a U.S. trial site.",
+        "source": "https://www.moffitt.org/newsroom/news-releases/moffitt-cancer-center-and-cmic-group-announce-strategic-partnership-to-accelerate-global-cancer-clinical-trials/",
+        "publisher": "Moffitt Cancer Center",
+        "tactics": [
+          "T10"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Moffitt Cancer Center"
+    ]
+  },
+  {
+    "id": "cn-leczcore",
+    "market": "China",
+    "institution": "Mayo Clinic",
+    "partner": "Leczcore Hainan Mellsser Hospital",
+    "city": "",
+    "activity": [
+      "T5",
+      "T7",
+      "T9"
+    ],
+    "summary": "Leczcore Hainan Mellsser Hospital joined Mayo’s network with specialist eConsults and plans for direct U.S. referrals for complex cases.",
+    "limit": "The referral pathway is a stated objective. No volume or payer commitment was disclosed.",
+    "events": [
+      {
+        "date": "2025-07-18",
+        "dateKind": "report",
+        "status": "Update",
+        "summary": "Leczcore Hainan Mellsser Hospital joined Mayo’s network with specialist eConsults and plans for direct U.S. referrals for complex cases.",
+        "source": "https://newsnetwork.mayoclinic.org/discussion/leczcore-hainan-mellsser-hospital-joins-mayo-clinic-care-network/",
+        "publisher": "Mayo Clinic",
+        "tactics": [
+          "T5",
+          "T7",
+          "T9"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Mayo Clinic"
+    ]
+  },
+  {
+    "id": "ch-swiss-mayo",
+    "market": "Switzerland",
+    "institution": "Mayo Clinic",
+    "partner": "Swiss Medical Network",
+    "city": "",
+    "activity": [
+      "T5",
+      "T7",
+      "T4"
+    ],
+    "summary": "Seven Swiss Medical Network sites joined Mayo’s network for virtual case reviews and clinical and operational advice.",
+    "limit": "A single agreement covers the seven sites. The Swiss network retains local responsibility.",
+    "events": [
+      {
+        "date": "2025-05-06",
+        "dateKind": "report",
+        "status": "Update",
+        "summary": "Seven Swiss Medical Network sites joined Mayo’s network for virtual case reviews and clinical and operational advice.",
+        "source": "https://newsnetwork.mayoclinic.org/discussion/swiss-medical-network-joins-the-mayo-clinic-care-network/",
+        "publisher": "Mayo Clinic",
+        "tactics": [
+          "T5",
+          "T7",
+          "T4"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Mayo Clinic"
+    ]
+  },
+  {
+    "id": "tr-koc-mayo",
+    "market": "Turkey",
+    "institution": "Mayo Clinic",
+    "partner": "American Hospital and Koç University Hospital",
+    "city": "",
+    "activity": [
+      "T5",
+      "T7",
+      "T4"
+    ],
+    "summary": "Two Koç Healthcare hospitals joined Mayo’s network for multidisciplinary video case reviews and clinical and operational advice.",
+    "limit": "American Hospital and Koç University Hospital share one announcement. Membership establishes access to advice.",
+    "events": [
+      {
+        "date": "2024-09-19",
+        "dateKind": "report",
+        "status": "Update",
+        "summary": "Two Koç Healthcare hospitals joined Mayo’s network for multidisciplinary video case reviews and clinical and operational advice.",
+        "source": "https://newsnetwork.mayoclinic.org/discussion/american-hospital-and-koc-university-hospital-in-turkey-join-mayo-clinic-care-network/",
+        "publisher": "Mayo Clinic",
+        "tactics": [
+          "T5",
+          "T7",
+          "T4"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Mayo Clinic"
+    ]
+  },
+  {
+    "id": "sa-pnu-mgb",
+    "market": "Saudi Arabia",
+    "institution": "Mass General Brigham",
+    "partner": "Princess Nourah bint Abdulrahman University",
+    "city": "",
+    "activity": [
+      "T10",
+      "T8"
+    ],
+    "summary": "Saudi Press Agency reported that Princess Nourah University and Mass General Brigham launched a women’s health research program with plans to train Saudi researchers.",
+    "limit": "The Boston announcement followed a January memorandum. The university describes discussions. The proposed research database and training remain prospective.",
+    "events": [
+      {
+        "date": "2026-11-21",
+        "dateKind": "report",
+        "status": "Update",
+        "summary": "Saudi Press Agency reported that Princess Nourah University and Mass General Brigham launched a women’s health research program with plans to train Saudi researchers.",
+        "source": "https://www.spa.gov.sa/en/N2732820",
+        "publisher": "Saudi Press Agency",
+        "tactics": [
+          "T10",
+          "T8"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Mass General Brigham"
+    ]
+  },
+  {
+    "id": "in-adani-mayo",
+    "market": "India",
+    "institution": "Mayo Clinic",
+    "partner": "Adani Group",
+    "city": "",
+    "activity": [
+      "T4"
+    ],
+    "summary": "Adani plans to build two 1,000-bed hospitals in Ahmedabad and Mumbai with Mayo advising on clinical practice and technology.",
+    "limit": "Adani engaged Mayo for strategic advice. The release does not establish construction, operation or ownership by Mayo.",
+    "events": [
+      {
+        "date": "2025-02-10",
+        "dateKind": "report",
+        "status": "Announced",
+        "summary": "Adani plans to build two 1,000-bed hospitals in Ahmedabad and Mumbai with Mayo advising on clinical practice and technology.",
+        "source": "https://www.adani.com/newsroom/media-releases/adani-to-partner-mayo-clinic-to-establish-affordable-world-class-healthcare-facilities",
+        "publisher": "Adani Group",
+        "tactics": [
+          "T4"
+        ],
+        "facilityPlan": true
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Mayo Clinic"
+    ]
+  },
+  {
+    "id": "qa-cnh-sidra",
+    "market": "Qatar",
+    "institution": "Children’s National Hospital",
+    "partner": "Sidra Medicine",
+    "city": "",
+    "activity": [
+      "T8"
+    ],
+    "summary": "Sidra Medicine and Children’s National signed a nursing partnership to develop pediatric nursing practice in Qatar.",
+    "limit": "The memorandum supports workforce development. A sister hospital relationship was a possibility only.",
+    "events": [
+      {
+        "date": "2024-07-09",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "Sidra Medicine and Children’s National signed a nursing partnership to develop pediatric nursing practice in Qatar.",
+        "source": "https://www.sidra.org/media/news/2024/sidra-medicine-signs-mou-childrens-national/",
+        "publisher": "Sidra Medicine",
+        "tactics": [
+          "T8"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Children’s National Hospital"
+    ]
+  },
+  {
+    "id": "ae-cnh-kanad",
+    "market": "United Arab Emirates",
+    "institution": "Children’s National Hospital",
+    "partner": "Kanad Hospital",
+    "city": "",
+    "activity": [
+      "T5"
+    ],
+    "summary": "Children’s National and Kanad Hospital in Al Ain signed a memorandum covering prenatal and neonatal neurology and child development.",
+    "limit": "The memorandum outlines areas for collaboration. The release gives no service launch date.",
+    "events": [
+      {
+        "date": "2024-10-03",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "Children’s National and Kanad Hospital in Al Ain signed a memorandum covering prenatal and neonatal neurology and child development.",
+        "source": "https://www.childrensnational.org/about-us/newsroom/2024/childrens-national-hospital-and-kanad-hospital-announce-signing-a-memorandum-of-understanding-to-advance-pediatric-care",
+        "publisher": "Children’s National Hospital",
+        "tactics": [
+          "T5"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Children’s National Hospital"
+    ]
+  },
+  {
+    "id": "bh-rms-ccad",
+    "market": "Bahrain",
+    "institution": "Cleveland Clinic",
+    "partner": "Royal Medical Services and M42",
+    "city": "",
+    "activity": [
+      "T5"
+    ],
+    "summary": "Bahrain’s Royal Medical Services and M42 signed a memorandum for heart and lung transplant care at Cleveland Clinic Abu Dhabi.",
+    "limit": "The proposed pathway leads to the UAE. The announcement gives no procedure count, U.S. referral or individual coverage determination.",
+    "events": [
+      {
+        "date": "2025-02-02",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "Bahrain’s Royal Medical Services and M42 signed a memorandum for heart and lung transplant care at Cleveland Clinic Abu Dhabi.",
+        "source": "https://m42.ae/media-resources/news/m42-and-bahrain-royal-medical-services-form-strategic-alliance-to-enhance-healthcare-in-the-region-and-conduct-advanced-heart-and-lung-transplant-treatments-for-bahraini-patients/",
+        "publisher": "M42",
+        "tactics": [
+          "T5"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Cleveland Clinic"
+    ]
+  },
+  {
+    "id": "il-arc-sinai",
+    "market": "Israel",
+    "institution": "Mount Sinai International",
+    "partner": "Sheba Medical Center and NVIDIA",
+    "city": "",
+    "activity": [
+      "T10"
+    ],
+    "summary": "Sheba’s ARC and Mount Sinai’s Icahn School of Medicine announced a three-year genomics research program with NVIDIA.",
+    "limit": "The partners committed investment to joint research. No clinical benefit has been established.",
+    "events": [
+      {
+        "date": "2025-11-18",
+        "dateKind": "report",
+        "status": "Update",
+        "summary": "Sheba’s ARC and Mount Sinai’s Icahn School of Medicine announced a three-year genomics research program with NVIDIA.",
+        "source": "https://www.mountsinai.org/about/newsroom/2025/arc-at-sheba-medical-center-and-mount-sinai-launch-collaboration-with-nvidia-to-crack-the-hidden-code-of-the-human-genome-through-ai",
+        "publisher": "Mount Sinai Health System",
+        "tactics": [
+          "T10"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Mount Sinai International"
+    ]
+  },
+  {
+    "id": "ae-biobank-ccad",
+    "market": "United Arab Emirates",
+    "institution": "Cleveland Clinic",
+    "partner": "Abu Dhabi Biobank",
+    "city": "",
+    "activity": [
+      "T10"
+    ],
+    "summary": "Abu Dhabi Biobank and Cleveland Clinic Abu Dhabi launched a research partnership to collect and preserve cancer samples.",
+    "limit": "Collection is planned. The announcement gives no specimen count or clinical outcome.",
+    "events": [
+      {
+        "date": "2026-10-13",
+        "dateKind": "report",
+        "status": "Update",
+        "summary": "Abu Dhabi Biobank and Cleveland Clinic Abu Dhabi launched a research partnership to collect and preserve cancer samples.",
+        "source": "https://m42.ae/media-resources/news/abu-dhabi-biobank-partners-with-cleveland-clinic-abu-dhabi-to-advance-cancer-research-and-care-in-uae/",
+        "publisher": "M42",
+        "tactics": [
+          "T10"
+        ]
+      }
+    ],
+    "related": "IHB-0003",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Cleveland Clinic"
+    ]
+  },
+  {
+    "id": "mn-uz-stjude",
+    "market": "Mongolia",
+    "institution": "St. Jude Children’s Research Hospital",
+    "partner": "World Health Organization",
+    "city": "",
+    "activity": [
+      "T5"
+    ],
+    "summary": "WHO and St. Jude began distributing childhood cancer medicines in Mongolia and Uzbekistan through their joint program.",
+    "limit": "The announcement covers both pilot countries. It reports distribution underway without a patient count.",
+    "events": [
+      {
+        "date": "2025-02-11",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "WHO and St. Jude began distributing childhood cancer medicines in Mongolia and Uzbekistan through their joint program.",
+        "source": "https://www.who.int/news/item/11-02-2025-who-st.-jude-launch-groundbreaking-international-delivery-of--childhood-cancer-medicines",
+        "publisher": "World Health Organization",
+        "tactics": [
+          "T5"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "St. Jude Children’s Research Hospital"
+    ],
+    "markets": [
+      "Mongolia",
+      "Uzbekistan"
+    ]
+  },
+  {
+    "id": "np-stjude",
+    "market": "Nepal",
+    "institution": "St. Jude Children’s Research Hospital",
+    "partner": "WHO and UNICEF",
+    "city": "",
+    "activity": [
+      "T5"
+    ],
+    "summary": "Nepal received its first shipment of childhood cancer medicines through the WHO and St. Jude program.",
+    "limit": "The report confirms arrival of medicines in Nepal. Patient use is unquantified.",
+    "events": [
+      {
+        "date": "2025-02-16",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "Nepal received its first shipment of childhood cancer medicines through the WHO and St. Jude program.",
+        "source": "https://www.who.int/nepal/news/detail/16-02-2025-who-and-unicef-welcome-first-delivery-of-essential-childhood-cancer-medicines-to-nepal-under-global-platform-initiative",
+        "publisher": "WHO Nepal",
+        "tactics": [
+          "T5"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "St. Jude Children’s Research Hospital"
+    ]
+  },
+  {
+    "id": "md-stjude",
+    "market": "Moldova",
+    "institution": "St. Jude Children’s Research Hospital",
+    "partner": "WHO and UNICEF",
+    "city": "",
+    "activity": [
+      "T5"
+    ],
+    "summary": "Moldova received its first shipment of childhood cancer medicines through the WHO and St. Jude program.",
+    "limit": "UNICEF procured the shipment. The report establishes delivery to Moldova.",
+    "events": [
+      {
+        "date": "2026-04-08",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "Moldova received its first shipment of childhood cancer medicines through the WHO and St. Jude program.",
+        "source": "https://www.who.int/europe/news/item/08-04-2026-republic-of-moldova-receives-live-saving-medicines-for-treating-children-with-cancer",
+        "publisher": "WHO Europe",
+        "tactics": [
+          "T5"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "St. Jude Children’s Research Hospital"
+    ]
+  },
+  {
+    "id": "zm-stjude",
+    "market": "Zambia",
+    "institution": "St. Jude Children’s Research Hospital",
+    "partner": "Cancer Diseases Hospital and WHO",
+    "city": "",
+    "activity": [
+      "T5"
+    ],
+    "summary": "Lusaka’s Cancer Diseases Hospital received childhood cancer medicines through the WHO and St. Jude program.",
+    "limit": "The report identifies the receiving hospital. No patient volume is inferred.",
+    "events": [
+      {
+        "date": "2025-03-25",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "Lusaka’s Cancer Diseases Hospital received childhood cancer medicines through the WHO and St. Jude program.",
+        "source": "https://www.afro.who.int/countries/zambia/news/childhood-cancer-medicines-delivered-cancer-diseases-hospital-lusaka",
+        "publisher": "WHO Zambia",
+        "tactics": [
+          "T5"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "St. Jude Children’s Research Hospital"
+    ]
+  },
+  {
+    "id": "uz-stjude",
+    "market": "Uzbekistan",
+    "institution": "St. Jude Children’s Research Hospital",
+    "partner": "Ministry of Health and WHO",
+    "city": "",
+    "activity": [
+      "T5"
+    ],
+    "summary": "Uzbekistan signed an agreement in April to supply 14 facilities through the WHO and St. Jude childhood cancer medicines program.",
+    "limit": "The May report describes the signing. Distribution followed in 2025.",
+    "events": [
+      {
+        "date": "2024-05-10",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "Uzbekistan signed an agreement in April to supply 14 facilities through the WHO and St. Jude childhood cancer medicines program.",
+        "source": "https://www.who.int/europe/news/item/10-05-2024-uzbekistan-joins-the-global-platform-for-access-to-childhood-cancer-medicines",
+        "publisher": "WHO Europe",
+        "tactics": [
+          "T5"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "St. Jude Children’s Research Hospital"
+    ]
+  },
+  {
+    "id": "id-stjude",
+    "market": "Indonesia",
+    "institution": "St. Jude Children’s Research Hospital",
+    "partner": "Indonesian Ministry of Health",
+    "city": "",
+    "activity": [
+      "T4"
+    ],
+    "summary": "St. Jude Global reported weekly planning work with Indonesia’s health ministry on national childhood cancer policy.",
+    "limit": "The team supported policy development. The report does not establish adoption of the plan.",
+    "events": [
+      {
+        "date": "2024-09-19",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "St. Jude Global reported weekly planning work with Indonesia’s health ministry on national childhood cancer policy.",
+        "source": "https://www.stjude.org/research/progress/2024/st-jude-global-and-indonesian-stakeholders-unite-for-first-ever-national-childhood-cancer-policy-planning.html",
+        "publisher": "St. Jude Children’s Research Hospital",
+        "tactics": [
+          "T4"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "St. Jude Children’s Research Hospital"
+    ]
+  },
+  {
+    "id": "jp-gunma-ccad",
+    "market": "Japan",
+    "institution": "Cleveland Clinic",
+    "partner": "Gunma University and M42",
+    "city": "",
+    "activity": [
+      "T10"
+    ],
+    "summary": "Cleveland Clinic Abu Dhabi and M42 signed a memorandum with Japan’s Gunma University for joint heavy ion therapy research.",
+    "limit": "The signatory was Cleveland Clinic Abu Dhabi. The memorandum does not establish a treatment launch or referral pathway.",
+    "events": [
+      {
+        "date": "2025-05-28",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "Cleveland Clinic Abu Dhabi and M42 signed a memorandum with Japan’s Gunma University for joint heavy ion therapy research.",
+        "source": "https://m42.ae/media-resources/news/cleveland-clinic-abu-dhabi-m42-and-gunma-university-in-japan-join-forces-to-drive-innovation-in-heavy-ion-therapy/",
+        "publisher": "M42",
+        "tactics": [
+          "T10"
         ]
       }
     ],

@@ -154,6 +154,7 @@ function timeSeries(m, d) {
   const groups = new Map();
   for (const p of m.numbers) {
     if (
+      p.provisional ||
       p.id.startsWith("ky-usa") ||
       p.id.startsWith("sa-ref-") ||
       /to date/i.test(p.label)

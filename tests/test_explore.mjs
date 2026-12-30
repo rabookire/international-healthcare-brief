@@ -311,6 +311,19 @@ test("NHIB transport estimates stay separate from actual spending and U.S. total
   }
 });
 
+test("Quebec U.S. care uses the correct scope without a trend or percentage", () => {
+  const view = page("markets", "country=Canada&section=demand&period=all");
+  const matches = Array.from(view.querySelectorAll(".metric")).filter((row) =>
+    row.textContent.includes("RAMQ · provisional"),
+  );
+  assert.equal(matches.length, 4);
+  assert.ok(matches.every((row) => !row.querySelector(".share-bar")));
+  assert.match(view.textContent, /8,337/);
+  assert.match(view.textContent, /24,771,572/);
+  for (const trend of view.querySelectorAll(".trend"))
+    assert.doesNotMatch(trend.textContent, /RAMQ · provisional/);
+});
+
 test("An Abu Dhabi virtual care filter isolates the telestroke pilot on the existing record", () => {
   const market = "country=United+Arab+Emirates";
   const ccad = (ev) => ev.rel.id === "IHB-0003";
@@ -329,7 +342,7 @@ test("An Abu Dhabi virtual care filter isolates the telestroke pilot on the exis
   const all = slice(data, parseDesk(market, "updates")).latest.filter(ccad);
   assert.deepEqual(
     all.map((e) => e.date),
-    ["2026-12-23", "2026-12-14"],
+    ["2026-12-23", "2026-12-14", "2024-12-11"],
   );
   const drawer = html(
     detailPanel(data, parseDesk("record=IHB-0003", "sources")),

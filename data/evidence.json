@@ -1,7 +1,7 @@
 {
   "IHB-0001": {
     "seed_kind": "backfill",
-    "latest_event_date": "2026-04-01",
+    "latest_event_date": "2026-07-28",
     "verified_status": "Operational",
     "scope_note": "Original current London footprint source retained. April 1 is the appointment announcement; June 1 is the stated effective date. March 29, 2022 is the hospital opening date, not the date of every outpatient site in the aggregated footprint. Original facility announcement date remains unknown. A subsequent September 29 official release identifies the executive as London president, corroborating her serving in the role by then.",
     "source_note": "Original current London footprint source retained. April 1 is the appointment announcement; June 1 is the stated effective date. March 29, 2022 is the hospital opening date, not the date of every outpatient site in the aggregated footprint. Original facility announcement date remains unknown. A subsequent September 29 official release identifies the executive as London president, corroborating her serving in the role by then.",
@@ -20,6 +20,11 @@
         "url": "https://newsroom.clevelandclinic.org/2026/09/29/cleveland-clinic-london-appoints-dr-heather-shaw-as-oncology-vice-chief",
         "type": "Primary",
         "date": "2026-09-29"
+      },
+      {
+        "url": "https://newsroom.clevelandclinic.org/2026/07/28/cleveland-clinic-london-expands-advanced-treatment-options-for-people-living-with-complex-neurological-conditions",
+        "type": "Primary",
+        "date": "2026-07-28"
       }
     ],
     "evidence": "The April 1 release appoints Beri Ridgeway president of Cleveland Clinic London effective June 1, 2026, succeeding Robert Lorenz. It states that Cleveland Clinic London hospital opened on March 29, 2022.",
@@ -28,6 +33,16 @@
         "date": "2026-04-01",
         "summary": "Cleveland Clinic announced a new London president, effective June 1, 2026.",
         "source_url": "https://newsroom.clevelandclinic.org/2026/04/01/cleveland-clinic-appoints-beri-ridgeway-md-as-president-of-cleveland-clinic-london"
+      },
+      {
+        "date": "2026-07-28",
+        "date_kind": "report",
+        "status": "Delivered",
+        "summary": "Cleveland Clinic London launched a service coordinating device therapies for Parkinson’s disease, dystonia and tremor.",
+        "source_url": "https://newsroom.clevelandclinic.org/2026/07/28/cleveland-clinic-london-expands-advanced-treatment-options-for-people-living-with-complex-neurological-conditions",
+        "tactics": [
+          "T1"
+        ]
       }
     ],
     "facility_status": "Open"
@@ -86,17 +101,22 @@
         "url": "https://www.clevelandclinicabudhabi.ae/en/media-center/news/ccad-announces-first-telestroke-partnership",
         "type": "Primary",
         "date": "2026-12-14"
+      },
+      {
+        "url": "https://www.doh.gov.ae/en/news/ad-precision-medicine-programme-supports-256-emirati-cancer-patients",
+        "type": "Primary",
+        "date": "2024-12-11"
       }
     ],
     "status_note": "Robotic surgery growth compares January–September 2026 with the same months in 2025. The telestroke pilot connects two UAE hospitals. Neither report establishes U.S. patient flows.",
     "facility_status": "Open",
     "events": [
       {
-        "date": "2026-12-23",
+        "date": "2024-12-11",
         "date_kind": "report",
         "status": "Delivered",
-        "summary": "Robotic surgery volume at Cleveland Clinic Abu Dhabi rose 49.4% year over year in January–September 2026.",
-        "source_url": "https://www.clevelandclinicabudhabi.ae/en/media-center/news/over-3000-robotic-surgeries-completed-at-ccad",
+        "summary": "Abu Dhabi reported that its oncology program with Cleveland Clinic Abu Dhabi and G42 had offered tailored treatment plans to 256 Emirati patients since 2022.",
+        "source_url": "https://www.doh.gov.ae/en/news/ad-precision-medicine-programme-supports-256-emirati-cancer-patients",
         "tactics": [
           "T1"
         ]
@@ -111,6 +131,16 @@
           "T1",
           "T12",
           "T7"
+        ]
+      },
+      {
+        "date": "2026-12-23",
+        "date_kind": "report",
+        "status": "Delivered",
+        "summary": "Robotic surgery volume at Cleveland Clinic Abu Dhabi rose 49.4% year over year in January–September 2026.",
+        "source_url": "https://www.clevelandclinicabudhabi.ae/en/media-center/news/over-3000-robotic-surgeries-completed-at-ccad",
+        "tactics": [
+          "T1"
         ]
       }
     ]
@@ -587,7 +617,7 @@
   },
   "IHB-0023": {
     "seed_kind": "baseline",
-    "latest_event_date": "",
+    "latest_event_date": "2025-05-22",
     "scope_note": "The directory documents coordination. It gives no patient volume or payer agreement.",
     "source_note": "The Guayaquil office assists people seeking appointments at Mayo in the U.S.",
     "sources": [
@@ -600,12 +630,30 @@
         "url": "https://www.mayoclinic.org/international/support/representative-offices",
         "type": "Primary",
         "date": ""
+      },
+      {
+        "url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-opens-second-patient-information-office-in-ecuador/",
+        "type": "Primary",
+        "date": "2025-05-22"
       }
     ],
     "status_note": "",
     "verified_status": "Official source describes the specific service currently offered.",
     "facility_status": "Not applicable",
-    "representative_location_note": "Office · Guayaquil. The directory documents coordination. It gives no patient volume or payer agreement."
+    "representative_location_note": "Office · Guayaquil. The directory documents coordination. It gives no patient volume or payer agreement.",
+    "events": [
+      {
+        "date": "2025-05-22",
+        "date_kind": "report",
+        "status": "Update",
+        "summary": "Mayo announced a second Ecuador patient information office in Guayaquil to support travel for care.",
+        "source_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-opens-second-patient-information-office-in-ecuador/",
+        "tactics": [
+          "T6",
+          "T9"
+        ]
+      }
+    ]
   },
   "IHB-0024": {
     "seed_kind": "baseline",
@@ -631,7 +679,7 @@
   },
   "IHB-0025": {
     "seed_kind": "baseline",
-    "latest_event_date": "",
+    "latest_event_date": "2025-05-15",
     "scope_note": "The directory documents coordination. It gives no patient volume or payer agreement.",
     "source_note": "The Guatemala City office assists people seeking appointments at Mayo in the U.S.",
     "sources": [
@@ -644,12 +692,30 @@
         "url": "https://www.mayoclinic.org/international/support/representative-offices",
         "type": "Primary",
         "date": ""
+      },
+      {
+        "url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-expands-patient-information-office-in-guatemala/",
+        "type": "Primary",
+        "date": "2025-05-15"
       }
     ],
     "status_note": "",
     "verified_status": "Official source describes the specific service currently offered.",
     "facility_status": "Not applicable",
-    "representative_location_note": "Office · Guatemala City. The directory documents coordination. It gives no patient volume or payer agreement."
+    "representative_location_note": "Office · Guatemala City. The directory documents coordination. It gives no patient volume or payer agreement.",
+    "events": [
+      {
+        "date": "2025-05-15",
+        "date_kind": "report",
+        "status": "Update",
+        "summary": "Mayo announced a second representative at its Guatemala City office to help patients, physicians and insurers arrange care.",
+        "source_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-expands-patient-information-office-in-guatemala/",
+        "tactics": [
+          "T6",
+          "T9"
+        ]
+      }
+    ]
   },
   "IHB-0026": {
     "seed_kind": "baseline",
@@ -719,7 +785,7 @@
   },
   "IHB-0029": {
     "seed_kind": "baseline",
-    "latest_event_date": "",
+    "latest_event_date": "2025-04-08",
     "scope_note": "The directory documents coordination. It gives no patient volume or payer agreement.",
     "source_note": "The Monterrey office assists people seeking appointments at Mayo in the U.S.",
     "sources": [
@@ -732,12 +798,30 @@
         "url": "https://www.mayoclinic.org/international/support/representative-offices",
         "type": "Primary",
         "date": ""
+      },
+      {
+        "url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-opens-patient-information-office-in-monterrey-its-second-in-mexico/",
+        "type": "Primary",
+        "date": "2025-04-08"
       }
     ],
     "status_note": "",
     "verified_status": "Official source describes the specific service currently offered.",
     "facility_status": "Not applicable",
-    "representative_location_note": "Office · Monterrey. The directory documents coordination. It gives no patient volume or payer agreement."
+    "representative_location_note": "Office · Monterrey. The directory documents coordination. It gives no patient volume or payer agreement.",
+    "events": [
+      {
+        "date": "2025-04-08",
+        "date_kind": "report",
+        "status": "Delivered",
+        "summary": "Mayo opened a patient information office in Monterrey, its second in Mexico, to help arrange U.S. care.",
+        "source_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-opens-patient-information-office-in-monterrey-its-second-in-mexico/",
+        "tactics": [
+          "T6",
+          "T9"
+        ]
+      }
+    ]
   },
   "IHB-0030": {
     "seed_kind": "baseline",
@@ -829,7 +913,7 @@
   },
   "IHB-0034": {
     "seed_kind": "baseline",
-    "latest_event_date": "",
+    "latest_event_date": "2025-04-16",
     "scope_note": "The directory documents coordination. It gives no patient volume or payer agreement.",
     "source_note": "The Port of Spain office assists people seeking appointments at Mayo in the U.S.",
     "sources": [
@@ -842,12 +926,30 @@
         "url": "https://www.mayoclinic.org/international/support/representative-offices",
         "type": "Primary",
         "date": ""
+      },
+      {
+        "url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-opens-patient-information-office-in-trinidad-and-tobago/",
+        "type": "Primary",
+        "date": "2025-04-16"
       }
     ],
     "status_note": "",
     "verified_status": "Official source describes the specific service currently offered.",
     "facility_status": "Not applicable",
-    "representative_location_note": "Office · Port of Spain. The directory documents coordination. It gives no patient volume or payer agreement."
+    "representative_location_note": "Office · Port of Spain. The directory documents coordination. It gives no patient volume or payer agreement.",
+    "events": [
+      {
+        "date": "2025-04-16",
+        "date_kind": "report",
+        "status": "Delivered",
+        "summary": "Mayo opened a patient information office in Port of Spain to assist patients, referring physicians and insurers.",
+        "source_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-opens-patient-information-office-in-trinidad-and-tobago/",
+        "tactics": [
+          "T6",
+          "T9"
+        ]
+      }
+    ]
   },
   "IHB-0035": {
     "seed_kind": "baseline",
@@ -1163,7 +1265,7 @@
   },
   "IHB-0048": {
     "seed_kind": "baseline",
-    "latest_event_date": "",
+    "latest_event_date": "2026-08-03",
     "scope_note": "Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.",
     "source_note": "Official page states the partners launched JHAH in 2014 and describes an integrated health organization with clinical programs and operational improvements; exact original dates not supplied.\n2026-10-22: Reopened the regional Active Projects section and matched this counterparty and market.",
     "sources": [
@@ -1176,11 +1278,88 @@
         "url": "https://www.hopkinsmedicine.org/international/health-care-consulting/emea",
         "type": "Primary",
         "date": ""
+      },
+      {
+        "url": "https://www.jhah.com/en/news-events/news-articles/jhah-launches-care-forward-plan-with-eye-care-center/",
+        "type": "Primary",
+        "date": "2026-01-28"
+      },
+      {
+        "url": "https://www.jhah.com/en/news-events/news-articles/jhah-new-rehabilitation-center-advanced-therapies/",
+        "type": "Primary",
+        "date": "2026-07-05"
+      },
+      {
+        "url": "https://www.jhah.com/en/news-events/news-articles/al-hasa-health-center-opens-a-new-chapter-in-specialty-care/",
+        "type": "Primary",
+        "date": "2026-08-03"
+      },
+      {
+        "url": "https://www.jhah.com/en/news-events/news-articles/jhah-opens-to-public-vision-2030/",
+        "type": "Primary",
+        "date": "2025-10-13"
+      },
+      {
+        "url": "https://www.jhah.com/en/news-events/news-articles/jhah-renewed-emergency-services-department-dhahran/",
+        "type": "Primary",
+        "date": "2026-04-12"
       }
     ],
     "status_note": "Active relationship; specific role remains as sourced.",
     "verified_status": "Official Active Projects section names this engagement.",
-    "transaction": true
+    "transaction": true,
+    "events": [
+      {
+        "date": "2025-10-13",
+        "date_kind": "report",
+        "status": "Update",
+        "summary": "Johns Hopkins Aramco Healthcare announced plans to extend access beyond the Saudi Aramco community to the wider public.",
+        "source_url": "https://www.jhah.com/en/news-events/news-articles/jhah-opens-to-public-vision-2030/",
+        "tactics": [
+          "T2"
+        ]
+      },
+      {
+        "date": "2026-01-28",
+        "date_kind": "report",
+        "status": "Delivered",
+        "summary": "Johns Hopkins Aramco Healthcare opened a new eye center in Dhahran, reporting an 83% increase in clinical capacity.",
+        "source_url": "https://www.jhah.com/en/news-events/news-articles/jhah-launches-care-forward-plan-with-eye-care-center/",
+        "tactics": [
+          "T2"
+        ]
+      },
+      {
+        "date": "2026-04-12",
+        "date_kind": "report",
+        "status": "Delivered",
+        "summary": "Johns Hopkins Aramco Healthcare expanded its Dhahran emergency department, increasing emergency bed capacity by 70%.",
+        "source_url": "https://www.jhah.com/en/news-events/news-articles/jhah-renewed-emergency-services-department-dhahran/",
+        "tactics": [
+          "T2"
+        ]
+      },
+      {
+        "date": "2026-07-05",
+        "date_kind": "report",
+        "status": "Delivered",
+        "summary": "Johns Hopkins Aramco Healthcare opened a Dhahran rehabilitation center in June, expanding from 25 treatment rooms to more than 40.",
+        "source_url": "https://www.jhah.com/en/news-events/news-articles/jhah-new-rehabilitation-center-advanced-therapies/",
+        "tactics": [
+          "T2"
+        ]
+      },
+      {
+        "date": "2026-08-03",
+        "date_kind": "report",
+        "status": "Delivered",
+        "summary": "Johns Hopkins Aramco Healthcare expanded Al-Hasa Health Center with 18 dedicated specialty clinics.",
+        "source_url": "https://www.jhah.com/en/news-events/news-articles/al-hasa-health-center-opens-a-new-chapter-in-specialty-care/",
+        "tactics": [
+          "T2"
+        ]
+      }
+    ]
   },
   "IHB-0049": {
     "seed_kind": "baseline",
@@ -1474,10 +1653,53 @@
         "url": "https://www.upmc.com/about/international-services/locations/italy",
         "type": "Primary",
         "date": ""
+      },
+      {
+        "url": "https://www.ismett.edu/en/gare-e-contratti/determinazione-conclusiva-conferenza-dei-servizi-ismett2/",
+        "type": "Primary",
+        "date": "2026-11-09"
+      },
+      {
+        "url": "https://www.upmc.com/media/news/062321-ismett2-us",
+        "type": "Primary",
+        "date": "2021-06-23"
+      },
+      {
+        "url": "https://www.ismett.edu/wp-content/uploads/2026/11/ISMETT-2-determinazione-conclusiva-Conferenza-dei-Servizi.pdf#page=6",
+        "type": "Primary",
+        "date": "2026-11-09"
+      },
+      {
+        "url": "https://upmc.it/it/notizie/2026/07102026-ismett-inaugura-la-sesta-sala-operatoria",
+        "type": "Primary",
+        "date": "2026-10-07"
       }
     ],
     "status_note": "Operating facility described by source",
-    "facility_status": "Open"
+    "facility_status": "Open",
+    "latest_event_date": "2026-11-09",
+    "events": [
+      {
+        "date": "2026-10-07",
+        "date_kind": "report",
+        "status": "Delivered",
+        "summary": "ISMETT opened a sixth operating room at its Palermo transplant hospital.",
+        "source_url": "https://upmc.it/it/notizie/2026/07102026-ismett-inaugura-la-sesta-sala-operatoria",
+        "tactics": [
+          "T1"
+        ]
+      },
+      {
+        "date": "2026-11-09",
+        "date_kind": "report",
+        "status": "Update",
+        "summary": "ISMETT approved the feasibility design for its planned transplant and advanced therapies hospital in Carini, Sicily.",
+        "source_url": "https://www.ismett.edu/en/gare-e-contratti/determinazione-conclusiva-conferenza-dei-servizi-ismett2/",
+        "tactics": [
+          "T1"
+        ]
+      }
+    ]
   },
   "IHB-0062": {
     "seed_kind": "baseline",
@@ -1638,6 +1860,16 @@
         "url": "https://www.upmc.com/media/news/010926-upmc-hillman-croatia",
         "type": "Primary",
         "date": "2026-01-09"
+      },
+      {
+        "url": "https://www.upmc.com/media/news/032625-hillman-croatia",
+        "type": "Primary",
+        "date": "2025-03-26"
+      },
+      {
+        "url": "https://www.upmc.com/media/news/082725-upmc-hillman-croatia-srbt",
+        "type": "Primary",
+        "date": "2025-08-26"
       }
     ],
     "status_note": "Operating facility described by source",
@@ -1645,9 +1877,24 @@
     "latest_event_date": "2026-01-07",
     "events": [
       {
-        "date": "2025-03",
-        "summary": "UPMC says the Zabok cancer center opened in March 2025; exact day not disclosed.",
-        "source_url": "https://www.upmc.com/media/news/010926-upmc-hillman-croatia"
+        "date": "2025-03-26",
+        "date_kind": "report",
+        "status": "Delivered",
+        "summary": "UPMC reported the opening of its Hillman Cancer Center in Zabok, offering medical oncology, radiation therapy and PET-CT.",
+        "source_url": "https://www.upmc.com/media/news/032625-hillman-croatia",
+        "tactics": [
+          "T1"
+        ]
+      },
+      {
+        "date": "2025-08-26",
+        "date_kind": "report",
+        "status": "Delivered",
+        "summary": "UPMC Hillman Cancer Center in Zabok introduced stereotactic body radiation therapy.",
+        "source_url": "https://www.upmc.com/media/news/082725-upmc-hillman-croatia-srbt",
+        "tactics": [
+          "T1"
+        ]
       },
       {
         "date": "2026-01-07",
@@ -2713,7 +2960,7 @@
       {
         "url": "https://newsnetwork.mayoclinic.org/discussion/saudi-german-health-strengthens-relationship-with-mayo-clinic-becoming-largest-group-of-mayo-clinic-care-network-members-in-the-region/",
         "type": "Primary",
-        "date": ""
+        "date": "2025-10-03"
       },
       {
         "url": "https://saudigermanhealth.com/en/patients-and-visitorshealthcare-education/mayo-network",
@@ -2726,6 +2973,16 @@
     "scope_note": "One system relationship covers three listed Saudi hospitals. The group offers eConsults. The cardiovascular project is not attributed to all three sites.",
     "status_note": "One system relationship covers three listed Saudi hospitals. The group offers eConsults. The cardiovascular project is not attributed to all three sites.",
     "events": [
+      {
+        "date": "2025-10-03",
+        "date_kind": "report",
+        "status": "Update",
+        "summary": "Mayo and Saudi German Health announced plans for annual clinical evaluations at designated hub hospitals.",
+        "source_url": "https://newsnetwork.mayoclinic.org/discussion/saudi-german-health-strengthens-relationship-with-mayo-clinic-becoming-largest-group-of-mayo-clinic-care-network-members-in-the-region/",
+        "tactics": [
+          "T4"
+        ]
+      },
       {
         "date": "2025-11",
         "date_kind": "event",
