@@ -53,3 +53,22 @@ class Budget(unittest.TestCase):
         self.assertEqual(summarize(runs)['events'], {'incremental':['new'],'earlier':['early']})
         runs[0][1]['complete'] = False
         self.assertEqual(summarize(runs)['events']['unconfirmed'], ['new'])
+
+    def test_trial_calendar_requires_exact_fridays(self):
+        from scripts.search_impact import summarize, TRIAL_DATES
+        def pair(day):
+            return (dict(as_of=day, gaps=0, audit_gaps=0, attempted=450, sources=341,
+                         budget={'attempted': {'lead': 5}}, groups={'q': 'lead'},
+                         unverified={'url': ['q']}),
+                    dict(as_of=day, complete=True, events=[
+                        dict(id='story', kind='news', urls=['url'], baseline=False)]))
+        runs = [pair(day) for day in sorted(TRIAL_DATES)]
+        self.assertEqual(summarize(runs[::-1])['events']['incremental'], ['story'])
+        wrong = pair('2027-01-23')
+        for sample in (runs[:-1], runs[:-1] + [wrong], runs + [wrong]):
+            result = summarize(sample)
+            self.assertEqual(result['events'], {'unconfirmed': ['story']})
+            self.assertEqual(result['missing_dates'], [] if len(sample) == 5 else ['2027-01-22'])
+            self.assertEqual(result['unexpected_dates'], [] if len(sample) == 3 else ['2027-01-23'])
+        with self.assertRaises(ValueError):
+            summarize(runs + runs[:1])

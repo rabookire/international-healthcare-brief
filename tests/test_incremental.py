@@ -105,3 +105,50 @@ class ResearchTests(unittest.TestCase):
             pending = subprocess.check_output([sys.executable, 'scripts/weekly_search.py', str(csv_path),
                                                '--as-of', str(DAY)], cwd=root)
             self.assertTrue(json.loads(pending))
+
+
+class HandoffTests(unittest.TestCase):
+    def run_week(self, week, prior=None, found=False, outcome=None, changed=False):
+        query = f'clinic week {week}'
+        receipt = dict(q=query, status='results' if found else 'empty',
+                       links=[ITEM] if found else [])
+        decisions = dict(as_of=prior['as_of'], outcomes={ITEM: outcome}) if outcome else None
+        return weekly.handoff([], [receipt], DAY + timedelta(weeks=week), prior,
+                              [query], [ITEM] if changed else [], decisions)
+
+    def test_missing_then_returning_lead_does_not_inflate_discovery(self):
+        from scripts.search_budget import annotate
+        first = self.run_week(0, found=True)
+        self.assertEqual(first['priority'], [ITEM])
+        prior = first
+        for week in (1, 2):
+            prior = self.run_week(week, json.loads(json.dumps(prior)))
+            self.assertEqual(prior['absent_open'], [ITEM])
+            self.assertEqual(prior['unique_links'], 0)
+            self.assertEqual(prior['unverified'], {})
+            annotate(prior, {f'clinic week {week}': 'lead'}, [])
+            self.assertEqual(prior['extra_only_urls'], [])
+        returned = self.run_week(3, prior, found=True)
+        self.assertEqual(returned['carry'], [ITEM])
+        self.assertFalse(returned['priority'] or returned['absent_open'])
+        self.assertEqual(returned['unverified'], {ITEM: ['clinic week 3']})
+        self.assertEqual(returned['lead_history'][ITEM],
+                         dict(first_seen=str(DAY), last_seen=str(DAY + timedelta(weeks=3)),
+                              first_queries=['clinic week 0'], disposition='open'))
+
+    def test_decision_persists_until_change_even_without_search_hit(self):
+        legacy = dict(as_of=str(DAY), unverified={ITEM: ['old']})
+        for outcome in ('duplicate', 'verified', 'excluded'):
+            settled = self.run_week(1, legacy, outcome=outcome)
+            self.assertFalse(settled['absent_open'])
+            same = self.run_week(2, settled, found=True)
+            self.assertFalse(same['priority'] or same['carry'])
+            self.assertEqual(same['lead_history'][ITEM]['disposition'], outcome)
+            self.assertEqual(self.run_week(3, same, changed=True)['absent_open'], [ITEM])
+            self.assertEqual(self.run_week(3, same, found=True, changed=True)['priority'], [ITEM])
+        self.assertEqual(self.run_week(1, legacy, outcome='held')['absent_open'], [ITEM])
+        with self.assertRaises(ValueError):
+            self.run_week(0, legacy)
+        with self.assertRaises(ValueError):
+            weekly.handoff([], [], DAY + timedelta(weeks=1), legacy,
+                           decisions=dict(as_of='2020-01-01', outcomes={}))

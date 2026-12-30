@@ -111,6 +111,44 @@ def reconcile(sources, receipts, previous=(), watch=(), changes=(), reviewed=())
                 seen_before=[url for url in leads if url in seen])
 
 
+def handoff(sources, receipts, day, prior=None, audit=(), changes=(), decisions=None):
+    """Keep private review history separate from this week's query attribution."""
+    history = {}
+    if prior is not None:
+        if date.fromisoformat(prior['as_of']) >= day:
+            raise ValueError('Use an earlier coverage report')
+        # Reports predating the ledger only know about their own search hits.
+        if 'lead_history' in prior:
+            history = {url: dict(entry) for url, entry in prior['lead_history'].items()}
+        else:
+            history = {url: dict(first_seen=prior['as_of'], last_seen=prior['as_of'],
+                                 first_queries=queries, disposition='open')
+                       for url, queries in prior['unverified'].items()}
+    if decisions is not None:
+        if prior is None or decisions['as_of'] != prior['as_of']:
+            raise ValueError('Prior decisions do not match the previous report.')
+        for url, outcome in decisions['outcomes'].items():
+            if url in history:
+                entry = history[url]
+                entry['disposition'] = outcome if outcome in ('verified', 'duplicate', 'excluded') else 'open'
+                entry['reviewed_on'] = prior['as_of']
+    # A listing can change even when search does not return the article.
+    for url in changes:
+        if url in history:
+            history[url]['disposition'] = 'open'
+    settled = {url for url, entry in history.items() if entry['disposition'] != 'open'}
+    result = reconcile(sources, receipts, history, audit, changes, settled)
+    for url, queries in result['unverified'].items():
+        entry = history.setdefault(url, dict(first_seen=day.isoformat(), first_queries=queries,
+                                             disposition='open'))
+        entry['last_seen'] = day.isoformat()
+    absent = [url for url, entry in history.items()
+              if entry['disposition'] == 'open' and url not in result['unverified']]
+    result.update(as_of=day.isoformat(), lead_history=history, absent_open=absent,
+                  absent_open_count=len(absent))
+    return result
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('worklist', type=Path)
@@ -153,13 +191,11 @@ def main():
         with os.fdopen(os.open(dest, os.O_WRONLY | os.O_CREAT | os.O_APPEND, 0o600), 'a', encoding='utf-8') as f:
             f.write(''.join(json.dumps(r) + '\n' for r in args.record))
         return
-    previous = {}
+    prior = None
     if args.previous:
-        with private_path(args.previous).open(encoding='utf-8') as f:
-            prior = json.load(f)
-        if not args.report or date.fromisoformat(prior['as_of']) >= args.as_of:
-            p.error('Use --previous with an earlier report and a new --report.')
-        previous = prior['unverified']
+        if not args.report:
+            p.error('Use --previous with a new --report.')
+        prior = json.loads(private_path(args.previous).read_text(encoding='utf-8'))
     changes = {}
     if args.snapshot:
         with private_path(args.snapshot).open(encoding='utf-8') as f:
@@ -167,17 +203,13 @@ def main():
         if not args.report or snapshot['as_of'] != args.as_of.isoformat():
             p.error('Use the matching scan snapshot with --report.')
         changes = snapshot['changes']
-    reviewed = []
+    decisions = None
     if args.reviewed:
         if not args.previous:
             p.error('Use --reviewed with --previous.')
         decisions = json.loads(private_path(args.reviewed).read_text(encoding='utf-8'))
-        if decisions['as_of'] != prior['as_of']:
-            p.error('Prior decisions do not match the previous report.')
-        reviewed = [url for url, decision in decisions['outcomes'].items()
-                    if decision in ('verified', 'excluded', 'duplicate')]
-    result = reconcile(sources, receipts, previous, audit, changes, reviewed)
-    result.update(as_of=args.as_of.isoformat(), lookback=args.lookback)
+    result = handoff(sources, receipts, args.as_of, prior, audit, changes, decisions)
+    result['lookback'] = args.lookback
     if not args.report:
         print(json.dumps(result['pending'], ensure_ascii=False))
         return
@@ -186,7 +218,7 @@ def main():
     dest = private_path(args.report)
     with os.fdopen(os.open(dest, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600), 'w', encoding='utf-8') as f:
         json.dump(result, f, ensure_ascii=False, indent=2)
-    detail = {'pending', 'unverified', 'ledger', 'seen_before', 'priority', 'market_audit', 'carry',
+    detail = {'lead_history', 'absent_open', 'pending', 'unverified', 'ledger', 'seen_before', 'priority', 'market_audit', 'carry',
               'groups', 'extra_only_urls', 'compare_links'}
     print(json.dumps({k: v for k, v in result.items() if k not in detail}))
     if result['gaps'] or result['audit_gaps']:

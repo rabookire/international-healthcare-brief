@@ -13,7 +13,10 @@ else:
 BASE = {'publisher', 'rotation'}
 
 
-def summarize(runs):
+TRIAL_DATES = frozenset({'2027-01-01', '2027-01-08', '2027-01-15', '2027-01-22'})
+
+
+def summarize(runs, expected_dates=TRIAL_DATES):
     events = defaultdict(list)
     attempts = Counter()
     gaps = []
@@ -38,6 +41,8 @@ def summarize(runs):
             if not event['id'] or not groups or not event['urls'] or type(event['baseline']) is not bool:
                 raise ValueError('Missing event attribution')
             events[event['id']].append((day, groups, event['kind']))
+    missing = sorted(expected_dates - days)
+    unexpected = sorted(days - expected_dates)
     classes = defaultdict(list)
     for key, observations in events.items():
         baseline = [day for day,g,_ in observations if g & (BASE | {'routine'})]
@@ -50,9 +55,10 @@ def summarize(runs):
         elif baseline:
             category = 'earlier' if min(extra) < min(baseline) else 'both'
         else:
-            category = 'unconfirmed' if gaps or len(days) != 4 else 'incremental'
+            category = 'unconfirmed' if gaps or missing or unexpected else 'incremental'
         classes[category].append(key)
-    return dict(dates=sorted(days), incomplete=gaps, attempts=attempts,
+    return dict(dates=sorted(days), incomplete=gaps, missing_dates=missing,
+                unexpected_dates=unexpected, attempts=attempts,
                 extra_attempts=sum(n for k,n in attempts.items() if k not in BASE), events=classes)
 
 
