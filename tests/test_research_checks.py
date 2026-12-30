@@ -164,6 +164,29 @@ class ReviewQueue(unittest.TestCase):
         cl = next(row for row in plan if 'cl-redsalud-concepcion' in row[7])
         self.assertIn('cl-cleveland-redsalud', cl[8])
 
+    def test_bermuda_watch_uses_existing_weekly_service_page(self):
+        records = data('tracker')['records']
+        record = next(r for r in records if r['id'] == 'IHB-0083')
+        for cadence in ('weekly', 'all', 'daily', 'monthly'):
+            rows = review.worklist(data('market-research')['channels'], records,
+                                   data('relationships'), set(data('institutions')), cadence)
+            rows = list(rows)
+            if cadence == 'weekly':
+                self.assertIn('bm-rad', rows[0][7])
+            watched = [dict(zip(review.PLAN_FIELDS, row)) for row in rows if 'bm-rad' in row[7].split(' | ')]
+            if cadence in ('daily', 'monthly'):
+                self.assertFalse(watched)
+                continue
+            self.assertEqual(len(watched), 1)
+            row = watched[0]
+            self.assertEqual(row['Cadence'], 'weekly')
+            self.assertIn('IHB-0083', row['Related IDs'])
+            self.assertEqual(row['Institution'], record['institution'])
+            self.assertEqual(row['URL'], 'https://www.cancer.bm/clinical-services/oncology-and-radiation-therapy')
+            self.assertIn(record['source_url'], row['Review task'])
+            self.assertIn('Dana-Farber Brigham Cancer Center', row['Review task'])
+            self.assertFalse(row['Outcome'] or row['Checked on'] or row['Evidence link'])
+
     def test_planner_handles_new_categories_and_never_exports_social_links(self):
         fake = dict(kind='Future category', url='https://example.org/hospital')
         with self.assertRaisesRegex(ValueError, 'Unclassified'):

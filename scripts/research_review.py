@@ -141,10 +141,21 @@ PLAN_FIELDS = ['Cadence', 'Institution', 'Market', 'Publisher', 'Type', 'Source'
                'Source IDs', 'Related IDs', 'Oldest check', 'Review task', 'Outcome', 'Checked on', 'Evidence link']
 
 
+# Direct checks on existing weekly sources, outside the search budget.
+AGREEMENT_WATCH = {
+    'bm-rad': ('IHB-0083',
+               'Check BCHC and both US partners for changes in radiotherapy delivery, '
+               'peer review, renewal, succession or termination. Compare the June 2026 ASCO report. '
+               'Require Bermuda-specific evidence before changing the agreement.'),
+}
+
+
 def worklist(channels, records, histories, primary, cadence):
     """One document per review. Preserve every source ID, including distinct PDF pages."""
     linked = defaultdict(set)
+    by_id = {}
     for r in records:
+        by_id[r["id"]] = r
         refs = {r['source_url'], *(s['url'] for s in r.get('sources', []))}
         refs.update(ev['source_url'] for ev in r.get('events', []))
         for url in refs:
@@ -169,7 +180,9 @@ def worklist(channels, records, histories, primary, cadence):
     def priority(key):
         lane, url = key
         items = groups[key]
-        return (list(CADENCES).index(lane), not any(i['institution'] in primary for i in items),
+        return (list(CADENCES).index(lane),
+                not any(i['id'] in AGREEMENT_WATCH for i in items),
+                not any(i['institution'] in primary for i in items),
                 join(items, 'institution') or join(items, 'publisher'), min(i['checked'] for i in items),
                 join(items, 'title'), str(url))
 
@@ -180,9 +193,17 @@ def worklist(channels, records, histories, primary, cadence):
                '', '', '']
     for lane, key in sorted(groups, key=priority):
         group = groups[lane, key]
-        yield [lane, join(group, 'institution'), join(group, 'market'), join(group, 'publisher'),
+        institution, task = join(group, 'institution'), TASKS[lane]
+        for source in group:
+            if lane == 'weekly' and source['id'] in AGREEMENT_WATCH:
+                record_id, check = AGREEMENT_WATCH[source['id']]
+                record = by_id[record_id]
+                linked[key].add(record_id)
+                institution = record['institution']
+                task = f"Watch {record['program_name']}. {check} {record['source_url']}"
+        yield [lane, institution, join(group, 'market'), join(group, 'publisher'),
                join(group, 'kind'), join(group, 'title'), group[0]['url'], join(group, 'id'),
-               ' | '.join(sorted(linked[key])), min(i['checked'] for i in group), TASKS[lane], '', '', '']
+               ' | '.join(sorted(linked[key])), min(i['checked'] for i in group), task, '', '', '']
 
 
 def cell(value):

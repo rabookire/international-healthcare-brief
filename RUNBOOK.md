@@ -30,6 +30,9 @@ Run `python3 scripts/search_impact.py` with the four dated directory paths for J
 
 ### Weekly discovery
 
+**Bermuda radiotherapy watch (IHB-0083).** Review the [BCHC service page](https://www.cancer.bm/clinical-services/oncology-and-radiation-therapy) in the weekly worklist against [BCHC’s ASCO report](https://www.cancer.bm/the-hub/centre-news/bermudas-cancer-care-story-presented-at-one-of-the-worlds-leading-oncology-conferences). Check Dana-Farber and Mass General Brigham separately for changes in service delivery, peer review or ownership. [Dana-Farber’s planned September 2028 clinical transition](https://www.dana-farber.org/about/our-vision-for-the-future-of-cancer-care/for-referring-providers) sets no known end date for Bermuda. Record the outcome, review date and direct evidence in the private worklist. Keep the existing ID and both institution histories. Require Bermuda-specific evidence for a change in status or partner.
+
+
 Use one private folder per Friday in New York. Look for the preparation pass there first. If it exists, validate the date, lookback, registry and receipts and finish only the gaps. Use the actual run time to check the short interval between preparation and editorial close. Never reuse a prior week's searches. Extend the default 10-day window (three days of overlap) for missed weeks and unresolved gaps. Use the same window in every command.
 
 ```sh

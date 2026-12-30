@@ -291,6 +291,11 @@ def validate_records(csv_text, institutions, evidence=None, as_of='2026-10-20'):
         if covered: r['covered_countries'] = covered
         if location_note: r['representative_location_note'] = location_note
         r['source_note']=ev.get('source_note',ev.get('evidence',''))
+        if 'program_name' in ev:
+            program = ev['program_name']
+            if not isinstance(program, str) or not program.strip() or len(r['institutions']) < 2:
+                raise DataError(f'{label}: a joint program requires a name and separate institutions')
+            r['program_name'] = program.strip()
         r['scope_note']=ev.get('scope_note','')
         r['verified_status']=ev.get('verified_status','')
         r['facility_status']=facility_status
