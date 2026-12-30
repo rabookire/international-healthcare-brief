@@ -216,6 +216,10 @@ export function parseDesk(query, page = "home") {
     view,
     section: select(p.get("section"), tabs, "overview"),
     service: p.get("service") || "",
+    news:
+      page === "updates"
+        ? select(p.get("news"), Object.keys(newsTypes), "")
+        : "",
     kind: p.get("kind") || "",
     channel: p.get("channel") || "",
     period: p.get("period") || "",
@@ -255,6 +259,7 @@ export function deskQuery(s, standalone = false) {
     "source",
   ])
     if (s[key]) p.set(key, s[key]);
+  if (s.page === "updates" && s.news) p.set("news", s.news);
   if (s.evidence) {
     p.set("evidence", "1");
     if (s.status) p.set("status", s.status);
@@ -537,7 +542,100 @@ export function matchesEventActivity(ev, tactic) {
     ev.tactics.includes(tactic === "local" ? "T6" : tactic)
   );
 }
-export function slice(d, s) {
+export const newsTypes = {
+  business: "Business moves",
+  upcoming: "Upcoming events",
+  past: "Past events",
+  people: "People moves",
+};
+
+function moveType(d, ev) {
+  const reviewed = d.research.newsMoves?.[ev.rel.id]?.[ev.date];
+  if (reviewed) return reviewed;
+  if (ev.facilityPlan || ["Signed", "Closed/exited"].includes(ev.status))
+    return "business";
+}
+
+// Scheduled roles never enter d.latest, relationships or operational counts.
+// Filter the roster before building the grouped story and its CSV row.
+function listings(d, s, now) {
+  if (
+    s.year ||
+    s.tactic ||
+    s.lens ||
+    s.status ||
+    (s.kind && s.kind !== "Listed")
+  )
+    return [];
+  const result = [];
+  for (const event of d.research.newsEvents || []) {
+    const source = d.src.get(event.source);
+    const market = source.market;
+    if (
+      (s.country && market !== s.country) ||
+      !d.regionMatchesMarket(market, s.region) ||
+      (s.from && event.end < s.from) ||
+      (s.to && event.start > s.to)
+    )
+      continue;
+    const today = new Intl.DateTimeFormat("sv-SE", {
+      timeZone: event.zone,
+    }).format(now);
+    const upcoming = event.end >= today;
+    if (upcoming !== (s.news === "upcoming")) continue;
+    const roles = event.roles.filter(
+      ({ institution, role }) =>
+        (!s.institution.length || s.institution.includes(institution)) &&
+        searchFor(
+          [market, event.title, institution, role, source.publisher, "cons"]
+            .map(keyText)
+            .join(" "),
+          s.q,
+        ),
+    );
+    if (!roles.length) continue;
+    const reports = upcoming
+      ? []
+      : roles.flatMap(
+          ({ history }) =>
+            d.history
+              .get(history)
+              ?.events.filter(
+                (e) =>
+                  !e.corroboration &&
+                  e.status === "Delivered" &&
+                  event.start.startsWith(e.date),
+              ) || [],
+        );
+    result.push({
+      reports,
+      key: event.id,
+      date: event.start,
+      end: event.end,
+      dateKind: "event",
+      status: "Listed",
+      source: source.url,
+      publisher: source.publisher,
+      dates: d.src.get(event.dates).url,
+      roles,
+      summary:
+        event.title +
+        " · Listed roles · " +
+        roles.map((r) => r.institution + " — " + r.role).join(" | "),
+      rel: {
+        id: event.id,
+        markets: [market],
+        institutions: roles.map((r) => r.institution),
+        partner: event.title,
+        limit: source.limit,
+      },
+    });
+  }
+  return result;
+}
+
+export function slice(d, s, now = new Date()) {
+  const news = s.page === "updates" && s.news;
   const rows = narrow(d, d.records, s),
     active = rows.filter(isCurrentRecord),
     evidence = rows.filter(
@@ -546,7 +644,29 @@ export function slice(d, s) {
   const context = narrow(d, d.relationships, s).filter(
     (r) => s.evidence || r.events.some(isDocumented),
   );
-  const latest = d.latest.filter((ev) => {
+  let latest = d.latest.filter((ev) => {
+    if (news && moveType(d, ev) !== news) return false;
+    // A match in another milestone on this agreement must not surface a hire.
+    if (
+      news &&
+      s.q &&
+      !searchFor(
+        [
+          ev.rel.id,
+          ...namesOf(ev.rel),
+          ...marketsOf(ev.rel),
+          ev.rel.partner,
+          ev.rel.city,
+          ...tagsOf(ev.rel),
+          ev.summary,
+          news === "past" ? ev.rel.summary : "",
+        ]
+          .map(keyText)
+          .join(" "),
+        s.q,
+      )
+    )
+      return false;
     if (!inPeriod(ev.date, s)) return false;
     if (!matchesEventActivity(ev, s.tactic)) return false;
     if (
@@ -559,6 +679,15 @@ export function slice(d, s) {
     if (s.kind && s.page === "updates" && ev.status !== s.kind) return false;
     return ev.rel.markets ? context.includes(ev.rel) : rows.includes(ev.rel);
   });
+  if (news === "upcoming" || news === "past") {
+    // For participation use the documented role, not a generic recap title.
+    if (news === "past")
+      latest = latest.map((ev) => ({ ...ev, summary: ev.rel.summary }));
+    latest.push(...listings(d, s, now));
+    latest.sort(
+      (a, b) => (news === "past" ? -1 : 1) * a.date.localeCompare(b.date),
+    );
+  }
   const shown = s.evidence ? [...active, ...evidence] : active;
   const markets = uniq(active.flatMap((r) => visibleMarkets(r, s, d)));
   return {

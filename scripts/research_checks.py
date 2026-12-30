@@ -3,6 +3,7 @@ from datetime import date
 from math import isfinite
 import re
 from urllib.parse import urlsplit
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 
 def validate(root, tracker, g):
@@ -141,7 +142,8 @@ def validate(root, tracker, g):
         require(entry.get('url') in entry.get('urls', []), 'missing main access citation')
         for link in entry['urls']:
             url(link, 'access')
-    for rel in index(read('relationships'), 'relationship history').values():
+    histories = index(read('relationships'), 'relationship history')
+    for rel in histories.values():
         checked(rel.get('checked'))
         names = rel.get('institutions')
         require(names and all(n in members for n in names), 'unknown institution in history')
@@ -169,3 +171,47 @@ def validate(root, tracker, g):
                         'event tactics must belong to the relationship')
             dated(event.get('date'), rel['checked'])
             url(event['source'], 'historical event')
+
+    # News moves point to one existing milestone, never a whole relationship.
+    moves = data.get('newsMoves')
+    require(isinstance(moves, dict), 'missing news moves')
+    for key, selections in moves.items():
+        item = records.get(key) or histories.get(key)
+        require(item and isinstance(selections, dict) and selections, 'invalid news reference')
+        for day, category in selections.items():
+            events = [e for e in item['events'] if e['date'] == day and not e.get('corroboration')]
+            require(len(events) == 1 and category in ('people', 'business', 'past'),
+                    'ambiguous or missing news milestone')
+            if category == 'past':
+                require(events[0].get('status') == 'Delivered' and 'cons' in item.get('activity', []),
+                        'past conference needs documented participation')
+
+    editions = set()
+    for event in index(data.get('newsEvents'), 'conference').values():
+        required(event, 'title start end zone source dates', 'conference')
+        refs([event['source'], event['dates']])
+        source = sources[event['source']]
+        require(source['market'] == sources[event['dates']]['market'] and
+                source['kind'] == 'Conference', 'invalid conference evidence')
+        for field in ('start', 'end'):
+            g.iso(event[field], 'conference date', True)
+        require(event['start'] <= event['end'], 'reversed conference dates')
+        try:
+            ZoneInfo(event['zone'])
+        except (ValueError, ZoneInfoNotFoundError) as exc:
+            raise g.DataError('Unknown conference time zone') from exc
+        edition = (event['title'], source['market'], event['start'])
+        require(edition not in editions, 'duplicate conference edition')
+        editions.add(edition)
+        for role in index(event.get('roles'), 'conference role', 'institution').values():
+            required(role, 'role', 'conference participant')
+            require(role['institution'] in members and
+                    role['institution'] in [source['institution'], *source.get('institutions', [])],
+                    'unknown or unsupported conference participant')
+            if 'history' in role:
+                history = histories.get(role['history'])
+                require(history and history['market'] == source['market'] and
+                        role['institution'] in history['institutions'] and
+                        history['partner'] == event['title'] and
+                        any(event['start'].startswith(e['date']) and not e.get('corroboration')
+                            for e in history['events']), 'unrelated conference history')

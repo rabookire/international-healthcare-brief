@@ -7,6 +7,7 @@ import {
   uniq,
   activities,
   facets,
+  newsTypes,
   hasActivity,
   matchesEventActivity,
   short,
@@ -691,8 +692,23 @@ function explorer(d, s, scope) {
     profile && !s.tactic
       ? scope.active.filter((r) => hasActivity(d, r, "local"))
       : [];
+  const eventLink =
+    profile &&
+    !scope.latest.length &&
+    !s.tactic &&
+    !s.lens &&
+    d.research.newsEvents?.some((event) =>
+      event.roles.some((role) => role.institution === institution),
+    )
+      ? link(
+          "updates",
+          { ...filteredView(s), news: "past" },
+          "Past events",
+          "minor",
+        )
+      : "";
   const otherLinks = profile
-    ? `<div class="profile-tools">${representatives.length ? go({ tactic: "local", view: "map" }, "In-country representatives" + icon("arrow", 14), "minor") : ""}${link("compare", { peer: uniq([institution, ...s.peer]).slice(0, 3), country: s.country, region: s.region, tactic: s.tactic }, icon("compare", 15) + "Compare", "minor")}${link("sources", { institution: [institution] }, "Official sources " + icon("external", 14), "bare")}${share()}</div>`
+    ? `<div class="profile-tools">${eventLink}${representatives.length ? go({ tactic: "local", view: "map" }, "In-country representatives" + icon("arrow", 14), "minor") : ""}${link("compare", { peer: uniq([institution, ...s.peer]).slice(0, 3), country: s.country, region: s.region, tactic: s.tactic }, icon("compare", 15) + "Compare", "minor")}${link("sources", { institution: [institution] }, "Official sources " + icon("external", 14), "bare")}${share()}</div>`
     : "";
   const head = heading(
     title,
@@ -754,8 +770,8 @@ export function updatesPage(d, s, scope) {
         : "",
       toolbar(share(), download()),
     ) +
-    `<div class="list-controls">${qForm(s, "Search news")}</div>
- ${events.length ? timeline(events, d, { limit: s.limit }) + more(s, events.length, "updates") : empty("No dated activity matches", "Directory review dates are excluded from the timeline.")}`
+    `<div class="list-controls">${qForm(s, "Search news")}${selector("News type", "news", Object.entries(newsTypes), s.news, "All news")}</div>
+ ${events.length ? timeline(events, d, { limit: s.limit, showBasis: !!s.news }) + more(s, events.length, "updates") : s.news === "upcoming" ? empty("No verified upcoming events match", "Only dated organizer listings appear here. Past listings do not confirm attendance.", go({ news: "past" }, "See past events", "secondary")) : empty("No dated activity matches", "Directory review dates are excluded from the timeline.")}`
   );
 }
 
@@ -1086,6 +1102,7 @@ function methodology(d, s) {
     `<div class="method">
  <h2>Operational reach</h2><p>The map counts distinct U.S. institutions per market with at least one supported operating relationship or listed current patient service. Remote service counts as market reach. A physical office requires separate evidence.</p>
  <h2>Milestones</h2><p>One agreement retains one ID across signings and later developments. Shared agreements appear in each partner’s profile. A delivered service proves work at that time. It does not establish a continuing contract. Agreements, announced projects and unknown status do not add operating locations.</p>
+ <h2>News filters</h2><p>Business moves include agreements and selected operational changes. People moves cover international leadership and representation. Event listings show scheduled roles through the last local day. A stand or sponsorship alone establishes neither attendance nor a local operation. Coverage is selective.</p>
  <h2>Referral evidence</h2><p>A verified referral link requires an explicit documented pathway. A payer directory, training program, flight or hospital partnership alone cannot establish a referral, funded case or patient volume. A new local capability does not close a route without payer evidence.</p>
  <h2>Demand</h2><p>Applications, referrals, patients and completed treatments differ. Spending, allocations and medical travel are separate series. U.S. shares use matched measures, periods and coverage. A dash marks an unavailable figure. Scenarios use only the reader’s inputs and are omitted from links and exports.</p>
  <h2>Sources and dates</h2><p>Each fact links to its publisher. Checked dates record editorial review. A report date marks when the source described the activity. Primary documents take precedence over search results or social posts. Official organization posts can establish announcements after review. Posts by individuals require independent corroboration and stay out of the index.</p>
@@ -1194,6 +1211,16 @@ export function dataCSV(d, s, scope) {
         markets: marketsOf(rel).join(" | "),
         partner: rel.partner,
         date: ev.date,
+        ...(s.news === "past" || s.news === "upcoming"
+          ? {
+              end: ev.end || "",
+              dates_source: ev.dates || "",
+              participation:
+                ev.reports?.map((r) => r.summary).join(" | ") || "",
+              participation_sources:
+                ev.reports?.map((r) => r.source).join(" | ") || "",
+            }
+          : {}),
         precision: ev.dateKind,
         status: ev.status,
         summary: ev.summary,

@@ -52,6 +52,16 @@ A formal announcement of a material, named facility project can enter News befor
 ### 4.4 Decision procedure for every candidate item
 1. Is a Tier 1/Tier 2 institution (or a §4.2 signal) the actor? 2. Does it match §4.1/§4.2 and avoid §4.3? 3. Does it pass the needle test (§1)? 4. Can it be sourced to §6 standard? Fail any step → exclude. Borderline → hold, do not publish.
 
+### News filters and conference evidence
+
+The conference exclusion has a narrow News exception. For international patient services, advisory and trade events, use the organizer’s dated directory, sponsor list or agenda for the named edition and institution. A scheduled talk, stand or sponsorship establishes that role alone. A first-party recap or presentation must support actual participation. A meeting alone establishes no transaction, referral, permanent presence or operation. Keep ambiguous editions and social-only leads out. Never carry an exhibitor list into another year.
+
+People moves cover changes in international leadership or material representative capacity. Require a dated institutional announcement. A directory alone cannot date a hire. Distinguish the market served from the representative’s base. Report the role without personal contact details. Business moves include signed agreements, exits, reviewed facility plans and selected expansions or launches. Each filter is selective. The standard News chronology and five-story digest retain their original eligibility rules.
+
+In `data/market-research.json`, `newsMoves` selects one existing record ID and milestone date for `people`, `business` or a delivered conference role (`past`). Signed milestones, exits and reviewed facility plans already qualify for Business. A delivered conference history’s summary must describe that specific role. Keep the direct citation and original date precision. Update a corrected milestone and its reference together.
+
+Use one `newsEvents` entry per edition with exact start and end dates, local IANA time zone, organizer source and date-source channel IDs, and one reviewed role description per participating institution. Reference an existing conference history where available. Include only the cited actors in the source channel. Verify dates and each stand against the organizer, recheck corrections and remove cancelled listings. Upcoming includes the final local day. Past preserves the listing language. Date filters intersect the edition interval. Neither filter changes the operational inventory, activity taxonomy or regular review cadence.
+
 ## 5. Taxonomy and data model
 
 **Regions:** GCC (Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain) · Americas · Asia Pacific · Europe (including Turkey) · Middle East (non-GCC, including the Caucasus) · Africa. The former Other group is split into Middle East and Africa; old Other links retain that combined view. Country denotes the documented foreign activity or named patient-source market. Multi-country relationships retain country-level records where the commitment is country-specific, with shared agreements identified. The grouping is an editorial navigation aid.

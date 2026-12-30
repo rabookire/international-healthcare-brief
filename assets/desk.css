@@ -4221,3 +4221,36 @@ button.story {
 .source-alternative + .source-alternative {
   margin-top: 14px;
 }
+
+.event-roles {
+  margin: 8px 0;
+  padding: 0;
+  list-style: none;
+  max-width: 540px;
+}
+.event-roles li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 5px 0;
+  font-size: 13px;
+  border-bottom: 1px solid var(--border);
+}
+.event-roles b {
+  font-weight: 550;
+  text-align: right;
+  flex: 0 0 auto;
+  max-width: 52%;
+}
+.listing .news-copy {
+  grid-column: 2 / -1;
+}
+.listing .news-copy p {
+  font-size: 13px;
+  margin: 8px 0;
+}
+@media (max-width: 690px) {
+  .news-row.listing .news-copy {
+    grid-column: 1 / -1;
+  }
+}

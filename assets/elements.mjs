@@ -246,18 +246,36 @@ export function recordList(
 }
 export const heading = (title, description = "", actions = "", eyebrow = "") =>
   `<div class="heading"><div>${eyebrow}<h1>${e(title)}</h1>${description ? `<div class="subtitle">${description}</div>` : ""}</div>${actions}</div>`;
+function listingRow(ev) {
+  const when =
+    ev.date === ev.end
+      ? fmtDate(ev.date)
+      : fmtDate(ev.date, false) + " – " + fmtDate(ev.end);
+  return `<div class="news-row listing"><time class="when" datetime="${e(ev.date)}">${e(when)}</time><div class="news-copy"><span class="row-label">${e(short(ev.rel.markets[0]))} · Listed roles</span><strong>${e(ev.rel.partner)}</strong>
+ <ul class="event-roles">${ev.roles.map((r) => `<li><span>${e(r.institution)}</span><b>${e(r.role)}</b></li>`).join("")}</ul>
+ ${ev.reports.map((report) => `<p>${external(report.source, report.summary, "story")}</p>`).join("")}
+ ${external(ev.source, ev.publisher + (ev.source === ev.dates ? " agenda" : " directory"), "story")}${ev.source !== ev.dates ? " · " + external(ev.dates, "Event dates", "story") : ""}</div></div>`;
+}
+
 export function timeline(
   events,
   d,
-  { limit = 20, brief = false, small = false, digest = false } = {},
+  {
+    limit = 20,
+    brief = false,
+    small = false,
+    digest = false,
+    showBasis = false,
+  } = {},
 ) {
   return `<div class="timeline ${brief ? "news-brief" : ""} ${small ? "small" : ""}">${events
     .slice(0, limit)
     .map((ev) => {
+      if (ev.roles) return listingRow(ev);
       const r = ev.rel;
       const names = namesOf(r).map(short).join(" + ");
       const loc = marketsOf(r).map(short).join(" · ");
-      const when = `<time class="when" datetime="${e(ev.date)}">${e(fmtDate(ev.date))}</time>`;
+      const when = `<time class="when" datetime="${e(ev.date)}">${showBasis && ev.dateKind === "report" ? "<small>Reported</small> " : ""}${e(fmtDate(ev.date))}</time>`;
       const title = e(digest ? ev.headline || ev.summary : ev.summary);
       // Direct event links avoid sending different milestones to one generic record.
       const alt = accessFor(ev.source);

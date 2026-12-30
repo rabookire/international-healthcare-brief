@@ -9701,7 +9701,15 @@
       "language": "English",
       "use": "International Healthcare Groups distinguishes Mayo Clinic sponsorship from hospital exhibition listings.",
       "limit": "A listing alone establishes no actual meeting, service, agreement, attendance or referral.",
-      "checked": "2026-12-27"
+      "checked": "2026-12-30",
+      "institutions": [
+        "Boston Children's Hospital",
+        "Children’s National Hospital",
+        "Duke Health",
+        "Henry Ford Health",
+        "Mass General Brigham",
+        "Mayo Clinic"
+      ]
     },
     {
       "id": "ae-fhs",
@@ -9729,7 +9737,7 @@
       "language": "English",
       "use": "Event dates and post-summit reporting.",
       "limit": "Use a separate dated source for specific commitments and delivery.",
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     },
     {
       "id": "ae-fhs-26",
@@ -15315,6 +15323,20 @@
       "language": "French",
       "use": "Download the country table, updated April 21, 2026. See the U.S. rows on pages 1 and 2 and the billing notes.",
       "limit": "Billing delays make 2024 and 2025 provisional. The top ten destinations do not give an all-country total.",
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "whx-leaders-2026",
+      "market": "United Arab Emirates",
+      "area": "GCC",
+      "institution": "Mayo Clinic",
+      "publisher": "World Health Expo",
+      "kind": "Conference",
+      "title": "WHX Leaders Dubai · February 8, 2026 agenda",
+      "url": "https://www.worldhealthexpo.com/events/leaders/dubai/whats-on/conferences/agenda1/",
+      "language": "English",
+      "use": "The 16:50 health systems panel lists Mayo Clinic. The 2027 opening hours in the footer concern a different edition.",
+      "limit": "The agenda documents a scheduled role only.",
       "checked": "2026-12-30"
     }
   ],
@@ -25561,5 +25583,180 @@
       "ae-medical-2022",
       "ae-total-2022"
     ]
+  },
+  "newsEvents": [
+    {
+      "id": "ad-future-health-2026",
+      "title": "Abu Dhabi Future Health Summit",
+      "start": "2026-10-20",
+      "end": "2026-10-22",
+      "zone": "Asia/Dubai",
+      "source": "emb16",
+      "dates": "emb18",
+      "roles": [
+        {
+          "institution": "Boston Children's Hospital",
+          "role": "Stand A038"
+        },
+        {
+          "institution": "Children’s National Hospital",
+          "role": "Stand 3A20",
+          "history": "ae-cnh-summit"
+        },
+        {
+          "institution": "Duke Health",
+          "role": "Stand AD37"
+        },
+        {
+          "institution": "Henry Ford Health",
+          "role": "Stand AD32"
+        },
+        {
+          "institution": "Mass General Brigham",
+          "role": "Stand AD36"
+        },
+        {
+          "institution": "Mayo Clinic",
+          "role": "Sponsor",
+          "history": "conf-ae-mayo-future-health"
+        }
+      ]
+    },
+    {
+      "id": "whx-dubai-2026",
+      "title": "WHX Leaders Dubai",
+      "start": "2026-02-08",
+      "end": "2026-02-08",
+      "zone": "Asia/Dubai",
+      "source": "whx-leaders-2026",
+      "dates": "whx-leaders-2026",
+      "roles": [
+        {
+          "institution": "Mayo Clinic",
+          "role": "Scheduled panelist · Health systems leadership, 16:50 local time"
+        }
+      ]
+    }
+  ],
+  "newsMoves": {
+    "conf-qa-boston-pmfg": {
+      "2026-12-07": "past"
+    },
+    "conf-ae-ccad-nursing": {
+      "2026-11-20": "past"
+    },
+    "IHB-0061": {
+      "2026-11-09": "business",
+      "2026-10-07": "business"
+    },
+    "conf-cn-mayo-west-china": {
+      "2026-11-06": "past"
+    },
+    "conf-hr-upmc-zagreb": {
+      "2026-11-05": "past"
+    },
+    "IHB-0002": {
+      "2026-11-03": "business"
+    },
+    "vn-can-gio": {
+      "2026-09-20": "business",
+      "2025-04-18": "business"
+    },
+    "IHB-0017": {
+      "2026-09-16": "business"
+    },
+    "IHB-0048": {
+      "2026-08-03": "business",
+      "2026-07-05": "business",
+      "2026-04-12": "business",
+      "2026-01-28": "business"
+    },
+    "IHB-0001": {
+      "2026-07-28": "business",
+      "2026-04-01": "people"
+    },
+    "IHB-0008": {
+      "2026-06-15": "people"
+    },
+    "ua-brody": {
+      "2026-05-24": "business"
+    },
+    "IHB-0085": {
+      "2026-05-20": "business"
+    },
+    "gd-polaris": {
+      "2026-03-27": "business"
+    },
+    "gy-mount-sinai": {
+      "2026-03-27": "business"
+    },
+    "IHB-0121": {
+      "2025-11": "business",
+      "2025-10-03": "business"
+    },
+    "IHB-0110": {
+      "2025-09-18": "business"
+    },
+    "IHB-0070": {
+      "2025-08-26": "business",
+      "2025-03-26": "business"
+    },
+    "IHB-0109": {
+      "2025-08-11": "business"
+    },
+    "cn-leczcore": {
+      "2025-07-18": "business"
+    },
+    "IHB-0088": {
+      "2025-06-05": "business"
+    },
+    "sg-nhcs": {
+      "2025-06": "business"
+    },
+    "IHB-0023": {
+      "2025-05-22": "business"
+    },
+    "IHB-0025": {
+      "2025-05-15": "people"
+    },
+    "ch-swiss-mayo": {
+      "2025-05-06": "business"
+    },
+    "IHB-0034": {
+      "2025-04-16": "business"
+    },
+    "IHB-0029": {
+      "2025-04-08": "business"
+    },
+    "IHB-0043": {
+      "2025-03-17": "business"
+    },
+    "bm-access": {
+      "2024-10-28": "people"
+    },
+    "bs-cc-rep": {
+      "2024-10-28": "people"
+    },
+    "tr-koc-mayo": {
+      "2024-09-19": "business"
+    },
+    "jp-moffitt-cmic": {
+      "2024-09-17": "business"
+    },
+    "vn-central-park": {
+      "2024-05-22": "business"
+    },
+    "ec-cc-rep": {
+      "2024-05-20": "people"
+    },
+    "IHB-0012": {
+      "2024-04-22": "people"
+    },
+    "ie-mardyke": {
+      "2024-04-17": "business"
+    },
+    "IHB-0086": {
+      "2024-03-13": "business"
+    }
   }
 }
