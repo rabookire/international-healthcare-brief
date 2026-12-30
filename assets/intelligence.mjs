@@ -330,6 +330,7 @@ export function model({
     const search = [
       r.id,
       ...namesOf(r),
+      r.program_name,
       ...marketsOf(r),
       ...tagsOf(r),
       r.partner,
@@ -349,6 +350,8 @@ export function model({
   for (const r of relationships) {
     r.markets = r.markets || [r.market];
     r.institutions = r.institutions || [r.institution];
+    const program = links.get(r.related)?.program_name;
+    if (program) r.program_name = program;
     // A dated appointment may name one base within a regional service area.
     if (r.localAppointment && r.activity.includes("T6"))
       offices.set(r.id, { model: "Local liaison", location: r.market });
@@ -658,6 +661,7 @@ export function slice(d, s, now = new Date()) {
         [
           ev.rel.id,
           ...namesOf(ev.rel),
+          ev.rel.program_name || "",
           ...marketsOf(ev.rel),
           ev.rel.partner,
           ev.rel.city,

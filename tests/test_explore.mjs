@@ -1121,7 +1121,7 @@ test("The Bermuda alliance has one tracker row with both partners and a direct B
     const [row] = rows;
     assert.equal(
       row.querySelector(".row-id strong").textContent,
-      "Dana-Farber + Mass General Brigham",
+      "Dana-Farber Brigham Cancer Center",
     );
     assert.equal(
       row.querySelector("b").textContent,
@@ -1154,4 +1154,43 @@ test("The Bermuda alliance has one tracker row with both partners and a direct B
     /Bermuda/,
   );
   assert.equal(df.querySelectorAll(".record").length, 2);
+});
+
+test("Bermuda's joint program is searchable without creating another institution", () => {
+  const program = "Dana-Farber Brigham Cancer Center";
+  const partners = ["Dana-Farber Cancer Institute", "Mass General Brigham"];
+  assert.ok(!data.members.includes(program));
+  const record = data.links.get("IHB-0083");
+  assert.deepEqual(record.institutions, partners);
+  for (const institution of partners) {
+    assert.ok(data.members.includes(institution));
+    const query = new URLSearchParams({
+      institution,
+      country: "Bermuda",
+      q: program,
+    });
+    assert.deepEqual(
+      slice(data, parseDesk(query, "tracker")).active.map((r) => r.id),
+      ["IHB-0083"],
+    );
+    const news = page("updates", query);
+    assert.equal(
+      news.querySelector(".row-label").textContent,
+      "Bermuda · " + program,
+    );
+    assert.equal(news.querySelector(".story").href, record.source_url);
+    const byName = slice(
+      data,
+      parseDesk(new URLSearchParams({ q: institution }), "tracker"),
+    );
+    assert.ok(byName.active.includes(record));
+  }
+  const detail = html(
+    detailPanel(data, parseDesk("record=IHB-0083", "tracker")),
+  );
+  assert.deepEqual(
+    [...detail.querySelectorAll(".inst-strip a")].map((a) => a.textContent),
+    partners,
+  );
+  assert.equal(data.links.get("IHB-0081").program_name, undefined);
 });

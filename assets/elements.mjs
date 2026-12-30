@@ -209,6 +209,7 @@ export function tags(r, d, secondary = false) {
       .map((t) => pill(activities[t] || t)),
   ].join("");
 }
+const programLabel = (r) => r.program_name || namesOf(r).map(short).join(" + ");
 export function recordList(
   rows,
   d,
@@ -220,7 +221,7 @@ export function recordList(
     .map((r) => {
       const office = d.offices.get(r.id),
         markets = marketsOf(r),
-        name = namesOf(r).map(short).join(" + ");
+        name = programLabel(r);
       const secondary = (r.tactic_secondary || []).includes(s.tactic);
       const shared = namesOf(r).length > 1;
       const marketOnly = !shared && !s.country && s.institution?.length === 1;
@@ -297,7 +298,7 @@ export function timeline(
     .map((ev) => {
       if (ev.roles) return listingRow(ev);
       const r = ev.rel;
-      const names = namesOf(r).map(short).join(" + ");
+      const names = programLabel(r);
       const loc = marketsOf(r).map(short).join(" · ");
       const when = newsDate(ev);
       const title = e(digest ? ev.headline || ev.summary : ev.summary);
