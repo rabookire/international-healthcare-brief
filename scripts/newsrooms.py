@@ -16,6 +16,7 @@ from urllib.robotparser import RobotFileParser
 
 REGISTRY = Path(__file__).with_name('newsrooms.csv')
 AGENT = 'IHBNewsReview'
+LIMIT = 25
 PARTNER = ('"Cleveland Clinic" OR "Mayo Clinic" OR "Johns Hopkins" OR "MD Anderson" '
            'OR "Mount Sinai" OR "Boston Children’s" OR "US hospital" OR "American hospital"')
 TERMS = {
@@ -154,7 +155,7 @@ def scan_host(batch, fetch=read, sleep=time.sleep):
             page.feed(fetch(u))
             page.close()
             hits = list(page.links.items())
-            result[u] = (f'{len(hits)} matching links • check archive and dates', dict(hits[:25]))
+            result[u] = (f'{len(hits)} matching links • check archive and dates', dict(hits[:LIMIT]))
         except (OSError, ValueError, LookupError, HTTPException, AssertionError) as e:
             result[u] = ('Check manually • ' + str(e)[:90], {})
     return result

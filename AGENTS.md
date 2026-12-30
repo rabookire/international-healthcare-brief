@@ -10,3 +10,5 @@ The release date is explicit in data/release.json. Confirm the exact deployed co
 
 
 Primary reader scope (2026-10-22.2): use one Operational-only eligibility predicate for Explore, Institutions, Markets, Compare and tracker, including counts and developments. Retain all canonical statuses, source evidence, exits and historical deep links. Do not add an inactive archive or infer current operation to avoid empty screens. Preserve served-market versus physical-office meaning and unique agreement IDs. Keep browser-blocked changes in a draft PR with design-qa.md explicitly blocked.
+
+For Friday editorial work, follow [Weekly discovery](RUNBOOK.md#weekly-discovery). Check the private preparation folder first. Reconcile every registry entry against this week’s archive checks and actual search receipts, finish pending work, report coverage gaps and reuse the same weekly draft. Keep the research files private.

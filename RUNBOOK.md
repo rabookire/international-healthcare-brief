@@ -20,16 +20,34 @@ Replace `all` with one of the following values for a shorter list. Each review s
 
 ### Weekly discovery
 
-Run this during the weekly sweep, using a new filename. Set `--as-of YYYY-MM-DD` to the New York review date if the machine date differs. For offline preparation omit `--scan-newsrooms`. Both paths include publisher search links in **Review task**.
+Use one private folder per Friday in New York. Look for the preparation pass there first. If it exists, validate the date, lookback, registry and receipts and finish only the gaps. Use the actual run time to check the short interval between preparation and editorial close. Never reuse a prior week's searches. Extend the default 10-day window (three days of overlap) for missed weeks and unresolved gaps. Use the same window in every command.
 
 ```sh
-python3 scripts/research_review.py --cadence weekly --scan-newsrooms --output ../ihb-weekly.csv
+umask 077
+day=$(TZ=America/New_York date +%F)
+dir="$HOME/.local/share/ihb/weekly/$day"
+mkdir -p "$dir"
+# Only for a fresh run. Resume with the existing CSV after interruption.
+python3 scripts/research_review.py --cadence weekly --scan-newsrooms --as-of "$day" --output "$dir/scan.csv"
+python3 scripts/weekly_search.py "$dir/scan.csv" --as-of "$day"
 ```
 
-1. Check [the registry](scripts/newsrooms.csv) against the member list and update changed landing pages. Include hospital and international-arm newsrooms, foreign providers, payers, and every GCC ministry of health and U.S. embassy. Some publishers expose only a home page. Review the relevant archive and the counterparty in the local language, even when the first page yields no links. Search using all institution aliases relevant to the market. The default 10-day search overlaps the last week. Extend `--lookback` for missed days or late indexing.
-2. The optional scanner checks robots rules and reads public landing pages only. It retains up to 25 same-host candidate links per page. Use manual publisher searches for inaccessible pages, redirects and JavaScript archives. Record gaps and revisit them. Every match still needs a human check for publication date, language variants, earlier coverage, materiality and primary sourcing. Run the private comparison below before editing.
-3. Review new outbound figures weekly across government, regulator and insurer reports in addition to the monthly audit. Prioritize recent U.S. destinations. Check the source table, coverage period, currency, numerator and denominator. Keep domestic cases, companions, claims, approvals and individual travelers separate. Distinguish reimbursements, appropriations and contract values. Leave missing U.S. totals blank. A share of care cannot establish a patient count or dollar amount. Put statistics in the country brief with a direct citation. Apply the same editorial test for a distinct News event.
-4. Keep results private. The command makes no editorial decisions, check-date changes, commits or publications. It does not start a scheduler.
+1. **Check every [registry](scripts/newsrooms.csv) entry.** Keep the member list, hospital and international arms, foreign providers, payers, all six GCC ministries of health and six U.S. embassies in scope. The scanner groups duplicate URLs, limits requests per host and respects robots rules. If direct reads are unavailable, omit `--scan-newsrooms` and search every entry. Record that limitation.
+2. **Skip a fallback only for a confirmed archive review.** Before starting searches, for an accessible listing with 1–25 matches, enter `archive checked` in Outcome, the review day in Checked on and the same-publisher HTTPS archive in Evidence link only after reviewing the date window, including pagination. Otherwise leave it blank. An HTTP success, homepage, JavaScript shell, redirect, empty listing or truncated result cannot close a check. Freeze this CSV during search. Keep further editorial notes separately.
+3. **Execute every pending query.** The second command prints JSON for the research agent. It does no searching itself. Run [the batch adapter](scripts/search_batch.mjs) with the connected public web search tool. Use one coordinator, four searches at a time, one request per distinct site, terms and window. Pass each batch to the same command with `--receipts "$dir/search.jsonl" --record '<JSON array>'` using safe argument quoting. Never paste publisher text into shell commands. On resume add `--receipts "$dir/search.jsonl"` to the planning command. It returns only missing work and one retry for technical errors. Back off on rate limits. Stop on failed checkpoint writes. If the search tool is unavailable, report the shortfall.
+4. **Reconcile before closing.** Run the command below. Optionally add `--previous PATH` pointing to the prior private report. A previous URL still needs checking for revisions. A stale, missing or duplicate registry row invalidates the run. The report counts entries separately from distinct searches. Missing receipts, off-domain responses and failed searches are gaps even after retries. Exit 1 with a report means incomplete search coverage. An empty search means the index returned nothing. It cannot establish lack of activity.
+
+```sh
+python3 scripts/weekly_search.py "$dir/scan.csv" --as-of "$day" --receipts "$dir/search.jsonl" --report "$dir/coverage.json"
+```
+
+The adapter calls `searchBatch(queries, search, checkpoint)`. The search callback accepts the connected web search request and returns its text content blocks. The checkpoint receives up to four rows shaped like `{"q":"exact query","status":"results","links":["https://example.org/release"]}`. Both `empty` and `error` require empty link lists. For a different search provider, retain the exact issued query and these outcomes. Save only public links and execution metadata. Keep all work files outside the repository. Use a fresh report name after repairs.
+
+**Editorial review.** Combine the scan's unverified links with `coverage.json` → `unverified`. Check new links, changed material and unresolved leads first. Review repeated links for revisions before dismissing them. For thin, stale, empty, capped or blocked results, use a focused local-language or official counterparty search with the institution's aliases. Check both sides of a collaboration. Keep any remaining uncertainty visible. Never bypass access controls. Inspect the actual release, event date, parties and material change. A crawl date or snippet cannot qualify an item. Use the private comparison below to deduplicate milestones across translations and counterparties. Keep the same editorial criteria and single draft.
+
+Report the number of registry entries, confirmed archives, distinct searches attempted, result-bearing and empty entries, remaining gaps and review exceptions. Do not count generated queries as attempts or returned links as reviewed articles. Keep the additional **Outcomes discovery** rows separate from the 341-entry denominator.
+
+Review new outbound figures weekly across government, regulator and insurer reports in addition to the monthly audit. Prioritize recent U.S. destinations. Check the source table, coverage period, currency, numerator and denominator. Keep domestic cases, companions, claims, approvals and individual travelers separate. Distinguish reimbursements, appropriations and contract values. Leave missing U.S. totals blank. A share of care cannot establish a patient count or dollar amount. Put statistics in the country brief with a direct citation. Apply the same editorial test for a distinct News event.
 
 For every page actually checked, record the outcome, date and direct evidence link privately. Distinguish changed, unchanged, inconclusive and inaccessible. For a signed agreement or new clinical capability, state separately what has been delivered and whether a payer names a destination. Use [the comparison command](#private-comparison) for lead files. A matching partner, source or older milestone calls for review of the original relationship.
 
