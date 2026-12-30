@@ -5,11 +5,11 @@ export async function searchBatch(queries, search, checkpoint) {
   for (let i = 0; i < jobs.length; i += 4) {
     const rows = await Promise.all(
       jobs.slice(i, i + 4).map(async (q) => {
-        const domain = q.split(" ")[0].slice(5);
+        const domain = q.startsWith("site:") ? q.split(" ")[0].slice(5) : null;
         const error = { q, status: "error", links: [] };
         try {
           const response = await search({
-            system2_search_query: [{ q, domains: [domain] }],
+            system2_search_query: [{ q, domains: domain ? [domain] : null }],
             n_tokens: 3200,
           });
           if (response.isError) return error;
@@ -17,7 +17,7 @@ export async function searchBatch(queries, search, checkpoint) {
           if (/^Empty search results\s+No results were found/.test(raw))
             return { q, status: "empty", links: [] };
           const links = [
-            ...raw.matchAll(/^.+? \((https?:\/\/[^\s]+)\)\r?\n【/gm),
+            ...raw.matchAll(/^.*? \((https?:\/\/[^\s]+)\)\r?\n【/gm),
           ].map((m) => m[1]);
           return links.length ? { q, status: "results", links } : error;
         } catch {

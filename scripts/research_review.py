@@ -12,9 +12,9 @@ import unicodedata
 from urllib.parse import urlsplit
 
 if __package__:
-    from . import newsrooms
+    from . import newsrooms, listing_changes
 else:
-    import newsrooms
+    import newsrooms, listing_changes
 
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = ['Review', 'Candidate ID', 'Related IDs', 'Institution', 'Market', 'Counterparty',
@@ -204,9 +204,15 @@ def main():
     parser.add_argument('--as-of', type=date.fromisoformat, default=date.today())
     parser.add_argument('--scan-newsrooms', action='store_true',
                         help='Also inspect public landing pages for candidate links (weekly or all only)')
+    parser.add_argument('--snapshot', type=Path, help='New private listing snapshot for the weekly scan')
+    parser.add_argument('--prior-snapshot', type=Path, help='Compare with an earlier private snapshot')
     parser.add_argument('--lookback', type=int, default=10, help='Calendar days in publisher search links')
     parser.add_argument('--output', required=True, type=Path, help='New private CSV outside this repository')
     args = parser.parse_args()
+    if (args.snapshot and not args.scan_newsrooms) or (args.prior_snapshot and not args.snapshot):
+        parser.error('Snapshot comparison requires --scan-newsrooms and --snapshot')
+    if args.snapshot and (private_path(args.snapshot).exists() or private_path(args.snapshot) == private_path(args.output)):
+        parser.error('Use a new, separate snapshot file')
     if args.scan_newsrooms and args.cadence not in ('weekly', 'all'):
         parser.error('--scan-newsrooms requires --cadence weekly or all')
     if not 1 <= args.lookback <= 366:
@@ -230,7 +236,11 @@ def main():
                                set(data('institutions')), args.cadence))
     if args.cadence in ('weekly', 'all'):
         targets = newsrooms.registry()
-        results = newsrooms.scan(targets) if args.scan_newsrooms else None
+        listings = {} if args.snapshot else None
+        results = newsrooms.scan(targets, listings) if args.scan_newsrooms else None
+        if args.snapshot:
+            prior = private_path(args.prior_snapshot) if args.prior_snapshot else None
+            listing_changes.save(private_path(args.snapshot), listings, prior, args.as_of, newsrooms.MATCH, targets)
         channels = data('market-research')['channels']
         known = {c['url'] for c in channels}
         known.update(e['source'] for h in data('relationships') for e in h['events'])

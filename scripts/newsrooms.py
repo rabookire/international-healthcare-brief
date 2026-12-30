@@ -14,6 +14,11 @@ from urllib.request import build_opener, HTTPRedirectHandler, Request
 from urllib.error import HTTPError
 from urllib.robotparser import RobotFileParser
 
+if __package__:
+    from .listing_changes import parse_feed
+else:
+    from listing_changes import parse_feed
+
 REGISTRY = Path(__file__).with_name('newsrooms.csv')
 AGENT = 'IHBNewsReview'
 LIMIT = 25
@@ -101,8 +106,13 @@ class Anchors(HTMLParser):
     def __init__(self, base):
         super().__init__()
         self.base, self.links, self.href, self.words = base, {}, None, []
+        self.feeds, self.listing = [], {}
 
     def handle_starttag(self, tag, attrs):
+        if tag == 'link':
+            meta = dict(attrs)
+            if meta.get('type') in ('application/rss+xml', 'application/atom+xml') and meta.get('href'):
+                self.feeds.append(urljoin(self.base, meta['href']))
         if tag == 'a':
             self.href, self.words = dict(attrs).get('href'), []
 
@@ -120,11 +130,13 @@ class Anchors(HTMLParser):
         u = urlsplit(link)
         title = ' '.join(' '.join(self.words).split())[:220]
         if (u.scheme == 'https' and u.netloc == urlsplit(self.base).netloc and
-                len(link) < 500 and title and MATCH.search(title + ' ' + u.path)):
-            self.links[link] = title
+                len(link) < 500 and title):
+            self.listing[link] = title
+            if MATCH.search(title + ' ' + u.path):
+                self.links[link] = title
 
 
-def scan_host(batch, fetch=read, sleep=time.sleep):
+def scan_host(batch, fetch=read, sleep=time.sleep, listings=None):
     """Serialize requests on one host and retain a manual task even on failure."""
     origin, urls = batch
     rules = RobotFileParser()
@@ -145,6 +157,7 @@ def scan_host(batch, fetch=read, sleep=time.sleep):
     except (OSError, ValueError, LookupError, HTTPException, AssertionError) as e:
         return {u: ('Check manually • robots unavailable: ' + str(e)[:90], {}) for u in urls}
     result = {}
+    feeds = []
     for u in urls:
         if not rules.can_fetch(AGENT, u):
             result[u] = ('Check manually • robots exclusion', {})
@@ -154,20 +167,47 @@ def scan_host(batch, fetch=read, sleep=time.sleep):
             page = Anchors(u)
             page.feed(fetch(u))
             page.close()
+            if listings is not None:
+                listings[u] = page.listing
+                feeds.extend(page.feeds)
             hits = list(page.links.items())
             result[u] = (f'{len(hits)} matching links • check archive and dates', dict(hits[:LIMIT]))
         except (OSError, ValueError, LookupError, HTTPException, AssertionError) as e:
             result[u] = ('Check manually • ' + str(e)[:90], {})
+    if listings is not None:
+        for url in feeds_or_news(feeds, rules):
+            if not url.startswith(origin + '/') or url in urls or not rules.can_fetch(AGENT, url):
+                continue
+            try:
+                sleep(delay)
+                listings[url] = parse_feed(fetch(url), origin)
+            except (OSError, ValueError, LookupError, HTTPException, AssertionError):
+                listings[url] = {}
+            break  # At most one supplemental request per origin.
     return result
 
 
-def scan(targets):
+def feeds_or_news(feeds, rules):
+    return feeds + [url for url in (rules.site_maps() or []) if 'news' in url.lower()]
+
+
+def scan(targets, listings=None):
     groups = {}
     for t in targets:
         u = t['url']
         groups.setdefault('https://' + urlsplit(u).netloc, {})[u] = None
+
+    def collect(batch):
+        local = {} if listings is not None else None
+        return scan_host(batch, listings=local), local
+
+    results = {}
     with ThreadPoolExecutor(max_workers=6) as pool:
-        return {u: v for result in pool.map(scan_host, groups.items()) for u, v in result.items()}
+        for result, local in pool.map(collect, groups.items()):
+            results.update(result)
+            if listings is not None:
+                listings.update(local)
+    return results
 
 
 def outcome_targets(channels):

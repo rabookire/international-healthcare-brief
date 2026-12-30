@@ -42,3 +42,13 @@ test("bounded publisher searches log errors separately and checkpoint before adv
   );
   assert.equal(seen.length, 9);
 });
+
+test("open searches have no domain constraint and titles may be empty", async () => {
+  const search = async ({ system2_search_query: [request] }) => {
+    assert.equal(request.domains, null);
+    return { content: [{ text: " (https://example.org/news)\n【result】" }] };
+  };
+  await searchBatch(['"hospital" "market"'], search, ([row]) =>
+    assert.deepEqual(row.links, ["https://example.org/news"]),
+  );
+});
