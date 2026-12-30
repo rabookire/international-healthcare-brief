@@ -1,5 +1,11 @@
 # International Healthcare Brief · map and market research
 
+## Shared agreement tracker
+
+Checked the local packaged reader at `251a2a2ee75fd523c4a6251d5988a7390b3d046e` in Chromium at 1440×900, 1440×1024, 390×844 and 320×720, plus a 720×450 viewport at 2× device scale for reflow. Inspected screenshots. The single-institution tracker omits the institution total. Dana-Farber and Mass General Brigham share one Bermuda Cancer and Health Centre row. The linked date opens the article and the row opens history.
+
+Checked keyboard and emulated touch activation, focus return, combined institution, region, market and activity filters, reload, back and forward, Bermuda comparison, Kazakhstan News and a non-operational deep link. No page errors or horizontal page overflow in the sampled views. The popup destination was intercepted for the navigation test. A separate HTTP request returned the BCHC article and confirmed its description of the alliance. Physical devices, native browser zoom and production were outside this check.
+
 ## December 28, 2026 · reader 2026-12-28.2
 
 - Tested the staged GitHub Pages subdirectory in Chromium at 1440, 390 and 320 CSS pixels. Retested the homepage filters, keyboard and touch navigation, comparison, clinical research, updates, source links and demand downloads.

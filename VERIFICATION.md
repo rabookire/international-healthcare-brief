@@ -1,5 +1,11 @@
 # IHB 2026-12-30.2 · weekly draft
 
+## Research handoff and shared agreements
+
+Candidate `251a2a2ee75fd523c4a6251d5988a7390b3d046e` passed generation checks for 66 projections, 70 Python and 98 Node tests, formatting and static packaging. A separate offline CLI exercise used four synthetic 450-query receipt files. One lead remained open through two empty weeks and returned as a repeat. No live searches or trial results are implied.
+
+The trial scorer withholds incremental credit for missing or substituted dates. The Kazakhstan memorandum remains linked from News without adding operational rows to the map, tracker, Compare or CSV. The Bermuda alliance retains one ID and one exported row under either partner. See [reader QA](design-qa.md) for the local browser checks.
+
 This backfill covers selected historical developments. It establishes a minimum inventory, with no claim of archive completeness or continuous monitoring.
 
 | News period | Before PR | First review | Fallback additions | Draft |
