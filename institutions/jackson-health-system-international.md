@@ -1,6 +1,6 @@
 # Jackson Health System International
 
-Last verified: Not yet verified. Inventory as of 2026-12-28.
+Last verified: Not yet verified. Inventory as of 2026-12-30.
 
 [Interactive profile](./index.html?institution=Jackson%20Health%20System%20International) · [Map slice](../map/?institution=Jackson%20Health%20System%20International) · [All institutions](../institutions/)
 

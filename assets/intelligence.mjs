@@ -293,6 +293,9 @@ export function model({
   for (const r of relationships) {
     r.markets = r.markets || [r.market];
     r.institutions = r.institutions || [r.institution];
+    // A dated appointment may name one base within a regional service area.
+    if (r.localAppointment && r.activity.includes("T6"))
+      offices.set(r.id, { model: "Local liaison", location: r.market });
     decorate(r);
     for (const [i, ev] of r.events.entries())
       if (!ev.corroboration)
@@ -465,7 +468,9 @@ export function inPeriod(date, s) {
     (!s.from || date >= s.from.slice(0, date.length)) && (!s.to || date <= s.to)
   );
 }
+// A reviewed facility plan is news while the opening remains unverified.
 export const isDocumented = (ev) =>
+  (ev.status === "Announced" && ev.facilityPlan === true) ||
   [
     "Signed",
     "Delivered",

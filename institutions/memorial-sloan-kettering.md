@@ -1,6 +1,6 @@
 # Memorial Sloan Kettering
 
-Last verified: 2026-12-27. Inventory as of 2026-12-28.
+Last verified: 2026-12-27. Inventory as of 2026-12-30.
 
 [Interactive profile](./index.html?institution=Memorial%20Sloan%20Kettering) · [Map slice](../map/?institution=Memorial%20Sloan%20Kettering) · [All institutions](../institutions/)
 
@@ -80,9 +80,9 @@ Source scope: One Australia relationship; consortium membership, fellowships and
 
 ## Coverage notes
 
-5 indexed sources for this institution. 5 registered relationships across all statuses. 0 supplemental histories.
+6 indexed sources for this institution. 5 registered relationships across all statuses. 1 supplemental histories.
 
-The historical review covers selected material developments. Verify individual record dates before comparing periods.
+Selected 2024–2026 milestones reviewed. Earlier coverage and research partnerships remain incomplete.
 
 Open sourcing gaps:
 

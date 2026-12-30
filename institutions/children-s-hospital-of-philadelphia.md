@@ -1,6 +1,6 @@
 # Children's Hospital of Philadelphia
 
-Last verified: Not yet verified. Inventory as of 2026-12-28.
+Last verified: Not yet verified. Inventory as of 2026-12-30.
 
 [Interactive profile](./index.html?institution=Children%27s%20Hospital%20of%20Philadelphia) · [Map slice](../map/?institution=Children%27s%20Hospital%20of%20Philadelphia) · [All institutions](../institutions/)
 
@@ -18,9 +18,9 @@ No sourced records published yet.
 
 ## Coverage notes
 
-2 indexed sources for this institution. 0 registered relationships across all statuses. 3 supplemental histories.
+8 indexed sources for this institution. 0 registered relationships across all statuses. 6 supplemental histories.
 
-The historical review covers selected material developments. Verify individual record dates before comparing periods.
+Selected 2024–2026 milestones reviewed. Earlier coverage and research partnerships remain incomplete.
 
 Open sourcing gaps:
 

@@ -2124,5 +2124,1004 @@
     "institutions": [
       "Rush University Medical Center"
     ]
+  },
+  {
+    "id": "gy-mount-sinai",
+    "market": "Guyana",
+    "institution": "Mount Sinai International",
+    "partner": "Guyana Ministry of Health and Hess",
+    "city": "",
+    "activity": [
+      "T4",
+      "T5",
+      "T8"
+    ],
+    "summary": "Mount Sinai supports Guyana’s national healthcare initiative, including pathology services and hospital quality improvement.",
+    "limit": "The remote laboratory link concerns pathology services. It establishes no overseas referral volume.",
+    "events": [
+      {
+        "date": "2024-02-06",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "Georgetown Public Hospital reopened its expanded pathology service with a remote link to Mount Sinai’s New York laboratory.",
+        "source": "https://www.mountsinai.org/about/newsroom/2024/guyana-ministry-of-health-mount-sinai-health-system-and-hess-corporation-unveil-new-state-of-the-art-pathology-laboratory",
+        "publisher": "Mount Sinai International",
+        "tactics": [
+          "T4",
+          "T5"
+        ]
+      },
+      {
+        "date": "2025-03-25",
+        "dateKind": "report",
+        "status": "Update",
+        "summary": "Guyana, Mount Sinai and Hess announced a five-year extension of their national health partnership.",
+        "source": "https://www.mountsinai.org/about/newsroom/2025/government-of-guyana-mount-sinai-health-system-and-hess-corporation-announce-five-year-extension-of-national-healthcare-initiative",
+        "publisher": "Mount Sinai International",
+        "tactics": [
+          "T4",
+          "T5"
+        ]
+      },
+      {
+        "date": "2026-03-27",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "Guyana and Mount Sinai launched a quality and safety initiative with leaders from six regional hospitals.",
+        "source": "https://www.mountsinai.org/about/newsroom/2026/mount-sinai-and-guyana-ministry-of-health-launch-national-initiative-to-strengthen-hospital-quality-and-patient-safety",
+        "publisher": "Mount Sinai International",
+        "tactics": [
+          "T4",
+          "T8"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Mount Sinai International"
+    ],
+    "access_note": "The indexed text of the official release was available. Direct access was intermittent."
+  },
+  {
+    "id": "cn-blue-cross",
+    "market": "China",
+    "institution": "UChicago Medicine",
+    "partner": "Shanghai Blue Cross Brain Hospital",
+    "city": "",
+    "activity": [
+      "T5",
+      "T7"
+    ],
+    "summary": "UChicago Medicine expanded its Shanghai neuroscience collaboration to include plans for second opinions and virtual case conferences.",
+    "limit": "The collaboration expanded. The release describes consultations as a future service.",
+    "events": [
+      {
+        "date": "2024-02-14",
+        "dateKind": "report",
+        "status": "Update",
+        "summary": "UChicago Medicine expanded its Shanghai neuroscience collaboration to include plans for second opinions and virtual case conferences.",
+        "source": "https://www.uchicagomedicine.org/forefront/news/neuroscience-collaboration-in-china",
+        "publisher": "UChicago Medicine",
+        "tactics": [
+          "T5",
+          "T7"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "UChicago Medicine"
+    ]
+  },
+  {
+    "id": "il-sourasky",
+    "market": "Israel",
+    "institution": "Cedars-Sinai",
+    "partner": "Tel Aviv Sourasky Medical Center",
+    "city": "",
+    "activity": [
+      "T10"
+    ],
+    "summary": "Cedars-Sinai and Tel Aviv Sourasky formed a research partnership covering five fields, including oncology and regenerative medicine.",
+    "limit": "The five research areas define the collaboration. Clinical results were not reported.",
+    "events": [
+      {
+        "date": "2024-03-29",
+        "dateKind": "report",
+        "status": "Update",
+        "summary": "Cedars-Sinai and Tel Aviv Sourasky formed a research partnership covering five fields, including oncology and regenerative medicine.",
+        "source": "https://www.cedars-sinai.org/newsroom/cedars-sinai-collaborates-with-tel-aviv-sourasky-medical-center/",
+        "publisher": "Cedars-Sinai",
+        "tactics": [
+          "T10"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Cedars-Sinai"
+    ]
+  },
+  {
+    "id": "ie-mardyke",
+    "market": "Ireland",
+    "institution": "UPMC",
+    "partner": "Mardyke Arena, University College Cork",
+    "city": "",
+    "activity": [
+      "T1",
+      "T5"
+    ],
+    "summary": "UPMC opened a sports medicine clinic at University College Cork’s Mardyke Arena.",
+    "limit": "The sports clinic is separate from UPMC’s Cork oncology work.",
+    "events": [
+      {
+        "date": "2024-04-17",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "UPMC opened a sports medicine clinic at University College Cork’s Mardyke Arena.",
+        "source": "https://upmc.ie/news-events/2024/17042024-mardyke-arena-ucc-opening",
+        "publisher": "UPMC",
+        "tactics": [
+          "T1",
+          "T5"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "UPMC"
+    ]
+  },
+  {
+    "id": "qa-sidra-chop",
+    "market": "Qatar",
+    "institution": "Children's Hospital of Philadelphia",
+    "partner": "Sidra Medicine",
+    "city": "",
+    "activity": [
+      "T5",
+      "T8"
+    ],
+    "summary": "CHOP and Sidra Medicine signed a memorandum to develop a pediatric bone marrow transplant program in Qatar.",
+    "limit": "The memorandum covers program development. The release does not establish a transplant date.",
+    "events": [
+      {
+        "date": "2024-05-13",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "CHOP and Sidra Medicine signed a memorandum to develop a pediatric bone marrow transplant program in Qatar.",
+        "source": "https://www.chop.edu/news/chop-and-sidra-medicine-establish-first-ever-pediatric-bone-marrow-transplant-program",
+        "publisher": "Children's Hospital of Philadelphia",
+        "tactics": [
+          "T5",
+          "T8"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Children's Hospital of Philadelphia"
+    ]
+  },
+  {
+    "id": "ec-cc-rep",
+    "localAppointment": true,
+    "market": "Ecuador",
+    "institution": "Cleveland Clinic",
+    "partner": "Ecuador representative service",
+    "city": "",
+    "activity": [
+      "T6",
+      "T9"
+    ],
+    "summary": "Cleveland Clinic appointed a second Ecuador-based representative to assist insurance brokers and patients.",
+    "limit": "The appointment applies to Ecuador alone, although the current directory also covers Colombia.",
+    "events": [
+      {
+        "date": "2024-05-20",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "Cleveland Clinic appointed a second Ecuador-based representative to assist insurance brokers and patients.",
+        "source": "https://newsroom.clevelandclinic.org/2024/05/20/cleveland-clinic-expands-access-to-complex-care-for-ecuadorians-by-appointing-second-locally-based-representative-to-support-brokers-and-their-patients",
+        "publisher": "Cleveland Clinic",
+        "tactics": [
+          "T6",
+          "T9"
+        ]
+      }
+    ],
+    "related": "IHB-0007",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Cleveland Clinic"
+    ]
+  },
+  {
+    "id": "vn-central-park",
+    "market": "Vietnam",
+    "institution": "Cleveland Clinic",
+    "partner": "Vinmec Central Park International Hospital",
+    "city": "",
+    "activity": [
+      "T4",
+      "T5"
+    ],
+    "summary": "Vinmec Central Park joined Cleveland Clinic Connected with plans for operational reviews in cardiology, oncology and neurology.",
+    "limit": "The review commitments apply to Central Park. Results at Times City concern another hospital.",
+    "events": [
+      {
+        "date": "2024-05-22",
+        "dateKind": "report",
+        "status": "Update",
+        "summary": "Vinmec Central Park joined Cleveland Clinic Connected with plans for operational reviews in cardiology, oncology and neurology.",
+        "source": "https://newsroom.clevelandclinic.org/2024/05/22/cleveland-clinic-connected-membership-expands-to-second-vinmec-health-system-hospital-in-vietnam",
+        "publisher": "Cleveland Clinic",
+        "tactics": [
+          "T4",
+          "T5"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Cleveland Clinic"
+    ]
+  },
+  {
+    "id": "ae-chop-genetics",
+    "market": "United Arab Emirates",
+    "institution": "Children's Hospital of Philadelphia",
+    "partner": "Abu Dhabi Department of Health",
+    "city": "",
+    "activity": [
+      "T10",
+      "T8"
+    ],
+    "summary": "Abu Dhabi and CHOP signed agreements covering pediatric research, exchanges and rare disease training.",
+    "limit": "The memoranda set out research and training plans. Treatment availability remains unverified.",
+    "events": [
+      {
+        "date": "2024-06-09",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "Abu Dhabi and CHOP signed a pediatric oncology and gene therapy research memorandum that includes faculty and researcher exchanges.",
+        "source": "https://www.doh.gov.ae/en/news/doh-enters-strategic-partnership-with-childrens-hospital-of-philadelphia",
+        "publisher": "Abu Dhabi Department of Health",
+        "tactics": [
+          "T10",
+          "T8"
+        ]
+      },
+      {
+        "date": "2026-06-24",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "CHOP and Abu Dhabi signed a memorandum for specialized training in gene editing for rare diseases.",
+        "source": "https://www.chop.edu/news/department-health-abu-dhabi-and-childrens-hospital-philadelphia-launch-strategic-collaboration",
+        "publisher": "Children's Hospital of Philadelphia",
+        "tactics": [
+          "T10",
+          "T8"
+        ]
+      },
+      {
+        "date": "2026-06-27",
+        "dateKind": "report",
+        "status": "Update",
+        "summary": "The government confirmed the gene editing agreement.",
+        "source": "https://www.mediaoffice.abudhabi/en/health/department-of-health-abu-dhabi-signs-agreements-to-support-translation-of-gene-editing-from-research-into-clinical-impact/",
+        "publisher": "Abu Dhabi Media Office",
+        "corroboration": true
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Children's Hospital of Philadelphia"
+    ]
+  },
+  {
+    "id": "gr-snf-msk",
+    "market": "Greece",
+    "institution": "Memorial Sloan Kettering",
+    "partner": "Stavros Niarchos Foundation",
+    "city": "",
+    "activity": [
+      "T5",
+      "T10",
+      "T8"
+    ],
+    "summary": "Memorial Sloan Kettering’s $25 million global pediatric cancer program includes support for a planned children’s hospital in Thessaloniki.",
+    "limit": "Funding covers the global program. No amount is attributed solely to Greece.",
+    "events": [
+      {
+        "date": "2024-06-18",
+        "dateKind": "report",
+        "status": "Update",
+        "summary": "Memorial Sloan Kettering’s $25 million global pediatric cancer program includes support for a planned children’s hospital in Thessaloniki.",
+        "source": "https://www.mskcc.org/news-releases/mskcc-launches-snf-global-pediatric-cancer-program-to-expand-access-to-renowned-pediatric-cancer-care-worldwide",
+        "publisher": "Memorial Sloan Kettering",
+        "tactics": [
+          "T5",
+          "T10",
+          "T8"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Memorial Sloan Kettering"
+    ]
+  },
+  {
+    "id": "in-ramaiah",
+    "market": "India",
+    "institution": "Mount Sinai International",
+    "partner": "Ramaiah Memorial Hospital",
+    "city": "",
+    "activity": [
+      "T4",
+      "T5"
+    ],
+    "summary": "Ramaiah Memorial Hospital in Bengaluru signed a long-term agreement with Mount Sinai for specialty development and complex case reviews.",
+    "limit": "The agreement covers specialist support and reviews. Local care remains with Ramaiah.",
+    "events": [
+      {
+        "date": "2024-07-12",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "Ramaiah Memorial Hospital in Bengaluru signed a long-term agreement with Mount Sinai for specialty development and complex case reviews.",
+        "source": "https://www.mountsinai.org/about/newsroom/2024/ramaiah-memorial-hospital-signs-long-term-collaboration-agreement-with-the-mount-sinai-health-system-in-new-york-for-specialty-care-development-and-quality-and-technological-advancements",
+        "publisher": "Mount Sinai International",
+        "tactics": [
+          "T4",
+          "T5"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Mount Sinai International"
+    ],
+    "access_note": "The indexed text of the official release was available. Direct access was intermittent."
+  },
+  {
+    "id": "zm-mdanderson",
+    "market": "Zambia",
+    "institution": "MD Anderson Cancer Center",
+    "partner": "Zambia Ministry of Health",
+    "city": "",
+    "activity": [
+      "T5",
+      "T8"
+    ],
+    "summary": "MD Anderson signed a five-year memorandum with Zambia’s Ministry of Health to strengthen cancer control.",
+    "limit": "The agreement concerns national cancer control. It does not specify patient transfers.",
+    "events": [
+      {
+        "date": "2024-07-18",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "MD Anderson signed a five-year memorandum with Zambia’s Ministry of Health to strengthen cancer control.",
+        "source": "https://www.mdanderson.org/newsroom/md-anderson-expands-global-oncology-efforts-through-new-agreement-with-Zambia-Ministry-of-Health.h00-159699123.html",
+        "publisher": "MD Anderson Cancer Center",
+        "tactics": [
+          "T5",
+          "T8"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "MD Anderson Cancer Center"
+    ]
+  },
+  {
+    "id": "br-inca-chop",
+    "market": "Brazil",
+    "institution": "Children's Hospital of Philadelphia",
+    "partner": "Instituto Nacional de Câncer",
+    "city": "",
+    "activity": [
+      "T10"
+    ],
+    "summary": "Brazil’s INCA began pediatric CAR-T research with CHOP, with plans to develop local production capacity.",
+    "limit": "Brazilian researchers began the project. Local production and treatment were prospective.",
+    "events": [
+      {
+        "date": "2024-09-09",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "Brazil’s INCA began pediatric CAR-T research with CHOP, with plans to develop local production capacity.",
+        "source": "https://www.gov.br/inca/pt-br/assuntos/noticias/2024/inca-inicia-projeto-de-pesquisa-em-parceria-com-childrens-hospital-da-philadelphia",
+        "publisher": "Instituto Nacional de Câncer",
+        "tactics": [
+          "T10"
+        ]
+      },
+      {
+        "date": "2024-11-07",
+        "dateKind": "report",
+        "status": "Update",
+        "summary": "CHOP described plans for a pediatric CAR-T production center with INCA.",
+        "source": "https://www.chop.edu/news/childrens-hospital-philadelphia-launches-global-partnership-establish-car-t-therapy-program",
+        "publisher": "Children's Hospital of Philadelphia",
+        "corroboration": true
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Children's Hospital of Philadelphia"
+    ]
+  },
+  {
+    "id": "mx-angeles",
+    "market": "Mexico",
+    "institution": "Cleveland Clinic",
+    "partner": "Hospital Angeles Health System",
+    "city": "",
+    "activity": [
+      "T4",
+      "T5"
+    ],
+    "summary": "Cleveland Clinic and Hospital Angeles formed a joint advisory council to set priorities for clinical and business operations.",
+    "limit": "The council advises on operations. Hospital ownership and patient referrals are outside its stated scope.",
+    "events": [
+      {
+        "date": "2024-10-10",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "Cleveland Clinic and Hospital Angeles formed a joint advisory council to set priorities for clinical and business operations.",
+        "source": "https://newsroom.clevelandclinic.org/2024/10/10/cleveland-clinic-and-mexico-based-hospital-angeles-health-system-establish-joint-advisory-council",
+        "publisher": "Cleveland Clinic",
+        "tactics": [
+          "T4",
+          "T5"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Cleveland Clinic"
+    ]
+  },
+  {
+    "id": "bm-access",
+    "market": "Bermuda",
+    "institution": "Cleveland Clinic",
+    "partner": "Bermuda patient liaison",
+    "city": "",
+    "activity": [
+      "T9"
+    ],
+    "summary": "Cleveland Clinic named a representative to help Bermuda residents arrange care. Its directory places the liaison in the United States.",
+    "limit": "The liaison serves Bermuda from the United States.",
+    "events": [
+      {
+        "date": "2024-10-28",
+        "dateKind": "report",
+        "status": "Update",
+        "summary": "Cleveland Clinic named a representative to help Bermuda residents arrange care. Its directory places the liaison in the United States.",
+        "source": "https://newsroom.clevelandclinic.org/2024/10/28/cleveland-clinic-expands-access-to-care-with-a-representative-for-bermuda",
+        "publisher": "Cleveland Clinic",
+        "tactics": [
+          "T9"
+        ]
+      }
+    ],
+    "related": "IHB-0305",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Cleveland Clinic"
+    ]
+  },
+  {
+    "id": "bs-cc-rep",
+    "localAppointment": true,
+    "market": "Bahamas",
+    "institution": "Cleveland Clinic",
+    "partner": "Bahamas representative service",
+    "city": "",
+    "activity": [
+      "T6",
+      "T9"
+    ],
+    "summary": "Cleveland Clinic added a second Bahamas-based representative to coordinate access to care abroad.",
+    "limit": "This appointment concerns the Bahamas alone. The directory also covers the Cayman Islands.",
+    "events": [
+      {
+        "date": "2024-10-28",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "Cleveland Clinic added a second Bahamas-based representative to coordinate access to care abroad.",
+        "source": "https://newsroom.clevelandclinic.org/2024/10/28/cleveland-clinic-expands-access-to-care-with-a-second-bahamas-based-representative",
+        "publisher": "Cleveland Clinic",
+        "tactics": [
+          "T6",
+          "T9"
+        ]
+      }
+    ],
+    "related": "IHB-0004",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Cleveland Clinic"
+    ]
+  },
+  {
+    "id": "gb-london-clinic",
+    "market": "United Kingdom",
+    "institution": "Northwestern Medicine",
+    "partner": "The London Clinic",
+    "city": "",
+    "activity": [
+      "T4",
+      "T5"
+    ],
+    "summary": "The London Clinic and Northwestern Medicine announced an agreement covering infrastructure, technology and hospital operations.",
+    "limit": "The announcement describes an agreement. Completed capital works remain unverified.",
+    "events": [
+      {
+        "date": "2024-11-19",
+        "dateKind": "report",
+        "status": "Update",
+        "summary": "The London Clinic and Northwestern Medicine announced an agreement covering infrastructure, technology and hospital operations.",
+        "source": "https://news.nm.org/the-london-clinic-and-northwestern-medicine-announce-strategic-international-healthcare-collaboration/",
+        "publisher": "Northwestern Medicine",
+        "tactics": [
+          "T4",
+          "T5"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Northwestern Medicine"
+    ]
+  },
+  {
+    "id": "ua-brody",
+    "market": "Ukraine",
+    "institution": "Northwell Health",
+    "partner": "Sunflower Network and Brody Central City Hospital",
+    "city": "",
+    "activity": [
+      "T5"
+    ],
+    "summary": "Northwell helped prepare the new pediatric building at Brody Central City Hospital for clinical use.",
+    "limit": "The building is locally owned and operated. Northwell supported clinical readiness.",
+    "events": [
+      {
+        "date": "2025-01-17",
+        "dateKind": "report",
+        "status": "Announced",
+        "summary": "Northwell and Sunflower Network announced plans to build a pediatric facility in Brody, Ukraine.",
+        "source": "https://www.northwell.edu/news/the-latest/northwell-ukraine-new-mental-health-pediatric-care-initiatives",
+        "publisher": "Northwell Health",
+        "tactics": [
+          "T5"
+        ],
+        "facilityPlan": true
+      },
+      {
+        "date": "2026-05-24",
+        "dateKind": "event",
+        "status": "Delivered",
+        "summary": "Brody Central City Hospital opened its locally operated pediatric building. Northwell supported clinical readiness.",
+        "source": "https://loda.gov.ua/news/166660",
+        "publisher": "Lviv Regional Military Administration",
+        "tactics": [
+          "T5"
+        ]
+      },
+      {
+        "date": "2026-06-09",
+        "dateKind": "report",
+        "status": "Update",
+        "summary": "The design partner confirms local operation and Northwell’s clinical readiness support.",
+        "source": "https://www.cannondesign.com/news/sunflower-network-opens-new-pediatric-hospital-in-ukraine",
+        "publisher": "CannonDesign",
+        "corroboration": true
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Northwell Health"
+    ]
+  },
+  {
+    "id": "ae-mayo-school",
+    "market": "United Arab Emirates",
+    "institution": "Mayo Clinic",
+    "partner": "American Hospital Dubai",
+    "city": "",
+    "activity": [
+      "T4",
+      "T8"
+    ],
+    "summary": "American Hospital Dubai announced plans for a medical school with design guidance from Mayo Clinic’s College of Medicine and Science.",
+    "limit": "Mayo provided design guidance. The source does not establish a school opening.",
+    "events": [
+      {
+        "date": "2025-01-28",
+        "dateKind": "report",
+        "status": "Update",
+        "summary": "American Hospital Dubai announced plans for a medical school with design guidance from Mayo Clinic’s College of Medicine and Science.",
+        "source": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-and-american-hospital-dubai-strengthen-collaboration-to-transform-healthcare-and-medical-education-in-dubai/",
+        "publisher": "Mayo Clinic",
+        "tactics": [
+          "T4",
+          "T8"
+        ]
+      }
+    ],
+    "related": "IHB-0119",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Mayo Clinic"
+    ]
+  },
+  {
+    "id": "vn-can-gio",
+    "market": "Vietnam",
+    "institution": "Cleveland Clinic",
+    "partner": "Vingroup and Vinmec Cần Giờ",
+    "city": "",
+    "activity": [
+      "T4",
+      "T5"
+    ],
+    "summary": "Vingroup began hospital construction at Cần Giờ following development work with Cleveland Clinic.",
+    "limit": "Cleveland Clinic advises on development. Construction does not establish an operating hospital.",
+    "events": [
+      {
+        "date": "2025-04-18",
+        "dateKind": "report",
+        "status": "Update",
+        "summary": "Vingroup named Cleveland Clinic as a development partner for a planned general hospital in Cần Giờ.",
+        "source": "https://www.vingroup.net/vi/tin-tuc-su-kien/bai-viet/3413/vingroup-hop-tac-voi-cleveland-clinic-xay-dung-benh-vien-vinmec-can-gio-theo-chuan-quoc-te",
+        "publisher": "Vingroup",
+        "tactics": [
+          "T4",
+          "T5"
+        ]
+      },
+      {
+        "date": "2026-09-20",
+        "dateKind": "report",
+        "status": "Update",
+        "summary": "Vingroup began construction of Vinmec Cần Giờ after working with Cleveland Clinic on hospital planning.",
+        "source": "https://www.vingroup.net/vi/tin-tuc-su-kien/bai-viet/9075/vingroup-khoi-cong-vinmec-can-gio-benh-vien-da-khoa-theo-tieu-chuan-y-te-hang-dau-the-gioi",
+        "publisher": "Vingroup",
+        "tactics": [
+          "T4",
+          "T5"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Cleveland Clinic"
+    ]
+  },
+  {
+    "id": "gd-polaris",
+    "market": "Grenada",
+    "institution": "Mount Sinai International",
+    "partner": "Government of Grenada",
+    "city": "",
+    "activity": [
+      "T4",
+      "T5"
+    ],
+    "summary": "Grenada broke ground on the Project Polaris hospital with development advice from Mount Sinai.",
+    "limit": "Mount Sinai advises on development. The project owner confirms the March 27 groundbreaking.",
+    "events": [
+      {
+        "date": "2025-05-15",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "Grenada signed a long-term agreement with Mount Sinai to advise on development of the Project Polaris hospital.",
+        "source": "https://www.mountsinai.org/about/newsroom/2025/government-of-grenada-signs-agreement-with-the-new-york-based-mount-sinai-health-system-for-the-development-of-a-new-state-of-the-art-affiliate-hospital-for-the-people-of-grenada-carriacou-and-petite-martinique",
+        "publisher": "Mount Sinai International",
+        "tactics": [
+          "T4",
+          "T5"
+        ]
+      },
+      {
+        "date": "2026-03-27",
+        "dateKind": "event",
+        "status": "Update",
+        "summary": "Grenada broke ground on the Project Polaris hospital, with Mount Sinai advising on development.",
+        "source": "https://projectpolaris.gd/news-and-updates/grenada-breaks-ground-on-new-general-hospital-site-under-project-polaris",
+        "publisher": "Government of Grenada",
+        "tactics": [
+          "T4",
+          "T5"
+        ]
+      },
+      {
+        "date": "2026-04-02",
+        "dateKind": "report",
+        "status": "Update",
+        "summary": "Mount Sinai described its advisory role. The Grenada project authority provides the event date.",
+        "source": "https://www.mountsinai.org/about/newsroom/2026/mount-sinai-health-system-joins-government-of-grenada-to-mark-groundbreaking-of-project-polaris-hospital",
+        "publisher": "Mount Sinai International",
+        "corroboration": true
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Mount Sinai International"
+    ],
+    "access_note": "The indexed text of the official release was available. Direct access was intermittent."
+  },
+  {
+    "id": "ie-limerick",
+    "market": "Ireland",
+    "institution": "UPMC",
+    "partner": "Bon Secours Health System",
+    "city": "",
+    "activity": [
+      "T1",
+      "T2"
+    ],
+    "summary": "UPMC and Bon Secours announced plans to build a cancer center in Ballygrennan, County Limerick.",
+    "limit": "The announcement predates construction updates and the current service listing.",
+    "events": [
+      {
+        "date": "2025-05-21",
+        "dateKind": "report",
+        "status": "Announced",
+        "summary": "UPMC and Bon Secours announced plans to build a cancer center in Ballygrennan, County Limerick.",
+        "source": "https://upmc.ie/news-events/2025/21052025-upmc-and-bon-secours-to-enhance-cancer-care-across-mid-west",
+        "publisher": "UPMC",
+        "tactics": [
+          "T1",
+          "T2"
+        ],
+        "facilityPlan": true
+      }
+    ],
+    "related": "IHB-0098",
+    "checked": "2026-12-30",
+    "institutions": [
+      "UPMC"
+    ]
+  },
+  {
+    "id": "sg-nhcs",
+    "market": "Singapore",
+    "institution": "Mayo Clinic",
+    "partner": "National Heart Centre Singapore",
+    "city": "",
+    "activity": [
+      "T10"
+    ],
+    "summary": "National Heart Centre Singapore and Mayo Clinic agreed to evaluate AI-based ECG tools in Asian populations.",
+    "limit": "The page and release have different June datelines. The evaluation is prospective.",
+    "events": [
+      {
+        "date": "2025-06",
+        "dateKind": "report",
+        "status": "Update",
+        "summary": "National Heart Centre Singapore and Mayo Clinic agreed to evaluate AI-based ECG tools in Asian populations.",
+        "source": "https://www.singhealth.com.sg/news/announcements/nhcs-and-mayo-clinic-to-advance-cardiovascular-care-and-research",
+        "publisher": "National Heart Centre Singapore",
+        "tactics": [
+          "T10"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Mayo Clinic"
+    ]
+  },
+  {
+    "id": "gb-cc-cancer",
+    "market": "United Kingdom",
+    "institution": "Cleveland Clinic",
+    "partner": "Cleveland Clinic London cancer center",
+    "city": "",
+    "activity": [
+      "T1"
+    ],
+    "summary": "Cleveland Clinic London announced plans to build an 81,000-square-foot cancer center in Belgravia.",
+    "limit": "The plan concerns a new cancer center within an existing London operation.",
+    "events": [
+      {
+        "date": "2025-07-17",
+        "dateKind": "report",
+        "status": "Announced",
+        "summary": "Cleveland Clinic London announced plans to build an 81,000-square-foot cancer center in Belgravia.",
+        "source": "https://newsroom.clevelandclinic.org/2025/07/17/cleveland-clinic-london-to-expand-clinical-services-with-new-cancer-treatment-centre-at-40-grosvenor-place",
+        "publisher": "Cleveland Clinic",
+        "tactics": [
+          "T1"
+        ],
+        "facilityPlan": true
+      }
+    ],
+    "related": "IHB-0001",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Cleveland Clinic"
+    ]
+  },
+  {
+    "id": "jp-toppan",
+    "market": "Japan",
+    "institution": "MD Anderson Cancer Center",
+    "partner": "TOPPAN Holdings",
+    "city": "",
+    "activity": [
+      "T10"
+    ],
+    "summary": "TOPPAN and MD Anderson agreed to develop organoid tests for cancer treatments. TOPPAN committed about $10 million over five years.",
+    "limit": "Funding is a multiyear commitment. The research agreement does not establish a clinical product.",
+    "events": [
+      {
+        "date": "2025-07-29",
+        "dateKind": "report",
+        "status": "Signed",
+        "summary": "TOPPAN and MD Anderson agreed to develop organoid tests for cancer treatments. TOPPAN committed about $10 million over five years.",
+        "source": "https://www.mdanderson.org/newsroom/md-anderson-and-TOPPAN-holdings-to-co-develop-organoid-technology.h00-159778023.html",
+        "publisher": "MD Anderson Cancer Center",
+        "tactics": [
+          "T10"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "MD Anderson Cancer Center"
+    ]
+  },
+  {
+    "id": "gy-northwell-ect",
+    "market": "Guyana",
+    "institution": "Northwell Health",
+    "partner": "Georgetown Public Hospital Corporation",
+    "city": "",
+    "activity": [
+      "T5",
+      "T8"
+    ],
+    "summary": "Georgetown Public Hospital launched an electroconvulsive therapy service after Northwell trained more than ten specialists.",
+    "limit": "Georgetown provides the service following joint preparation and training.",
+    "events": [
+      {
+        "date": "2025-10-16",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "Georgetown Public Hospital launched an electroconvulsive therapy service after Northwell trained more than ten specialists.",
+        "source": "https://www.northwell.edu/news/the-latest/electroconvulsive-therapy-service-guyana-center-for-global-health",
+        "publisher": "Northwell Health",
+        "tactics": [
+          "T5",
+          "T8"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Northwell Health"
+    ]
+  },
+  {
+    "id": "gy-digital-training",
+    "market": "Guyana",
+    "institution": "Mount Sinai International",
+    "partner": "Guyana Ministry of Health and Greater Guyana Initiative",
+    "city": "",
+    "activity": [
+      "T8"
+    ],
+    "summary": "Mount Sinai and its Guyanese partners launched the Guyana Digital Health Training Institute.",
+    "limit": "The launch concerns a national workforce program. Training targets are prospective.",
+    "events": [
+      {
+        "date": "2025-12-15",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "Mount Sinai and its Guyanese partners launched the Guyana Digital Health Training Institute.",
+        "source": "https://www.mountsinai.org/about/newsroom/2025/the-greater-guyana-initiative-mount-sinai-and-guyana-ministry-of-health-launch-guyana-digital-health-training-institute",
+        "publisher": "Mount Sinai International",
+        "tactics": [
+          "T8"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Mount Sinai International"
+    ],
+    "access_note": "The indexed text of the official release was available. Direct access was intermittent."
+  },
+  {
+    "id": "il-ibd",
+    "market": "Israel",
+    "institution": "Cedars-Sinai",
+    "partner": "Sheba Medical Center and Helmsley Charitable Trust",
+    "city": "",
+    "activity": [
+      "T5",
+      "T10"
+    ],
+    "summary": "Cedars-Sinai secured $1.8 million to extend its inflammatory bowel disease surgery preparation program to three Israeli hospitals, including Sheba.",
+    "limit": "The grant supports a planned expansion. Outcomes in Israel remain unverified.",
+    "events": [
+      {
+        "date": "2026-01-22",
+        "dateKind": "report",
+        "status": "Update",
+        "summary": "Cedars-Sinai secured $1.8 million to extend its inflammatory bowel disease surgery preparation program to three Israeli hospitals, including Sheba.",
+        "source": "https://www.cedars-sinai.org/newsroom/cedars-sinai-secures-grant-to-expand-ibd-program-internationally/",
+        "publisher": "Cedars-Sinai",
+        "tactics": [
+          "T5",
+          "T10"
+        ]
+      }
+    ],
+    "related": "IHB-0107",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Cedars-Sinai"
+    ]
+  },
+  {
+    "id": "il-sheba-cardiac",
+    "market": "Israel",
+    "institution": "Cleveland Clinic",
+    "partner": "Sheba Medical Center",
+    "city": "",
+    "activity": [
+      "T5",
+      "T8"
+    ],
+    "summary": "Sheba surgeons performed robotic cardiac surgery after 18 months of team training at Cleveland Clinic.",
+    "limit": "Sheba surgeons performed the procedure. Cleveland Clinic supported team training.",
+    "events": [
+      {
+        "date": "2026-04-24",
+        "dateKind": "report",
+        "status": "Delivered",
+        "summary": "Sheba surgeons performed robotic cardiac surgery after 18 months of team training at Cleveland Clinic.",
+        "source": "https://sheba-global.com/first-robotic-cardiac-surgery-in-israel-at-sheba/",
+        "publisher": "Sheba Medical Center",
+        "tactics": [
+          "T5",
+          "T8"
+        ]
+      }
+    ],
+    "related": "",
+    "checked": "2026-12-30",
+    "institutions": [
+      "Cleveland Clinic"
+    ]
   }
 ]

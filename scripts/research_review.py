@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a private source worklist or compare leads. No collection, publishing or scheduling."""
+"""Build a private source worklist or compare leads. Optional public link discovery. No publishing or scheduling."""
 import argparse
 import csv
 from collections import Counter, defaultdict
@@ -10,6 +10,11 @@ from pathlib import Path
 import re
 import unicodedata
 from urllib.parse import urlsplit
+
+if __package__:
+    from . import newsrooms
+else:
+    import newsrooms
 
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = ['Review', 'Candidate ID', 'Related IDs', 'Institution', 'Market', 'Counterparty',
@@ -197,8 +202,18 @@ def main():
     parser.add_argument('--compare', type=Path, help='External CSV with the tracker headers or the six fields in RUNBOOK.md')
     parser.add_argument('--recheck-days', type=int, help='Include sources and records last checked at least this many days ago')
     parser.add_argument('--as-of', type=date.fromisoformat, default=date.today())
+    parser.add_argument('--scan-newsrooms', action='store_true',
+                        help='Also inspect public landing pages for candidate links (weekly or all only)')
+    parser.add_argument('--lookback', type=int, default=10, help='Calendar days in publisher search links')
     parser.add_argument('--output', required=True, type=Path, help='New private CSV outside this repository')
     args = parser.parse_args()
+    if args.scan_newsrooms and args.cadence not in ('weekly', 'all'):
+        parser.error('--scan-newsrooms requires --cadence weekly or all')
+    if not 1 <= args.lookback <= 366:
+        parser.error('Lookback must be 1–366 days.')
+    dest = private_path(args.output)
+    if dest.exists():
+        parser.error('Use a new private filename.')
     if args.cadence and (args.compare or args.recheck_days is not None):
         parser.error('Use a separate file for the source worklist.')
     if not args.cadence and args.recheck_days is None and not args.compare:
@@ -213,6 +228,15 @@ def main():
     if args.cadence:
         report.extend(worklist(data('market-research')['channels'], records, data('relationships'),
                                set(data('institutions')), args.cadence))
+    if args.cadence in ('weekly', 'all'):
+        targets = newsrooms.registry()
+        results = newsrooms.scan(targets) if args.scan_newsrooms else None
+        channels = data('market-research')['channels']
+        known = {c['url'] for c in channels}
+        known.update(e['source'] for h in data('relationships') for e in h['events'])
+        known.update(e['source_url'] for r in records for e in r['events'])
+        report.extend(newsrooms.discovery(targets, args.as_of, args.lookback, results, known))
+        report.extend(newsrooms.discovery(newsrooms.outcome_targets(channels), args.as_of, args.lookback))
     if args.compare:
         with private_path(args.compare).open(encoding='utf-8-sig', newline='') as source:
             reader = csv.DictReader(source)
@@ -221,7 +245,6 @@ def main():
             report.extend(rows(records, reader, names, data('relationships'), data('access')))
     if args.recheck_days is not None:
         report.extend(rechecks(records, data('market-research')['channels'], args.as_of, args.recheck_days))
-    dest = private_path(args.output)
     with os.fdopen(os.open(dest, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600), 'w', encoding='utf-8-sig', newline='') as out:
         writer = csv.writer(out)
         writer.writerow(PLAN_FIELDS if args.cadence else FIELDS)

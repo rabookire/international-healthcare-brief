@@ -1,3 +1,21 @@
+# IHB 2026-12-30.1 · weekly draft
+
+This backfill covers selected historical developments. It establishes a minimum inventory, with no claim of archive completeness or continuous monitoring.
+
+| News period | Previous | Added | Draft |
+| --- | ---: | ---: | ---: |
+| 2024 | 12 | 18 | 30 |
+| 2025 | 24 | 17 | 41 |
+| 2026 | 62 | 9 | 71 |
+| Total | 98 | 44 | 142 |
+
+- Reviewed all 44 leads under [the editorial criteria](METHODOLOGY.md). Ten milestones extend tracker timelines and 34 sit in 28 supplemental histories. Extra coverage of the same event stays in supporting citations. The tracker retains 165 records including 157 operational records. The source index now contains 1,054 entries.
+- Review the plans for Brody, Limerick and London under News. The Brody opening stays separate from the plan. Shalamar reported opening its women’s health center and construction started in Tashkent. These changes concern facility stage. The U.S. roles remain advisory.
+- The Singapore ECG study has month precision. Use the Grenada project authority’s date for the groundbreaking. Four Mount Sinai releases relied on indexed official text due to intermittent direct access (Ramaiah, Guyana extension, Grenada signing and Guyana digital health training). Recheck these before release.
+- The first scan read 181 of 341 registry pages. The other 160 required fallback, including all six embassy sites. Review the archive even when a listing is readable. The private discovery queue includes navigation links and older items.
+- Oman correction, Dec 30, 2026. The 2024 annual report, table 9-40, shows 1,682 cases including 1,113 inside Oman. The corrected overseas total is 569. The 2025 destination table gives 398 overseas approvals, including one U.S. orthopedic referral. These measures do not establish completed travel.
+- Bermuda’s FY2021/22 claims show 9,030 people and $95.71 million in overseas reimbursement. The reported U.S. share of care cannot be applied to either figure. See the Health Council brief, pp. 3–5.
+
 # IHB 2026-12-28.2 · pre-merge review
 
 The December 25–28 check ended at 08:50:59 ET on December 28. It covered 19 priority institutions and included conference sources. Of 214 daily links, 27 were inconclusive and 15 inaccessible. Organization posts and some newsrooms remain incomplete. The additions below document earlier events. No new edition was issued.

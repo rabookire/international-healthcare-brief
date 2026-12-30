@@ -1,6 +1,6 @@
 # Dana-Farber Cancer Institute
 
-Last verified: 2026-12-27. Inventory as of 2026-12-28.
+Last verified: 2026-12-27. Inventory as of 2026-12-30.
 
 [Interactive profile](./index.html?institution=Dana-Farber%20Cancer%20Institute) · [Map slice](../map/?institution=Dana-Farber%20Cancer%20Institute) · [All institutions](../institutions/)
 

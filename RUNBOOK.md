@@ -18,6 +18,19 @@ Replace `all` with one of the following values for a shorter list. Each review s
 | `weekly` | International programs, representative directories, hospital services, payer and referral rules, clinical capacity, research and contracts. Include the wider hospital cohort and check both sides of a collaboration. |
 | `monthly` | Government statistics, financial reports, travel data and market conclusions. Check new periods, revisions and comparability before updating charts. |
 
+### Weekly discovery
+
+Run this during the weekly sweep, using a new filename. Set `--as-of YYYY-MM-DD` to the New York review date if the machine date differs. For offline preparation omit `--scan-newsrooms`. Both paths include publisher search links in **Review task**.
+
+```sh
+python3 scripts/research_review.py --cadence weekly --scan-newsrooms --output ../ihb-weekly.csv
+```
+
+1. Check [the registry](scripts/newsrooms.csv) against the member list and update changed landing pages. Include hospital and international-arm newsrooms, foreign providers, payers, and every GCC ministry of health and U.S. embassy. Some publishers expose only a home page. Review the relevant archive and the counterparty in the local language, even when the first page yields no links. Search using all institution aliases relevant to the market. The default 10-day search overlaps the last week. Extend `--lookback` for missed days or late indexing.
+2. The optional scanner checks robots rules and reads public landing pages only. It retains up to 25 same-host candidate links per page. Use manual publisher searches for inaccessible pages, redirects and JavaScript archives. Record gaps and revisit them. Every match still needs a human check for publication date, language variants, earlier coverage, materiality and primary sourcing. Run the private comparison below before editing.
+3. Review new outbound figures weekly across government, regulator and insurer reports in addition to the monthly audit. Prioritize recent U.S. destinations. Check the source table, coverage period, currency, numerator and denominator. Keep domestic cases, companions, claims, approvals and individual travelers separate. Distinguish reimbursements, appropriations and contract values. Leave missing U.S. totals blank. A share of care cannot establish a patient count or dollar amount. Put statistics in the country brief with a direct citation. Apply the same editorial test for a distinct News event.
+4. Keep results private. The command makes no editorial decisions, check-date changes, commits or publications. It does not start a scheduler.
+
 For every page actually checked, record the outcome, date and direct evidence link privately. Distinguish changed, unchanged, inconclusive and inaccessible. For a signed agreement or new clinical capability, state separately what has been delivered and whether a payer names a destination. Use [the comparison command](#private-comparison) for lead files. A matching partner, source or older milestone calls for review of the original relationship.
 
 ### Draft for review
@@ -47,6 +60,8 @@ Keep incoming files and the review queue outside the checkout. Start with a publ
 ### Updating the homepage
 
 Latest sorts sourced milestones by event or report date. A supplemental event can carry a short `headline` for the home digest. Use `date_kind` and `status` on a tracker event when the event differs from the current relationship. A signing stays a signing after a service opens.
+
+For a reviewed, material facility plan in a supplemental history, keep the status `Announced`, add `"facilityPlan": true` to that specific event and say who plans to build what and where. This is a per-event exception for News only. Keep the original announced scope even after construction or opening. Add sources reporting the same milestone as supporting evidence with `corroboration: true`.
 
 To change the featured comparison, update `spotlight` in `data/market-research.json`. Supply a title, one factual headline and two to four metric IDs with U.S. and all-destination figures from the same market, reporting period and program. The chart calculates shares, links the original sources and opens that period in Demand. Verify the headline against the numbers before review. Remove the spotlight entry when there is no defensible comparison.
 

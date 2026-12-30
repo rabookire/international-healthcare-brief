@@ -1,12 +1,12 @@
 {
-  "generated_as_of": "2026-12-28",
-  "reader_version": "2026-12-28.2",
+  "generated_as_of": "2026-12-30",
+  "reader_version": "2026-12-30.1",
   "schema_version": 2,
   "launch_date": "2026-10-20",
   "backfill_start": "2025-10-20",
   "backfill_end": "2026-10-19",
   "source": "data/tracker.csv",
-  "source_sha256": "7d67661cf22674ca7c239724a1854c824740acec96ad10707ae954dbf737a459",
+  "source_sha256": "f60ef0449ba8a67565f4ba176534d41b8290c51a75f88a759a65195aef6df19c",
   "counts": {
     "records": 165,
     "baseline": 141,
@@ -120,15 +120,26 @@
       "source_url": "https://my.clevelandclinic.org/canada/about",
       "source_type": "Primary",
       "source_date": "",
-      "last_verified": "2026-10-20",
-      "change_log": "2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.\n2026-10-21: Separated lifecycle from initial-inventory history. Active/operational is supported by the existing verification note; no new source review is claimed.",
+      "last_verified": "2026-12-30",
+      "change_log": "2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.\n2026-10-21: Separated lifecycle from initial-inventory history. Active/operational is supported by the existing verification note; no new source review is claimed.\n2026-12-30: Added historical evidence. Cleveland Clinic Canada opened its larger downtown Toronto clinic at 105 Adelaide Street West. (https://newsroom.clevelandclinic.org/2026/11/09/cleveland-clinic-canada-moves-to-new-downtown-toronto-location).",
       "institutions": [
         "Cleveland Clinic"
       ],
-      "latest_event_date": "",
+      "latest_event_date": "2026-11-03",
       "latest_event_month": "",
-      "event_date_label": "",
-      "events": [],
+      "event_date_label": "2026-11-03",
+      "events": [
+        {
+          "date": "2026-11-03",
+          "summary": "Cleveland Clinic Canada opened its larger downtown Toronto clinic at 105 Adelaide Street West.",
+          "source_url": "https://newsroom.clevelandclinic.org/2026/11/09/cleveland-clinic-canada-moves-to-new-downtown-toronto-location",
+          "status": "Delivered",
+          "date_kind": "event",
+          "tactics": [
+            "T1"
+          ]
+        }
+      ],
       "seed_kind": "baseline",
       "source_note": "Official current about page describes in-person care in downtown and midtown Toronto clinics and virtual care across Canada.",
       "scope_note": "Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.",
@@ -140,6 +151,11 @@
           "url": "https://my.clevelandclinic.org/canada/about",
           "type": "Primary",
           "date": ""
+        },
+        {
+          "url": "https://newsroom.clevelandclinic.org/2026/11/09/cleveland-clinic-canada-moves-to-new-downtown-toronto-location",
+          "type": "Primary",
+          "date": "2026-11-09"
         }
       ]
     },
@@ -641,15 +657,27 @@
       "source_url": "https://my.clevelandclinic.org/patients/international/locations/nigeria",
       "source_type": "Primary",
       "source_date": "",
-      "last_verified": "2026-12-27",
-      "change_log": "2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.\n2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.\n2026-10-21: Replaced the Other regional grouping with Africa; location and source facts unchanged. | 2026-10-22: Taxonomy update — Other split into Africa and Middle East (non-GCC); assigned Africa. Source facts and verification date unchanged.\n2026-10-22: Reopened official country page and verified current representative assistance; no opening date inferred. (https://my.clevelandclinic.org/patients/international/locations/nigeria).\n2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.",
+      "last_verified": "2026-12-30",
+      "change_log": "2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.\n2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.\n2026-10-21: Replaced the Other regional grouping with Africa; location and source facts unchanged. | 2026-10-22: Taxonomy update — Other split into Africa and Middle East (non-GCC); assigned Africa. Source facts and verification date unchanged.\n2026-10-22: Reopened official country page and verified current representative assistance; no opening date inferred. (https://my.clevelandclinic.org/patients/international/locations/nigeria).\n2026-12-27: Rechecked patient support, served markets and location on the provider’s directory.\n2026-12-30: Added historical evidence. Cleveland Clinic appointed a Lagos-based representative to help Nigerian patients arrange care abroad. (https://newsroom.clevelandclinic.org/2024/04/22/cleveland-clinic-appoints-lagos-based-representative-to-facilitate-access-to-care-for-nigerian-patients).",
       "institutions": [
         "Cleveland Clinic"
       ],
-      "latest_event_date": "",
+      "latest_event_date": "2024-04-22",
       "latest_event_month": "",
-      "event_date_label": "",
-      "events": [],
+      "event_date_label": "2024-04-22",
+      "events": [
+        {
+          "date": "2024-04-22",
+          "summary": "Cleveland Clinic appointed a Lagos-based representative to help Nigerian patients arrange care abroad.",
+          "source_url": "https://newsroom.clevelandclinic.org/2024/04/22/cleveland-clinic-appoints-lagos-based-representative-to-facilitate-access-to-care-for-nigerian-patients",
+          "status": "Delivered",
+          "date_kind": "report",
+          "tactics": [
+            "T6",
+            "T9"
+          ]
+        }
+      ],
       "seed_kind": "baseline",
       "representative_location_note": "Local liaison · Nigeria. The hospital identifies a representative. It does not establish a physical office or a patient count.",
       "source_note": "Cleveland Clinic lists a representative for Nigeria to help patients arrange care.",
@@ -667,6 +695,11 @@
           "url": "https://my.clevelandclinic.org/patients/international/locations",
           "type": "Primary",
           "date": ""
+        },
+        {
+          "url": "https://newsroom.clevelandclinic.org/2024/04/22/cleveland-clinic-appoints-lagos-based-representative-to-facilitate-access-to-care-for-nigerian-patients",
+          "type": "Primary",
+          "date": "2024-04-22"
         }
       ]
     },
@@ -886,15 +919,27 @@
       "source_url": "https://newsroom.clevelandclinic.org/2026/09/16/cleveland-clinics-world-class-care-now-available-to-more-bermuda-residents",
       "source_type": "Primary",
       "source_date": "2026-09-16",
-      "last_verified": "2026-10-20",
-      "change_log": "2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank. | 2026-10-22: Taxonomy update — reclassified from T5 to T11 Insurer Partnership; consulting retained as T4 secondary where applicable. Source facts and verification date unchanged.",
+      "last_verified": "2026-12-30",
+      "change_log": "2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank. | 2026-10-22: Taxonomy update — reclassified from T5 to T11 Insurer Partnership; consulting retained as T4 secondary where applicable. Source facts and verification date unchanged.\n2026-12-30: Added historical evidence. Allshores added Cleveland Clinic to its provider network for Bermuda members. (https://newsroom.clevelandclinic.org/2026/09/16/cleveland-clinics-world-class-care-now-available-to-more-bermuda-residents).",
       "institutions": [
         "Cleveland Clinic"
       ],
       "latest_event_date": "2026-09-16",
       "latest_event_month": "",
       "event_date_label": "2026-09-16",
-      "events": [],
+      "events": [
+        {
+          "date": "2026-09-16",
+          "summary": "Allshores added Cleveland Clinic to its provider network for Bermuda members.",
+          "source_url": "https://newsroom.clevelandclinic.org/2026/09/16/cleveland-clinics-world-class-care-now-available-to-more-bermuda-residents",
+          "status": "Delivered",
+          "date_kind": "report",
+          "tactics": [
+            "T11",
+            "T9"
+          ]
+        }
+      ],
       "seed_kind": "backfill",
       "source_note": "Release says Cleveland Clinic US hospitals and specialty services are now available in Allshores networks to members with overseas-care coverage. No facility in Bermuda implied.",
       "scope_note": "",
@@ -2140,26 +2185,37 @@
       "status": "Operational",
       "announcement_date": "",
       "operational_date": "",
-      "headline": "Johns Hopkins advises Shalamar on developing a comprehensive women’s health center.",
+      "headline": "Shalamar Hospital reported opening its Women’s Health Center in Lahore. Johns Hopkins advised on the design.",
       "analysis": "Analysis: Operational expertise can extend market presence through local partners. Assess the scope of the engagement before treating it as ownership or direct hospital management.",
       "source_url": "https://www.hopkinsmedicine.org/international/health-care-consulting/asia-pacific/shalamar-institute-health-sciences",
       "source_type": "Primary",
       "source_date": "",
-      "last_verified": "2026-10-22",
-      "change_log": "2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.\n2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.\n2026-10-22: Reverified under the official Active Projects section; completed projects remain excluded. (https://www.hopkinsmedicine.org/international/health-care-consulting/asia-pacific).",
+      "last_verified": "2026-12-30",
+      "change_log": "2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.\n2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.\n2026-10-22: Reverified under the official Active Projects section; completed projects remain excluded. (https://www.hopkinsmedicine.org/international/health-care-consulting/asia-pacific).\n2026-12-30: Added historical evidence. Shalamar Hospital reported opening its Women’s Health Center in Lahore. Johns Hopkins advised on the design. (https://shalamarhospital.org.pk/shalamar-hospital-inaugurates-state-of-the-art-womens-health-center/).",
       "institutions": [
         "Johns Hopkins Medicine International"
       ],
-      "latest_event_date": "",
+      "latest_event_date": "2025-03-17",
       "latest_event_month": "",
-      "event_date_label": "",
-      "events": [],
+      "event_date_label": "2025-03-17",
+      "events": [
+        {
+          "date": "2025-03-17",
+          "summary": "Shalamar Hospital reported opening its Women’s Health Center in Lahore. Johns Hopkins advised on the design.",
+          "source_url": "https://shalamarhospital.org.pk/shalamar-hospital-inaugurates-state-of-the-art-womens-health-center/",
+          "status": "Delivered",
+          "date_kind": "report",
+          "tactics": [
+            "T4"
+          ]
+        }
+      ],
       "seed_kind": "baseline",
-      "source_note": "Official project page states a signed consulting agreement to establish a center within Shalamar Hospital in the Lahore area; no opening claimed.\n2026-10-22: Reopened the regional Active Projects section and matched this counterparty and market.",
-      "scope_note": "Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.",
+      "source_note": "Official project page states a signed consulting agreement to establish a center within Shalamar Hospital in the Lahore area; no opening claimed.\n2026-10-22: Reopened the regional Active Projects section and matched this counterparty and market.\n2026-12-30: Shalamar Hospital reported opening its Women’s Health Center in Lahore. Johns Hopkins advised on the design.",
+      "scope_note": "Shalamar reports the opening. Johns Hopkins provided design and assessment support.",
       "verified_status": "Official Active Projects section names this engagement.",
-      "facility_status": "Planned",
-      "status_note": "Active advisory engagement toward a planned women’s health center; not an open-center claim.",
+      "facility_status": "Open",
+      "status_note": "Shalamar reports the opening. Johns Hopkins provided design and assessment support.",
       "sources": [
         {
           "url": "https://www.hopkinsmedicine.org/international/health-care-consulting/asia-pacific/shalamar-institute-health-sciences",
@@ -2168,6 +2224,16 @@
         },
         {
           "url": "https://www.hopkinsmedicine.org/international/health-care-consulting/asia-pacific",
+          "type": "Primary",
+          "date": ""
+        },
+        {
+          "url": "https://shalamarhospital.org.pk/shalamar-hospital-inaugurates-state-of-the-art-womens-health-center/",
+          "type": "Primary",
+          "date": "2025-03-17"
+        },
+        {
+          "url": "https://shalamarhospital.org.pk/womens-health-equity/",
           "type": "Primary",
           "date": ""
         }
@@ -4223,15 +4289,27 @@
       "source_url": "https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-singapore-office/",
       "source_type": "Primary",
       "source_date": "2024-03-13",
-      "last_verified": "2026-12-27",
-      "change_log": "2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.\n2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.\n2026-12-27: Verified current service on a primary provider page. Scope limited to the listed function.",
+      "last_verified": "2026-12-30",
+      "change_log": "2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.\n2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.\n2026-12-27: Verified current service on a primary provider page. Scope limited to the listed function.\n2026-12-30: Added historical evidence. Cedars-Sinai launched a Singapore office to help patients arrange specialty care in Los Angeles. (https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-singapore-office/).",
       "institutions": [
         "Cedars-Sinai"
       ],
       "latest_event_date": "2024-03-13",
       "latest_event_month": "",
       "event_date_label": "2024-03-13",
-      "events": [],
+      "events": [
+        {
+          "date": "2024-03-13",
+          "summary": "Cedars-Sinai launched a Singapore office to help patients arrange specialty care in Los Angeles.",
+          "source_url": "https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-singapore-office/",
+          "status": "Delivered",
+          "date_kind": "report",
+          "tactics": [
+            "T6",
+            "T9"
+          ]
+        }
+      ],
       "seed_kind": "baseline",
       "representative_location_note": "Office · Singapore. The listed role is referral support.",
       "source_note": "The Singapore team assists families seeking specialist care in Los Angeles, including cardiology, oncology and neurology.",
@@ -4330,15 +4408,27 @@
       "source_url": "https://www.cedars-sinai.org/newsroom/cedars-sinai-opens-ecuador-office/",
       "source_type": "Primary",
       "source_date": "2025-06-05",
-      "last_verified": "2026-12-27",
-      "change_log": "2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.\n2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.\n2026-12-27: Verified current service on a primary provider page. Scope limited to the listed function.\n2026-12-27: Current evidence establishes Quito referral support. The prior consulting scope remains historically documented only.",
+      "last_verified": "2026-12-30",
+      "change_log": "2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.\n2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.\n2026-12-27: Verified current service on a primary provider page. Scope limited to the listed function.\n2026-12-27: Current evidence establishes Quito referral support. The prior consulting scope remains historically documented only.\n2026-12-30: Added historical evidence. Cedars-Sinai opened a Quito office at Hospital de los Valles to coordinate care in Los Angeles. (https://www.cedars-sinai.org/newsroom/cedars-sinai-opens-ecuador-office/).",
       "institutions": [
         "Cedars-Sinai"
       ],
       "latest_event_date": "2025-06-05",
       "latest_event_month": "",
       "event_date_label": "2025-06-05",
-      "events": [],
+      "events": [
+        {
+          "date": "2025-06-05",
+          "summary": "Cedars-Sinai opened a Quito office at Hospital de los Valles to coordinate care in Los Angeles.",
+          "source_url": "https://www.cedars-sinai.org/newsroom/cedars-sinai-opens-ecuador-office/",
+          "status": "Delivered",
+          "date_kind": "report",
+          "tactics": [
+            "T6",
+            "T9"
+          ]
+        }
+      ],
       "seed_kind": "baseline",
       "representative_location_note": "Office · Quito, Ecuador. Cedars-Sinai lists it as a referral office.",
       "source_note": "The Quito office at Hospital de los Valles assesses care needs and connects patients with Cedars-Sinai specialists in Los Angeles.",
@@ -4582,8 +4672,8 @@
       "source_url": "https://newsroom.clevelandclinic.org/2026/07/23/cleveland-clinic-london-and-bupa-launch-valuebased-cardiac-care-pilot",
       "source_type": "Primary",
       "source_date": "2026-07-23",
-      "last_verified": "2026-10-20",
-      "change_log": "2026-10-20: Added verified twelve-month history. 2026-07-23: Announced launch of a value-based cardiac-care pilot within the existing Bupa relationship. | 2026-10-22: Taxonomy update — reclassified from T5 to T11 Insurer Partnership; consulting retained as T4 secondary where applicable. Source facts and verification date unchanged.",
+      "last_verified": "2026-12-30",
+      "change_log": "2026-10-20: Added verified twelve-month history. 2026-07-23: Announced launch of a value-based cardiac-care pilot within the existing Bupa relationship. | 2026-10-22: Taxonomy update — reclassified from T5 to T11 Insurer Partnership; consulting retained as T4 secondary where applicable. Source facts and verification date unchanged.\n2026-12-30: Added historical evidence. Cleveland Clinic London and Bupa signed a multiyear contract with a value-based care pilot. (https://newsroom.clevelandclinic.org/2025/06/19/cleveland-clinic-london-and-bupa-uk-insurance-sign-value-based-care-pilot).",
       "institutions": [
         "Cleveland Clinic"
       ],
@@ -4595,6 +4685,16 @@
           "date": "2026-07-23",
           "summary": "2026-07-23: Announced launch of a value-based cardiac-care pilot within the existing Bupa relationship.",
           "source_url": "https://newsroom.clevelandclinic.org/2026/07/23/cleveland-clinic-london-and-bupa-launch-valuebased-cardiac-care-pilot"
+        },
+        {
+          "date": "2025-06-19",
+          "summary": "Cleveland Clinic London and Bupa signed a multiyear contract with a value-based care pilot.",
+          "source_url": "https://newsroom.clevelandclinic.org/2025/06/19/cleveland-clinic-london-and-bupa-uk-insurance-sign-value-based-care-pilot",
+          "status": "Signed",
+          "date_kind": "report",
+          "tactics": [
+            "T11"
+          ]
         }
       ],
       "seed_kind": "backfill",
@@ -5377,15 +5477,27 @@
       "source_url": "https://newsroom.clevelandclinic.org/2025/08/11/radiochirurgia-zagreb-becomes-a-cleveland-clinic-connected-member",
       "source_type": "Primary",
       "source_date": "2025-08-11",
-      "last_verified": "2026-10-22",
-      "change_log": "2026-10-22: Added verified current footprint from opened public primary evidence; original date left blank unless explicitly established. (https://newsroom.clevelandclinic.org/2025/08/11/radiochirurgia-zagreb-becomes-a-cleveland-clinic-connected-member).",
+      "last_verified": "2026-12-30",
+      "change_log": "2026-10-22: Added verified current footprint from opened public primary evidence; original date left blank unless explicitly established. (https://newsroom.clevelandclinic.org/2025/08/11/radiochirurgia-zagreb-becomes-a-cleveland-clinic-connected-member).\n2026-12-30: Added historical evidence. Radiochirurgia Zagreb gained access to clinical case consultations and quality improvement advice through Cleveland Clinic Connected. (https://newsroom.clevelandclinic.org/2025/08/11/radiochirurgia-zagreb-becomes-a-cleveland-clinic-connected-member).",
       "institutions": [
         "Cleveland Clinic"
       ],
       "latest_event_date": "2025-08-11",
       "latest_event_month": "",
       "event_date_label": "2025-08-11",
-      "events": [],
+      "events": [
+        {
+          "date": "2025-08-11",
+          "summary": "Radiochirurgia Zagreb gained access to clinical case consultations and quality improvement advice through Cleveland Clinic Connected.",
+          "source_url": "https://newsroom.clevelandclinic.org/2025/08/11/radiochirurgia-zagreb-becomes-a-cleveland-clinic-connected-member",
+          "status": "Update",
+          "date_kind": "report",
+          "tactics": [
+            "T4",
+            "T5"
+          ]
+        }
+      ],
       "seed_kind": "baseline",
       "source_note": "August 11, 2025 formal affiliation provides complex-case educational consultation, quality advisory and training access. May 1, 2026 current program profile names the ongoing member.",
       "scope_note": "Qualifies through specified advisory and consultation services rather than membership alone. Cleveland Clinic does not manage or own the member hospital.",
@@ -5420,26 +5532,49 @@
       "status": "Operational",
       "announcement_date": "2025-08-27",
       "operational_date": "",
-      "headline": "Cleveland Clinic advises Central Asian University on its planned Tashkent hospital.",
+      "headline": "Cleveland Clinic advises Central Asian University on its hospital under construction in Tashkent.",
       "analysis": "Analysis: Active development advice should be distinguished from an open foreign hospital.",
       "source_url": "https://newsroom.clevelandclinic.org/2025/08/27/cleveland-clinic-and-central-asian-university-sign-strategic-agreement-to-collaborate-on-central-asian-university-hospital-in-uzbekistan",
       "source_type": "Primary",
       "source_date": "2025-08-27",
-      "last_verified": "2026-10-22",
-      "change_log": "2026-10-22: Added verified current footprint from opened public primary evidence; original date left blank unless explicitly established. (https://newsroom.clevelandclinic.org/2025/08/27/cleveland-clinic-and-central-asian-university-sign-strategic-agreement-to-collaborate-on-central-asian-university-hospital-in-uzbekistan).",
+      "last_verified": "2026-12-30",
+      "change_log": "2026-10-22: Added verified current footprint from opened public primary evidence; original date left blank unless explicitly established. (https://newsroom.clevelandclinic.org/2025/08/27/cleveland-clinic-and-central-asian-university-sign-strategic-agreement-to-collaborate-on-central-asian-university-hospital-in-uzbekistan).\n2026-12-30: Added historical evidence. Cleveland Clinic signed an agreement to advise Central Asian University on hospital design, clinical programs and workforce training in Tashkent. (https://newsroom.clevelandclinic.org/2025/08/27/cleveland-clinic-and-central-asian-university-sign-strategic-agreement-to-collaborate-on-central-asian-university-hospital-in-uzbekistan).\n2026-12-30: Added historical evidence. Central Asian University and AKFA launched construction of the Tashkent hospital that Cleveland Clinic advises. (https://centralasian.uz/tpost/zd8nm0tbi1-akfa-group-and-central-asian-university).",
       "institutions": [
         "Cleveland Clinic"
       ],
-      "latest_event_date": "2025-08-27",
+      "latest_event_date": "2025-09-18",
       "latest_event_month": "",
-      "event_date_label": "2025-08-27",
-      "events": [],
+      "event_date_label": "2025-09-18",
+      "events": [
+        {
+          "date": "2025-08-27",
+          "summary": "Cleveland Clinic signed an agreement to advise Central Asian University on hospital design, clinical programs and workforce training in Tashkent.",
+          "source_url": "https://newsroom.clevelandclinic.org/2025/08/27/cleveland-clinic-and-central-asian-university-sign-strategic-agreement-to-collaborate-on-central-asian-university-hospital-in-uzbekistan",
+          "status": "Signed",
+          "date_kind": "report",
+          "tactics": [
+            "T4",
+            "T5",
+            "T8"
+          ]
+        },
+        {
+          "date": "2025-09-18",
+          "summary": "Central Asian University and AKFA launched construction of the Tashkent hospital that Cleveland Clinic advises.",
+          "source_url": "https://centralasian.uz/tpost/zd8nm0tbi1-akfa-group-and-central-asian-university",
+          "status": "Update",
+          "date_kind": "report",
+          "tactics": [
+            "T4"
+          ]
+        }
+      ],
       "seed_kind": "baseline",
-      "source_note": "August 27, 2025 strategic agreement specifies design, clinical-program and workforce guidance. May 1, 2026 current profile describes the Cleveland team guiding development.",
-      "scope_note": "Active advisory work only; associated hospital remains Planned. Provisional Connected membership is not full membership, an ownership interest or proof of patient-care operations.",
+      "source_note": "August 27, 2025 strategic agreement specifies design, clinical-program and workforce guidance. May 1, 2026 current profile describes the Cleveland team guiding development.\n2026-12-30: Central Asian University and AKFA launched construction of the Tashkent hospital that Cleveland Clinic advises.",
+      "scope_note": "The construction launch establishes a project milestone. No hospital opening was confirmed.",
       "verified_status": "Current activity explicitly described by the linked primary source.",
-      "facility_status": "Planned",
-      "status_note": "Active advisory engagement; associated facility remains planned.",
+      "facility_status": "Under construction",
+      "status_note": "The construction launch establishes a project milestone. No hospital opening was confirmed.",
       "sources": [
         {
           "url": "https://newsroom.clevelandclinic.org/2025/08/27/cleveland-clinic-and-central-asian-university-sign-strategic-agreement-to-collaborate-on-central-asian-university-hospital-in-uzbekistan",
@@ -5450,6 +5585,11 @@
           "url": "https://consultqd.clevelandclinic.org/keeping-care-local-expanding-expertise-inside-cleveland-clinic-connected",
           "type": "Primary",
           "date": "2026-05-01"
+        },
+        {
+          "url": "https://centralasian.uz/tpost/zd8nm0tbi1-akfa-group-and-central-asian-university",
+          "type": "Primary",
+          "date": "2025-09-18"
         }
       ]
     },

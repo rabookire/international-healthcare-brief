@@ -1,6 +1,6 @@
 # Emory Healthcare
 
-Last verified: Not yet verified. Inventory as of 2026-12-28.
+Last verified: Not yet verified. Inventory as of 2026-12-30.
 
 [Interactive profile](./index.html?institution=Emory%20Healthcare) · [Map slice](../map/?institution=Emory%20Healthcare) · [All institutions](../institutions/)
 

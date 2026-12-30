@@ -1,6 +1,6 @@
 # Cedars-Sinai
 
-Last verified: 2026-12-27. Inventory as of 2026-12-28.
+Last verified: 2026-12-30. Inventory as of 2026-12-30.
 
 [Interactive profile](./index.html?institution=Cedars-Sinai) · [Map slice](../map/?institution=Cedars-Sinai) · [All institutions](../institutions/)
 
@@ -46,12 +46,13 @@ IHB-0088 · Ecuador · Operational · T6 Representative service
 
 Analysis: Cedars-Sinai lists it as a referral office.
 
-[Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-opens-ecuador-office/) (Primary; source date: 2025-06-05; verified 2026-12-27).
+[Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-opens-ecuador-office/) (Primary; source date: 2025-06-05; verified 2026-12-30).
 
 Change log: 2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-12-27: Verified current service on a primary provider page. Scope limited to the listed function.
 2026-12-27: Current evidence establishes Quito referral support. The prior consulting scope remains historically documented only.
+2026-12-30: Added historical evidence. Cedars-Sinai opened a Quito office at Hospital de los Valles to coordinate care in Los Angeles. (https://www.cedars-sinai.org/newsroom/cedars-sinai-opens-ecuador-office/).
 
 Source scope: Cedars-Sinai lists it as a referral office.
 
@@ -61,11 +62,12 @@ IHB-0086 · Singapore · Operational · T6 Representative service
 
 Analysis: The listed role is referral support.
 
-[Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-singapore-office/) (Primary; source date: 2024-03-13; verified 2026-12-27).
+[Source](https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-singapore-office/) (Primary; source date: 2024-03-13; verified 2026-12-30).
 
 Change log: 2026-10-20: Added to the initial public-source inventory; source checked. Unstated historical dates remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-12-27: Verified current service on a primary provider page. Scope limited to the listed function.
+2026-12-30: Added historical evidence. Cedars-Sinai launched a Singapore office to help patients arrange specialty care in Los Angeles. (https://www.cedars-sinai.org/newsroom/cedars-sinai-launches-singapore-office/).
 
 Source scope: The listed role is referral support.
 
@@ -153,9 +155,9 @@ Source scope: The View describes second opinions and coordination when needed. I
 
 ## Coverage notes
 
-3 indexed sources for this institution. 9 registered relationships across all statuses. 0 supplemental histories.
+7 indexed sources for this institution. 9 registered relationships across all statuses. 2 supplemental histories.
 
-The historical review covers selected material developments. Verify individual record dates before comparing periods.
+Selected 2024–2026 milestones reviewed. Earlier coverage and research partnerships remain incomplete.
 
 Open sourcing gaps:
 

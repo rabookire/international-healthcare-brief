@@ -1,6 +1,6 @@
 # Johns Hopkins Medicine International
 
-Last verified: 2026-12-27. Inventory as of 2026-12-28.
+Last verified: 2026-12-30. Inventory as of 2026-12-30.
 
 [Interactive profile](./index.html?institution=Johns%20Hopkins%20Medicine%20International) · [Map slice](../map/?institution=Johns%20Hopkins%20Medicine%20International) · [All institutions](../institutions/)
 
@@ -27,6 +27,21 @@ Initial-inventory history is separate from lifecycle. Unknown means current stat
 | IHB-0105 | Johns Hopkins Medicine International | United Arab Emirates | GCC | T5 Strategic affiliation/partnership | Operational | [Source](https://www.hopkinsmedicine.org/neurology-neurosurgery/specialty-areas/khalifa-stroke-institute) |
 
 ## Chronological timeline
+
+### 2025-03-17 — Shalamar Hospital reported opening its Women’s Health Center in Lahore. Johns Hopkins advised on the design.
+
+IHB-0043 · Pakistan · Operational · T4 Consulting/advisory
+
+Analysis: Operational expertise can extend market presence through local partners. Assess the scope of the engagement before treating it as ownership or direct hospital management.
+
+[Source](https://www.hopkinsmedicine.org/international/health-care-consulting/asia-pacific/shalamar-institute-health-sciences) (Primary; source date: Not displayed; verified 2026-12-30).
+
+Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
+2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
+2026-10-22: Reverified under the official Active Projects section; completed projects remain excluded. (https://www.hopkinsmedicine.org/international/health-care-consulting/asia-pacific).
+2026-12-30: Added historical evidence. Shalamar Hospital reported opening its Women’s Health Center in Lahore. Johns Hopkins advised on the design. (https://shalamarhospital.org.pk/shalamar-hospital-inaugurates-state-of-the-art-womens-health-center/).
+
+Source scope: Shalamar reports the opening. Johns Hopkins provided design and assessment support.
 
 ### Date not disclosed — Johns Hopkins’ Sheikh Khalifa Stroke Institute operates across Baltimore and the UAE.
 
@@ -109,20 +124,6 @@ Analysis: Operational expertise can extend market presence through local partner
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
 2026-10-22: Reverified under the official Active Projects section; completed projects remain excluded. (https://www.hopkinsmedicine.org/international/health-care-consulting/emea).
-
-Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
-
-### Date not disclosed — Johns Hopkins advises Shalamar on developing a comprehensive women’s health center.
-
-IHB-0043 · Pakistan · Operational · T4 Consulting/advisory
-
-Analysis: Operational expertise can extend market presence through local partners. Assess the scope of the engagement before treating it as ownership or direct hospital management.
-
-[Source](https://www.hopkinsmedicine.org/international/health-care-consulting/asia-pacific/shalamar-institute-health-sciences) (Primary; source date: Not displayed; verified 2026-10-22).
-
-Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
-2026-10-21: Separated lifecycle from initial-inventory history. Current lifecycle is not established by the existing structured evidence; initial-inventory history is retained.
-2026-10-22: Reverified under the official Active Projects section; completed projects remain excluded. (https://www.hopkinsmedicine.org/international/health-care-consulting/asia-pacific).
 
 Source scope: Pre-existing relationship listed by the linked primary source as checked on 2026-10-20. Baseline is an inventory category, not a claim about the original start date or facility operating status.
 
@@ -213,9 +214,9 @@ Source scope: BHB records a telestroke term through March 31, 2026. Its July rep
 
 ## Coverage notes
 
-14 indexed sources for this institution. 13 registered relationships across all statuses. 5 supplemental histories.
+16 indexed sources for this institution. 13 registered relationships across all statuses. 5 supplemental histories.
 
-The historical review covers selected material developments. Verify individual record dates before comparing periods.
+Selected 2024–2026 milestones reviewed. Earlier coverage and research partnerships remain incomplete.
 
 Open sourcing gaps:
 

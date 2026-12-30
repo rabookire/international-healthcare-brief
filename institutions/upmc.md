@@ -1,6 +1,6 @@
 # UPMC
 
-Last verified: 2026-12-27. Inventory as of 2026-12-28.
+Last verified: 2026-12-27. Inventory as of 2026-12-30.
 
 [Interactive profile](./index.html?institution=UPMC) · [Map slice](../map/?institution=UPMC) · [All institutions](../institutions/)
 
@@ -182,9 +182,9 @@ Source scope: Pre-existing relationship listed by the linked primary source as c
 
 ## Coverage notes
 
-8 indexed sources for this institution. 12 registered relationships across all statuses. 1 supplemental histories.
+10 indexed sources for this institution. 12 registered relationships across all statuses. 3 supplemental histories.
 
-The historical review covers selected material developments. Verify individual record dates before comparing periods.
+Selected 2024–2026 milestones reviewed. Earlier coverage and research partnerships remain incomplete.
 
 Open sourcing gaps:
 

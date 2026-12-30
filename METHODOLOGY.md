@@ -30,6 +30,8 @@ Research partnerships became eligible under the policy revision of October 21, 2
 - A tracked institution's **commercial arm** (laboratories, diagnostics) expanding into named foreign markets via investment/acquisition
 - Material institution-level research agreements, funded joint research programs, named research centers or infrastructure, and trial networks with specific international institutional commitments. A care-delivery or facility component is not required for these research records. Ordinary individual papers, trials and academic visits remain excluded.
 
+A formal announcement of a material, named facility project can enter News before construction begins. Use “plans to build” in the headline, identify the developer and preserve the announcement status. An aspiration, exploratory discussion or hiring notice alone is insufficient. Record construction and opening separately under the same project. Only independently verified operations affect the current footprint.
+
 ### 4.2 Market Signals (second-tier section; never lead the brief)
 - Major hospital PPPs/tenders in covered regions — **from tender/EOI stage**, not only at award; major operator awards
 - Material expansion by major non-US operators inside covered regions (multi-facility programs, cross-border market entries)

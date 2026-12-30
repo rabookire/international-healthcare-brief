@@ -8,7 +8,7 @@ Public-source intelligence for U.S. hospital international-program leaders: disc
 
 Filter the map by market, institution and activity. Open Market to browse all markets. Compare uses the same operational records as the map. Latest shows dated developments, including signed agreements and documented work. A source link opens the supporting evidence. The detailed record list lives under Sources.
 
-[Weekly research review](RUNBOOK.md#weekly-research-review) describes the source worklist, verification, changes to existing relationships and review of a single draft PR. No recurring collection is enabled. The [release metadata](data/release.json) identifies the checked inventory. Individual claims retain their own dates.
+[Weekly research review](RUNBOOK.md#weekly-research-review) describes the source worklist, verification, changes to existing relationships and review of a single draft PR. The weekly worklist includes newsroom and outbound statistics searches. Use `--scan-newsrooms` during the weekly sweep to collect candidate links. No recurring collection is enabled. The [release metadata](data/release.json) identifies the checked inventory. Individual claims retain their own dates.
 
 ## Build and verify
 
