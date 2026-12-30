@@ -3,7 +3,7 @@
 import argparse
 import csv
 from collections import Counter, defaultdict
-from datetime import date
+from datetime import date, timedelta
 import json
 import os
 from pathlib import Path
@@ -185,6 +185,41 @@ def worklist(channels, records, histories, primary, cadence):
                ' | '.join(sorted(linked[key])), min(i['checked'] for i in group), TASKS[lane], '', '', '']
 
 
+def friday_news(data, day, lookback):
+    """Direct checks catch edits to undated lists outside the search window."""
+    review = ('Find the current and next edition. Verify exhibitor stands, sponsors and speaker agendas '
+              'against dated organizer sources. Never infer attendance or reuse a prior roster.')
+    for name, url in [
+        ('Global Health Exhibition Riyadh', 'https://www.globalhealthsaudi.com/'),
+        ('Abu Dhabi Future Health Summit', 'https://futurehealthinitiative.ae/'),
+        ('WHX Dubai', 'https://www.worldhealthexpo.com/events/healthcare/dubai/'),
+        ('ITIC', 'https://www.itic.co/'),
+        ('USCIPP / NCHL events', 'https://www.nchl.org/'),
+    ]:
+        yield ['weekly', '', 'Global', name, 'News calendar', name, url, '', '', '', review, '', '', '']
+
+    channels = {c['id']: c for c in data['channels']}
+    grouped = defaultdict(list)
+    for event in data['newsEvents']:
+        end = date.fromisoformat(event['end'])
+        if end < day - timedelta(days=max(30, lookback)):
+            continue
+        task = ('Check dates, changes, cancellations, booth numbers, sponsors and scheduled speakers.'
+                if end >= day else 'Check the organizer or hospital recap for documented participation.')
+        refs = [event['source'], event['dates']] + [r['citation'] for r in event['roles'] if r.get('citation')]
+        for ref in dict.fromkeys(refs):
+            channel = channels[ref]
+            grouped[link_key(channel['url'])].append((channel, event, task))
+    for items in grouped.values():
+        source = items[0][0]
+        yield ['weekly', '', source['market'], source['publisher'], 'News edition',
+               ' | '.join(dict.fromkeys(e['title'] + ' ' + e['start'] for _, e, _ in items)),
+               source['url'], ' | '.join(dict.fromkeys(c['id'] for c, _, _ in items)),
+               ' | '.join(dict.fromkeys(e['id'] for _, e, _ in items)),
+               min(c['checked'] for c, _, _ in items),
+               ' '.join(dict.fromkeys(t for _, _, t in items)), '', '', '']
+
+
 def cell(value):
     return "'" + value if value.lstrip().startswith(('=', '+', '-', '@')) else value
 
@@ -241,7 +276,19 @@ def main():
         if args.snapshot:
             prior = private_path(args.prior_snapshot) if args.prior_snapshot else None
             listing_changes.save(private_path(args.snapshot), listings, prior, args.as_of, newsrooms.MATCH, targets)
-        channels = data('market-research')['channels']
+        research = data('market-research')
+        channels = research['channels']
+        existing = {link_key(row[6]): row for row in report if row[6]}
+        for row in friday_news(research, args.as_of, args.lookback):
+            prior = existing.get(link_key(row[6]))
+            if prior:
+                prior[10] += ' ' + row[10]
+            else:
+                report.append(row)
+        for row in report:
+            if row[4] == 'International program' or 'global-uscipp' in row[7].split(' | '):
+                row[10] += (' Check international leadership and representative changes against dated '
+                            'institutional announcements. A team directory alone cannot date a hire.')
         known = {c['url'] for c in channels}
         known.update(e['source'] for h in data('relationships') for e in h['events'])
         known.update(e['source_url'] for r in records for e in r['events'])

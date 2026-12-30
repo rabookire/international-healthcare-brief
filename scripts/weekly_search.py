@@ -17,6 +17,21 @@ else:
     from research_review import private_path, cell
 
 
+# Keep the historical benchmark defaults reproducible. The live plan uses only
+# the existing five flexible slots, with private leads taking precedence.
+NEWS_LEADS = [
+    '("international patients" OR "international services") hospital (exhibitor OR booth OR stand)',
+    '("medical travel" OR "international healthcare") hospital (sponsor OR sponsorship)',
+    '("international patient" OR "global patient services") hospital (speaker OR keynote OR panelist)',
+    '("international patient services" OR "global services" OR "international advisory") hospital (appoints OR names OR director)',
+    'hospital ("international representative" OR "in-country representative" OR "representative office") (joins OR appointed OR expands)',
+]
+
+
+def friday_plan(sources, rows, end, days, leads):
+    return search_budget.allocate(sources, rows, end, days, leads, defaults=NEWS_LEADS)
+
+
 def on_site(url, host):
     if not isinstance(url, str) or any(c.isspace() for c in url):
         return False
@@ -139,7 +154,7 @@ def main():
         for source in sources:
             if not source['query']:
                 source['query'] = newsrooms.queries(source, args.as_of, args.lookback)
-        groups = search_budget.allocate(sources, discovery_plan.stories(), args.as_of, args.lookback, leads)
+        groups = friday_plan(sources, discovery_plan.stories(), args.as_of, args.lookback, leads)
         audit = [q for q in groups if groups[q] != 'publisher']
     receipts = []
     dest = private_path(args.receipts) if args.receipts else None
