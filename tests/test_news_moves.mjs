@@ -77,9 +77,13 @@ test("Use local event end, never roll Dubai or Riyadh into a later edition", () 
     news(upcoming, new Date("2026-10-22T19:59Z"))[0].end,
     "2026-10-22",
   );
-  assert.equal(news(upcoming, new Date("2026-10-22T20:00Z")).length, 0);
   assert.equal(
-    news(upcoming + "&evidence=1", new Date("2027-01-01")).length,
+    news(upcoming + "&to=2026-12-31", new Date("2026-10-22T20:00Z")).length,
+    0,
+  );
+  assert.equal(
+    news(upcoming + "&evidence=1&country=Saudi+Arabia", new Date("2027-01-01"))
+      .length,
     0,
   );
   assert.equal(
@@ -107,4 +111,62 @@ test("Listed roles preserve attendance evidence independently and never create d
     news("news=past&country=Qatar")[0].summary,
     /delivered a keynote/,
   );
+});
+
+test("Three early 2027 listings remain separate from general news and presence", () => {
+  const q = "news=upcoming&to=2027-03-02";
+  const rows = news(q);
+  assert.deepEqual(
+    rows.map((e) => [e.date, e.end, e.roles.length]),
+    [
+      ["2027-01-15", "2027-01-17", 1],
+      ["2027-01-25", "2027-01-28", 1],
+      ["2027-02-28", "2027-03-02", 7],
+    ],
+  );
+  assert.match(rows[0].summary, /committee chair.*Cleveland Clinic Abu Dhabi/);
+  assert.match(rows[1].summary, /Speaker.*Mayo Clinic International/);
+  assert(
+    rows.every(
+      (e) =>
+        e.status === "Listed" &&
+        !d.latest.includes(e) &&
+        !d.history.has(e.key) &&
+        !d.links.has(e.key),
+    ),
+  );
+  assert.equal(news(q + "&institution=Mayo+Clinic").length, 2);
+  assert.equal(news(q + "&tactic=T9").length, 0);
+  assert.equal(
+    news(q + "&country=Colombia", new Date("2027-03-03T04:59Z")).length,
+    1,
+  );
+  assert.equal(
+    news(q + "&country=Colombia", new Date("2027-03-03T05:00Z")).length,
+    0,
+  );
+  assert.equal(
+    news(
+      "news=past&country=Colombia&from=2027-03-01",
+      new Date("2027-03-03T05:00Z"),
+    )[0].status,
+    "Listed",
+  );
+});
+test("ITIC exports the organizer links for exactly the selected roles", () => {
+  const csvFor = (q) => {
+    const s = state(
+      "news=upcoming&country=Colombia&from=2027-03-01&to=2027-03-01" + q,
+    );
+    return dataCSV(d, s, slice(d, s, new Date("2026-12-30")));
+  };
+  assert.match(csvFor(""), /americas\/sponsors\/.*americas\/exhibitors\//);
+  const table = csvFor("&q=Dana-Farber");
+  assert.match(table, /Tabletop 22/);
+  assert.match(table, /americas\/exhibitors\//);
+  assert.doesNotMatch(table, /sponsors\/|Tabletop 18/);
+  const sponsor = csvFor("&institution=Advocate+Health");
+  assert.match(sponsor, /Wi-Fi sponsor/);
+  assert.match(sponsor, /americas\/sponsors\//);
+  assert.doesNotMatch(sponsor, /exhibitors\//);
 });

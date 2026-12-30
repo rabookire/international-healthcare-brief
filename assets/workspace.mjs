@@ -8,6 +8,7 @@ import {
   activities,
   facets,
   newsTypes,
+  listings,
   hasActivity,
   matchesEventActivity,
   short,
@@ -692,21 +693,18 @@ function explorer(d, s, scope) {
     profile && !s.tactic
       ? scope.active.filter((r) => hasActivity(d, r, "local"))
       : [];
-  const eventLink =
+  const eventType =
     profile &&
     !scope.latest.length &&
-    !s.tactic &&
-    !s.lens &&
-    d.research.newsEvents?.some((event) =>
-      event.roles.some((role) => role.institution === institution),
-    )
-      ? link(
-          "updates",
-          { ...filteredView(s), news: "past" },
-          "Past events",
-          "minor",
-        )
-      : "";
+    ["upcoming", "past"].find((news) => listings(d, { ...s, news }).length);
+  const eventLink = eventType
+    ? link(
+        "updates",
+        { ...filteredView(s), news: eventType },
+        newsTypes[eventType],
+        "minor",
+      )
+    : "";
   const otherLinks = profile
     ? `<div class="profile-tools">${eventLink}${representatives.length ? go({ tactic: "local", view: "map" }, "In-country representatives" + icon("arrow", 14), "minor") : ""}${link("compare", { peer: uniq([institution, ...s.peer]).slice(0, 3), country: s.country, region: s.region, tactic: s.tactic }, icon("compare", 15) + "Compare", "minor")}${link("sources", { institution: [institution] }, "Official sources " + icon("external", 14), "bare")}${share()}</div>`
     : "";
@@ -1224,7 +1222,7 @@ export function dataCSV(d, s, scope) {
         precision: ev.dateKind,
         status: ev.status,
         summary: ev.summary,
-        source: ev.source,
+        source: ev.citations?.map((c) => c.url).join(" | ") || ev.source,
         scope: rel.limit || rel.scope_note,
       })),
     );

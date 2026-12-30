@@ -15338,6 +15338,140 @@
       "use": "The 16:50 health systems panel lists Mayo Clinic. The 2027 opening hours in the footer concern a different edition.",
       "limit": "The agenda documents a scheduled role only.",
       "checked": "2026-12-30"
+    },
+    {
+      "id": "mehf-27",
+      "market": "United Arab Emirates",
+      "area": "GCC",
+      "institution": "",
+      "institutions": [
+        "Cleveland Clinic"
+      ],
+      "publisher": "Middle East Heart Failure Conference",
+      "kind": "Conference",
+      "title": "Middle East Heart Failure Conference · Dubai · 2027 MEHFC committee",
+      "url": "https://www.me-heartfailure.com/committee",
+      "language": "English",
+      "use": "MEHFC committee for the 2027 edition.",
+      "limit": "The chair is affiliated with the Abu Dhabi hospital. The organizer lists January 15–17, also listed by the European Society of Cardiology. Recheck before travel.",
+      "checked": "2026-12-30",
+      "linkLabel": "MEHFC committee"
+    },
+    {
+      "id": "mehf-27-dates",
+      "market": "United Arab Emirates",
+      "area": "GCC",
+      "institution": "",
+      "institutions": [
+        "Cleveland Clinic"
+      ],
+      "publisher": "Middle East Heart Failure Conference",
+      "kind": "Conference",
+      "title": "Middle East Heart Failure Conference · Dubai · 2027 event dates and location",
+      "url": "https://www.me-heartfailure.com/",
+      "language": "English",
+      "use": "2027 event dates and location",
+      "limit": "The chair is affiliated with the Abu Dhabi hospital. The organizer lists January 15–17, also listed by the European Society of Cardiology. Recheck before travel.",
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "whw-27",
+      "market": "United Arab Emirates",
+      "area": "GCC",
+      "institution": "",
+      "institutions": [
+        "Mayo Clinic"
+      ],
+      "publisher": "World Health Expo",
+      "kind": "Conference",
+      "title": "World Healthcare Week (WHX) · Dubai · 2027 WHX speakers",
+      "url": "https://connections.whxevents.com/event/world-healthcare-week-2027/people/RXZlbnRWaWV3XzIxNjUzMzk%3D",
+      "language": "English",
+      "use": "WHX speakers for the 2027 edition.",
+      "limit": "Week dates only. No session time, exhibition stand or attendance inferred.",
+      "checked": "2026-12-30",
+      "linkLabel": "WHX speakers"
+    },
+    {
+      "id": "whw-27-dates",
+      "market": "United Arab Emirates",
+      "area": "GCC",
+      "institution": "",
+      "institutions": [
+        "Mayo Clinic"
+      ],
+      "publisher": "World Health Expo",
+      "kind": "Conference",
+      "title": "World Healthcare Week (WHX) · Dubai · 2027 event dates and location",
+      "url": "https://www.worldhealthexpo.com/events/healthcare/dubai/world-healthcare-week/world-healthcare-week/",
+      "language": "English",
+      "use": "2027 event dates and location",
+      "limit": "Week dates only. No session time, exhibition stand or attendance inferred.",
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "itic-americas-27-exhibitors",
+      "market": "Colombia",
+      "area": "Latin America",
+      "institution": "",
+      "institutions": [
+        "Indiana University Health",
+        "Dana-Farber Cancer Institute",
+        "Ann & Robert H. Lurie Children’s Hospital of Chicago"
+      ],
+      "publisher": "ITIC Americas",
+      "kind": "Conference",
+      "title": "ITIC Americas · Cartagena · 2027 ITIC exhibitors",
+      "url": "https://www.itic.co/conference/americas/exhibitors/",
+      "language": "English",
+      "use": "ITIC exhibitors for the 2027 edition.",
+      "limit": "Selected organizer listings only. Sponsorship and table assignments do not establish attendance, an agreement or local operations.",
+      "checked": "2026-12-30",
+      "linkLabel": "ITIC exhibitors"
+    },
+    {
+      "id": "itic-americas-27",
+      "market": "Colombia",
+      "area": "Latin America",
+      "institution": "",
+      "institutions": [
+        "Advocate Health",
+        "Jackson Health System International",
+        "Mayo Clinic",
+        "Nicklaus Children’s Hospital"
+      ],
+      "publisher": "ITIC Americas",
+      "kind": "Conference",
+      "title": "ITIC Americas · Cartagena · 2027 ITIC sponsors",
+      "url": "https://www.itic.co/conference/americas/sponsors/",
+      "language": "English",
+      "use": "ITIC sponsors for the 2027 edition.",
+      "limit": "Selected organizer listings only. Sponsorship and table assignments do not establish attendance, an agreement or local operations.",
+      "checked": "2026-12-30",
+      "linkLabel": "ITIC sponsors"
+    },
+    {
+      "id": "itic-americas-27-dates",
+      "market": "Colombia",
+      "area": "Latin America",
+      "institution": "",
+      "institutions": [
+        "Advocate Health",
+        "Jackson Health System International",
+        "Mayo Clinic",
+        "Nicklaus Children’s Hospital",
+        "Indiana University Health",
+        "Dana-Farber Cancer Institute",
+        "Ann & Robert H. Lurie Children’s Hospital of Chicago"
+      ],
+      "publisher": "ITIC Americas",
+      "kind": "Conference",
+      "title": "ITIC Americas · Cartagena · 2027 event dates and location",
+      "url": "https://www.itic.co/conference/americas/",
+      "language": "English",
+      "use": "2027 event dates and location",
+      "limit": "Selected organizer listings only. Sponsorship and table assignments do not establish attendance, an agreement or local operations.",
+      "checked": "2026-12-30"
     }
   ],
   "briefs": [
@@ -25634,6 +25768,78 @@
         {
           "institution": "Mayo Clinic",
           "role": "Scheduled panelist · Health systems leadership, 16:50 local time"
+        }
+      ]
+    },
+    {
+      "id": "mehf-27",
+      "title": "Middle East Heart Failure Conference · Dubai",
+      "start": "2027-01-15",
+      "end": "2027-01-17",
+      "zone": "Asia/Dubai",
+      "source": "mehf-27",
+      "dates": "mehf-27-dates",
+      "roles": [
+        {
+          "institution": "Cleveland Clinic",
+          "role": "Organizing committee chair · Cleveland Clinic Abu Dhabi"
+        }
+      ]
+    },
+    {
+      "id": "whw-27",
+      "title": "World Healthcare Week (WHX) · Dubai",
+      "start": "2027-01-25",
+      "end": "2027-01-28",
+      "zone": "Asia/Dubai",
+      "source": "whw-27",
+      "dates": "whw-27-dates",
+      "roles": [
+        {
+          "institution": "Mayo Clinic",
+          "role": "Speaker · Medical director, Global Commercial Solutions, Mayo Clinic International"
+        }
+      ]
+    },
+    {
+      "id": "itic-americas-27",
+      "title": "ITIC Americas · Cartagena",
+      "start": "2027-02-28",
+      "end": "2027-03-02",
+      "zone": "America/Bogota",
+      "source": "itic-americas-27",
+      "dates": "itic-americas-27-dates",
+      "roles": [
+        {
+          "institution": "Advocate Health",
+          "role": "Wi-Fi sponsor"
+        },
+        {
+          "institution": "Jackson Health System International",
+          "role": "Conference app sponsor"
+        },
+        {
+          "institution": "Mayo Clinic",
+          "role": "Coffee cup sponsor"
+        },
+        {
+          "institution": "Nicklaus Children’s Hospital",
+          "role": "Registration desk sponsor"
+        },
+        {
+          "institution": "Indiana University Health",
+          "role": "Exhibitor · Tabletop 18",
+          "citation": "itic-americas-27-exhibitors"
+        },
+        {
+          "institution": "Dana-Farber Cancer Institute",
+          "role": "Exhibitor · Tabletop 22",
+          "citation": "itic-americas-27-exhibitors"
+        },
+        {
+          "institution": "Ann & Robert H. Lurie Children’s Hospital of Chicago",
+          "role": "Exhibitor · Tabletop 30",
+          "citation": "itic-americas-27-exhibitors"
         }
       ]
     }

@@ -558,7 +558,7 @@ function moveType(d, ev) {
 
 // Scheduled roles never enter d.latest, relationships or operational counts.
 // Filter the roster before building the grouped story and its CSV row.
-function listings(d, s, now) {
+export function listings(d, s, now = new Date()) {
   if (
     s.year ||
     s.tactic ||
@@ -607,15 +607,19 @@ function listings(d, s, now) {
                   event.start.startsWith(e.date),
               ) || [],
         );
+    const citations = uniq(roles.map((r) => r.citation || event.source)).map(
+      (id) => d.src.get(id),
+    );
     result.push({
+      citations,
       reports,
       key: event.id,
       date: event.start,
       end: event.end,
       dateKind: "event",
       status: "Listed",
-      source: source.url,
-      publisher: source.publisher,
+      source: citations[0].url,
+      publisher: citations[0].publisher,
       dates: d.src.get(event.dates).url,
       roles,
       summary:

@@ -181,6 +181,8 @@ class NewsEvidence(unittest.TestCase):
         read = generate.read_json
         for field, value in [
             ('end', '2026-10-19'), ('zone', 'unknown'), ('source', 'missing'),
+            ('roles', [{'institution': 'Mayo Clinic', 'role': 'Sponsor', 'citation': 'missing'}]),
+            ('roles', [{'institution': 'Mayo Clinic', 'role': 'Sponsor', 'citation': 'itic-americas-27'}]),
             ('roles', original['newsEvents'][0]['roles'] * 2),
             ('roles', [{'institution': 'Unknown', 'role': 'Sponsor'}]),
             ('move', {'IHB-0001': {'2026-04-02': 'people'}}),

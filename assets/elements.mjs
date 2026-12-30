@@ -254,7 +254,7 @@ function listingRow(ev) {
   return `<div class="news-row listing"><time class="when" datetime="${e(ev.date)}">${e(when)}</time><div class="news-copy"><span class="row-label">${e(short(ev.rel.markets[0]))} · Listed roles</span><strong>${e(ev.rel.partner)}</strong>
  <ul class="event-roles">${ev.roles.map((r) => `<li><span>${e(r.institution)}</span><b>${e(r.role)}</b></li>`).join("")}</ul>
  ${ev.reports.map((report) => `<p>${external(report.source, report.summary, "story")}</p>`).join("")}
- ${external(ev.source, ev.publisher + (ev.source === ev.dates ? " agenda" : " directory"), "story")}${ev.source !== ev.dates ? " · " + external(ev.dates, "Event dates", "story") : ""}</div></div>`;
+ ${ev.citations.map((c) => external(c.url, c.linkLabel || c.publisher + (c.url === ev.dates ? " agenda" : " directory"), "story")).join(" · ")}${ev.source !== ev.dates ? " · " + external(ev.dates, "Event dates", "story") : ""}</div></div>`;
 }
 
 export function timeline(
