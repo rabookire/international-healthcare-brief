@@ -1,5 +1,9 @@
 # International Healthcare Brief · map and market research
 
+## Bermuda joint program
+
+Checked the packaged tracker for `803f4748ed5ccd43ca19f608796f27ba21239c7d` in Chromium at 1440×900, 1440×1024, 390×844, 320×720 and 720×450 at 2× device scale. Screenshots showed the program name in the tracker and timeline without horizontal overflow. Both institution filters returned the same agreement and linked News item with the program query. The record drawer retained two institution links. Keyboard and emulated touch checks exercised the drawer, focus return and article destination, with the popup intercepted. No production or physical device checks.
+
 ## Shared agreement tracker
 
 Checked the local packaged reader at `251a2a2ee75fd523c4a6251d5988a7390b3d046e` in Chromium at 1440×900, 1440×1024, 390×844 and 320×720, plus a 720×450 viewport at 2× device scale for reflow. Inspected screenshots. The single-institution tracker omits the institution total. Dana-Farber and Mass General Brigham share one Bermuda Cancer and Health Centre row. The linked date opens the article and the row opens history.
