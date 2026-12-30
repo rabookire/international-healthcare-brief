@@ -223,7 +223,7 @@ Use T10 for research partnerships and T11 for insurer partnerships. An insurer a
 
 ## Current reader 2026-10-22.2
 
-Use the shared `isCurrentRecord` Operational predicate across Explore, Institutions, Markets, Compare, tracker, aggregates and developments. Never promote uncertain rows to fill a sparse screen. Remove status/history controls only from primary reader workflows; preserve canonical status, history, corrections, source evidence and direct links. Do not add an inactive archive UI in this release.
+Use the shared `isCurrentRecord` Operational predicate across Explore, Institutions, Markets, Compare, tracker, aggregates and operational exports. Keep independently sourced milestones in News and separately labeled context, with their own dates and statuses. Never promote uncertain rows to fill a sparse screen. Remove status/history controls only from primary reader workflows; preserve canonical status, history, corrections, source evidence and direct links. Do not add an inactive archive UI in this release.
 
 An explicit current service directory or Active Projects page can support the precise relationship it offers, after direct source review. Record exact claim, checked date, status rationale, source limitations and append-only corrections. Do not infer activity from an announcement, page existence or lack of an exit. Preserve associated-facility caveats.
 

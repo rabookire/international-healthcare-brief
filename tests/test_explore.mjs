@@ -1071,3 +1071,30 @@ test("Clinical CSV keeps each reader context flag, including remote consultation
     /"context_only"/,
   );
 });
+
+test("A signed-only memorandum remains in News and outside operational views and exports", async () => {
+  const { compareScope, dataCSV } = await import("../assets/workspace.mjs");
+  const q = "country=Kazakhstan&institution=Cleveland+Clinic";
+  const news = slice(data, parseDesk(q, "updates"));
+  const signed = news.latest.find((ev) => ev.rel.id === "kz-cleveland-umc");
+  assert.equal(signed.status, "Signed");
+  const story = page("updates", q).querySelector(".story");
+  assert.match(story.textContent, /signed memorandum/);
+  assert.equal(
+    data.src.get(JSON.parse(story.dataset.patch).source).url,
+    signed.source,
+  );
+  for (const name of ["home", "tracker"]) {
+    const s = parseDesk(q, name);
+    const scope = slice(data, s);
+    assert.deepEqual(scope.active, []);
+    assert.deepEqual(scope.markets, []);
+    assert.deepEqual(scope.names, []);
+    assert.equal(dataCSV(data, s, scope), "");
+  }
+  const comparison = parseDesk(q + "&institution=Mayo+Clinic", "compare");
+  const cols = compareScope(data, comparison).cols;
+  assert.equal(cols.length, 2);
+  assert.deepEqual(cols[0].active, []);
+  assert.equal(dataCSV(data, comparison, slice(data, comparison)), "");
+});
