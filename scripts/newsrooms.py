@@ -38,6 +38,8 @@ LATIN = {'Argentina', 'Bolivia', 'Chile', 'Colombia', 'Costa Rica', 'Dominican R
          'Ecuador', 'El Salvador', 'Guatemala', 'Honduras', 'Mexico', 'Nicaragua',
          'Panama', 'Paraguay', 'Peru', 'Spain', 'Uruguay', 'Venezuela'}
 MATCH = re.compile(
+    r'exhibitor|sponsor|keynote|panel[l]?ist|speakers?\b|booth|appoint(?:s|ed|ing)\b|'
+    r'representative|new (?:director|chief|head|vice president)|'
     r'international|global health|partner|affiliat|agreement|collaborat|referral|abroad|overseas|'
     r'memorandum|cross.border|value.based|network|direct billing|health accounts|annual report|'
     r'cooperat|inaugurat|joint venture|альянс|合作|协议|提携|협약|hợp tác|alianza|convenio|'

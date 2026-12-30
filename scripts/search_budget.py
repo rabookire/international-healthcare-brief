@@ -77,7 +77,7 @@ LEADS = ['"international patient" "direct billing" hospital',
          '"proton therapy" overseas referral agreement']
 
 
-def allocate(sources, rows, end, days=10, leads=None):
+def allocate(sources, rows, end, days=10, leads=None, *, defaults=LEADS):
     plan = dict.fromkeys((s['query'] for s in sources if s['query']), 'publisher')
     plan.update(dict.fromkeys(discovery_plan.watch(rows, end, days), 'rotation'))
     window = f' after:{end-timedelta(days=days)} before:{end+timedelta(days=1)}'
@@ -91,7 +91,7 @@ def allocate(sources, rows, end, days=10, leads=None):
                               any(not isinstance(q, str) or not q.strip() or len(q)>300
                                   or 'after:' in q or 'before:' in q for q in leads)):
         raise ValueError('Use up to five public lead queries without date limits')
-    add('lead', ((leads or []) + LEADS)[:5])
+    add('lead', list(dict.fromkeys((leads or []) + defaults))[:5])
     if len(plan) > 450:
         raise ValueError('Mandatory searches exceed 450. Rebalance before proceeding.')
     pairs = sorted({discovery_plan.topic(r, True) for r in rows if r.get('partner') and
