@@ -563,7 +563,23 @@ export function marketPage(d, s, scope) {
     !scope.active.length && scope.context.length
       ? '<div class="facts-line">No matching operational records</div>'
       : "",
-    toolbar(share()),
+    toolbar(
+      link(
+        "updates",
+        {
+          country: m.name,
+          institution: s.institution,
+          tactic: s.tactic,
+          from: s.from,
+          to: s.to,
+          evidence: s.evidence,
+          lens: s.lens,
+        },
+        "News",
+        "minor",
+      ),
+      share(),
+    ),
     link("home", {}, icon("prev", 14) + "Explore", "back"),
   );
   const nav = hasResearch
