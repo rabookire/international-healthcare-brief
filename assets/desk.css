@@ -1305,6 +1305,24 @@ body > .toast {
 .record-head {
   grid-template-columns: minmax(145px, 1.05fr) minmax(0, 2.55fr) 94px 16px;
 }
+.shared-record {
+  position: relative;
+}
+.shared-record button.row-summary {
+  text-align: left;
+}
+.shared-record button.row-summary::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.shared-record .row-meta a {
+  position: relative;
+  font-size: inherit;
+  gap: 3px;
+  white-space: nowrap;
+  text-decoration: underline;
+}
 .group-row,
 .group-head {
   grid-template-columns:

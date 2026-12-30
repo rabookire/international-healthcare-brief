@@ -1098,3 +1098,58 @@ test("A signed-only memorandum remains in News and outside operational views and
   assert.deepEqual(cols[0].active, []);
   assert.equal(dataCSV(data, comparison, slice(data, comparison)), "");
 });
+
+test("The Bermuda alliance has one tracker row with both partners and a direct BCHC citation", async () => {
+  const { dataCSV } = await import("../assets/workspace.mjs");
+  const article = data.records.find((r) => r.id === "IHB-0083").source_url;
+  assert.match(article, /^https:\/\/www.cancer.bm\/the-hub\/centre-news\//);
+  for (const institution of [
+    "Dana-Farber Cancer Institute",
+    "Mass General Brigham",
+    "",
+  ]) {
+    const q = new URLSearchParams({
+      country: "Bermuda",
+      institution,
+      tactic: "T5",
+    });
+    const tracker = page("tracker", q);
+    const rows = tracker.querySelectorAll(".shared-record");
+    assert.equal(rows.length, 1);
+    const [row] = rows;
+    assert.equal(
+      row.querySelector(".row-id strong").textContent,
+      "Dana-Farber + Mass General Brigham",
+    );
+    assert.equal(
+      row.querySelector("b").textContent,
+      "Bermuda Cancer and Health Centre",
+    );
+    assert.equal(row.querySelector("a").href, article);
+    assert.equal(row.querySelector("button a"), null);
+    assert.equal(
+      JSON.parse(row.querySelector("button").dataset.patch).record,
+      "IHB-0083",
+    );
+    const counts = tracker.querySelector(".facts-line").textContent;
+    if (institution) assert.doesNotMatch(counts, /institution/);
+    else {
+      // Johns Hopkins also matches Bermuda through its secondary T5 activity.
+      assert.match(counts, /3 institutions/);
+      assert.match(counts, /2 operational records/);
+    }
+    const s = parseDesk(q, "tracker");
+    assert.equal(
+      dataCSV(data, s, slice(data, s))
+        .split("\r\n")
+        .filter((line) => line.includes("IHB-0083")).length,
+      1,
+    );
+  }
+  const df = page("tracker", "institution=Dana-Farber+Cancer+Institute");
+  assert.match(
+    df.querySelector(".shared-record .row-id").textContent,
+    /Bermuda/,
+  );
+  assert.equal(df.querySelectorAll(".record").length, 2);
+});

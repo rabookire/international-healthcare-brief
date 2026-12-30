@@ -429,7 +429,7 @@ export function picker(d, s, key, peers) {
 }
 
 const countLine = (s, scope) =>
-  `<div class="facts-line"><span><b>${scope.markets.length}</b> ${scope.markets.length === 1 ? "market" : "markets"}</span><span><b>${scope.names.length}</b> ${scope.names.length === 1 ? "institution" : "institutions"}</span>${s.page === "tracker" ? `<span><b>${scope.active.length}</b> operational ${scope.active.length === 1 ? "record" : "records"}</span>` : ""}</div>`;
+  `<div class="facts-line"><span><b>${scope.markets.length}</b> ${scope.markets.length === 1 ? "market" : "markets"}</span>${s.institution.length === 1 ? "" : `<span><b>${scope.names.length}</b> ${scope.names.length === 1 ? "institution" : "institutions"}</span>`}${s.page === "tracker" ? `<span><b>${scope.active.length}</b> operational ${scope.active.length === 1 ? "record" : "records"}</span>` : ""}</div>`;
 export function sortedRecords(scope, s) {
   const key = s.sort || "recent",
     operating = scope.active.slice();

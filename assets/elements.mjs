@@ -222,23 +222,20 @@ export function recordList(
         markets = marketsOf(r),
         name = namesOf(r).map(short).join(" + ");
       const secondary = (r.tactic_secondary || []).includes(s.tactic);
-      const line =
-        s.country && !s.institution?.length
-          ? name
-          : !s.country && s.institution?.length === 1
-            ? markets.join(" · ")
-            : name;
-      const supporting =
-        s.country && s.institution?.length === 1
-          ? ""
-          : s.country
-            ? ""
-            : s.institution?.length === 1
-              ? ""
-              : markets.join(" · ");
+      const shared = namesOf(r).length > 1;
+      const marketOnly = !shared && !s.country && s.institution?.length === 1;
+      const market = markets.join(" · ");
+      const supporting = s.country || marketOnly ? "" : market;
+      const identity = `<span class="row-id"><strong>${e(marketOnly ? market : name)}</strong>${supporting ? `<span>${e(supporting)}</span>` : ""}</span>`;
+      const summary = `<b>${e(activityTitle(r, d))}</b>${simple ? "" : `<span>${e(textOf(r, d))}</span>`}<span class="flags">${tags(r, d, true)}${secondary ? pill("Secondary match", "note") : ""}${office?.remote ? pill("Served remotely") : ""}</span>`;
+      const date = d.sourceDate(r.source_url);
+      const arrow = icon("right", 16);
+      // Keep the source and details independently reachable by keyboard.
+      if (shared && r.status === "Operational" && r.source_url)
+        return `<div class="record shared-record">${identity}${detailLink(r, summary, "row-summary")}<span class="row-meta">${external(r.source_url, date || "Source")}</span>${arrow}</div>`;
       return detailLink(
         r,
-        `<span class="row-id"><strong>${e(line)}</strong>${supporting ? `<span>${e(supporting)}</span>` : ""}</span><span class="row-summary"><b>${e(activityTitle(r, d))}</b>${simple ? "" : `<span>${e(textOf(r, d))}</span>`}<span class="flags">${tags(r, d, true)}${secondary ? pill("Secondary match", "note") : ""}${office?.remote ? pill("Served remotely") : ""}</span></span><span class="row-meta">${r.status === "Operational" ? e(d.sourceDate(r.source_url)) : pill(statusLabel(r), "note")}</span>${icon("right", 16)}`,
+        `${identity}<span class="row-summary">${summary}</span><span class="row-meta">${r.status === "Operational" ? e(date) : pill(statusLabel(r), "note")}</span>${arrow}`,
         "record",
       );
     })

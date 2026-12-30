@@ -480,7 +480,7 @@ function events() {
         if (keep) {
           const nextCandidate = [
             ...document.querySelectorAll(
-              "main .record, main .news-row .story, main .source-row button, main .clinical-row, main .group-row, main .pres-row",
+              "main button.record, main .shared-record button, main .news-row .story, main .source-row button, main .clinical-row, main .group-row, main .pres-row",
             ),
           ].find((r) => r.getBoundingClientRect().top > ev.clientY - 5);
           window.scrollTo({ top: previousY, behavior: "instant" });
