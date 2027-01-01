@@ -1,6 +1,6 @@
 # UPMC
 
-Last verified: 2026-12-30. Inventory as of 2026-12-30.
+Last verified: 2026-12-30. Inventory as of 2027-01-01.
 
 [Interactive profile](./index.html?institution=UPMC) · [Map slice](../map/?institution=UPMC) · [All institutions](../institutions/)
 

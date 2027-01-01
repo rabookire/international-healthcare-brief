@@ -1,6 +1,6 @@
 # MedStar Georgetown University Hospital
 
-Last verified: Not yet verified. Inventory as of 2026-12-30.
+Last verified: Not yet verified. Inventory as of 2027-01-01.
 
 [Interactive profile](./index.html?institution=MedStar%20Georgetown%20University%20Hospital) · [Map slice](../map/?institution=MedStar%20Georgetown%20University%20Hospital) · [All institutions](../institutions/)
 

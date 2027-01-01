@@ -767,7 +767,11 @@ export function updatesPage(d, s, scope) {
             "minor",
           )
         : "",
-      toolbar(share(), download()),
+      toolbar(
+        d.editions?.length ? link("briefs", {}, "Weekly brief", "minor") : "",
+        share(),
+        download(),
+      ),
     ) +
     `<div class="list-controls">${qForm(s, "Search news")}${selector("News type", "news", Object.entries(newsTypes), s.news, "All news")}</div>
  ${events.length ? timeline(events, d, { limit: s.limit }) + more(s, events.length, "updates") : s.news === "upcoming" ? empty("No verified upcoming events match", "Only dated organizer listings appear here. Past listings do not confirm attendance.", go({ news: "past" }, "See past events", "secondary")) : empty("No dated activity matches", "Directory review dates are excluded from the timeline.")}`
@@ -1098,7 +1102,7 @@ function methodology(d, s) {
   if (s.page === "briefs")
     return (
       heading("Brief archive") +
-      `<div class="method">${d.editions?.length ? d.editions.map((ed) => `<article><h2>${e(ed.title || ed.date)}</h2><p>${e(ed.summary || "")}</p></article>`).join("") : empty("No published editions", "Browse dated developments in News.", link("updates", {}, "News " + icon("arrow", 15), "primary"))}</div>`
+      `<div class="method">${d.editions?.length ? d.editions.map(renderEdition).join("") : empty("No published editions", "Browse dated developments in News.", link("updates", {}, "News " + icon("arrow", 15), "primary"))}</div>`
     );
   return (
     heading("Methodology", "How to interpret the evidence.") +
@@ -1113,6 +1117,20 @@ function methodology(d, s) {
  ${link("coverage", {}, "Coverage " + icon("arrow", 15), "minor")}
  ${typeof window !== "undefined" && !window.IHB_DATA ? `<div><a class="source-link" href="${e(document.body.dataset.root)}METHODOLOGY.md">Full research protocol ${icon("external", 15)}</a></div>` : ""}</div>`
   );
+}
+
+function renderEdition(edition) {
+  const weekly = edition.format === "weekly_facts";
+  const date = fmtDate(edition.date);
+  const title = weekly ? date : edition.title || edition.headline || date;
+  const body = edition.markdown
+    ? parseMarkdown(
+        edition.markdown
+          .replace(/^# [^\n]*\n/, "")
+          .replace(/^#{2,5} /gm, "#$&"),
+      )
+    : `<p>${e(edition.summary || "")}</p>`;
+  return `<article id="brief-${e(edition.date)}"><h2>${e(title)}</h2>${weekly ? "" : `<p>${e(date)}</p>`}${body}</article>`;
 }
 export function canvas(d, s, scope) {
   const wide = widePages.includes(s.page);

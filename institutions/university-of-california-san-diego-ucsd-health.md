@@ -1,6 +1,6 @@
 # University of California, San Diego (UCSD) Health
 
-Last verified: 2026-12-27. Inventory as of 2026-12-30.
+Last verified: 2026-12-27. Inventory as of 2027-01-01.
 
 [Interactive profile](./index.html?institution=University%20of%20California%2C%20San%20Diego%20%28UCSD%29%20Health) · [Map slice](../map/?institution=University%20of%20California%2C%20San%20Diego%20%28UCSD%29%20Health) · [All institutions](../institutions/)
 

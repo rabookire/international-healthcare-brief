@@ -1,6 +1,6 @@
 # Yale International Medicine Program
 
-Last verified: Not yet verified. Inventory as of 2026-12-30.
+Last verified: Not yet verified. Inventory as of 2027-01-01.
 
 [Interactive profile](./index.html?institution=Yale%20International%20Medicine%20Program) · [Map slice](../map/?institution=Yale%20International%20Medicine%20Program) · [All institutions](../institutions/)
 

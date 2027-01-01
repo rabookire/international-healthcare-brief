@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "channels": [
     {
       "id": "src-c32a2ce849",
@@ -15345,7 +15345,8 @@
       "area": "GCC",
       "institution": "",
       "institutions": [
-        "Cleveland Clinic"
+        "Cleveland Clinic",
+        "Mass General Brigham"
       ],
       "publisher": "Middle East Heart Failure Conference",
       "kind": "Conference",
@@ -15354,7 +15355,7 @@
       "language": "English",
       "use": "MEHFC committee for the 2027 edition.",
       "limit": "The chair is affiliated with the Abu Dhabi hospital. The organizer lists January 15–17, also listed by the European Society of Cardiology. Recheck before travel.",
-      "checked": "2026-12-30",
+      "checked": "2027-01-01",
       "linkLabel": "MEHFC committee"
     },
     {
@@ -15417,7 +15418,8 @@
       "institutions": [
         "Indiana University Health",
         "Dana-Farber Cancer Institute",
-        "Ann & Robert H. Lurie Children’s Hospital of Chicago"
+        "Ann & Robert H. Lurie Children’s Hospital of Chicago",
+        "CommonSpirit Health International"
       ],
       "publisher": "ITIC Americas",
       "kind": "Conference",
@@ -15426,7 +15428,7 @@
       "language": "English",
       "use": "ITIC exhibitors for the 2027 edition.",
       "limit": "Selected organizer listings only. Sponsorship and table assignments do not establish attendance, an agreement or local operations.",
-      "checked": "2026-12-30",
+      "checked": "2027-01-01",
       "linkLabel": "ITIC exhibitors"
     },
     {
@@ -15438,7 +15440,8 @@
         "Advocate Health",
         "Jackson Health System International",
         "Mayo Clinic",
-        "Nicklaus Children’s Hospital"
+        "Nicklaus Children’s Hospital",
+        "CommonSpirit Health International"
       ],
       "publisher": "ITIC Americas",
       "kind": "Conference",
@@ -15447,7 +15450,7 @@
       "language": "English",
       "use": "ITIC sponsors for the 2027 edition.",
       "limit": "Selected organizer listings only. Sponsorship and table assignments do not establish attendance, an agreement or local operations.",
-      "checked": "2026-12-30",
+      "checked": "2027-01-01",
       "linkLabel": "ITIC sponsors"
     },
     {
@@ -15472,6 +15475,122 @@
       "use": "2027 event dates and location",
       "limit": "Selected organizer listings only. Sponsorship and table assignments do not establish attendance, an agreement or local operations.",
       "checked": "2026-12-30"
+    },
+    {
+      "id": "ca-abpro-workflow",
+      "market": "Canada",
+      "area": "Americas",
+      "institution": "",
+      "publisher": "Cancer Care Alberta",
+      "kind": "Referral rules",
+      "title": "Proton referral workflow · RT-002 v3, October 2023",
+      "url": "https://www.albertahealthservices.ca/assets/info/hp/cancer/if-hp-cancer-guide-rt002-proton-beam-RT.pdf#page=11",
+      "language": "English",
+      "use": "Pages 11–12 and Appendix E document Florida capacity confirmation and provincial review.",
+      "limit": "The guideline is dated October 2023. Verify current availability and approved destinations per case.",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "ca-abpro-florida-26",
+      "market": "Canada",
+      "area": "Americas",
+      "institution": "",
+      "publisher": "Legislative Assembly of Alberta",
+      "kind": "Referral rules",
+      "title": "March 18, 2026 testimony on Florida proton referrals",
+      "url": "https://docs.assembly.ab.ca/LADDAR_files/docs/committees/FC/legislature_31/session_2/20260318_1530_01_fc.pdf#page=10",
+      "language": "English",
+      "use": "The minister described referring Alberta patients to Florida for proton treatment.",
+      "limit": "No center, count or exclusive contract is established by the testimony.",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "bm-all-classic",
+      "market": "Bermuda",
+      "area": "Americas",
+      "institution": "",
+      "publisher": "Allshores",
+      "kind": "Payer",
+      "title": "Allshores Classic schedule · effective June 1, 2026",
+      "url": "https://allshores.com/documents/9223848/9748099/Classic-schedule-of-benefits-2026.pdf/80ccfb49-9988-799d-87bc-ebb9cabe8579?t=1779827813727&version=1.0#page=7",
+      "language": "English",
+      "use": "The $700,000 lifetime limit is shared across non-solid-organ transplants, including CAR T, marrow and stem cells.",
+      "limit": "The policy conditions and confirmed network apply to each case.",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "bm-all-global",
+      "market": "Bermuda",
+      "area": "Americas",
+      "institution": "",
+      "publisher": "Allshores",
+      "kind": "Payer",
+      "title": "Allshores Global Series schedule · effective June 1, 2026",
+      "url": "https://allshores.com/documents/d/allshores/global-schedule-of-benefits-2026?download=true#page=7",
+      "language": "English",
+      "use": "The $700,000 lifetime limit is shared across non-solid-organ transplants, including CAR T, marrow and stem cells.",
+      "limit": "The policy conditions and confirmed network apply to each case.",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "tc-tap-reg-2021",
+      "market": "Turks and Caicos Islands",
+      "area": "Americas",
+      "institution": "",
+      "publisher": "Attorney General’s Chambers · Turks and Caicos Islands",
+      "kind": "Referral rules",
+      "title": "Overseas Referral Process Regulations · March 2021 revision",
+      "url": "https://www.gov.tc/agc/component/edocman/08-10-national-health-insurance-ordinance-2/fdocument?Itemid=9999#page=78",
+      "language": "English",
+      "use": "Regulations 3 and 5 cover the local assessment, Board authorization and provider selection.",
+      "limit": "March 2021 revised laws. Verify later amendments, current practice and individual approval with NHIB.",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "ae-montefiore-findings",
+      "market": "United Arab Emirates",
+      "area": "GCC",
+      "institution": "",
+      "publisher": "House Ways and Means Committee majority staff",
+      "kind": "Regulator",
+      "title": "Montefiore and Abu Dhabi provider agreement · December 2026 report",
+      "url": "https://waysandmeans.house.gov/wp-content/uploads/2026/12/FINAL-OPO-Staff-Report-with-HRSA-Memo-12.28.26.pdf#page=61",
+      "language": "English",
+      "use": "The report reproduces contract evidence from 2019 and a post-transplant follow-up referral from May 2021.",
+      "limit": "The report does not establish a transplant under the agreement or current contract status.",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "us-optn-transplant-contracts",
+      "market": "United States",
+      "area": "Americas",
+      "institution": "",
+      "publisher": "HRSA · Organ Procurement and Transplantation Network",
+      "kind": "Regulator",
+      "title": "June 2026 notice to transplant program directors",
+      "url": "https://www.hrsa.gov/optn/news-events/news/message-to-transplant-program-directors",
+      "language": "English",
+      "use": "Restates the prohibition on foreign government contracts for transplants for non-U.S. residents or non-U.S. citizens.",
+      "limit": "Individual physician-to-physician referrals can be considered under OPTN policy.",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "itic-americas-27-agenda",
+      "market": "Colombia",
+      "area": "Americas",
+      "institution": "",
+      "publisher": "ITIC Americas",
+      "kind": "Conference",
+      "title": "ITIC Americas 2027 session agenda",
+      "url": "https://www.itic.co/conference/americas/itic-americas-agenda/",
+      "language": "English",
+      "use": "Organizer lists Deepak Asudani with UC San Diego Health.",
+      "limit": "Scheduled session at 14:30 local time on March 1. Attendance unconfirmed.",
+      "checked": "2027-01-01",
+      "institutions": [
+        "University of California, San Diego (UCSD) Health"
+      ],
+      "linkLabel": "ITIC agenda"
     }
   ],
   "briefs": [
@@ -22090,13 +22209,15 @@
       "basis": "Service named",
       "rule": "The 2023 guideline requires curative intent, outpatient fitness, ability and willingness to travel, and expected survival over five years. Ages 0–21 at radiation start can be considered regardless of diagnosis.",
       "authority": "Proton Therapy Referral Rounds and Cancer Care Alberta",
-      "process": "The assessing radiation oncologist refers after the rounds recommendation and senior medical director approval. A separate provincial program reviews funding. Adult examples include skull-base, ocular and spinal tumors. Comparative planning may be required.",
-      "channel": "Center unassigned",
-      "destinations": "",
-      "limit": "No specific U.S. site was established. Do not transfer Ontario’s hospital or age rules to Alberta.",
+      "process": "The 2023 guideline calls for Referral Rounds, verification of capacity at University of Florida Proton Beam Institute, senior medical director approval and Alberta Health Special Program Unit funding review. The Out-of-Country Health Services Committee reviews the noncontracted fallback if Florida lacks capacity.",
+      "channel": "U.S. center named in guideline",
+      "destinations": "University of Florida Proton Beam Institute · 2023 capacity check",
+      "limit": "March 2026 testimony confirms Florida referrals at that time. The current contract, exclusivity and patient count are unknown.",
       "sources": [
         "ca-abpro",
-        "ca-ab"
+        "ca-ab",
+        "ca-abpro-workflow",
+        "ca-abpro-florida-26"
       ],
       "events": [
         {
@@ -22110,9 +22231,18 @@
         {
           "date": "2023-10-27",
           "kind": "Rule",
-          "text": "The provincial guideline sets the referral, age and case requirements.",
+          "text": "The 2023 guideline sets clinical criteria and names University of Florida Proton Beam Institute for capacity verification.",
           "sources": [
-            "ca-abpro"
+            "ca-abpro",
+            "ca-abpro-workflow"
+          ]
+        },
+        {
+          "date": "2026-03-18",
+          "kind": "Referral",
+          "text": "The provincial minister reported referrals to Florida for proton therapy.",
+          "sources": [
+            "ca-abpro-florida-26"
           ]
         }
       ]
@@ -23718,6 +23848,60 @@
           ]
         }
       ]
+    },
+    {
+      "id": "bm-cell-classic",
+      "market": "Bermuda",
+      "service": "Cell and gene therapy",
+      "indication": "CAR T and hematopoietic cell transplantation",
+      "payer": "Allshores Classic",
+      "basis": "Service named",
+      "rule": "The $700,000 lifetime limit is shared across non-solid-organ transplants, including CAR T, marrow and stem cells. Confirm pre-certification and the specialty network for 100% of eligible expenses.",
+      "authority": "Allshores",
+      "process": "Contact Allshores before treatment. The specialty benefit lists no fallback outside the pre-certified specialty network.",
+      "channel": "U.S. route unconfirmed",
+      "destinations": "",
+      "limit": "Overall limit $500,000 per policy year and $1.5 million per lifetime. The schedule names no U.S. CAR T center. Network membership does not establish a referral or treatment.",
+      "sources": [
+        "bm-all-classic"
+      ],
+      "events": [
+        {
+          "date": "2026-06-01",
+          "kind": "Rule",
+          "text": "Allshores Classic names a shared non-solid-organ transplant benefit.",
+          "sources": [
+            "bm-all-classic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bm-cell-global",
+      "market": "Bermuda",
+      "service": "Cell and gene therapy",
+      "indication": "CAR T and hematopoietic cell transplantation",
+      "payer": "Allshores Global Series",
+      "basis": "Service named",
+      "rule": "The $700,000 lifetime limit is shared across non-solid-organ transplants, including CAR T, marrow and stem cells. Confirm pre-certification and the specialty network for 100% of eligible expenses.",
+      "authority": "Allshores",
+      "process": "Contact Allshores before treatment. The specialty table lists fallback at 0%, 50% or 85% for Global Health, Plus or Elite, respectively.",
+      "channel": "U.S. route unconfirmed",
+      "destinations": "",
+      "limit": "Overall lifetime limit $5 million. A $1 million policy-year maximum applies at age 70 and above. The schedule names no U.S. CAR T center. Network membership does not establish a referral or treatment.",
+      "sources": [
+        "bm-all-global"
+      ],
+      "events": [
+        {
+          "date": "2026-06-01",
+          "kind": "Rule",
+          "text": "Allshores Global Series names a shared non-solid-organ transplant benefit.",
+          "sources": [
+            "bm-all-global"
+          ]
+        }
+      ]
     }
   ],
   "routes": [
@@ -24694,16 +24878,17 @@
       "payer": "Government Treatment Abroad Programme (NHIP administration)",
       "kind": "Public",
       "eligibility": "Eligible residents needing covered care unavailable locally. NHIP enrollment alone does not establish overseas benefits.",
-      "approval": "Hospital, NHIP and ministry clinicians review referrals. Some eye care stays local. Nonurgent cases may wait for visiting specialists.",
+      "approval": "The March 2021 revision describes specialist review for unavailable local care, referral signed by the preferred provider’s medical director or designee, and NHIB approval of benefits and receiving provider. An unlisted provider requires justification and approval. Care beyond the approved scope requires further authorization.",
       "us": "The 2022 urgent pathway mentions U.S. air ambulance providers only.",
       "destinations": "Jamaica, Dominican Republic or Cayman Islands first, then Colombia under the 2022 guidance.",
-      "limits": "Worker restrictions were proposed in 2026. Confirm current eligibility and transition terms. The hospital operator is also under review.",
+      "limits": "Confirm later amendments, current eligibility and transition terms. Worker restrictions were proposed in 2026.",
       "sources": [
         "src-952eb15ae0",
         "src-952d014258",
         "src-55fa911210",
         "src-96c796797d",
-        "src-0fd8532525"
+        "src-0fd8532525",
+        "tc-tap-reg-2021"
       ]
     },
     {
@@ -24958,13 +25143,15 @@
       "payer": "Alberta · proton beam therapy",
       "kind": "Public",
       "eligibility": "Alberta residents meeting the provincial proton guideline. Criteria include curative intent, outpatient fitness, willingness and ability to travel, and expected survival over five years.",
-      "approval": "The treating radiation oncologist must obtain a recommendation from Proton Therapy Referral Rounds and approval from Cancer Care Alberta’s senior medical director.",
-      "us": "An out-of-country referral may be considered. No U.S. facility is assigned in the cited criteria.",
-      "destinations": "Alberta Health’s special program unit reviews requests.",
-      "limits": "The October 2023 guideline uses age 0–21 at radiation start for the pediatric pathway. Ontario uses different rules.",
+      "approval": "The 2023 guideline calls for Referral Rounds, verification of capacity at University of Florida Proton Beam Institute, senior medical director approval and Alberta Health Special Program Unit funding review. The Out-of-Country Health Services Committee reviews the noncontracted fallback if Florida lacks capacity.",
+      "us": "The October 2023 guideline names University of Florida Proton Beam Institute for capacity verification.",
+      "destinations": "Florida referrals confirmed in March 2026 testimony.",
+      "limits": "The current contract, exact volume and exclusivity are unknown. Ontario uses different rules.",
       "sources": [
         "ca-abpro",
-        "ca-ab"
+        "ca-ab",
+        "ca-abpro-workflow",
+        "ca-abpro-florida-26"
       ]
     },
     {
@@ -25707,6 +25894,32 @@
       "sources": [
         "uk-quota"
       ]
+    },
+    {
+      "market": "Bermuda",
+      "payer": "Allshores Classic",
+      "kind": "Private plan",
+      "eligibility": "Members with covered care under the schedule effective June 1, 2026.",
+      "approval": "Request pre-certification and confirm the specialty network. The specialty benefit lists no fallback outside the pre-certified specialty network.",
+      "us": "U.S. destination unconfirmed.",
+      "destinations": "",
+      "limits": "The $700,000 lifetime limit is shared across non-solid-organ transplants, including CAR T, marrow and stem cells. Overall limit $500,000 per policy year and $1.5 million per lifetime. The schedule names no U.S. CAR T center. Network membership does not establish a referral or treatment.",
+      "sources": [
+        "bm-all-classic"
+      ]
+    },
+    {
+      "market": "Bermuda",
+      "payer": "Allshores Global Series",
+      "kind": "Private plan",
+      "eligibility": "Members with covered care under the schedule effective June 1, 2026.",
+      "approval": "Request pre-certification and confirm the specialty network. The specialty table lists fallback at 0%, 50% or 85% for Global Health, Plus or Elite, respectively.",
+      "us": "U.S. destination unconfirmed.",
+      "destinations": "",
+      "limits": "The $700,000 lifetime limit is shared across non-solid-organ transplants, including CAR T, marrow and stem cells. Overall lifetime limit $5 million. A $1 million policy-year maximum applies at age 70 and above. The schedule names no U.S. CAR T center. Network membership does not establish a referral or treatment.",
+      "sources": [
+        "bm-all-global"
+      ]
     }
   ],
   "spotlight": {
@@ -25783,6 +25996,10 @@
         {
           "institution": "Cleveland Clinic",
           "role": "Organizing committee chair · Cleveland Clinic Abu Dhabi"
+        },
+        {
+          "institution": "Mass General Brigham",
+          "role": "Scientific committee · Mandeep Mehra, Brigham and Women’s Hospital and Harvard Medical School"
         }
       ]
     },
@@ -25840,6 +26057,19 @@
           "institution": "Ann & Robert H. Lurie Children’s Hospital of Chicago",
           "role": "Exhibitor · Tabletop 30",
           "citation": "itic-americas-27-exhibitors"
+        },
+        {
+          "institution": "University of California, San Diego (UCSD) Health",
+          "role": "Scheduled speaker · Deepak Asudani · March 1, 14:30",
+          "citation": "itic-americas-27-agenda"
+        },
+        {
+          "institution": "CommonSpirit Health International",
+          "role": "Exhibitor · Tabletop 1 and water bottle sponsor",
+          "citations": [
+            "itic-americas-27-exhibitors",
+            "itic-americas-27"
+          ]
         }
       ]
     }

@@ -82,10 +82,10 @@
   },
   "IHB-0003": {
     "seed_kind": "baseline",
-    "latest_event_date": "2026-12-23",
+    "latest_event_date": "2026-12-29",
     "verified_status": "Operational",
-    "scope_note": "Robotic surgery growth compares January–September 2026 with the same months in 2025. The telestroke pilot connects two UAE hospitals. Neither report establishes U.S. patient flows.",
-    "source_note": "Cleveland Clinic Abu Dhabi reported 49.4% growth in robotic surgery volume in the first nine months of 2026.",
+    "scope_note": "A cumulative procedure milestone for one UAE hospital. It provides no annual count, sending-country breakdown or estimate of U.S. referrals.",
+    "source_note": "Cleveland Clinic Abu Dhabi performed 100 lung transplants from 2022 through December 2026, including three robot-assisted procedures and cases combining lung transplantation with another organ.",
     "sources": [
       {
         "url": "https://www.clevelandclinicabudhabi.ae/en/about-us/who-we-are",
@@ -106,9 +106,19 @@
         "url": "https://www.doh.gov.ae/en/news/ad-precision-medicine-programme-supports-256-emirati-cancer-patients",
         "type": "Primary",
         "date": "2024-12-11"
+      },
+      {
+        "url": "https://www.wam.ae/en/article/c3zv1im-cleveland-clinic-abu-dhabi-marks-100-lung",
+        "type": "Primary",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://www.clevelandclinicabudhabi.ae/en/media-center/news",
+        "type": "Primary",
+        "date": "2026-12-29"
       }
     ],
-    "status_note": "Robotic surgery growth compares January–September 2026 with the same months in 2025. The telestroke pilot connects two UAE hospitals. Neither report establishes U.S. patient flows.",
+    "status_note": "A cumulative procedure milestone for one UAE hospital. It provides no annual count, sending-country breakdown or estimate of U.S. referrals.",
     "facility_status": "Open",
     "events": [
       {
@@ -139,6 +149,16 @@
         "status": "Delivered",
         "summary": "Robotic surgery volume at Cleveland Clinic Abu Dhabi rose 49.4% year over year in January–September 2026.",
         "source_url": "https://www.clevelandclinicabudhabi.ae/en/media-center/news/over-3000-robotic-surgeries-completed-at-ccad",
+        "tactics": [
+          "T1"
+        ]
+      },
+      {
+        "date": "2026-12-29",
+        "date_kind": "report",
+        "status": "Delivered",
+        "summary": "Cleveland Clinic Abu Dhabi performed 100 lung transplants from 2022 through December 2026, including three robot-assisted procedures and cases combining lung transplantation with another organ.",
+        "source_url": "https://www.wam.ae/en/article/c3zv1im-cleveland-clinic-abu-dhabi-marks-100-lung",
         "tactics": [
           "T1"
         ]

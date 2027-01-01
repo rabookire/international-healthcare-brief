@@ -1,6 +1,6 @@
 # St. Jude Children’s Research Hospital
 
-Last verified: Not yet verified. Inventory as of 2026-12-30.
+Last verified: Not yet verified. Inventory as of 2027-01-01.
 
 [Interactive profile](./index.html?institution=St.%20Jude%20Children%E2%80%99s%20Research%20Hospital) · [Map slice](../map/?institution=St.%20Jude%20Children%E2%80%99s%20Research%20Hospital) · [All institutions](../institutions/)
 

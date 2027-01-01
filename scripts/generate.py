@@ -362,9 +362,13 @@ def load_editions(root, records):
         body=p.read_text(encoding='utf-8')
         if '## Tracker changes' not in body: raise DataError(f'{p.name}: missing Tracker changes section')
         if '## Market Signals' not in body: raise DataError(f'{p.name}: missing Market Signals section')
-        if date.fromisoformat(p.stem).weekday()==4 and not meta.get('weekly_synthesis'): raise DataError(f'{p.name}: Friday edition requires a weekly synthesis')
+        factual_weekly = meta.get('format') == 'weekly_facts'
+        if date.fromisoformat(p.stem).weekday()==4 and not factual_weekly and not meta.get('weekly_synthesis'):
+            raise DataError(f'{p.name}: legacy Friday edition requires a weekly synthesis')
         items=meta.get('items',[])
         if not items: raise DataError(f'{p.name}: empty editions must not be published')
+        if factual_weekly and len(items) > 10:
+            raise DataError(f'{p.name}: weekly brief has more than ten headlines')
         ids=[]
         for item in items:
             rid=item.get('record_id')
@@ -378,9 +382,14 @@ def load_editions(root, records):
                 item['institutions']=rr['institutions']
                 item['tactic']=rr['tactic_primary']
                 ids.append(rid)
-            elif item.get('section')!='market_signal': raise DataError(f'{p.name}: institution item needs a Record ID')
-            if len(item.get('summary',[])) not in {3,4,5}: raise DataError(f'{p.name}: item summary needs 3–5 sentence entries')
-            if len(item.get('analysis',[]))!=2: raise DataError(f'{p.name}: analysis needs exactly two lines')
+            elif item.get('section') not in ({'market_signal', 'event'} if factual_weekly else {'market_signal'}):
+                raise DataError(f'{p.name}: institution item needs a Record ID')
+            if factual_weekly:
+                if item.get('analysis') or not item.get('headline') or not item.get('summary'):
+                    raise DataError(f'{p.name}: weekly items need a headline and facts without a separate analysis block')
+            else:
+                if len(item.get('summary',[])) not in {3,4,5}: raise DataError(f'{p.name}: item summary needs 3–5 sentence entries')
+                if len(item.get('analysis',[]))!=2: raise DataError(f'{p.name}: analysis needs exactly two lines')
             if not item.get('source_urls'): raise DataError(f'{p.name}: item needs a source')
             for u in item['source_urls']:
                 reviewed = rid and by_id[rid]['source_type']=='Official LinkedIn' and by_id[rid]['source_url']==u

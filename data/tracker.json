@@ -1,12 +1,12 @@
 {
-  "generated_as_of": "2026-12-30",
-  "reader_version": "2026-12-30.2",
+  "generated_as_of": "2027-01-01",
+  "reader_version": "2027-01-01.1",
   "schema_version": 2,
   "launch_date": "2026-10-20",
   "backfill_start": "2025-10-20",
   "backfill_end": "2026-10-19",
   "source": "data/tracker.csv",
-  "source_sha256": "63a070a8adec7431526a99f29f54876375716718f889634eee15b620853c84d1",
+  "source_sha256": "b70f243e65a5eaed4f39f875fbb2de7c435ce2276a97e8712be9688f2db14b1e",
   "counts": {
     "records": 165,
     "baseline": 141,
@@ -189,19 +189,19 @@
       "status": "Operational",
       "announcement_date": "",
       "operational_date": "",
-      "headline": "Cleveland Clinic Abu Dhabi provides 24/7 telestroke support to NMC Royal Hospital Khalifa City. Robotic surgery volume rose 49.4% year over year in January–September 2026.",
-      "analysis": "Analysis: Local robotic surgery capacity matters when assessing the case mix for cross-border referrals.",
-      "source_url": "https://www.clevelandclinicabudhabi.ae/en/media-center/news/over-3000-robotic-surgeries-completed-at-ccad",
+      "headline": "Cleveland Clinic Abu Dhabi performed 100 lung transplants from 2022 through December 2026, including three robot-assisted procedures and cases combining lung transplantation with another organ.",
+      "analysis": "Analysis: The cumulative count documents local complex care delivery. The report gives no sending-country breakdown.",
+      "source_url": "https://www.wam.ae/en/article/c3zv1im-cleveland-clinic-abu-dhabi-marks-100-lung",
       "source_type": "Primary",
-      "source_date": "2026-12-23",
-      "last_verified": "2026-12-30",
-      "change_log": "2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.\n2026-10-21: Separated lifecycle from initial-inventory history. Active/operational is supported by the existing verification note; no new source review is claimed.\n2026-12-27: Cleveland Clinic Abu Dhabi reported 49.4% growth in robotic surgery volume in the first nine months of 2026.\n2026-12-28: Added the local telestroke pilot reported December 14. Service began in July 2026.\n2026-12-30: Added historical evidence. Abu Dhabi reported that its oncology program with Cleveland Clinic Abu Dhabi and G42 had offered tailored treatment plans to 256 Emirati patients since 2022. (https://www.doh.gov.ae/en/news/ad-precision-medicine-programme-supports-256-emirati-cancer-patients).",
+      "source_date": "2026-12-29",
+      "last_verified": "2027-01-01",
+      "change_log": "2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.\n2026-10-21: Separated lifecycle from initial-inventory history. Active/operational is supported by the existing verification note; no new source review is claimed.\n2026-12-27: Cleveland Clinic Abu Dhabi reported 49.4% growth in robotic surgery volume in the first nine months of 2026.\n2026-12-28: Added the local telestroke pilot reported December 14. Service began in July 2026.\n2026-12-30: Added historical evidence. Abu Dhabi reported that its oncology program with Cleveland Clinic Abu Dhabi and G42 had offered tailored treatment plans to 256 Emirati patients since 2022. (https://www.doh.gov.ae/en/news/ad-precision-medicine-programme-supports-256-emirati-cancer-patients).\n2027-01-01: Added the December 29 cumulative lung transplant report as a delivered milestone at the existing UAE hospital. No change to operating footprint. (https://www.wam.ae/en/article/c3zv1im-cleveland-clinic-abu-dhabi-marks-100-lung).",
       "institutions": [
         "Cleveland Clinic"
       ],
-      "latest_event_date": "2026-12-23",
+      "latest_event_date": "2026-12-29",
       "latest_event_month": "",
-      "event_date_label": "2026-12-23",
+      "event_date_label": "2026-12-29",
       "events": [
         {
           "date": "2024-12-11",
@@ -234,14 +234,24 @@
           "tactics": [
             "T1"
           ]
+        },
+        {
+          "date": "2026-12-29",
+          "summary": "Cleveland Clinic Abu Dhabi performed 100 lung transplants from 2022 through December 2026, including three robot-assisted procedures and cases combining lung transplantation with another organ.",
+          "source_url": "https://www.wam.ae/en/article/c3zv1im-cleveland-clinic-abu-dhabi-marks-100-lung",
+          "status": "Delivered",
+          "date_kind": "report",
+          "tactics": [
+            "T1"
+          ]
         }
       ],
       "seed_kind": "baseline",
-      "source_note": "Cleveland Clinic Abu Dhabi reported 49.4% growth in robotic surgery volume in the first nine months of 2026.",
-      "scope_note": "Robotic surgery growth compares January–September 2026 with the same months in 2025. The telestroke pilot connects two UAE hospitals. Neither report establishes U.S. patient flows.",
+      "source_note": "Cleveland Clinic Abu Dhabi performed 100 lung transplants from 2022 through December 2026, including three robot-assisted procedures and cases combining lung transplantation with another organ.",
+      "scope_note": "A cumulative procedure milestone for one UAE hospital. It provides no annual count, sending-country breakdown or estimate of U.S. referrals.",
       "verified_status": "Operational",
       "facility_status": "Open",
-      "status_note": "Robotic surgery growth compares January–September 2026 with the same months in 2025. The telestroke pilot connects two UAE hospitals. Neither report establishes U.S. patient flows.",
+      "status_note": "A cumulative procedure milestone for one UAE hospital. It provides no annual count, sending-country breakdown or estimate of U.S. referrals.",
       "sources": [
         {
           "url": "https://www.clevelandclinicabudhabi.ae/en/about-us/who-we-are",
@@ -262,6 +272,16 @@
           "url": "https://www.doh.gov.ae/en/news/ad-precision-medicine-programme-supports-256-emirati-cancer-patients",
           "type": "Primary",
           "date": "2024-12-11"
+        },
+        {
+          "url": "https://www.wam.ae/en/article/c3zv1im-cleveland-clinic-abu-dhabi-marks-100-lung",
+          "type": "Primary",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.clevelandclinicabudhabi.ae/en/media-center/news",
+          "type": "Primary",
+          "date": "2026-12-29"
         }
       ]
     },

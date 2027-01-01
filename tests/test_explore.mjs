@@ -504,7 +504,7 @@ test("An Abu Dhabi virtual care filter isolates the telestroke pilot on the exis
   const all = slice(data, parseDesk(market, "updates")).latest.filter(ccad);
   assert.deepEqual(
     all.map((e) => e.date),
-    ["2026-12-23", "2026-12-14", "2024-12-11"],
+    ["2026-12-29", "2026-12-23", "2026-12-14", "2024-12-11"],
   );
   const drawer = html(
     detailPanel(data, parseDesk("record=IHB-0003", "sources")),
@@ -721,7 +721,9 @@ test("Clinical views retain original pathways, scope and sources", async () => {
     "Oncology",
   ])
     assert.ok(cases("service=" + service).length);
-  assert.equal(cases("").length, 91);
+  assert.equal(cases("").length, 93);
+  assert.ok(cases("").some((p) => p.id === "bm-cell-classic"));
+  assert.ok(cases("").some((p) => p.id === "bm-cell-global"));
   for (const p of cases(""))
     for (const line of linesFor(p))
       assert.equal(
@@ -738,7 +740,7 @@ test("Clinical views retain original pathways, scope and sources", async () => {
   );
   assert.equal(
     page("care", "limit=2000").querySelectorAll(".clinical-row").length,
-    91,
+    cases("").length,
   );
   assert.equal(
     page("care", "limit=2000").querySelectorAll(".local-notes .clinical-row")
