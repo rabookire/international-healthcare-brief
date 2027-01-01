@@ -1,6 +1,6 @@
 # Northwestern Medicine
 
-Last verified: Not yet verified. Inventory as of 2026-12-30.
+Last verified: Not yet verified. Inventory as of 2027-01-01.
 
 [Interactive profile](./index.html?institution=Northwestern%20Medicine) · [Map slice](../map/?institution=Northwestern%20Medicine) · [All institutions](../institutions/)
 

@@ -1,6 +1,6 @@
 # Memorial Sloan Kettering
 
-Last verified: 2026-12-27. Inventory as of 2026-12-30.
+Last verified: 2026-12-27. Inventory as of 2027-01-01.
 
 [Interactive profile](./index.html?institution=Memorial%20Sloan%20Kettering) · [Map slice](../map/?institution=Memorial%20Sloan%20Kettering) · [All institutions](../institutions/)
 

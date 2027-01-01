@@ -1,6 +1,6 @@
 # Mary Free Bed Rehabilitation Hospital
 
-Last verified: Not yet verified. Inventory as of 2026-12-30.
+Last verified: Not yet verified. Inventory as of 2027-01-01.
 
 [Interactive profile](./index.html?institution=Mary%20Free%20Bed%20Rehabilitation%20Hospital) · [Map slice](../map/?institution=Mary%20Free%20Bed%20Rehabilitation%20Hospital) · [All institutions](../institutions/)
 

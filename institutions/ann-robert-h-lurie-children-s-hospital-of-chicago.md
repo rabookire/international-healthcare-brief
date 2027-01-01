@@ -1,6 +1,6 @@
 # Ann & Robert H. Lurie Children’s Hospital of Chicago
 
-Last verified: Not yet verified. Inventory as of 2026-12-30.
+Last verified: Not yet verified. Inventory as of 2027-01-01.
 
 [Interactive profile](./index.html?institution=Ann%20%26%20Robert%20H.%20Lurie%20Children%E2%80%99s%20Hospital%20of%20Chicago) · [Map slice](../map/?institution=Ann%20%26%20Robert%20H.%20Lurie%20Children%E2%80%99s%20Hospital%20of%20Chicago) · [All institutions](../institutions/)
 

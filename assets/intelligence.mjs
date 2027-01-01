@@ -607,9 +607,9 @@ export function listings(d, s, now = new Date()) {
                   event.start.startsWith(e.date),
               ) || [],
         );
-    const citations = uniq(roles.map((r) => r.citation || event.source)).map(
-      (id) => d.src.get(id),
-    );
+    const citations = uniq(
+      roles.flatMap((r) => r.citations || [r.citation || event.source]),
+    ).map((id) => d.src.get(id));
     result.push({
       citations,
       reports,

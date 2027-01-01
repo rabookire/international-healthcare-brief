@@ -1,6 +1,6 @@
 # Cleveland Clinic
 
-Last verified: 2026-12-30. Inventory as of 2026-12-30.
+Last verified: 2027-01-01. Inventory as of 2027-01-01.
 
 [Interactive profile](./index.html?institution=Cleveland%20Clinic) · [Map slice](../map/?institution=Cleveland%20Clinic) · [All institutions](../institutions/)
 
@@ -14,7 +14,7 @@ Initial-inventory history is separate from lifecycle. Unknown means current stat
 | --- | --- | --- | --- | --- | --- | --- |
 | IHB-0001 | Cleveland Clinic | United Kingdom | Europe | T1 Owned/operated facility | Operational | [Source](https://newsroom.clevelandclinic.org/2026/04/01/cleveland-clinic-appoints-beri-ridgeway-md-as-president-of-cleveland-clinic-london) |
 | IHB-0002 | Cleveland Clinic | Canada | Americas | T1 Owned/operated facility | Operational | [Source](https://my.clevelandclinic.org/canada/about) |
-| IHB-0003 | Cleveland Clinic | United Arab Emirates | GCC | T1 Owned/operated facility | Operational | [Source](https://www.clevelandclinicabudhabi.ae/en/media-center/news/over-3000-robotic-surgeries-completed-at-ccad) |
+| IHB-0003 | Cleveland Clinic | United Arab Emirates | GCC | T1 Owned/operated facility | Operational | [Source](https://www.wam.ae/en/article/c3zv1im-cleveland-clinic-abu-dhabi-marks-100-lung) |
 | IHB-0004 | Cleveland Clinic | Bahamas | Americas | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/bahamas) |
 | IHB-0005 | Cleveland Clinic | Canada | Americas | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/canada) |
 | IHB-0006 | Cleveland Clinic | Dominican Republic | Americas | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/dominican-republic) |
@@ -38,21 +38,22 @@ Initial-inventory history is separate from lifecycle. Unknown means current stat
 
 ## Chronological timeline
 
-### 2026-12-23 — Cleveland Clinic Abu Dhabi provides 24/7 telestroke support to NMC Royal Hospital Khalifa City. Robotic surgery volume rose 49.4% year over year in January–September 2026.
+### 2026-12-29 — Cleveland Clinic Abu Dhabi performed 100 lung transplants from 2022 through December 2026, including three robot-assisted procedures and cases combining lung transplantation with another organ.
 
 IHB-0003 · United Arab Emirates · Operational · T1 Owned/operated facility
 
-Analysis: Local robotic surgery capacity matters when assessing the case mix for cross-border referrals.
+Analysis: The cumulative count documents local complex care delivery. The report gives no sending-country breakdown.
 
-[Source](https://www.clevelandclinicabudhabi.ae/en/media-center/news/over-3000-robotic-surgeries-completed-at-ccad) (Primary; source date: 2026-12-23; verified 2026-12-30).
+[Source](https://www.wam.ae/en/article/c3zv1im-cleveland-clinic-abu-dhabi-marks-100-lung) (Primary; source date: 2026-12-29; verified 2027-01-01).
 
 Change log: 2026-10-20: Seeded from linked public primary source; original dates not supplied by that source remain blank.
 2026-10-21: Separated lifecycle from initial-inventory history. Active/operational is supported by the existing verification note; no new source review is claimed.
 2026-12-27: Cleveland Clinic Abu Dhabi reported 49.4% growth in robotic surgery volume in the first nine months of 2026.
 2026-12-28: Added the local telestroke pilot reported December 14. Service began in July 2026.
 2026-12-30: Added historical evidence. Abu Dhabi reported that its oncology program with Cleveland Clinic Abu Dhabi and G42 had offered tailored treatment plans to 256 Emirati patients since 2022. (https://www.doh.gov.ae/en/news/ad-precision-medicine-programme-supports-256-emirati-cancer-patients).
+2027-01-01: Added the December 29 cumulative lung transplant report as a delivered milestone at the existing UAE hospital. No change to operating footprint. (https://www.wam.ae/en/article/c3zv1im-cleveland-clinic-abu-dhabi-marks-100-lung).
 
-Source scope: Robotic surgery growth compares January–September 2026 with the same months in 2025. The telestroke pilot connects two UAE hospitals. Neither report establishes U.S. patient flows.
+Source scope: A cumulative procedure milestone for one UAE hospital. It provides no annual count, sending-country breakdown or estimate of U.S. referrals.
 
 ### 2026-12-06 — Cleveland Clinic advises Qiddiya Sports Medicine on design and planning. King Faisal is the named clinical operator.
 

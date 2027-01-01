@@ -426,7 +426,9 @@ test("coverage and releases preserve research limitations outside primary surfac
           String(dataset.records.filter((x) => x.status === "Unknown").length),
       ),
   );
-  const update = await reader(t, "updates/");
+  const update = await reader(t, "updates/", {
+    json: { "data/briefs.json": { editions: [] } },
+  });
   assert.match(update.$("main").textContent, /No edition has been published/);
   assert.ok(update.$("main").textContent.includes(dataset.reader_version));
   assert.equal(r.errors.length, 0);

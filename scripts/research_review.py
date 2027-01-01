@@ -206,7 +206,9 @@ def friday_news(data, day, lookback):
             continue
         task = ('Check dates, changes, cancellations, booth numbers, sponsors and scheduled speakers.'
                 if end >= day else 'Check the organizer or hospital recap for documented participation.')
-        refs = [event['source'], event['dates']] + [r['citation'] for r in event['roles'] if r.get('citation')]
+        refs = [event['source'], event['dates']]
+        for role in event['roles']:
+            refs.extend(role.get('citations', [role.get('citation', event['source'])]))
         for ref in dict.fromkeys(refs):
             channel = channels[ref]
             grouped[link_key(channel['url'])].append((channel, event, task))

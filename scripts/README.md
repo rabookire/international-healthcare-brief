@@ -48,6 +48,8 @@ Record ID,Institution,Partner/Counterparty,Country,Region,City,Tactic (primary),
 
 ## Edition files and archive metadata
 
+Set `format: "weekly_facts"` for a Friday facts brief. Supply up to ten sourced items with a headline and factual summary. Omit `analysis` and `weekly_synthesis`. Use `section: "event"` for a grouped conference listing without a tracker ID. Set `coverage_complete: false` and describe the partial coverage in Markdown when the edition covers a verified subset.
+
 Do not create an edition when no material item passes editorial review. Seeding never creates backdated editions.
 
 For each real edition create `briefs/YYYY-MM-DD.md` and `briefs/YYYY-MM-DD.json`. The Markdown follows the [runbook](../RUNBOOK.md). The JSON is the archive’s filter/index input and contains:
@@ -73,7 +75,7 @@ For each real edition create `briefs/YYYY-MM-DD.md` and `briefs/YYYY-MM-DD.json`
 }
 ```
 
-The template is documentation, not a publishable edition. The generator fills institution, country, region and tactic tags for record-linked items from the CSV; metadata cannot override them. Each Record ID must exist in the CSV and appear in the Markdown. The Markdown must contain `## Market Signals` and `## Tracker changes`. A Friday edition needs `weekly_synthesis`.
+The example describes the legacy edition format. The generator fills institution, country, region and tactic tags for record-linked items from the CSV; metadata cannot override them. Each Record ID must exist in the CSV and appear in the Markdown. The Markdown must contain `## Market Signals` and `## Tracker changes`. A legacy Friday edition needs `weekly_synthesis`.
 
 A Market Signal item uses `section: "market_signal"` and may omit `record_id` because foreign operators are not tracked institutions. Supply its country, region and tactic tags, headline, 3–5 summary sentence entries, exactly two analysis lines and direct source URLs. Keep its materially scaled US-relevance anchor explicit. The JSON edition body and Markdown must be reviewed together; the structural checks do not establish semantic equivalence.
 

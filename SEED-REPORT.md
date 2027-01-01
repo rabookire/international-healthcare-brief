@@ -1,6 +1,6 @@
 # Seed report
 
-Inventory date: 2026-12-30. Historical backfill window: 2025-10-20 through 2026-10-19 inclusive (12 months before launch).
+Inventory date: 2027-01-01. Historical backfill window: 2025-10-20 through 2026-10-19 inclusive (12 months before launch).
 
 **141 baseline records · 16 backfill records · 165 total records · 57 countries · 19 Tier 1 institutions.**
 

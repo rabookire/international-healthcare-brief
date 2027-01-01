@@ -1,6 +1,6 @@
 # University of California, San Francisco (UCSF) Health
 
-Last verified: Not yet verified. Inventory as of 2026-12-30.
+Last verified: Not yet verified. Inventory as of 2027-01-01.
 
 [Interactive profile](./index.html?institution=University%20of%20California%2C%20San%20Francisco%20%28UCSF%29%20Health) · [Map slice](../map/?institution=University%20of%20California%2C%20San%20Francisco%20%28UCSF%29%20Health) · [All institutions](../institutions/)
 

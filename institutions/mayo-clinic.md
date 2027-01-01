@@ -1,6 +1,6 @@
 # Mayo Clinic
 
-Last verified: 2026-12-30. Inventory as of 2026-12-30.
+Last verified: 2026-12-30. Inventory as of 2027-01-01.
 
 [Interactive profile](./index.html?institution=Mayo%20Clinic) · [Map slice](../map/?institution=Mayo%20Clinic) · [All institutions](../institutions/)
 

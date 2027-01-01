@@ -205,13 +205,16 @@ def validate(root, tracker, g):
         editions.add(edition)
         for role in index(event.get('roles'), 'conference role', 'institution').values():
             required(role, 'role', 'conference participant')
-            citation = role.get('citation', event['source'])
-            refs([citation])
-            role_source = sources[citation]
-            require(role_source['market'] == source['market'] and
-                    role_source['kind'] == 'Conference' and role['institution'] in members and
-                    role['institution'] in [role_source['institution'], *role_source.get('institutions', [])],
-                    'unknown or unsupported conference participant')
+            require(not ('citation' in role and 'citations' in role), 'ambiguous conference evidence')
+            citations = role.get('citations', [role.get('citation', event['source'])])
+            refs(citations)
+            require(len(citations) == len(set(citations)), 'duplicate conference role source')
+            for citation in citations:
+                role_source = sources[citation]
+                require(role_source['market'] == source['market'] and
+                        role_source['kind'] == 'Conference' and role['institution'] in members and
+                        role['institution'] in [role_source['institution'], *role_source.get('institutions', [])],
+                        'unknown or unsupported conference participant')
             if 'history' in role:
                 history = histories.get(role['history'])
                 require(history and history['market'] == source['market'] and

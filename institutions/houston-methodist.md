@@ -1,6 +1,6 @@
 # Houston Methodist
 
-Last verified: 2026-12-27. Inventory as of 2026-12-30.
+Last verified: 2026-12-27. Inventory as of 2027-01-01.
 
 [Interactive profile](./index.html?institution=Houston%20Methodist) · [Map slice](../map/?institution=Houston%20Methodist) · [All institutions](../institutions/)
 

@@ -2,4 +2,6 @@
 
 [Search and filter editions](./index.html) · [Tracker](../data/) · [Map](../map/)
 
-No editions published yet. Historical seeding populates the tracker, not backdated briefs. An edition is published only after a completed editorial scan finds material news in its coverage window.
+| Date | Headline | Institutions | Records |
+| --- | --- | --- | --- |
+| [2027-01-01](./2027-01-01.md) | Cleveland Clinic Abu Dhabi reaches 100 lung transplants | Cleveland Clinic | IHB-0003 |

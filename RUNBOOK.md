@@ -144,7 +144,11 @@ No material news means no edition. Record the completed scan in the editorial lo
 7. Update `data/tracker.csv`, `data/evidence.json` and any coverage notes. Add `briefs/YYYY-MM-DD.md` and same-name `.json` metadata. Generate the tracker, map dataset, profile pages, archive and seed report in the **same commit** as the brief.
 8. Execute structural tests and reader journeys, inspect desktop and mobile rendering, check source links, review the exact diff, and publish only the coherent commit. Confirm the returned live Pages URL and deployment status.
 
-## Required brief format
+## Friday facts brief
+
+Use up to ten verified headlines. Favor direct USCIPP competitor moves, then other material changes in priority markets. State the stage, date, affected service and organizations. Include an older development when it still affects a decision readers face and show the original event date. Keep facts concise, with source links and relevant unknowns. Omit separate interpretation or synthesis blocks. Mark partial coverage when applicable.
+
+## Legacy brief format
 
 - H1: date and one-line headline summary.
 - Region headings in the product’s taxonomy; Tier 1 items precede Tier 2 items.

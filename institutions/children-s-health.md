@@ -1,6 +1,6 @@
 # Children’s Health
 
-Last verified: Not yet verified. Inventory as of 2026-12-30.
+Last verified: Not yet verified. Inventory as of 2027-01-01.
 
 [Interactive profile](./index.html?institution=Children%E2%80%99s%20Health) · [Map slice](../map/?institution=Children%E2%80%99s%20Health) · [All institutions](../institutions/)
 

@@ -1,6 +1,6 @@
 # University Hospitals Cleveland Medical Center
 
-Last verified: Not yet verified. Inventory as of 2026-12-30.
+Last verified: Not yet verified. Inventory as of 2027-01-01.
 
 [Interactive profile](./index.html?institution=University%20Hospitals%20Cleveland%20Medical%20Center) · [Map slice](../map/?institution=University%20Hospitals%20Cleveland%20Medical%20Center) · [All institutions](../institutions/)
 

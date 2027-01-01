@@ -2,13 +2,13 @@
 
 [Sortable, filterable tracker](./index.html) · [Interactive map](../map/) · [Canonical CSV](./tracker.csv)
 
-165 sourced records. Generated from tracker.csv; inventory as of 2026-12-30. Unknown is not an absence of activity.
+165 sourced records. Generated from tracker.csv; inventory as of 2027-01-01. Unknown is not an absence of activity.
 
 | Record | Institution | Country | Region | Activity | Lifecycle | Source |
 | --- | --- | --- | --- | --- | --- | --- |
 | IHB-0001 | Cleveland Clinic | United Kingdom | Europe | T1 Owned/operated facility | Operational | [Source](https://newsroom.clevelandclinic.org/2026/04/01/cleveland-clinic-appoints-beri-ridgeway-md-as-president-of-cleveland-clinic-london) |
 | IHB-0002 | Cleveland Clinic | Canada | Americas | T1 Owned/operated facility | Operational | [Source](https://my.clevelandclinic.org/canada/about) |
-| IHB-0003 | Cleveland Clinic | United Arab Emirates | GCC | T1 Owned/operated facility | Operational | [Source](https://www.clevelandclinicabudhabi.ae/en/media-center/news/over-3000-robotic-surgeries-completed-at-ccad) |
+| IHB-0003 | Cleveland Clinic | United Arab Emirates | GCC | T1 Owned/operated facility | Operational | [Source](https://www.wam.ae/en/article/c3zv1im-cleveland-clinic-abu-dhabi-marks-100-lung) |
 | IHB-0004 | Cleveland Clinic | Bahamas | Americas | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/bahamas) |
 | IHB-0005 | Cleveland Clinic | Canada | Americas | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/canada) |
 | IHB-0006 | Cleveland Clinic | Dominican Republic | Americas | T6 Representative service | Operational | [Source](https://my.clevelandclinic.org/patients/international/locations/dominican-republic) |

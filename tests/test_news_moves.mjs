@@ -119,9 +119,9 @@ test("Three early 2027 listings remain separate from general news and presence",
   assert.deepEqual(
     rows.map((e) => [e.date, e.end, e.roles.length]),
     [
-      ["2027-01-15", "2027-01-17", 1],
+      ["2027-01-15", "2027-01-17", 2],
       ["2027-01-25", "2027-01-28", 1],
-      ["2027-02-28", "2027-03-02", 7],
+      ["2027-02-28", "2027-03-02", 9],
     ],
   );
   assert.match(rows[0].summary, /committee chair.*Cleveland Clinic Abu Dhabi/);
@@ -169,6 +169,10 @@ test("ITIC exports the organizer links for exactly the selected roles", () => {
   assert.match(sponsor, /Wi-Fi sponsor/);
   assert.match(sponsor, /americas\/sponsors\//);
   assert.doesNotMatch(sponsor, /exhibitors\//);
+  const both = csvFor("&institution=CommonSpirit+Health+International");
+  assert.match(both, /Tabletop 1 and water bottle sponsor/);
+  assert.match(both, /americas\/exhibitors\/.*americas\/sponsors\//);
+  assert.doesNotMatch(both, /Deepak Asudani|americas-agenda/);
 });
 
 test("News dates use the same typography and preserve the evidence basis", async () => {
